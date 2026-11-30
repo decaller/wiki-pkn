@@ -20,6 +20,10 @@ aliases:
 
 # 🏛️ Kepemimpinan Lembaga Berbasis Kepercayaan (BRAVING)
 
+> [!NOTE]
+> BRAVING adalah metode eksternal yang dikembangkan Brené Brown. Kerangka ini berada di luar materi primer PKN dan dapat dipakai sebagai referensi pengembangan lembaga.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca Artikel</span>
   <a href="/Kajian Video/Workshop Manajemen Implementasi PKN Lembaga Batch 1#sesi-6" class="wiki-action-item">🎬 Tonton Sesi 6 Workshop Batch 1</a>
@@ -59,7 +63,7 @@ aliases:
     </tr>
     <tr>
       <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi (Di Tingkat Organisasi)</td>
+      <td>Bahasa Hati (Di Tingkat Organisasi)</td>
     </tr>
   </table>
 </div>
@@ -102,7 +106,7 @@ flowchart TD
 
 ## 🧭 Tujuh Pilar Kepemimpinan BRAVING
 
-Materi Workshop Manajemen Implementasi PKN mengoperasionalkan kata **BRAVING** menjadi 7 komitmen perilaku harian para pimpinan lembaga:
+Berikut tujuh unsur BRAVING dari Brené Brown dan contoh penerapannya bagi pimpinan lembaga:
 
 ### 1. B — Boundaries (Menghormati Batasan Peran)
 * **Makna:** Setiap personil memahami dengan jernih apa yang menjadi wewenang dan ranah tanggung jawabnya, serta menghormati batasan ranah orang lain.

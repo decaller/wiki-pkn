@@ -16,6 +16,9 @@ tags:
 
 # Perkembangan
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -36,7 +39,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Perkembangan</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -55,23 +58,19 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Perkembangan** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Perkembangan** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
 
 
 ![[assets/banners/banner_hub_perkembangan.webp]]
@@ -127,7 +126,7 @@ Salah satu pengamatan paling tajam dari **Ustadz Abdul Kholiq** dalam ceramah-ce
 - **Kondisi Riil:** Anak usia 7 tahun hari ini sering kali memiliki kematangan emosional dan motorik yang setara dengan anak usia 4 tahun zaman dahulu. Mereka masih sering cengeng, mudah tantrum, memukul teman saat bermain, atau belum mampu memakai sepatu sendiri.
 - **Penyebab Utama:**
   1. *Defisit Gerak & Alam Terbuka:* Anak modern terkurung di dalam ruangan tertutup (apartemen/perumahan sempit), minim memanjat pohon, berlari, atau menyentuh tanah.
-  2. *Banjir Stimulasi Digital (Gawai):* Menghasilkan lonjakan dopamin instan tanpa melatih kesabaran proses.
+  2. *Banjir Stimulasi Digital (Gawai):* Menyajikan pergantian kegiatan yang cepat, sementara kegiatan lain menuntut perhatian lebih lama.
   3. *Pola Asuh Helikopter & Over-Protektif:* Orang tua melayani segala hal dan memanjakan fisik anak sehingga otot inisiatifnya tidak pernah terlatih.
 - **Sikap Bijak Pendidik:** Jangan terburu-buru memberi label negatif atau menghukum keras anak usia 7 tahun yang masih bertingkah seperti anak usia 4 tahun. Pahami bahwa egosentrisnya memang belum tuntas karena lingkungan modern yang membatasi hak bermain alaminya. Tuntaskan dulu bahasa hatinya sebelum menuntut kedisiplinan kaku.
 
@@ -141,7 +140,7 @@ Krisis terbesar generasi hari ini adalah: **"Baligh datang semakin cepat, namun 
 
 Jika anak baligh di usia 11 tahun tetapi belum mandiri mengurus diri, belum mengerti hukum syariat mandi wajib, dan masih tergantung penuh uang jajan orang tua, ia berada dalam status bahaya: **sudah memikul dosa syariat sebagai mukallaf, tetapi belum memiliki akal budi yang matang untuk menjaga diri**.
 
-Oleh karena itu, fase **Murahaqah (10–14 tahun)** harus menjadi masa penggemblengan nyata:
+Oleh karena itu, fase **Murahaqah (10 tahun sampai baligh)** harus menjadi masa penggemblengan nyata:
 - Memisahkan tempat tidur anak laki-laki dan perempuan.
 - Melatih anak mengelola keuangan pribadinya.
 - Melibatkan anak dalam proyek keluarga dan magang kerja nyata (*home-based internship*).
@@ -169,22 +168,6 @@ Oleh karena itu, fase **Murahaqah (10–14 tahun)** harus menjadi masa penggembl
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Keluarga mengalami kebingungan menghadapi anak yang mendadak berubah sikap dari penurut di usia 6 tahun menjadi kritis menentang di usia 9 tahun.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Evaluasi Diri Pendidik (Hari 1–3)**  
-   Orang tua menahan diri dari amarah dan celaan verbal. Memperbanyak istighfar dan meluruskan niat dalam mendidik.
-2. **Fase 2: Pemulihan Jembatan Hati (*Bahasa Hati*) (Hari 4–7)**  
-   Mengalirkan nutrisi ke dalam [[Tangki Cinta]] anak melalui kehadiran fisik utuh, pelukan tulus, dan mendengarkan keluh kesah tanpa menghakimi.
-3. **Fase 3: Dialog Nalar & Penyadaran Fitrah (*Bahasa Lisan*) (Pekan 2)**  
-   Membuka diskusi hikmah dua arah (*qaulan sadida*) untuk membedah akar masalah dan menumbuhkan kesadaran tanggung jawab pribadi anak.
-4. **Fase 4: Penegasan Amanah & Pembiasaan Amal (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Menyepakati aturan bersama dan mengawal pelaksanaannya secara konsisten dengan penuh kasih sayang dan ketegasan beradab.
-
----
 
 > [!info] Refleksi Lapangan: Tantangan Penerapan Tahapan Perkembangan Fitrah di Era Modern
 > **Kondisi Faktual:** Dalam dinamika keseharian, banyak pendidik dan orang tua menghadapi kesulitan dalam mengimplementasikan nilai Tahapan Perkembangan Fitrah karena benturan budaya serba instan dan tekanan lingkungan pergaulan bebas.  
@@ -192,7 +175,7 @@ Oleh karena itu, fase **Murahaqah (10–14 tahun)** harus menjadi masa penggembl
 > **Langkah Penanganan Nabawiyah:**  
 > 1. Mulai dari pembenahan diri pendidik (*ibda' binafsik*) sebelum menuntut perubahan pada anak.  
 > 2. Bangun kelekatan jiwa melalui [[Bahasa Hati]] dan dialog beradab [[Bahasa Lisan]].  
-> 3. Terapkan prinsip penahapan (*tadarruj*) dan kemudahan (*taisir*) sesuai kapasitas fitrah usia anak.
+> 3. Terapkan prinsip penahapan (sesuai fase atau marhalah) dan kemudahan (*taisir*) sesuai kapasitas fitrah usia anak.
 
 > [!warning] Peringatan Risiko Pengasuhan: Distorsi Nilai Tahapan Perkembangan Fitrah
 > * **Bentuk Kesalahan:** Mengabaikan pembiasaan bertahap atau memaksakan kepatuhan semu dengan ancaman kekerasan.
@@ -209,7 +192,7 @@ Oleh karena itu, fase **Murahaqah (10–14 tahun)** harus menjadi masa penggembl
 > Pembahasan dalam artikel ini bersumber langsung dari materi tayang pelatihan dan dokumen kurikulum resmi PKN oleh **Ustadz Abdul Kholiq**:
 >
 > - **Materi:** *2. Mendidik Sesuai Fase Perkembangan Anak*
->   - 📖 **Rujukan Slide:** Slide Hal. 15–58 (Karakteristik 4 Fase Usia Nabawiyah: Thufulah 0-7, Tamyiz 7-10, Murahaqah 10-15, Syabab 15+)
+>   - 📖 **Rujukan Slide:** Slide Hal. 15–58 (Karakteristik 4 Fase Usia Nabawiyah: Thufulah 0-7, Tamyiz 7-10, Murahaqah 10 tahun sampai baligh, Syabab pasca-baligh)
 >   - 🔗 **Akses Berkas:** [📊 Unduh PPTX Asli (12.1 MB)](https://www.dropbox.com/scl/fi/3pr5u8ruro2a2n0b8nt33/2.-Mendidik-Sesuai-Fase-Perkembangan-Anak.pptx?rlkey=0twhm1fguyn6vyu77p9q2g7p1&dl=1) • [👁️ Buka di Dropbox](https://www.dropbox.com/scl/fi/3pr5u8ruro2a2n0b8nt33/2.-Mendidik-Sesuai-Fase-Perkembangan-Anak.pptx?rlkey=0twhm1fguyn6vyu77p9q2g7p1&dl=0)
 >
 > - **Materi:** *Mendidik Generasi Alfa & Transisi Pubertas (All About Puberty)*
@@ -294,7 +277,7 @@ Oleh karena itu, fase **Murahaqah (10–14 tahun)** harus menjadi masa penggembl
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -303,7 +286,7 @@ Oleh karena itu, fase **Murahaqah (10–14 tahun)** harus menjadi masa penggembl
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -313,12 +296,11 @@ Oleh karena itu, fase **Murahaqah (10–14 tahun)** harus menjadi masa penggembl
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

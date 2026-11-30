@@ -14,6 +14,9 @@ aliases:
 
 # Peran & Tanggung Jawab
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -34,7 +37,7 @@ aliases:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Peran & Tanggung Jawab</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -53,23 +56,19 @@ aliases:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/04 - Peran Pendidik & Kedisiplinan.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Peran & Tanggung Jawab** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Peran & Tanggung Jawab** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
 
 
 ![[assets/banners/banner_hub_peran_tanggung_jawab.webp]]
@@ -145,22 +144,6 @@ Seringkali terjadi benturan ekspektasi antara pihak sekolah dan orang tua. Berik
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Terjadinya lempar tanggung jawab antara ayah, ibu, dan pihak sekolah saat anak mengalami masalah kenakalan remaja.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 > [!info] Refleksi Lapangan: Realitas Penerapan Peran dan Tanggung Jawab Pengasuhan
 > **Kondisi Faktual:** Dalam praktik nyata di lembaga dan rumah tangga, penerapan Peran dan Tanggung Jawab Pengasuhan sering menghadapi tantangan resistensi budaya lama dan tuntutan hasil instan.  
@@ -187,8 +170,8 @@ Sinergi tripartit (Ayah, Bunda, Guru) bergerak dinamis mengikuti kurva kematanga
 
 1. **Fase Thufulah (0–7 Tahun):** Bunda 70% (kehangatan hadhanah), Ayah 30% (proteksi & pilar visi), Guru sebagai fasilitator bermain.
 2. **Fase Tamyiz (7–10 Tahun):** Keseimbangan Ayah-Bunda 50%-50% dalam pembiasaan adab shalat; Guru sebagai mitra pembentukan etika belajar.
-3. **Fase Murahaqah (10–15 Tahun):** Ayah 60% (penegakan prinsip & mentoring maskulinitas/feminitas), Bunda 40% (penjaga kehangatan batin), Guru sebagai pembimbing bakat.
-4. **Fase Syabab (15+ Tahun):** Kemitraan tripartit penuh untuk mengantarkan anak mandiri memikul beban taklif dan dakwah.
+3. **Fase Murahaqah (10 tahun sampai baligh):** Ayah 60% (penegakan prinsip & mentoring maskulinitas/feminitas), Bunda 40% (penjaga kehangatan batin), Guru sebagai pembimbing bakat.
+4. **Fase Syabab (pasca-baligh):** Kemitraan tripartit penuh untuk mengantarkan anak mandiri memikul beban taklif dan dakwah.
 
 ---
 
@@ -227,7 +210,6 @@ Sinergi tripartit (Ayah, Bunda, Guru) bergerak dinamis mengikuti kurva kematanga
 >   *Memuliakan martabat pendidik sebagai teladan adab.*
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -236,7 +218,7 @@ Sinergi tripartit (Ayah, Bunda, Guru) bergerak dinamis mengikuti kurva kematanga
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -245,7 +227,7 @@ Sinergi tripartit (Ayah, Bunda, Guru) bergerak dinamis mengikuti kurva kematanga
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -255,12 +237,11 @@ Sinergi tripartit (Ayah, Bunda, Guru) bergerak dinamis mengikuti kurva kematanga
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

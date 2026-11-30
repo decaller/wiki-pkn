@@ -23,6 +23,9 @@ description: "Delapan Standar Mutu PKN 11/2024: pedoman audit kurikulum, pendewa
 
 # 8 Standar Implementasi Pendidikan Karakter Nabawiyah
 
+**Atribusi.** Pengembangan penerapan maqashid dalam pendidikan yang dirujuk di halaman ini dilakukan oleh Harridi Ilman Tovid. Pengembangan ini berada di luar materi primer PKN.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -43,7 +46,7 @@ description: "Delapan Standar Mutu PKN 11/2024: pedoman audit kurikulum, pendewa
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Kaidah & Elemen</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -62,23 +65,19 @@ description: "Delapan Standar Mutu PKN 11/2024: pedoman audit kurikulum, pendewa
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **8 Standar Implementasi Pendidikan Karakter Nabawiyah** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **8 Standar Implementasi Pendidikan Karakter Nabawiyah** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Dokumen standarisasi ini merupakan ringkasan intisari dan kutipan resmi dari buku **Panduan Implementasi Standar PKN** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan dalam bentuk poin-poin standar kelembagaan siap pakai.
 > 📖 *Untuk pedoman teknis lengkap, instrumen akreditasi, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Panduan Implementasi Standar PKN|Ulasan Lengkap & Pemesanan Buku Panduan Implementasi Standar PKN ↗]]**.
-
 
 
 ![[assets/banners/banner_8_standar_pkn.webp]]
@@ -87,7 +86,7 @@ description: "Delapan Standar Mutu PKN 11/2024: pedoman audit kurikulum, pendewa
 # 🏛️ 8 Standar Implementasi Pendidikan Karakter Nabawiyah
 
 
-Penyelenggaraan pendidikan karakter nabawiyah di tingkat institusi menuntut tata kelola yang tertib, terukur, dan akuntabel tanpa mereduksi kelenturan fitrah manusia menjadi sekadar mekanisasi birokrasi. Jika [[4 Kaidah Implementasi]] menetapkan rambu-rambu metodologis universal dan [[4 Elemen Implementasi]] memetakan pilar ekosistemnya, maka **8 Standar Implementasi PKN** menguraikan langkah-langkah prosedural operasional lembaga dari hulu ke hilir.
+Penyelenggaraan pendidikan karakter nabawiyah di tingkat institusi menuntut tata kelola yang tertib, terukur, dan akuntabel tanpa mereduksi kelenturan fitrah manusia menjadi sekadar mekanisasi birokrasi. [[4 Kaidah Implementasi|Prinsip penerapan]] membantu lembaga menentukan langkah awal. [[4 Elemen Implementasi|Klausul standar dan peran]] menjadi acuan pelaksanaan dan evaluasi.
 
 ![[canvas/Standar Implementasi PKN - 🏛️ 8 Standar Implementasi Pendidikan Karakter Nabawiy.canvas]]
 
@@ -167,8 +166,8 @@ Sebagaimana diterangkan oleh Al-Hafizh Ibnu Katsir *rahimahullah*, tujuan periba
 1. **Ikhlas Lillah:** Seluruh amal ditujukan semata-mata mengharapkan ridha Allah.
 2. **Ittiba' Rasul:** Pola pendidikan meneladani sunnah Rasulullah *shallallahu 'alaihi wa sallam*.
 
-### 7.2 Mewujudkan "Sekolah Mempesona" (*Pondok Manusia*)
-Standar 11/2024 mencanangkan visi transformasi lembaga menjadi **Sekolah Mempesona** (*Pondok Manusia*), yaitu lembaga pendidikan yang:
+### 7.2 Mewujudkan sekolah, ma’had, atau pondok yang mempesona
+Standar 11/2024 mencanangkan visi transformasi lembaga menjadi **sekolah, ma’had, atau pondok yang mempesona**, yaitu lembaga pendidikan yang:
 - Bukan menjadi "penjara waktu" tempat anak merasa terkekang dan tertekan, melainkan rumah kedua yang dirindukan santri.
 - Menghargai martabat insani setiap anak, di mana guru memandang santri dengan pandangan kasih sayang (*Ainur Rahmah*).
 - Menjadikan alam terbuka dan kehidupan sosial nyata sebagai ruang kelas utama, bukan mengurung santri di ruang kelas sempit berjam-jam.
@@ -328,7 +327,7 @@ Keberhasilan implementasi PKN bertumpu pada keselarasan dua pilar pendamping: Pe
 |:---:|---|:---:|---|---|
 | **1** | **Konteks Lembaga** | Klausul 5 | Pemetaan masalah internal, eksternal, & stakeholder | Dokumen Analisis Konteks & Matriks Masalah |
 | **2** | **Kepemimpinan** | Klausul 6 | Komitmen pimpinan terhadap filosofi fitrah | Piagam Kebijakan Mutu Karakter Lembaga |
-| **3** | **Standar Tujuan** | Klausul 7 | Keselarasan visi dengan QS. 51:56 & Sekolah Mempesona | Profil Visi Misi & Blueprint Pondok Manusia |
+| **3** | **Standar Tujuan** | Klausul 7 | Keselarasan visi dengan QS. 51:56 & Sekolah Mempesona | Profil Visi Misi & Rancangan Pengembangan Lembaga |
 | **4** | **Standar Perencanaan** | Klausul 8 | Pemisahan kurikulum wajib vs bakat per alur usia | Dokumen Kurikulum, Silabus & Program Tahunan |
 | **5** | **Standar Proses** | Klausul 9 | Bahasa Hati, pembelajaran alamiah, & proyek nyata | RPP Karakter, Modul Proyek & Logbook Observasi |
 | **6** | **Standar Pendewasaan** | Klausul 10 | Kemandirian mukallaf (keluarga, kerja, finansial) | Portofolio Magang, Proyek Santri & Unit Bisnis |
@@ -339,8 +338,8 @@ Keberhasilan implementasi PKN bertumpu pada keselarasan dua pilar pendamping: Pe
 
 ## 🔗 Keterkaitan Dokumen Terkait
 
-- [[4 Kaidah Implementasi]]: Rambu-rambu metodologis dasar dalam menjalankan tarbiyah nabawiyah.
-- [[4 Elemen Implementasi]]: Empat pilar ekosistem pendidikan (Pendidik, Kurikulum, Lingkungan, Evaluasi).
+- [[4 Kaidah Implementasi]]: Lima prinsip penerapan di lembaga.
+- [[4 Elemen Implementasi]]: Klausul standar dan peran dalam penerapan PKN.
 - [[Kaidah Implementasi di Berbagai Lembaga]]: Panduan adaptasi pada jenjang TK, SD, SMP/SMA, Pesantren, dan Homeschooling.
 - [[Panduan RPP dan Observasi Lapangan]]: Instrumen operasional format RPP 3 pilar dan instrumen kuisioner observasi 19 butir.
 - [[Panduan Asesmen dan Observasi TB40]]: Panduan lengkap asesmen 40 pilar bakat santri.
@@ -359,22 +358,6 @@ Keberhasilan implementasi PKN bertumpu pada keselarasan dua pilar pendamping: Pe
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Sekolah mengklaim menerapkan kurikulum fitrah nabawiyah namun instrumen penilaiannya masih menyalin mentah-mentah sistem pemeringkatan angka kaku.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 > [!info] Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN
 > | 🔴 Kebiasaan Umum | ✅ Pendekatan PKN |
@@ -506,7 +489,7 @@ Keberhasilan implementasi PKN bertumpu pada keselarasan dua pilar pendamping: Pe
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -515,7 +498,7 @@ Keberhasilan implementasi PKN bertumpu pada keselarasan dua pilar pendamping: Pe
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -525,12 +508,11 @@ Keberhasilan implementasi PKN bertumpu pada keselarasan dua pilar pendamping: Pe
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 * [[Prioritasi Program Lembaga Berbasis Maqashid Syariah]] — Panduan Fiqh Aulawiyyat penyaringan program kerja lembaga.

@@ -28,7 +28,7 @@ title: Template Komponen Refleksi, Implementasi & Risiko
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Template</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -47,19 +47,15 @@ title: Template Komponen Refleksi, Implementasi & Risiko
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Template Elemen Refleksi, Implementas, Risiko, dan Tautan** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Template Elemen Refleksi, Implementas, Risiko, dan Tautan** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
-
 
 
 Dokumen ini memuat format standar **Trio Callout Penutup Konten** yang wajib disematkan di akhir setiap artikel materi untuk menjembatani teori ilmiah dengan realitas pengasuhan empiris, mitigasi risiko salah didik, dan aksi taktis harian.
@@ -116,7 +112,7 @@ Gunakan blok ini untuk mendokumentasikan temuan nyata, studi kasus empiris, atau
 Setiap artikel materi pokok wajib dilengkapi dengan callout tabel kontras dua kolom yang membandingkan secara tajam antara kekeliruan reaksi spontan yang lazim dilakukan masyarakat (🔴) dengan pendekatan adab Metode PKN (✅):
 
 > [!info] Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN
-> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Manhaj PKN |
+> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Metode PKN |
 > | :--- | :--- |
 > | [Contoh reaksi spontan/keliru yang lazim] | [Alternatif adab/langkah solutif nabawiyah] |
 > | [Pola pengasuhan konvensional/reaktif] | [Metode berlandaskan fitrah dan sunnah] |
@@ -245,7 +241,7 @@ Berikut adalah contoh lengkap bagaimana ketiga komponen callout di atas disatuka
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -254,7 +250,7 @@ Berikut adalah contoh lengkap bagaimana ketiga komponen callout di atas disatuka
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -264,12 +260,11 @@ Berikut adalah contoh lengkap bagaimana ketiga komponen callout di atas disatuka
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

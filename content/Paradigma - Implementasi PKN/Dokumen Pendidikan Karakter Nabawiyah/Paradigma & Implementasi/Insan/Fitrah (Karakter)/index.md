@@ -32,7 +32,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Fitrah (Karakter)</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -51,23 +51,19 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Fitrah (Karakter)** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Fitrah (Karakter)** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
 
 
 ![[assets/banners/banner_hub_fitrah.webp]]
@@ -175,22 +171,6 @@ Bentuk-bentuk distorsi fitrah yang kerap terjadi di era kontemporer:
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Zahra (11 tahun) tumbuh di keluarga yang sangat religius namun kaku. Sejak usia 5 tahun Zahra dituntut menghafal Al-Qur'an 1 juz per bulan dengan ancaman dikurung di kamar jika tidak mencapai target. Menginjak usia 11 tahun, Zahra mogok menghafal, sering berbohong, dan diam-diam mencopot jilbabnya saat berada di luar rumah.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Dekonstruksi Obsesi Orang Tua (Hari 1–7)**  
-   Orang tua berkonsultasi dengan asatidzah PKN. Disadarkan bahwa ambisi mencetak anak hafidz jangan sampai mengorbankan iman dan kesehatan mental anak. Target hafalan dihentikan total sementara waktu.
-2. **Fase 2: Pemulihan Luka Hubungan (*Restorasi Tangki Cinta*) (Bulan 1)**  
-   Ibu menghentikan seluruh ceramah nasihat. Ibu fokus memasakkan makanan kesukaan Zahra, menemaninya menggambar, memeluknya setiap malam, dan meminta maaf dengan tulus atas kekerasan verbal masa lalu.
-3. **Fase 3: Menemukan Kembali Manisnya Iman (*Dialog Fitrah*) (Bulan 2)**  
-   Ayah mengajak Zahra tadabbur alam ke perkebunan teh. Menikmati gemercik air dan semilir angin sambil membaca satu ayat Al-Qur'an tentang penciptaan alam dengan tilawah merdu. Zahra merasakan bahwa Al-Qur'an adalah penyejuk kalbu, bukan beban siksaan.
-4. **Fase 4: Penataan Kembali Ibadah Berdasarkan Inisiatif Mandiri (Bulan 3 dst)**  
-   Zahra secara sukarela meminta kembali memakai jilbab dan menghafal 3 baris per hari karena dorongan cinta kepada Allah, bukan karena takut hukuman kurung.
-
----
 
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
@@ -319,7 +299,6 @@ Bentuk-bentuk distorsi fitrah yang kerap terjadi di era kontemporer:
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -328,7 +307,7 @@ Bentuk-bentuk distorsi fitrah yang kerap terjadi di era kontemporer:
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -337,7 +316,7 @@ Bentuk-bentuk distorsi fitrah yang kerap terjadi di era kontemporer:
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -347,12 +326,11 @@ Bentuk-bentuk distorsi fitrah yang kerap terjadi di era kontemporer:
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

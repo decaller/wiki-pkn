@@ -32,7 +32,7 @@ aliases:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Pendidikan Ideal</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -51,19 +51,15 @@ aliases:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/03 - Peran Pembelajaran & Model.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
 > **Hakikat Konsep:** **Pembelajaran Alamiah** menjadikan kehidupan nyata sebagai ruang belajar: **Peristiwa (*Moment*)** yang muncul spontan menjadi pintu masuk adab, sedangkan **Kegiatan (*Project*)** yang direncanakan menjadi ruang mengasah belajar dan bakat.
-> * **Prinsip Utama:** Dampingi anak dengan *Koneksi Sebelum Koreksi* dan *Tadarruj*. Belajar dapat berlangsung di rumah, kota, maupun alam terbuka, bukan hanya saat rihlah.
+> * **Prinsip Utama:** Dampingi anak dengan *Bahasa Hati* dan *Tadarruj*. Belajar dapat berlangsung di rumah, kota, maupun alam terbuka, bukan hanya saat rihlah.
 > * **Orientasi Akhir:** Membina pribadi *Sholih* dan *Muslih* melalui adab, keterampilan, dan karya yang bermanfaat bagi sesama.
-
 
 
 ![Pembelajaran Alamiah: Menimba Hikmah di Alam Terbuka Bebas Sekat](/assets/banners/banner-23.webp)
@@ -101,7 +97,7 @@ Pendidik dapat memulai dari peristiwa yang sedang terjadi atau merancang kegiata
 
 ### B. Kegiatan (*Project Terencana*): Laboratorium Bakat
 - **Karakteristik:** Dirancang secara sadar bersama anak berbasis minat dan tantangan nyata (membuat kebun hidroponik keluarga, merakit perangkat elektronik, magang di bengkel paman, atau membuat karya buku).
-- **Fokus Edukasi:** Menajamkan *Fitrah Belajar* dan *Fitrah Bakat* melalui **Rukun 3A (Suka, Bisa, Berguna)**.
+- **Fokus Edukasi:** Menajamkan *Fitrah Belajar* dan *Fitrah Bakat* melalui **Rukun 3A (sukA, bisA, bergunA)**.
 - **Kaidah:** Anak dilatih menetapkan tujuan, menghadapi kesulitan teknis (*trial and error*), bekerja sama, dan merasakan kepuasan berkontribusi bagi masyarakat.
 
 ### C. Dialektika Ekosistem: Realitas Perkotaan (*Urban Learning*) vs Keutamaan Alam Alami (*Tarbiyah Badiyyah*)
@@ -123,7 +119,7 @@ Pembelajaran alamiah tidak terbatas pada hutan, sawah, atau desa. Pembedaan beri
      * **Hak Fitrah Sensori Kauniyah:** Menginjak tanah (*turab*), menyentuh air alami, berlari di kontur tak rata, dan menatap cakrawala langit luas adalah stimulasi wajib bagi pematangan sensomotorik anak usia dini (0–7 tahun) serta mencegah sindrom defisit alam (*Nature Deficit Disorder*).
      * **Tadabbur Ayatullah Murni:** Di alam bebas, seluruh pemandangan memancarkan kebesaran Sang Khaliq tanpa distorsi rekayasa tangan manusia, menumbuhkan rasa takjub (*wonder and awe*) dan muraqabatullah secara spontan.
 
-> [!important] Kaidah Integrasi Manhaj PKN
+> [!important] Kaidah Integrasi Metode PKN
 > **Prinsip Fleksibilitas:** Jangan membatasi pembelajaran alamiah hanya pada saat berkunjung ke hutan atau desa; ubahlah setiap denyut kota dan rumah menjadi laboratorium adab dan keimanan harian.  
 > **Prinsip Pengayaan Fitrah:** Sediakan waktu berkala (rihlah, berkemah, berkebun, atau mudik ke desa) untuk mengembalikan anak ke alam alami agar jiwa mereka terbasuh dari kepenatan artifisial perkotaan.
 
@@ -194,7 +190,7 @@ Pembelajaran proyek dijalankan melalui empat tahapan terstruktur:
 |:---|:---|:---|:---|
 | **Thufulah**<br>(0–7 Tahun) | **Proyek Sensori & Eksplorasi Bebas**<br>Fokus pada rasa takjub (*ta'zhim*), kecintaan pada makhluk ciptaan Allah, bermain lumpur, air, pasir, dan batu tanpa target produk kaku. | Menanam kecambah di kapas, memelihara kelinci/ikan, membuat istana pasir, mengumpulkan dedaunan aneka bentuk. | - Rasa syukur & cinta ciptaan Allah<br>- Keberanian menyentuh alam<br>- Kematangan motorik kasar & halus |
 | **Tamyiz**<br>(7–10 Tahun) | **Proyek Investigasi & Eksplorasi Sains Sederhana**<br>Mulai melatih sebab-akibat, observasi terukur, dan pembuatan benda fungsional melalui *trial and error*. | Membuat kincir air sederhana, memilah kompos daun, proyek memasak mandiri, merakit kandang ayam dari bambu bekas. | - Inisiatif & kemandirian (*Ta'allum*)<br>- Daya analisis logis (*Dzakaa'* & *Hikmah*)<br>- Tanggung jawab menyelesaikan tugas |
-| **Murahaqah**<br>(10–Baligh+) | **Proyek Solutif & Pengabdian Masyarakat (*Muslih*)**<br>Pemecahan masalah riil berstandar mutu, berkolaborasi dalam divisi profesional, hingga rintisan usaha mandiri. | Sistem penjernihan air mandiri di musholla, rintisan hidroponik bernilai jual, pembuatan video dokumenter dakwah sosial. | - Kepemimpinan & kerja tim (*Qiyadah*)<br>- Ketahanan banting menghadapi kendala<br>- Kemanfaatan sosial & kesiapan *mukallaf* |
+| **Murahaqah**<br>(10 tahun sampai baligh) | **Proyek Solutif & Pengabdian Masyarakat (*Muslih*)**<br>Pemecahan masalah riil berstandar mutu, berkolaborasi dalam divisi profesional, hingga rintisan usaha mandiri. | Sistem penjernihan air mandiri di musholla, rintisan hidroponik bernilai jual, pembuatan video dokumenter dakwah sosial. | - Kepemimpinan & kerja tim (*Qiyadah*)<br>- Ketahanan banting menghadapi kendala<br>- Kemanfaatan sosial & kesiapan *mukallaf* |
 
 ---
 
@@ -279,7 +275,7 @@ Skenario ini merupakan ilustrasi pembahasan, bukan laporan observasi anak terten
 ---
 
 > [!info] Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN
-> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Manhaj PKN |
+> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Metode PKN |
 > | :--- | :--- |
 > | **Mengurung anak di ruang kelas formal bersekat kaku** selama 7–8 jam sehari, mewajibkan duduk rapi dan menghafal teori abstrak dari buku teks demi mengejar nilai ujian. | **Menjadikan seluruh denyut alam semesta dan peristiwa nyata sebagai laboratorium belajar** (*Tarbiyah Thabi'iyyah*); anak belajar langsung dari tanah, tumbuhan, pasar, dan interaksi sosial sebagaimana para sahabat belia belajar bersama Rasulullah ﷺ di atas tunggangan unta dan kebun kurma. |
 > | **Memandang insiden anak menumpahkan air, memecahkan barang, atau bertengkar sebagai "kenakalan"** yang harus segera diganjar bentakan, poin pelanggaran, atau skorsing. | **Menjadikan insiden dan kegagalan sebagai "Kurikulum Emas"** (*teachable moments*); pendidik merangkul anak dengan Bahasa Hati, mendiagnosis fitrah yang sedang tertekan, lalu melatih tanggung jawab nyata (*Amaanah* & konsekuensi logis). |
@@ -293,7 +289,7 @@ Skenario ini merupakan ilustrasi pembahasan, bukan laporan observasi anak terten
 > **Langkah Penanganan Nabawiyah:**  
 > 1. Mulai dari pemulihan keheningan kalbu pendidik (*tazkiyatun nafs*) dan doa yang tulus.  
 > 2. Penuhi tangki cinta anak agar terjalin rasa aman (*trust*) yang kokoh.  
-> 3. Terapkan prinsip penahapan (*tadarruj*) dan kelembutan hikmah (*rifq*) dalam menegakkan batasan syariat.
+> 3. Terapkan prinsip penahapan (sesuai fase atau marhalah) dan kelembutan hikmah (*rifq*) dalam menegakkan batasan syariat.
 
 > [!warning] Peringatan Risiko Pengasuhan: Jebakan Fatal dalam Pembelajaran Alamiah
 > * **Bentuk Kesalahan:** Menggunakan ancaman, amarah tanpa kendali, atau menuntut perubahan instan dalam waktu semalam.
@@ -526,7 +522,6 @@ Berdasarkan lembar instrumen kerja resmi narasumber (*Dokumen Observasi Pemetaan
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -535,7 +530,7 @@ Berdasarkan lembar instrumen kerja resmi narasumber (*Dokumen Observasi Pemetaan
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -544,7 +539,7 @@ Berdasarkan lembar instrumen kerja resmi narasumber (*Dokumen Observasi Pemetaan
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -554,12 +549,11 @@ Berdasarkan lembar instrumen kerja resmi narasumber (*Dokumen Observasi Pemetaan
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

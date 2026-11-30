@@ -14,6 +14,8 @@ aliases:
 
 # Paradigma Implementasi
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -34,7 +36,7 @@ aliases:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Implementasi</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -53,17 +55,14 @@ aliases:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Paradigma Implementasi** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Paradigma Implementasi** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 
@@ -73,7 +72,7 @@ aliases:
 # Paradigma Implementasi Pendidikan Karakter Nabawiyah
 
 
-Pendidikan Karakter Nabawiyah (PKN) bukanlah sekadar tumpukan wacana teoritis atau romantisme sejarah masa lalu, melainkan sebuah **manhaj amali (metodologi praktis)** yang dirancang untuk dioperasionalkan secara nyata di dalam ruang tamu keluarga, ruang kelas madrasah, dan dinamika interaksi sosial kemasyarakatan. Paradigma implementasi PKN dibangun di atas keyakinan bahwa keshalihan generasi tidak dapat dicapai secara instan atau serampangan, melainkan menuntut orkestrasi yang presisi antara kesucian niat pendidik, ketepatan metodologi bertahap (*tadarruj*), serta pembagian amanah yang berkeadilan di antara para pemangku kepentingan (*stakeholders*).
+Pendidikan Karakter Nabawiyah (PKN) bukanlah sekadar tumpukan wacana teoritis atau romantisme sejarah masa lalu, melainkan sebuah **manhaj amali (metodologi praktis)** yang dirancang untuk dioperasionalkan secara nyata di dalam ruang tamu keluarga, ruang kelas madrasah, dan dinamika interaksi sosial kemasyarakatan. Paradigma implementasi PKN dibangun di atas keyakinan bahwa keshalihan generasi tidak dapat dicapai secara instan atau serampangan, melainkan menuntut orkestrasi yang presisi antara kesucian niat pendidik, ketepatan metodologi bertahap (sesuai fase atau marhalah), serta pembagian amanah yang berkeadilan di antara para pemangku kepentingan (*stakeholders*).
 
 Implementasi PKN berdiri kokoh di atas tiga pilar penyangga utama: **Kaidah & Elemen**, **Faktor Internal & Eksternal**, serta **Sinergi Peran & Tanggung Jawab**.
 
@@ -105,12 +104,8 @@ Implementasi kurikulum PKN memadukan tiga komponen strategis yang saling mengunc
 ## 2. Rincian Tiga Pilar Implementasi
 
 ### A. Pilar Kaidah & Elemen Operasional
-- **[[4 Kaidah Implementasi]]:** Prinsip metodologis yang memandu setiap langkah pendidik:
-  1. *Taisir (Kemudahan):* Menyesuaikan materi dengan batas kapasitas daya tampung anak.
-  2. *Qudwah (Keteladanan):* Menjadi model perilaku hidup sebelum menuntut kepatuhan lisan.
-  3. *Rahmah (Kasih Sayang):* Mengutamakan kehangatan batin dan menghindari kekerasan.
-  4. *Tadarruj (Bertahap):* Menghargai proses tumbuh kembang alami anak setapak demi setapak.
-- **[[4 Elemen Implementasi]]:** Komponen struktural kurikulum yang mencakup *Ghayah* (Visi Ibadah & Khilafah), *Manhaj* (Kurikulum Adab & 40 Bakat), *Uslub* (Tiga Bahasa Nabawiyah: Hati, Lisan, Tangan), serta *Taqyim* (Evaluasi Autentik Berbasis Observasi Proses).
+- **[[4 Kaidah Implementasi]]:** Lima prinsip penerapan di lembaga.
+- **[[4 Elemen Implementasi]]:** Klausul standar dan peran dalam penerapan PKN.
 - **[[Program dan Kegiatan Pendidikan Karakter Nabawiyah]]:** Ekosistem program pembinaan dan standarisasi resmi Metode PKN: **Akademi Guru (AKG)** (17 batch), **Panduan Implementasi Standar (PIS)**, **Temu Diskusi Lembaga (TDK)**, **Talent Camp (TC)** pemuda, **Workshop Sekolah Tanpa OB**, dan **Inspirasi Agribisnis Santri**.
 
 ### B. Pilar Internal & Eksternal
@@ -160,22 +155,6 @@ Untuk memulai implementasi PKN tanpa rasa kewalahan (*overwhelmed*), lakukan lan
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Institusi pendidikan gagal mengeksekusi visi nabawiyah karena tidak memiliki tahapan peta jalan (*roadmap*) yang terukur.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 ## Alur Implementasi Kurikulum PKN Berdasarkan 4 Fase Usia
 
@@ -183,8 +162,8 @@ Implementasi kurikulum PKN di lapangan bergerak linear namun fleksibel mengikuti
 
 1. **Fase Thufulah (Taman Fitrah 0–7 Th):** Penanaman cinta kepada Allah dan Rasul-Nya melalui keindahan ciptaan-Nya; bebas dari tekanan hafalan tanpa makna.
 2. **Fase Tamyiz (Sekolah Adab 7–10 Th):** Penguatan rukun iman, tata cara ibadah bersuci dan shalat, serta penjelajahan sifat-sifat bakat dominan.
-3. **Fase Murahaqah (Kawah Kepemimpinan 10–15 Th):** Pengasahan keterampilan spesifik, latihan kerja nyata, dan pembentengan syahwat serta muru'ah.
-4. **Fase Syabab (Akademi Mandiri 15+ Th):** Integrasi ilmu syar'i dan kepakaran duniawi untuk melahirkan karya monumental penopang kejayaan umat.
+3. **Fase Murahaqah (Kawah Kepemimpinan 10 tahun sampai baligh):** Pengasahan keterampilan spesifik, latihan kerja nyata, dan pembentengan syahwat serta muru'ah.
+4. **Fase Syabab (Akademi Mandiri pasca-baligh):** Integrasi ilmu syar'i dan kepakaran duniawi untuk melahirkan karya monumental penopang kejayaan umat.
 
 ---
 
@@ -210,7 +189,7 @@ Implementasi kurikulum PKN di lapangan bergerak linear namun fleksibel mengikuti
 
 ## Tautan Rujukan Terkait
 
-* [[Kaidah & Elemen]] — Matriks komprehensif 4 kaidah emas dan 4 elemen operasional.
+* [[Kaidah & Elemen]] — Ringkasan prinsip penerapan dan klausul standar.
 * [[Internal & Eksternal]] — Menyeimbangkan tazkiyah internal pendidik dengan proteksi eksternal.
 * [[Peran & Tanggung Jawab]] — Tata kelola sinergi fardhu 'ain Ayah, Bunda, dan Guru.
 * [[Tazkiyatun Nafs]] — Menyucikan bejana batin orang tua sebelum mendidik.
@@ -263,7 +242,7 @@ Implementasi kurikulum PKN di lapangan bergerak linear namun fleksibel mengikuti
 >
 > - 🌐 **[PKN] Implementasi Terbaik**  
 >   🔗 Sumber Asli: [https://karakternabawiyah.com/implementasi-terbaik/](https://karakternabawiyah.com/implementasi-terbaik/)  
->   *Kompilasi panduan praktis implementasi Manhaj PKN di sekolah dan keluarga.*  
+>   *Kompilasi panduan praktis implementasi Metode PKN di sekolah dan keluarga.*
 >
 > - 🌐 **[PKN] Buku Panduan Implementasi Standar**  
 >   🔗 Sumber Asli: [https://karakternabawiyah.com/panduan-implementasi-standar/](https://karakternabawiyah.com/panduan-implementasi-standar/)  
@@ -302,7 +281,6 @@ Implementasi kurikulum PKN di lapangan bergerak linear namun fleksibel mengikuti
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -311,7 +289,7 @@ Implementasi kurikulum PKN di lapangan bergerak linear namun fleksibel mengikuti
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -320,7 +298,7 @@ Implementasi kurikulum PKN di lapangan bergerak linear namun fleksibel mengikuti
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -330,12 +308,11 @@ Implementasi kurikulum PKN di lapangan bergerak linear namun fleksibel mengikuti
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

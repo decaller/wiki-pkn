@@ -14,6 +14,9 @@ tags:
 
 # Peran Guru dan Lembaga Pendidikan
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -34,7 +37,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Peran & Tanggung Jawab</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -53,24 +56,19 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/04 - Peran Pendidik & Kedisiplinan.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Peran Guru dan Lembaga Pendidikan** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Peran Guru dan Lembaga Pendidikan** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
-
 
 
 ![Sinergi Kemitraan: Kolaborasi Amanah antara Rumah dan Sekolah](/assets/banners/banner-27.webp)
@@ -149,7 +147,7 @@ Dalam kitab *Akhlaqul Ulama* (Hal. 45):
 1. **Sebagai Mu'addib (Penanam Adab Sebelum Ilmu):**
    * Memastikan murid menghormati ilmu, menghargai buku, menyayangi kawan, dan berbakti kepada orang tua sebelum mengajarkan rumus-rumus sains dan matematika.
 2. **Sebagai Rawi Fitrah (Fasilitator Penemu Bakat 3A):**
-   * Mengamati kecenderungan unik setiap anak melalui instrumen Rukun 3A (Suka, Bisa, Bermanfaat).
+   * Mengamati kecenderungan unik setiap anak melalui instrumen Rukun 3A (sukA, bisA, bergunA).
    * Melaporkan portofolio kekuatan karakter anak kepada orang tua secara berkala, bukan sekadar membagikan lembaran angka rapor kognitif.
 3. **Sebagai Qudwah Hayyah (Cermin Hidup Keteladanan):**
    * Menjadi teladan integritas, kejujuran lisan (*Shidq*), kelemahlembutan (*Rifq*), dan ketepatan waktu shalat berjamaah.
@@ -197,7 +195,7 @@ Berdasarkan dokumen master *Panduan Implementasi Standar PKN pada Lembaga Pendid
 
 ![[canvas/Peran Guru dan Lembaga Pendidikan - Standar Mutu Kelembagaan & 4 Tingkatan Evolu.canvas]]
 
-1. **Tingkat 1 (Menata Ulang Mindset Diri Sendiri):** Guru memulai dari perbaikan cara pandang terhadap fitrah anak. Menerapkan 5 Bahasa Cinta di jam pelajarannya sendiri tanpa menunggu persetujuan birokrasi yayasan.
+1. **Tingkat 1 (Menata Ulang Mindset Diri Sendiri):** Guru memulai dari perbaikan cara pandang terhadap fitrah anak. Menghadirkan kasih sayang secara alami di jam pelajarannya sendiri tanpa menunggu persetujuan birokrasi yayasan.
 2. **Tingkat 2 (Meluaskan Pengaruh tanpa Merubah Sistem):** Berbagi wawasan santai dengan rekan guru sejawat, mulai mengobservasi fadhilah dan 40 pilar [[Bakat]] siswa, serta menyisipkan rencana pembelajaran alamiah yang kontekstual.
 3. **Tingkat 3 (Kebijakan untuk Ruang Lingkup Tertentu/Parsial):** Lembaga menetapkan kebijakan resmi pada divisi percontohan (misalnya bidang kesiswaan atau asrama) dengan **menghapus sanksi fisik/hukuman yang mempermalukan**, menggantinya dengan restitusi adab dan pendampingan musyrif berbasis cinta.
 4. **Tingkat 4 (Implementasi Holistik & Menuju Sempurna):** Penyelarasan menyeluruh antara kurikulum materi wajib syariat (*fardhu 'ain*) dengan materi pilihan bakat fungsional, serta penyiapan kemandirian santri mukallaf sebelum lulus.
@@ -213,8 +211,8 @@ Guru sebagai murabbi ruhani (*maraji': Al-Adab al-Mufrad Al-Bukhari & Risalah al
 
 1. **Guru Fase Thufulah (0–7 Tahun):** Berperan sebagai figur pengganti ibu (*ummun muthabbiqah*), menyiram cinta, memeluk, dan menuntun doa dengan riang gembira.
 2. **Guru Fase Tamyiz (7–10 Tahun):** Berperan sebagai teladan adab (*uswatun hasanah*), mengurai alasan logis di balik perintah syariat, dan melatih kemandirian tanpa mencela kekurangan anak.
-3. **Guru Fase Murahaqah (10–15 Tahun):** Berperan sebagai mentor kepemimpinan (*mu'addib wa musyir*), berdialog tentang gejolak syahwat, dan menjaga benteng pergaulan santri.
-4. **Guru Fase Syabab (15+ Tahun):** Berperan sebagai rekan diskusi intelektual (*syarik fikri*), membimbing karya riset peradaban, dan mendoakan keberkahan dakwah murid di malam hari.
+3. **Guru Fase Murahaqah (10 tahun sampai baligh):** Berperan sebagai mentor kepemimpinan (*mu'addib wa musyir*), berdialog tentang gejolak syahwat, dan menjaga benteng pergaulan santri.
+4. **Guru Fase Syabab (pasca-baligh):** Berperan sebagai rekan diskusi intelektual (*syarik fikri*), membimbing karya riset peradaban, dan mendoakan keberkahan dakwah murid di malam hari.
 
 ---
 
@@ -243,7 +241,7 @@ Guru sebagai murabbi ruhani (*maraji': Al-Adab al-Mufrad Al-Bukhari & Risalah al
 * [[Tanggung Jawab Pendidikan]] — Mandat Fardhu 'Ain di Pundak Orang Tua.
 * [[8 Standar Implementasi PKN]] — Pedoman Sistem Penjaminan Mutu Lembaga (Standar 11/2024 Rev 04).
 * [[Panduan RPP dan Observasi Lapangan]] — Cetak Biru RPP Terpadu dan Form Observasi Karakter Santri.
-* [[4 Kaidah Implementasi]] — Prinsip Operasional Pengasuhan Nabawiyah.
+* [[4 Kaidah Implementasi]] — Lima prinsip penerapan di lembaga.
 * [[Kaidah Implementasi di Berbagai Lembaga]] — 5 Kaidah Penyesuaian Adopsi Berdasarkan Tingkatan Lembaga.
 * [[Recovery]] — Protokol Pemulihan Jiwa dan Kaidah "Tidak Menambah Luka".
 
@@ -259,22 +257,6 @@ Guru sebagai murabbi ruhani (*maraji': Al-Adab al-Mufrad Al-Bukhari & Risalah al
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Sekolah dan orang tua saling menyalahkan ketika nilai karakter anak merosot tanpa pernah duduk bersama menyusun kurikulum berbasis fitrah.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Penghentian Celaan (Hari 1–3)**  
-   Orang tua/guru menghentikan semua hukuman dan bentakan verbal. Mengakui bahwa ketegangan yang terjadi adalah sinyal ausnya hubungan batin yang harus diperbaiki dari pihak dewasa terlebih dahulu.
-2. **Fase 2: Membuka Kembali Gerbang Jiwa (*Bahasa Hati*) (Hari 4–7)**  
-   Fokus memenuhi kebutuhan afeksi dasar anak: mendampingi tanpa menggurui, menyajikan makanan kegemaran, dan memeluk hangat di waktu-waktu mustajab (sebelum tidur dan selepas subuh).
-3. **Fase 3: Dialog Hikmah & Rekonstruksi Nalar (*Bahasa Lisan*) (Pekan 2)**  
-   Mengajak anak berdialog santai di luar rumah (*walking & talking*). Menggunakan kalimat terbuka: *"Apa yang bisa Ayah/Bunda bantu agar kamu merasa lebih nyaman dan bersemangat?"*
-4. **Fase 4: Penegasan Amanah & Adab Amal (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Merumuskan kesepakatan bersama yang adil dan realistis. Melatih tanggung jawab nyata dengan pendampingan penuh kasih sayang dan ketegasan tanpa kezaliman.
-
----
 
 > [!info] Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN
 > | 🔴 Kebiasaan Umum | ✅ Pendekatan PKN |
@@ -386,7 +368,6 @@ Guru sebagai murabbi ruhani (*maraji': Al-Adab al-Mufrad Al-Bukhari & Risalah al
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -395,7 +376,7 @@ Guru sebagai murabbi ruhani (*maraji': Al-Adab al-Mufrad Al-Bukhari & Risalah al
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -404,7 +385,7 @@ Guru sebagai murabbi ruhani (*maraji': Al-Adab al-Mufrad Al-Bukhari & Risalah al
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -414,12 +395,11 @@ Guru sebagai murabbi ruhani (*maraji': Al-Adab al-Mufrad Al-Bukhari & Risalah al
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

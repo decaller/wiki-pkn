@@ -37,7 +37,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Template</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -56,18 +56,13 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
-
-
 > [!SUMMARY] Ringkasan Instrumen
-> **Tujuan:** Mengukur kesiapan budaya keluarga atau lembaga pendidikan dalam mengadopsi Manhaj Pendidikan Karakter Nabawiyah (PKN) secara bertahap (*tadarruj*).  
+> **Tujuan:** Mengukur kesiapan budaya keluarga atau lembaga pendidikan dalam mengadopsi Metode Pendidikan Karakter Nabawiyah (PKN) secara bertahap (sesuai fase atau marhalah).
 > **Sasaran Pengguna:** Orang Tua, Guru Kelas, Kepala Sekolah, dan Tim Pengembang Kurikulum.  
 > **Prinsip Evaluasi:** Kualitatif non-angka, berbasis pertumbuhan kesadaran (*bukan penghakiman/vonis*).
 
@@ -83,7 +78,7 @@ Gunakan tabel di bawah ini untuk memetakan fase kesiapan ekosistem Anda:
 | **2** | **Bahasa Hati & Keteladanan:** Menjadikan doa di keheningan malam, kelembutan tatapan, dan keteladanan nyata sebagai instrumen utama komunikasi harian. | [ ] | [ ] | [ ] | Mengacu pada kaidah [[Bahasa Hati]]. |
 | **3** | **Zero Labeling & Personalisasi Fitrah:** Meniadakan vonis negatif/cap buruk (*nakal, pemalas*) dan menghindari pemaksaan kurikulum akademik seragam bagi anak usia dini. | [ ] | [ ] | [ ] | Rujuk panduan [[Tangki Cinta]] dan [[Thufulah]]. |
 | **4** | **Kesadaran Beramal Mandiri:** Menumbuhkan kesadaran beribadah dan shalat atas panggilan cinta kepada Allah, bukan sekadar kepatuhan semu karena takut ancaman/suap. | [ ] | [ ] | [ ] | Berpedoman pada [[Pendidikan Ideal/Menumbuhkan Kesadaran Beramal|Menumbuhkan Kesadaran Beramal]]. |
-| **5** | **Pemetaan Keunikan Bakat:** Mengamati dan mengasah potensi 40 pilar fitrah unik anak menggunakan formula Rukun 3A (*Alami, Acuhkan, Asah*). | [ ] | [ ] | [ ] | Panduan instrumen di [[Bakat]] dan [[Panduan Asesmen dan Observasi TB40]]. |
+| **5** | **Pemetaan Keunikan Bakat:** Mengamati dan mengasah potensi 40 pilar fitrah unik anak menggunakan formula Rukun 3A (*sukA, bisA, bergunA*). | [ ] | [ ] | [ ] | Panduan instrumen di [[Bakat]] dan [[Panduan Asesmen dan Observasi TB40]]. |
 
 ---
 
@@ -105,7 +100,6 @@ Gunakan tabel di bawah ini untuk memetakan fase kesiapan ekosistem Anda:
 *Kembali ke [[index|Beranda Wiki PKN]] • Rujuk instrumen operasional lainnya di [[4 Kaidah Implementasi]] dan [[8 Standar Implementasi PKN]].*
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -114,7 +108,7 @@ Gunakan tabel di bawah ini untuk memetakan fase kesiapan ekosistem Anda:
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -123,7 +117,7 @@ Gunakan tabel di bawah ini untuk memetakan fase kesiapan ekosistem Anda:
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -133,12 +127,11 @@ Gunakan tabel di bawah ini untuk memetakan fase kesiapan ekosistem Anda:
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

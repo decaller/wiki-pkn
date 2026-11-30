@@ -14,6 +14,9 @@ tags:
 
 # Paradigma & Implementasi
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -34,7 +37,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Paradigma & Implementasi</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -53,17 +56,14 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Paradigma & Implementasi** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Paradigma & Implementasi** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 
@@ -108,7 +108,7 @@ Pendidikan tidak akan pernah berhasil jika pendidik keliru memahami objek yang d
 * Manusia adalah perpaduan antara tanah (jasad) dan tiupan ruh Ilahi yang melahirkan entitas jiwa dinamis ([[Bersatunya Ruh dan Jasad Membentuk Jiwa]]).
 * Dinamika jiwa bertingkat tiga: nafsu **[[Ammarah]]** (jasad/kemauan), nafsu **[[Lawwamah]]** (akal/nalar), dan nafsu **[[Muthmainnah]]** (hati/iman).
 * Setiap anak membawa cetak biru fitrah ketauhidan suci sejak lahir ([[Fitrah (Karakter)]]) dan anugerah 40 potensi bakat unik ([[Bakat]]).
-* Pertumbuhan anak melintasi 4 siklus sunnatullah: [[Thufulah]] (0–7 th), [[Tamyiz]] (7–10 th), [[Murahaqah]] (10–15 th), dan [[Syabab]] (15+ th).
+* Pertumbuhan anak melintasi 4 siklus sunnatullah: [[Thufulah]] (0–7 th), [[Tamyiz]] (7–10 th), [[Murahaqah]] (10 tahun sampai baligh), dan [[Syabab]] (pasca-baligh).
 
 ### 🎯 Pilar II: [[Pendidikan Ideal]] (Bagaimana Cara Mendidiknya?)
 Membahas prinsip-prinsip pedagogis murni warisan Rasulullah ﷺ:
@@ -120,7 +120,7 @@ Membahas prinsip-prinsip pedagogis murni warisan Rasulullah ﷺ:
 
 ### ⚙️ Pilar III: [[Implementasi]] (Bagaimana Mengeksekusinya di Lapangan?)
 Membahas kaidah praktis eksekusi di lingkungan keluarga dan sekolah:
-* Memegang teguh [[4 Kaidah Implementasi]]: Bertahap (*Tadarruj*), Keteladanan (*Qudwah*), Kasih Sayang (*Rahmah*), dan Menjaga Fitrah.
+* Memegang teguh [[4 Kaidah Implementasi]]: Lima prinsip penerapan di lembaga.
 * Mengintegrasikan [[4 Elemen Implementasi]]: Tujuan (*Ghayah*), Kurikulum (*Manhaj*), Metode (*Uslub*), dan Evaluasi (*Taqyim*).
 * Menjadikan pensucian jiwa pendidik ([[Tazkiyatun Nafs]]) serta kepasrahan doa ([[Tawakkal dan Doa]]) sebagai poros utama.
 * Menegakkan mandat fardhu 'ain pengasuhan dalam [[Tanggung Jawab Pendidikan]], serta membagi peran seimbang antara ayah, bunda, dan sekolah ([[Peran Ayah dan Bunda]], [[Peran Guru dan Lembaga Pendidikan]]).
@@ -140,7 +140,7 @@ Dalam mengimplementasikan Pendidikan Karakter Nabawiyah, pendidik wajib memahami
 | :--- | :--- | :--- | :--- | :--- |
 | **Dimensi Ruhani (Hati/Perasaan)** | [[Muthmainnah]], [[Iman]], [[Tangki Cinta]], [[Berperasaan]] | QS. Al-Fajr: 27–30 & HR. Muslim No. 2594 (*Rifq*). Pusat keikhlasan, rasa malu (*haya'*), dan cinta tauhid. | [[Bahasa Hati]] (Edukasi Rasa) | Ketenangan batin, terbebas dari dendam/hasad, dan cinta beribadah tanpa paksaan. |
 | **Dimensi Akal (Pikiran/Nalar)** | [[Lawwamah]], [[Belajar]], [[Berpikir]], [[Bekerja Sama]] | QS. Al-Qiyamah: 2 & QS. Al-Baqarah: 269 (*Al-Hikmah*). Daya nalar kritis, evaluasi diri (*muhasabah*), dan logika lurus. | [[Bahasa Lisan]] (Edukasi Logika) | Kemampuan menimbang maslahat-mudharat syar'i, haus ilmu, dan tidak mudah terbawa hoaks/syubhat. |
-| **Dimensi Jasad (Kemauan/Fisik)** | [[Ammarah]], [[Bekerja Keras]], [[Memerintah]], [[Melayani]] | QS. Yusuf: 53 & QS. At-Taubah: 105 (*Itqan*). Dorongan eksekusi, daya juang (*grit*), kepemimpinan, dan khidmah. | [[Bahasa Tangan]] (Edukasi Aksi & Disiplin) | Kemandirian hidup, ketahanan fisik beramal shalih, tanggung jawab nafkah, dan kepemimpinan adil. |
+| **Dimensi Jasad (Kemauan/Fisik)** | [[Ammarah]], [[Bekerja Keras]], [[Memerintah|Memengaruhi]], [[Melayani]] | QS. Yusuf: 53 & QS. At-Taubah: 105 (*Itqan*). Dorongan eksekusi, daya juang (*grit*), kepemimpinan, dan khidmah. | [[Bahasa Tangan]] (Edukasi Aksi & Disiplin) | Kemandirian hidup, ketahanan fisik beramal shalih, tanggung jawab nafkah, dan kepemimpinan adil. |
 
 ---
 
@@ -149,7 +149,7 @@ Dalam mengimplementasikan Pendidikan Karakter Nabawiyah, pendidik wajib memahami
 Pendidikan Karakter Nabawiyah bukanlah kumpulan teori yang terfragmentasi, melainkan sebuah siklus regenerasi peradaban yang berkesinambungan:
 1. **Fase Pengenalan & Pengisian Jiwa (0–7 Tahun):** Orang tua fokus membangun kelekatan batin melalui pemenuhan tangki cinta di fase [[Thufulah]]. Di tahap ini, fitrah iman disemai tanpa paksaan kurikulum formal kaku.
 2. **Fase Pembiasaan Adab & Eksplorasi (7–10 Tahun):** Anak dilatih mendirikan shalat dan adab harian di fase [[Tamyiz]]. Rasa ingin tahu difasilitasi melalui [[Pembelajaran Alamiah]] dan dialog nalar dua arah [[Bahasa Lisan]].
-3. **Fase Penajaman Bakat & Penegakan Disiplin (10–15 Tahun):** Bakat unik anak mulai dipetakan ke dalam 40 pilar [[Bakat]] menggunakan instrumen Rukun 3A (*Suka, Bisa, Bermanfaat*). Anak dimagangkan pada proyek nyata dan didisiplinkan dengan [[Bahasa Tangan]] di fase [[Murahaqah]].
+3. **Fase Penajaman Bakat & Penegakan Disiplin (10–15 Tahun):** Bakat unik anak mulai dipetakan ke dalam 40 pilar [[Bakat]] menggunakan instrumen Rukun 3A (*sukA, bisA, bergunA*). Anak dimagangkan pada proyek nyata dan didisiplinkan dengan [[Bahasa Tangan]] di fase [[Murahaqah]].
 4. **Fase Kemitraan & Karya Mandiri (15+ Tahun):** Pemuda memasuki fase [[Syabab]] sebagai mukallaf sejati yang akil-baligh: siap memikul beban hukum syariat, mandiri secara ekonomi, dan aktif berkontribusi bagi kemaslahatan umat.
 
 Untuk memahami detail teknis dari masing-masing komponen di atas, telaah dokumen-dokumen terkait di bilah navigasi kiri atau telusuri [[Master Katalog Dalil Al-Quran|Master Katalog Dalil Al-Qur'an]].
@@ -166,22 +166,6 @@ Untuk memahami detail teknis dari masing-masing komponen di atas, telaah dokumen
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Dilema memadukan idealisme manhaj salafush shalih dengan tuntutan regulasi dinas pendidikan modern.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 > [!info] Refleksi Lapangan: Realitas Penerapan Paradigma & Implementasi PKN
 > **Kondisi Faktual:** Dalam praktik nyata di lembaga dan rumah tangga, penerapan Paradigma & Implementasi PKN sering menghadapi tantangan resistensi budaya lama dan tuntutan hasil instan.  
@@ -247,7 +231,7 @@ Untuk memahami detail teknis dari masing-masing komponen di atas, telaah dokumen
 >
 > - 🌐 **[PKN] Webinar Meniti Paradigma PKN**  
 >   🔗 Sumber Asli: [https://karakternabawiyah.com/meniti-paradigma-pkn/](https://karakternabawiyah.com/meniti-paradigma-pkn/)  
->   *Peta besar integrasi paradigma dan strategi implementasi Manhaj PKN.*  
+>   *Peta besar integrasi paradigma dan strategi implementasi Metode PKN.*
 >
 > - 🏫 **[SKIS] Karakteristik**  
 >   🔗 Sumber Asli: [https://sekolahkarakter.com/karakteristik/](https://sekolahkarakter.com/karakteristik/)  
@@ -299,7 +283,6 @@ Untuk memahami detail teknis dari masing-masing komponen di atas, telaah dokumen
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -308,7 +291,7 @@ Untuk memahami detail teknis dari masing-masing komponen di atas, telaah dokumen
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -317,7 +300,7 @@ Untuk memahami detail teknis dari masing-masing komponen di atas, telaah dokumen
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -327,12 +310,11 @@ Untuk memahami detail teknis dari masing-masing komponen di atas, telaah dokumen
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

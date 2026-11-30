@@ -35,7 +35,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Insight & Teknis</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -54,17 +54,14 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Insight & Teknis** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Insight & Teknis** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 
@@ -108,7 +105,7 @@ Kompilasi artikel pemikiran mendalam dari para asatidzah perintis PKN yang membe
 ### 🛠️ 2. [[Arahan Teknis Implementasi]]
 Buku panduan teknis yang memuat instrumen terapan siap pakai bagi keluarga dan sekolah:
 * Standar Operasional Prosedur (SOP) pembiasaan shalat 7–10 tahun dan penegakan konsekuensi 10+ tahun.
-* Matriks Observasi Bakat Rukun 3A (*Suka, Bisa, Bermanfaat*) untuk memetakan 40 potensi fitrah anak.
+* Matriks Observasi Bakat Rukun 3A (*sukA, bisA, bergunA*) untuk memetakan 40 potensi fitrah anak.
 * Format lembar evaluasi pekanan keluarga (*usrah mubarakah*).
 
 ### 🏫 3. [[SOTABH]] (Sekolah Orang Tua Berbasis Hadits)
@@ -135,13 +132,13 @@ Bagi komunitas atau sekolah yang hendak menyelenggarakan program Sekolah Orang T
 | :---: | :--- | :--- | :--- |
 | **01** | **Rekonstruksi Visi Pengasuhan** | HR. Bukhari No. 893 (*Kullukum Ra'in*). Mengembalikan mandat fardhu 'ain pendidikan ke rumah tangga. | Ayah dan bunda menyepakati visi akhirat keluarga dan pembagian peran qawwamah-rahimah. |
 | **02** | **Memahami Tiga Kondisi Jiwa Anak** | QS. Asy-Syams: 7–10 & Hadits Zaid bin Arqam. Membedah dinamika nafsu ammarah, lawwamah, dan muthmainnah. | Orang tua mampu mengenali kebutuhan jiwa anak tanpa reaktif memarahi gejala fisik. |
-| **03** | **Pengisian Tangki Cinta (Bahasa Hati)** | HR. Bukhari No. 5997 (Kisah Al-Aqra' bin Habis & ciuman kasih sayang Nabi ﷺ). | Praktik 5 bahasa cinta nabawiyah: pelukan, kata afirmasi, hadiah, kebersamaan, dan khidmah. |
+| **03** | **Pengisian Tangki Cinta (Bahasa Hati)** | HR. Bukhari No. 5997 (Kisah Al-Aqra' bin Habis & ciuman kasih sayang Nabi ﷺ). | Hadirkan kasih sayang dengan cara alami yang sesuai dengan anak dan orang tua. |
 | **04** | **Seni Komunikasi Al-Qur'an (Bahasa Lisan)** | QS. Al-Ahzab: 70 & QS. Thaha: 44. Menguasai 6 kaidah qaulan (sadida, layyina, baligha, karima, maysura, husna). | Orang tua menghentikan kebiasaan membentak, melabeli negatif, dan membanding-bandingkan anak. |
 | **05** | **Kaidah Ketegasan Disiplin (Bahasa Tangan)** | HR. Abu Dawud No. 495 & HR. Bukhari No. 2559. Batasan syariat ta'dib dan larangan menyakiti wajah. | Merumuskan kesepakatan konsekuensi logis yang disepakati bersama anak sebelum dieksekusi. |
 | **06** | **Manajemen Fase Usia: Thufulah (0–7 th)** | Hadits bermain anak dan kelembutan Nabi ﷺ kepada cucu-cucu beliau (Hasan, Husain, Umamah). | Menata rumah ramah anak tanpa sekat gawai, fokus pada stimulasi motorik dan sensorik alami. |
 | **07** | **Manajemen Fase Usia: Tamyiz (7–10 th)** | Hadits perintah shalat usia 7 tahun dan adab meminta izin privasi (QS. An-Nur: 58). | Menegakkan jadwal shalat berjamaah keluarga dan pembiasaan adab harian secara menggembirakan. |
-| **08** | **Manajemen Fase Usia: Murahaqah (10–15 th)** | HR. Abu Dawud No. 495 & QS. An-Nisa: 6. Ujian kemandirian (rusyd) dan fiqh pubertas pra-baligh. | Menyiapkan anak menghadapi baligh, memisahkan tempat tidur, dan melatih kemandirian finansial. |
-| **09** | **Pemetaan 40 Bakat Nabawiyah (TB40)** | HR. Bukhari No. 4949 (*Kullun Muyassarun lima Khuliqa lah*). Taksonomi bakat berbasis sahabat. | Mengisi instrumen observasi Rukun 3A (Suka, Bisa, Bermanfaat) untuk menemukan peran peradaban anak. |
+| **08** | **Manajemen Fase Usia: Murahaqah (10 tahun sampai baligh)** | HR. Abu Dawud No. 495 & QS. An-Nisa: 6. Ujian kemandirian (rusyd) dan fiqh pubertas pra-baligh. | Menyiapkan anak menghadapi baligh, memisahkan tempat tidur, dan melatih kemandirian finansial. |
+| **09** | **Pemetaan 40 Bakat Nabawiyah (TB40)** | HR. Bukhari No. 4949 (*Kullun Muyassarun lima Khuliqa lah*). Taksonomi bakat berbasis sahabat. | Mengisi instrumen observasi Rukun 3A (sukA, bisA, bergunA) untuk menemukan peran peradaban anak. |
 | **10** | **Benteng Imunitas Sosial & Batas Toleransi** | HR. Bukhari No. 2101 (Perumpamaan penjual minyak wangi) & HR. Bukhari No. 52 (Hima syubhat). | Membangun ekosistem pertemanan shalih dan menyaring paparan media digital negatif. |
 | **11** | **Pemulihan Fitrah & Hutang Pengasuhan** | QS. Az-Zumar: 53 & HR. Tirmidzi No. 2499. Metodologi recovery luka batin masa lalu. | Orang tua melakukan sesi taubat, memohon maaf kepada anak, dan merajut kembali kelekatan batin. |
 | **12** | **Tazkiyah Pendidik & Kekuatan Doa** | QS. Al-Furqan: 74 & HR. Tirmidzi No. 2517 (*I'qilha wa Tawakkal*). Tawakkal paripurna. | Membiasakan qiyamul lail dan doa khusus untuk anak-anak sebagai penutup ikhtiar harian. |
@@ -158,22 +155,6 @@ Bagi komunitas atau sekolah yang hendak menyelenggarakan program Sekolah Orang T
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Kesenjangan antara konsep filosofis tinggi di ruang seminar dengan kenyataan benturan emosi harian di ruang kelas.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
@@ -221,7 +202,6 @@ Bagi komunitas atau sekolah yang hendak menyelenggarakan program Sekolah Orang T
 >   *Indeks panduan teknis dan wawasan lapangan implementasi PKN.*
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -230,7 +210,7 @@ Bagi komunitas atau sekolah yang hendak menyelenggarakan program Sekolah Orang T
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -239,7 +219,7 @@ Bagi komunitas atau sekolah yang hendak menyelenggarakan program Sekolah Orang T
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -249,12 +229,11 @@ Bagi komunitas atau sekolah yang hendak menyelenggarakan program Sekolah Orang T
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

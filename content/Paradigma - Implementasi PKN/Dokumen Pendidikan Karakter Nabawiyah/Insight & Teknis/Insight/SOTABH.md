@@ -13,6 +13,9 @@ tags:
 
 # SOTABH
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -33,7 +36,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Insight</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -52,17 +55,14 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **SOTABH** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **SOTABH** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 
@@ -107,7 +107,7 @@ Allah tidak mengatakan *"mencetak"* atau *"membangun"* Maryam, melainkan **menum
 ### 2. Satu Anak Satu Kurikulum
 Tidak ada benih mangga yang dituntut berbuah apel. Menyeragamkan seluruh anak dengan satu standar ujian yang sama adalah bentuk kezaliman fitrah. Setiap anak membawa peta potensi unik (TB40) dengan kombinasi gaya belajar (*Al-Fuad*, *Al-Bashar*, *As-Sam'u*) dan modalitas bakat tersendiri.
 
-### 3. Koneksi Sebelum Koreksi (*Connection Before Correction*)
+### 3. Bahasa Hati
 Sebelum lisan memberikan nasihat, pastikan hati telah tersambung. Mengoreksi anak saat tangki cintanya kosong hanya akan melahirkan pembangkangan lahiriah atau kepatuhan semu karena takut.
 
 ### 4. Menumbuhkan Adab Sebelum Huruf
@@ -121,32 +121,18 @@ Rumah adalah *Kuttab* sejati. Peristiwa tumpahnya susu, pertengkaran saudara, at
 
 ---
 
-## 3. Protokol 9 Tahap Menghapus Noda & Luka Hati
+## 3. Kasih sayang melalui Bahasa Hati
 
-Salah satu kontribusi terpenting dari SOTAB HEBAT adalah **Sistematika Pemulihan Luka Batin (*Healing & Recovery*)** yang terbagi ke dalam 9 tahapan terstruktur:
+Kasih sayang dalam PKN dapat hadir dalam berbagai bentuk yang alami, seperti mendengarkan, menemani kegiatan, membantu, atau memberi pelukan ketika anak bersedia. Orang tua menyesuaikan bentuknya dengan bakat dan kecenderungan anak serta cara orang tua menunjukkan kasih sayang yang cocok bagi keduanya. Beri ruang bagi anak untuk memilih atau menolak sentuhan.
 
-![[canvas/SOTABH - Protokol 9 Tahap Menghapus Noda & Luka Hati.canvas]]
-
-| Tahap | Nama Tahapan | Fokus Intervensi Orang Tua |
-|---|---|---|
-| **Tahap 1** | **Penyebab Luka Hati** | Mengidentifikasi pemicu: bentakan keras, pengabaian fisik, janji palsu, atau pemaksaan di luar kapasitas usia. |
-| **Tahap 2** | **Tanda-Tanda Luka Hati** | Membaca alarm perilaku: anak menjadi pendiam ekstrem, mudah meledak marah, tantrum berkepanjangan, atau mengompol kembali. |
-| **Tahap 3** | **Menganalisis Luka Hati** | Menemukan kebutuhan fitrah yang terhambat: apakah defisit tangki cinta, kehilangan hak bermain, atau ketiadaan figur ayah. |
-| **Tahap 4** | **Penawar Luka Hati** | Menghadirkan ketenangan batin: istighfar orang tua, doa di sepertiga malam, dan pengakuan tulus bahwa orang tua pernah keliru. |
-| **Tahap 5** | **Menabur Obat Luka Hati** | Membuka komunikasi tanpa syarat: tatap mata anak, validasi rasa sakitnya, dan meminta maaf tanpa dalih (*"Bunda minta maaf..."*). |
-| **Tahap 6** | **Membalut Luka (Sentuhan Fisik)** | Memberikan pelukan hangat minimal 20 detik, dekapan di dada kiri, dan usapan kepala yang menstimulasi hormon oksitosin dan menenangkan amigdala. |
-| **Tahap 7** | **Membalut Luka (Kebersamaan Berkualitas)** | Menghadirkan *Quality Time*: menemani aktivitas yang disukai anak tanpa diselingi memegang gawai atau menyelipkan ceramah lisan. |
-| **Tahap 8** | **Membalut Luka (Pemberian Bermakna)** | Memberikan kejutan hadiah personal yang menunjukkan bahwa anak diperhatikan dan dicintai apa adanya. |
-| **Tahap 9** | **Pemulihan Tuntas (*Restoration*)** | Mengembalikan kepercayaan diri anak, mengaktifkan kembali bakatnya, dan melatih kemandirian menuju kesiapan *Aqil-Baligh*. |
-
----
+Pendalaman metode ini masih dalam pemeriksaan.
 
 ## 4. Kaidah Operasional Pendidik SOTAB
 
 Untuk menerapkan Belajar Hati secara nyata di rumah dan madrasah, pegang 4 kaidah operasional berikut:
 
 1. **Prinsip "Naik Turun Gas":**  
-   Ketika menasihati anak dengan Bahasa Lisan dan anak menunjukkan resistensi atau defensif, jangan menginjak gas emosi lebih dalam. Segera turunkan gas ke **Bahasa Hati** (tenangkan, peluk, dengarkan). Setelah detak jantungnya tenang dan hatinya terbuka, barulah naikkan gas kembali ke Bahasa Lisan.
+   Ketika menasihati anak dengan Bahasa Lisan dan anak menunjukkan resistensi atau defensif, jangan menginjak gas emosi lebih dalam. Segera turunkan gas ke **Bahasa Hati** (tenangkan, peluk, dengarkan). Setelah anak lebih tenang dan siap mendengar, barulah naikkan gas kembali ke Bahasa Lisan.
 2. **Prinsip "Bahasa Hati Tanpa Syarat":**  
    Kasih sayang, pelukan, dan penerimaan tidak boleh dijadikan alat tawar-menawar (*"Kalau kamu ranking satu, baru Ayah sayang"*). Cinta orang tua kepada anak harus meneladani sifat *Rahman* Allah yang mendahului seluruh syarat ketaatan.
 3. **Pemisahan Fardhu 'Ain vs Fardhu Kifayah dalam Pendidikan:**  
@@ -178,31 +164,15 @@ Pembaca dapat menelusuri artikel pendalaman dari arsip resmi SOTAB HEBAT di dire
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Sekolah bakat terjebak dalam komersialisasi panggung kompetisi tanpa menanamkan adab khidmah sosial dan kerendahan hati.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 ## Penerapan SOTAB HEBAT Berdasarkan Fase Usia Nabawiyah
 
 Observasi bakat SOTABH (*Sifat, Observasi, Temu Bakat HEBAT*) mengikuti tahapan kematangan fitrah:
 
 1. **Fase Thufulah (0–7 Th):** Eksplorasi bebas tanpa asesmen formal; orang tua mencatat kecenderungan gerak dan respon sensorik alami anak.
-2. **Fase Tamyiz (7–10 Th):** Pengamatan Rukun 3A (*Suka, Bisa, Bermanfaat*) dalam aktivitas harian dan penugasan proyek mini kelompok.
-3. **Fase Murahaqah (10–15 Th):** Pengisian Kuisioner 40 Bakat Nabawiyah (TB-40), validasi silang antara penilaian mandiri dan observasi mentor.
-4. **Fase Syabab (15+ Th):** Portofolio karya bakat nyata, magang profesional sesuai bakat dominan, dan kontribusi solusi bagi problem umat.
+2. **Fase Tamyiz (7–10 Th):** Pengamatan Rukun 3A (*sukA, bisA, bergunA*) dalam aktivitas harian dan penugasan proyek mini kelompok.
+3. **Fase Murahaqah (10 tahun sampai baligh):** Pengisian Kuisioner 40 Bakat Nabawiyah (TB-40), validasi silang antara penilaian mandiri dan observasi mentor.
+4. **Fase Syabab (pasca-baligh):** Portofolio karya bakat nyata, magang profesional sesuai bakat dominan, dan kontribusi solusi bagi problem umat.
 
 ---
 
@@ -292,7 +262,6 @@ Observasi bakat SOTABH (*Sifat, Observasi, Temu Bakat HEBAT*) mengikuti tahapan 
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -301,7 +270,7 @@ Observasi bakat SOTABH (*Sifat, Observasi, Temu Bakat HEBAT*) mengikuti tahapan 
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -310,7 +279,7 @@ Observasi bakat SOTABH (*Sifat, Observasi, Temu Bakat HEBAT*) mengikuti tahapan 
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -320,12 +289,11 @@ Observasi bakat SOTABH (*Sifat, Observasi, Temu Bakat HEBAT*) mengikuti tahapan 
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

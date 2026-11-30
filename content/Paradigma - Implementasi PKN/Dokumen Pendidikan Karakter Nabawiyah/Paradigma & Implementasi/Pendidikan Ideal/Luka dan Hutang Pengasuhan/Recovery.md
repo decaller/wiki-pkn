@@ -8,6 +8,9 @@ title: "Recovery"
 
 # Recovery
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -28,7 +31,7 @@ title: "Recovery"
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Luka dan Hutang Pengasuhan</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -47,19 +50,15 @@ title: "Recovery"
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Recovery** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Recovery** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
-
 
 
 ![Protokol Pemulihan Hati: Menyembuhkan Luka dan Hutang Pengasuhan](/assets/banners/banner-15.webp)
@@ -83,7 +82,7 @@ title: "Recovery"
 ## 1. Hakikat Pemulihan (*Recovery*)
 
 > [!CAUTION] Batas Kewenangan Pedagogis & Rujukan Klinis Profesional
-> **1. Batas Wilayah Manhaj PKN:** Metode *Recovery* dan protokol *EMISOL* dalam Wiki PKN berfokus pada **edukasi pengasuhan, tazkiyatun nafs (penyucian jiwa), perbaikan adab, dan rekonsiliasi relasi keluarga**. Materi ini **bukan pengganti tindakan medis, psikoterapi klinis, atau diagnosis psikiatri berlisensi**.
+> **1. Batas Wilayah Metode PKN:** Metode *Recovery* dan protokol *EMISOL* dalam Wiki PKN berfokus pada **edukasi pengasuhan, tazkiyatun nafs (penyucian jiwa), perbaikan adab, dan rekonsiliasi relasi keluarga**. Materi ini **bukan pengganti tindakan medis, psikoterapi klinis, atau diagnosis psikiatri berlisensi**.
 > **2. Kedaruratan & Indikasi Klinis Berat:** Jika anak atau anggota keluarga menunjukkan gejala gangguan klinis berat—seperti dorongan melukai diri sendiri (*self-harm*), ide atau ancaman bunuh diri (*suicidal ideation*), depresi mayor klinis, halusinasi/psikosis, kecanduan zat adiktif berbahaya, atau trauma disosiasi akut—orang tua dan pendidik **WAJIB SEGERA** merujuk ananda ke profesional kesehatan mental berlisensi (Psikolog Klinis / Psikiater) atau fasilitas kesehatan terdekat.
 > **3. Saluran Bantuan Kedaruratan Resmi:**
 > - 📞 **Hotline Kesehatan Jiwa Kemenkes RI:** Telepon `119` (Ekstensi 8)
@@ -110,7 +109,7 @@ Kerangka utama recovery dijalankan melalui tiga tahapan terstruktur yang disebut
 - **Langkah Praktik:**
   - Orang tua mendengarkan seluruh tumpahan emosi, kemarahan, atau tangisan anak tanpa memotong, membela diri, atau mendebat.
   - Berikan validasi emosi: *"Ayah/Bunda paham betapa sakitnya perasaanmu selama ini..."*
-  - Berikan pelukan fisik tanpa kata-kata (*dekapan minimal 20 detik*) untuk menstimulasi hormon penenang batin.
+  - Tawarkan pelukan jika anak menghendakinya atau beri ruang untuk menenangkan diri.
   - Orang tua memohon maaf secara tulus atas kelalaian pengasuhan di masa lalu.
 
 ### 2. Imajinasi (Edukasi Visi)
@@ -134,7 +133,7 @@ Dalam interaksi harian selama masa pemulihan, orang tua wajib menguasai analogi 
 ![[canvas/Recovery - Kaidah Emas - Prinsip - Naik Turun Gas.canvas]]
 
 1. **Awali dengan Bahasa Lisan:** Bicarakan aturan atau tugas rumah tangga secara baik-baik.
-2. **Deteksi Resistensi:** Jika anak mulai cemberut, membanting pintu, atau meninggikan nada bicara, ini tanda bahwa emosi kalbu anak sedang bergolak meluap (dalam kacamata metafora neuro-edukatif, kondisi luapan emosi ini kerap dianalogikan sebagai reaksi defensif *amigdala* yang menekan kerja nalar tenang).
+2. **Amati respons anak.** Jika anak mulai cemberut, membanting pintu, atau meninggikan nada bicara, beri jeda dan lanjutkan percakapan ketika ia siap.
 3. **Turunkan Gas Seketika:** Jangan lawan dengan bentakan atau ancaman fisik. Segera turunkan gas ke **Bahasa Hati**: diamkan sejenak, beri minum, dekap punggungnya, dan dengarkan perasaannya hingga detak jantungnya kembali normal.
 4. **Naikkan Gas Setelah Tenang:** Hanya ketika frekuensi hati sudah kembali tersambung, naikkan gas kembali ke Bahasa Lisan untuk menuntaskan kesepakatan.
 
@@ -232,25 +231,9 @@ Ketika anak yang biasanya berbuat baik tiba-tiba melakukan pelanggaran syariat t
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Remaja yang pernah mengalami trauma perundungan di sekolah mengalami mutisme selektif dan menolak keluar dari kamarnya selama berbulan-bulan.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Penghentian Celaan (Hari 1–3)**  
-   Orang tua/guru menghentikan semua hukuman dan bentakan verbal. Mengakui bahwa ketegangan yang terjadi adalah sinyal ausnya hubungan batin yang harus diperbaiki dari pihak dewasa terlebih dahulu.
-2. **Fase 2: Membuka Kembali Gerbang Jiwa (*Bahasa Hati*) (Hari 4–7)**  
-   Fokus memenuhi kebutuhan afeksi dasar anak: mendampingi tanpa menggurui, menyajikan makanan kegemaran, dan memeluk hangat di waktu-waktu mustajab (sebelum tidur dan selepas subuh).
-3. **Fase 3: Dialog Hikmah & Rekonstruksi Nalar (*Bahasa Lisan*) (Pekan 2)**  
-   Mengajak anak berdialog santai di luar rumah (*walking & talking*). Menggunakan kalimat terbuka: *"Apa yang bisa Ayah/Bunda bantu agar kamu merasa lebih nyaman dan bersemangat?"*
-4. **Fase 4: Penegasan Amanah & Adab Amal (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Merumuskan kesepakatan bersama yang adil dan realistis. Melatih tanggung jawab nyata dengan pendampingan penuh kasih sayang dan ketegasan tanpa kezaliman.
-
----
 
 > [!info] Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN
-> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Manhaj PKN |
+> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Metode PKN |
 > | :--- | :--- |
 > | **Menuntut perubahan sikap anak secara instan dalam 1–2 hari**, lalu putus asa dan mencap anak mustahil berubah ketika ia kembali berulah. | **Menjalankan Manhaj Tadarruj (Penahapan Rabbani)**; pemulihan luka jiwa menahun butuh proses bertahap: mulai dari pendinginan batin, pengisian tangki afeksi, hingga rekonstruksi nalar. |
 > | **Terus mencecar anak dengan ceramah dan nasihat panjang lebar** saat jiwa anak sedang terluka, tegang, atau menutup diri (*in denial*). | **Menerapkan kaidah "Lepas Gas / Injak Rem"**; menghentikan total nasihat lisan selama beberapa hari dan fokus membuka gerbang jiwa melalui tatapan teduh, pelukan, dan hidangan kesukaannya. |
@@ -295,9 +278,9 @@ Waktu intervensi pemulihan luka pengasuhan menentukan kecepatan restorasi fitrah
    * Sangat cepat pulih (hitungan pekan) cukup dengan kehadiran fisik orang tua yang hangat, tatapan mata penuh kasih, dan pelukan harian 8 kali.
 2. **Recovery pada Fase Tamyiz (7–10 Th):**
    * Memerlukan rekonstruksi dialog, permohonan maaf tulus dari ayah/bunda atas kekasaran masa lalu, dan pemberian ruang validasi emosi.
-3. **Recovery pada Fase Murahaqah (10–15 Th):**
+3. **Recovery pada Fase Murahaqah (10 tahun sampai baligh):**
    * Membutuhkan figur ketiga (mentor/guru bijak) jika komunikasi orang tua-anak mengalami kebuntuan (*blocking*), disertai pembersihan residu trauma perundungan.
-4. **Recovery pada Fase Syabab (15+ Th):**
+4. **Recovery pada Fase Syabab (pasca-baligh):**
    * Bersifat muhasabah mandiri (*self-recovery*), pemahaman qada dan qadar, serta memutus mata rantai pengasuhan toksik (*toxic parenting*) melalui tazkiyatun nafs intensif.
 
 ---
@@ -404,7 +387,6 @@ Waktu intervensi pemulihan luka pengasuhan menentukan kecepatan restorasi fitrah
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -413,7 +395,7 @@ Waktu intervensi pemulihan luka pengasuhan menentukan kecepatan restorasi fitrah
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -422,7 +404,7 @@ Waktu intervensi pemulihan luka pengasuhan menentukan kecepatan restorasi fitrah
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -432,12 +414,11 @@ Waktu intervensi pemulihan luka pengasuhan menentukan kecepatan restorasi fitrah
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

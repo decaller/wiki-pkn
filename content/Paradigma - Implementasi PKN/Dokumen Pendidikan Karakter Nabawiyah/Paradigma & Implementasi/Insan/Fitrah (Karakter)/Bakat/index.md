@@ -35,7 +35,7 @@ aliases:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Bakat</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -54,23 +54,19 @@ aliases:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Bakat** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Bakat** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
 
 
 ![[assets/banners/banner_hub_bakat.webp]]
@@ -83,7 +79,7 @@ aliases:
 
 > [!tip] 🌐 Platform Tes Online & Eksplorasi Visual Bakat
 > Untuk mengeksplorasi dan menguji potensi fitrah bakat secara digital, Anda dapat mengakses platform resmi berikut:  
-> * 🎯 **[Tes Online Tafsir Bakat Resmi (tafsirbakat.com)](https://tafsirbakat.com/)** — Tes mandiri online 40 pilar bakat nabawiyah berbasis algoritma Manhaj PKN.
+> * 🎯 **[Tes Online Tafsir Bakat Resmi (tafsirbakat.com)](https://tafsirbakat.com/)** — Tes mandiri online 40 pilar bakat nabawiyah berbasis algoritma Metode PKN.
 > * 🛠️ **[Aplikasi Asesmen TB40 Insan Mustaqbal (tb40.insanmustaqbal.or.id)](https://tb40.insanmustaqbal.or.id/)** — Platform alternatif asesmen bakat *(masih dalam tahap pengembangan lanjutan)*.
 > * 🗺️ **[Aplikasi Web Peta Bakat & Sifat Manusia (pub.insantaqwa.org/bakat)](https://pub.insantaqwa.org/bakat/)** — Visualisasi interaktif spektrum sifat dan peta 40 pilar bakat insan.
 
@@ -108,8 +104,7 @@ Bakat bukanlah sekadar keterampilan duniawi untuk mencari penghasilan material, 
 
 ## 2. Syarat & Rukun 3A Bakat Nabawiyah
 
-![Formula Rukun 3A Pengembangan Bakat (Alami, Acuhkan Kelemahan Minor, Asah Kekuatan Dominan)](/assets/slides/slide-rukun-3a-bakat.webp)
-*Formula Rukun 3A Pengembangan Bakat (Alami, Acuhkan Kelemahan Minor, Asah Kekuatan Dominan)*
+Amati apakah anak menyukai kegiatan itu (sukA), mampu melakukannya (bisA), dan dapat memberi manfaat melalui kegiatan itu (bergunA).
 
 Sebuah aktivitas dapat divalidasi sebagai **Bakat Sejati** jika memenuhi satu syarat mutlak dan tiga rukun fundamental:
 
@@ -122,7 +117,7 @@ Merujuk pada sabda Rasulullah *shallallahu 'alaihi wa sallam*:
 
 Aktivitas yang hanya digemari sesaat lalu ditinggalkan ketika bosan bukanlah bakat, melainkan letupan emosi sesaat. Bakat sejati memiliki daya tahan (*endurance*) yang membuat pemiliknya terus berkarya secara konsisten.
 
-### B. Tiga Rukun Bakat (3A): Suka, Bisa, Berguna
+### B. Tiga Rukun Bakat (3A): sukA, bisA, bergunA
 1. **Al-Hirsh (الحِرْص) $\to$ sukA:** Anak memiliki rasa cinta, gairah alami (*passion*), dan dorongan batin yang kuat untuk melakukannya tanpa perlu disuruh atau diiming-imingi upah.
 2. **Al-Itqan (الإِتْقَان) $\to$ bisA:** Anak mampu mempelajarinya dengan cepat (*easy to learn*) dan menghasilkan mutu kerja yang rapi, presisi, serta berkualitas unggul melampaui rata-rata kawan sebayanya.
 3. **Al-Mufid (المُفِيد) $\to$ bergunA:** Karyanya tidak berhenti pada kebanggaan ego pribadi, melainkan mendatangkan kemanfaatan nyata bagi keluarga, masyarakat, dan kejayaan umat Islam.
@@ -159,7 +154,7 @@ Salah satu revolusi cara pandang dalam *Seminar 2: Tafsir Bakat TB-40* adalah ka
 ## 4. Tiga Induk Bakat (*Al-Ummuhat fits-Tafsir*)
 
 Seluruh 40 sifat mulia dalam TB-40 bermuara pada tiga induk bakat nabawiyah:
-1. **Induk Memerintah / Memimpin (*Al-Qiyadah fits-Ta'tsir*):** Energi menggerakkan peradaban, menegakkan keadilan, dan mengambil keputusan strategis.
+1. **Induk Memengaruhi / Memimpin (*Al-Qiyadah fits-Ta'tsir*):** Energi menggerakkan peradaban, menegakkan keadilan, dan mengambil keputusan strategis.
 2. **Induk Berpikir / Merumuskan Hikmah (*Al-Fikr wal-Hikmah*):** Energi meneliti ayat kauniyah dan qur'aniyah, menyusun rancang bangun strategi, dan melahirkan karya inovatif.
 3. **Induk Melayani / Mempererat Umat (*Al-Khidmah wal-Ulfah*):** Energi menyatukan hati, merawat kaum dhuafa, melayani jamaah, dan menjaga soliditas ukhuwah.
 
@@ -201,7 +196,7 @@ Persilangan antara Kutub Energi Sosial (Introvert vs Extrovert) dan Dimensi Jiwa
 1. **[[Bekerja Keras]] (الحَمَاسَة):** Introvert + Karsa — Daya tahan fisik, ambisi tinggi, tekad membaja.
 2. **[[Berpikir]] (التَّفْكِيْر):** Introvert + Cipta — Ketajaman analisa nalar, perumusan hikmah, kreativitas solusi.
 3. **[[Berperasaan]] (الشُعُوْر):** Introvert + Rasa — Kepekaan nurani batin, kejujuran apa adanya, kerendahan hati.
-4. **[[Memerintah]] / Mempengaruhi (التَّأْثِيْر):** Extrovert + Karsa — Keberanian memimpin, menggerakkan massa, ketegasan membela.
+4. **[[Memerintah|Memengaruhi]] / Mempengaruhi (التَّأْثِيْر):** Extrovert + Karsa — Keberanian memimpin, menggerakkan massa, ketegasan membela.
 5. **[[Bekerja Sama]] (التَّعَامُل):** Extrovert + Cipta — Menjalin diplomasi, mencairkan suasana, mempererat ukhuwah.
 6. **[[Melayani]] (الخِدْمَة):** Extrovert + Rasa — Kedermawanan sosial, mendahulukan orang lain, kesabaran melayani.
 
@@ -240,7 +235,7 @@ Berikut adalah pemetaan komprehensif 40 pilar karakter TB-40 terhadap figur-figu
 | 5 | **'Aziimah** (Tekad Membaja) | Bekerja Keras | **Khabbaab bin Al-Aratt** | Bertahan di atas bara api tanpa pernah mengkhianati tauhid. | *Rijal Hawla Ar-Rasul* |
 | 6 | **Nasyaath** (Semangat Tangguh) | Bekerja Keras | **Salamah bin Al-Akwa'** | Pelari cepat pejalan kaki penumpas musuh di Dzi Qarad. | HR. Muslim 1807; *Ashabur Rasul* |
 | 7 | **Firaasah** (Ketajaman Intuisi) | Berpikir | **Umar bin Al-Khatthab** | *Al-Muhaddats*: firasatnya bersesuaian dengan turunnya wahyu. | HR. Bukhari 3689; *Siyar* 2/85 |
-| 8 | **Nubl** (Kecerdikan Solutif) | Berpikir | **Salman Al-Farisi** | Solusi taktis menggali parit (*Khandaq*) yang belum dikenal Arab. | *Shuwar min Hayatish Shahabah* |
+| 8 (indeks wiki, butir TB-40 ke-26) | **Nubl** (Kecerdikan Solutif) | Berpikir | **Salman Al-Farisi** | Solusi taktis menggali parit (*Khandaq*) yang belum dikenal Arab. | *Shuwar min Hayatish Shahabah* |
 | 9 | **Dzakaa'** (Kecerdasan Nalar) | Berpikir | **Ali bin Abi Thalib** | *Aqdhaahum*: rujukan fatwa dan pemecah kebuntuan kasus rumit. | HR. At-Tirmidzi 3723 |
 | 10 | **Hikmah** (Kedalaman Fiqih) | Berpikir | **Mu'adz bin Jabal** | Ahli halal-haram; diutus memimpin dakwah dan qadhi Yaman. | HR. Ahmad 3/184; *Ashabur Rasul* hlm. 365 |
 | 11 | **Shamt** (Bicara Seperlunya) | Berpikir | **Abu Ad-Darda'** | Mengutamakan perenungan, tafakkur, dan sedikit berbicara sia-sia. | *Hilyatul Awliya'* 1/208 |
@@ -250,13 +245,13 @@ Berikut adalah pemetaan komprehensif 40 pilar karakter TB-40 terhadap figur-figu
 | 15 | **Hayaa'** (Rasa Malu Syar'i) | Berperasaan | **Utsman bin Affan** | *Ashdaquhum haya'an*: para malaikat pun malu kepada ketulusannya. | HR. Muslim 2401; *Ashabur Rasul* |
 | 16 | **Qanaa'ah** (Merasa Cukup) | Berperasaan | **Sa'id bin 'Amir Al-Jumahi** | Gubernur Homs yang hidup dalam daftar penerima santunan fakir. | *Shuwar min Hayatish Shahabah* |
 | 17 | **Shabr** (Ketabahan Jiwa) | Berperasaan | **Keluarga Yasir (Ammar, Sumayyah)** | *Shafwatush Shabirin*: janji surga atas siksaan keji di padang pasir. | HR. Al-Hakim; *Al-Ishabah* |
-| 18 | **Syajaa'ah** (Keberanian Ksatria) | Memerintah | **Khalid bin Walid** | Panglima tak terkalahkan di puluhan palagan; *Saifullah*. | *Ashabur Rasul* hlm. 263; *Siyar* 1/369 |
-| 19 | **Ghairah** (Cemburu Syariat) | Memerintah | **Sa'ad bin 'Ubadah** | Sangat cemburu menjaga kehormatan; dipuji oleh Rasulullah ﷺ. | HR. Bukhari 6846; *Muslim* 1499 |
-| 20 | **Munaafasah** (Fastabiqul Khairat) | Memerintah | **Umar vs Abu Bakar** | Perlombaan sedekah separuh vs seluruh harta pada Perang Tabuk. | HR. Abu Dawud 1678 |
-| 21 | **Nashiihah** (Tulus Membimbing) | Memerintah | **Jarir bin Abdillah Al-Bajali** | Membaiat Nabi untuk selalu memberi nasihat bagi setiap muslim. | HR. Bukhari 57; *Muslim* 56 |
-| 22 | **Fashaahah** (Fasih Mempengaruhi) | Memerintah | **Ja'far bin Abi Thalib** | Pidato diplomasi fasih di hadapan Raja Najasyi Habasyah. | *Sirah Ibnu Hisyam*; OpenBayan |
-| 23 | **Nushrah** (Membela Tertindas) | Memerintah | **Zubair bin Al-Awwam** | *Hawariyyur Rasul*: orang pertama yang menghunus pedang di Makkah. | HR. Bukhari 2997; *Ashabur Rasul* |
-| 24 | **Juud** (Dermawan Pemimpin) | Memerintah | **Thalhah bin Ubaidillah** | Dijuluki *Thalhah Al-Khair* dan *Thalhah Al-Juud* saat berinfak. | *Siyar A'lam An-Nubala* 1/23 |
+| 18 | **Syajaa'ah** (Keberanian Ksatria) | Memengaruhi | **Khalid bin Walid** | Panglima tak terkalahkan di puluhan palagan; *Saifullah*. | *Ashabur Rasul* hlm. 263; *Siyar* 1/369 |
+| 19 | **Ghairah** (Cemburu Syariat) | Memengaruhi | **Sa'ad bin 'Ubadah** | Sangat cemburu menjaga kehormatan; dipuji oleh Rasulullah ﷺ. | HR. Bukhari 6846; *Muslim* 1499 |
+| 20 | **Munaafasah** (Fastabiqul Khairat) | Memengaruhi | **Umar vs Abu Bakar** | Perlombaan sedekah separuh vs seluruh harta pada Perang Tabuk. | HR. Abu Dawud 1678 |
+| 21 | **Nashiihah** (Tulus Membimbing) | Memengaruhi | **Jarir bin Abdillah Al-Bajali** | Membaiat Nabi untuk selalu memberi nasihat bagi setiap muslim. | HR. Bukhari 57; *Muslim* 56 |
+| 22 | **Fashaahah** (Fasih Mempengaruhi) | Memengaruhi | **Ja'far bin Abi Thalib** | Pidato diplomasi fasih di hadapan Raja Najasyi Habasyah. | *Sirah Ibnu Hisyam*; OpenBayan |
+| 23 | **Nushrah** (Membela Tertindas) | Memengaruhi | **Zubair bin Al-Awwam** | *Hawariyyur Rasul*: orang pertama yang menghunus pedang di Makkah. | HR. Bukhari 2997; *Ashabur Rasul* |
+| 24 | **Juud** (Dermawan Pemimpin) | Memengaruhi | **Thalhah bin Ubaidillah** | Dijuluki *Thalhah Al-Khair* dan *Thalhah Al-Juud* saat berinfak. | *Siyar A'lam An-Nubala* 1/23 |
 | 25 | **Ta'aawun** (Kerja Sama Sinergis) | Bekerja Sama | **Kaum Anshar & Muhajirin** | *Mu'akhah*: membagi rumah, ladang, dan usaha demi dakwah. | QS. Al-Hasyr: 9; *Bukhari* 2293 |
 | 26 | **Ulfah** (Mudah Menyatukan) | Bekerja Sama | **Abu Hurairah** | Mengumpulkan sahabat di Shuffah dan mencintai kebersamaan. | *Hilyatul Awliya'* 1/376 |
 | 27 | **Mahabbah** (Penuh Kasih Sayang) | Bekerja Sama | **Zaid bin Haritsah** | *Hibbur Rasul*: cinta mendalam Nabi dan para sahabat kepadanya. | *Ashabur Rasul* Juz 1 |
@@ -293,7 +288,7 @@ Dalam ekosistem sekolah dan keluarga PKN, pembacaan Sirah Sahabat (*Qashashush S
 
 ## 9. Rujukan Kajian Video Terkait (PKN Video Database)
 
-* *Observasi Bakat Berdasarkan Usia Anak: Suka, Bisa, Berguna* — [Tonton di YouTube @ 01:32](https://www.youtube.com/watch?v=6e_Yy3AXbj4&t=92s)
+* *Observasi Bakat Berdasarkan Usia Anak: sukA, bisA, bergunA* — [Tonton di YouTube @ 01:32](https://www.youtube.com/watch?v=6e_Yy3AXbj4&t=92s)
 * *Bakat Tersembunyi di Balik Kenakalan Anak* — [Tonton di YouTube @ 60:19](https://www.youtube.com/watch?v=w04OJijPmQk&t=3619s)
 * *Tanya Jawab: Apakah Anak ABK Perlu Dipisah atau Dicampur?* — [Tonton di YouTube @ 55:14](https://www.youtube.com/watch?v=hODlNvl6qcc&t=3314s)
 * *Kisah Sahabat Abu Dzar: Mengenal Kelemahan dan Mengakui Kekuatan* — [Tonton di YouTube @ 01:23](https://www.youtube.com/watch?v=Jl28ARzLW8g&t=83s)
@@ -328,22 +323,6 @@ Dalam ekosistem sekolah dan keluarga PKN, pembacaan Sirah Sahabat (*Qashashush S
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Ihsan (14 tahun) memiliki bakat luar biasa dalam perakitan mekanik dan robotika (*Al-Itqan* & *Al-Jalad*). Namun, nilai pelajaran bahasa Arab dan fiqihnya di pesantren jeblok. Pengasuh pesantren mengancam tidak menaikkan kelas Ihsan dan menyita peralatan mekaniknya karena dianggap menyita waktu menghafal matan. Ihsan menjadi frustrasi dan berniat kabur dari pesantren.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Mediasi & Dialog Pemahaman Manhaj (Pekan 1)**  
-   Orang tua berdialog dengan pimpinan pesantren dengan membawa referensi kurikulum PKN (*Satu Anak Satu Kurikulum*). Menjelaskan bahwa sahabat seperti Khalid bin Walid RA pun tidak hafal seluruh Al-Qur'an karena sibuk di medan jihad, namun Rasulullah ﷺ tetap memuliakannya sebagai *Saifullah al-Maslul*.
-2. **Fase 2: Reframing Fasilitas Bakat (*Bahasa Hati*) (Pekan 2)**  
-   Pesantren mengembalikan peralatan mekanik Ihsan. Ihsan diajak berdialog: *"Ihsan, umat Islam tertinggal dalam teknologi karena minimnya insinyur shalih. Kami ingin kamu menjadi insinyur muslim handal penerus Al-Jazari."*
-3. **Fase 3: Integrasi Kurikulum Kontekstual (Bulan 1)**  
-   Guru bahasa Arab dan fiqih mengubah metode pengajaran untuk Ihsan: teks bahasa Arab yang dipelajarinya adalah kitab-kitab sains klasik Islam (*Turats Ilmi*), dan fiqih yang ditekankan adalah fiqih muamalah dan etika teknologi. Ihsan belajar dengan antusiasme berlipat ganda.
-4. **Fase 4: Pembuktian Karya Khidmah (*Bahasa Tangan*) (Bulan 3 dst)**  
-   Ihsan ditugasi merancang sistem penyiraman otomatis untuk taman pesantren. Nilai adab dan akademiknya melonjak karena ia merasa dihargai fitrahnya.
-
----
 
 > [!info] Refleksi Lapangan: Salah Vonis Kenakalan Anak Akibat Buta Bakat
 > **Kondisi Faktual:** Anak yang banyak bicara di kelas sering divonis guru sebagai biang keributan; anak yang gemar membongkar mainan dicap perusak; anak yang tidak bisa diam dilabeli hiperaktif (ADHD).  
@@ -351,7 +330,7 @@ Dalam ekosistem sekolah dan keluarga PKN, pembacaan Sirah Sahabat (*Qashashush S
 > **Langkah Penanganan Nabawiyah:**  
 > 1. Hentikan stigmatisasi dan labeling negatif; lakukan reframing (*mengubah sudut pandang ke arah potensi positif*).  
 > 2. Berikan panggung dan peran tanggung jawab yang menyalurkan energi bakatnya (misal: anak yang banyak bicara ditugasi menjadi juru bicara/presenter kelompok).  
-> 3. Lakukan observasi Rukun 3A (*Suka, Bisa, Bermanfaat*) selama minimal 6 bulan.
+> 3. Lakukan observasi Rukun 3A (*sukA, bisA, bergunA*) selama minimal 6 bulan.
 
 > [!warning] Peringatan Risiko Pengasuhan: Memaksa Anak Mengambil Jurusan Demi Ambisi Orang Tua
 > * **Bentuk Kesalahan:** Memaksa anak masuk jurusan kedokteran atau teknik hanya karena gengsi sosial keluarga, padahal profil dominansi bakat anak berada di rumpun *Melayani* atau *Berperasaan*.
@@ -508,7 +487,7 @@ Dalam ekosistem sekolah dan keluarga PKN, pembacaan Sirah Sahabat (*Qashashush S
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -517,7 +496,7 @@ Dalam ekosistem sekolah dan keluarga PKN, pembacaan Sirah Sahabat (*Qashashush S
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -527,12 +506,11 @@ Dalam ekosistem sekolah dan keluarga PKN, pembacaan Sirah Sahabat (*Qashashush S
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

@@ -28,7 +28,7 @@ title: "Batas Toleransi"
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Pendidikan Ideal</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -47,24 +47,19 @@ title: "Batas Toleransi"
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Batas Toleransi** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Batas Toleransi** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku **Menumbuhkan Kesadaran Beramal** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Disajikan secara padat sebagai rujukan pedagogis penumbuhan motivasi intrinsik santri.
 > 📖 *Untuk telaah mendalam, dinamika hati, dan pemesanan edisi fisik resmi, baca:* **[[Review Buku Menumbuhkan Kesadaran Beramal|Ulasan Lengkap & Pemesanan Buku Menumbuhkan Kesadaran Beramal ↗]]**.
-
-
 
 
 ![Ketegasan Sikap dan Pengendalian Diri dalam Menegakkan Batas Toleransi](/assets/banners/banner-18.webp)
@@ -84,126 +79,20 @@ Pendidikan modern sering kali terjebak dalam dua ekstrem yang merusak: **Otorita
 
 > 🔍 **Telusuri di OpenBayan:** [🔍 Telusuri di OpenBayan ↗](https://openbayan.insanmustaqbal.or.id/search?q=%D8%A5%D9%90%D9%86%D9%8E%D9%91%20%D8%A7%D9%84%D9%92%D8%AD%D9%8E%D9%84%D9%8E%D8%A7%D9%84%D9%8E%20%D8%A8%D9%8E%D9%8A%D9%90%D9%91%D9%86%D9%8C%D8%8C%20%D9%88%D9%8E%D8%A5%D9%90%D9%86%D9%8E%D9%91%20%D8%A7%D9%84%D9%92%D8%AD%D9%8E%D8%B1%D9%8E%D8%A7%D9%85%D9%8E%20%D8%A8%D9%8E%D9%8A%D9%90%D9%91%D9%86%D9%8C%D8%8C%20%D9%88%D9%8E%D8%A8%D9%8E%D9%8A%D9%92%D9%86%D9%8E%D9%87%D9%8F%D9%85%D9%8E%D8%A7%20%D8%A3%D9%8F%D9%85%D9%8F%D9%88%D8%B1%D9%8C&lang=id)---
 
-## 1. Tiga Zonasi Perilaku dalam PKN: Hijau, Kuning, dan Merah
+## Batas toleransi menurut fase usia
 
-![Metode Pendidikan Usia 10–Baligh: Ketegasan Bahasa Tangan & Batas Toleransi](/assets/slides/slide-bahasa-tangan-10-baligh.webp)
-*Metode Pendidikan Usia 10–Baligh: Ketegasan Bahasa Tangan & Batas Toleransi*
+*Piramida Pendidikan Anak* (slide 4–7) menunjukkan kelonggaran paling luas pada Thufulah (0–7 tahun), lebih terbatas pada Tamyiz (7–10 tahun), dan semakin sempit pada Murahaqah (10 tahun sampai baligh). Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Pada fase Syabab (pasca-baligh), acuan batasnya adalah syariat.
 
-Pendidikan Karakter Nabawiyah memetakan perilaku anak ke dalam tiga zona yang sangat jelas bagi orang tua maupun anak:
+Dalam HR. Bukhari no. 52, *al-ḥimā* adalah perumpamaan kawasan larangan dalam penjelasan tentang menjauhi perkara syubhat. Hadis no. 1946 juga menggunakan perumpamaan kawasan larangan. Pemakaian istilah dalam hadis tersebut menjelaskan kehati-hatian terhadap larangan.
 
-![[canvas/Batas Toleransi - Tiga Zonasi Perilaku dalam PKN - Hijau, Kuning, dan Merah.canvas]]
+## Pendampingan di rumah dan lembaga
 
-### A. Zona Hijau (Kelonggaran Fitrah Eksplorasi)
-- Meliputi: bermain kotor dengan lumpur, memanjat pohon, membongkar mainan untuk tahu isinya, menggambar sesuka hati, melompat di kasur, memiliki preferensi warna atau pakaian (selama menutup aurat).
-- **Sikap Pendidik:** Berikan ruang seluas-luasnya. Jangan membatasi anak hanya karena orang tua malas membersihkan rumah atau cemas berlebihan (*hyper-parenting*).
-
-### B. Zona Kuning (Batas Negosiasi dan Pembelajaran)
-- Meliputi: terlambat merapikan mainan, bertengkar kecil merebut mainan dengan adik, malas belajar saat lelah, lupa mengucapkan terima kasih.
-- **Sikap Pendidik:** Gunakan [[Bahasa Lisan]]. Jelaskan aturan main, ingatkan kesepakatan, dan latih anak menyelesaikan konfliknya secara mandiri. Toleransi diberikan dengan syarat ada komitmen perbaikan.
-
-### C. Zona Merah (Garis Batas Hima: Nol Toleransi)
-- Meliputi empat pelanggaran fatal (*The 4 Fatal Red Lines*):
-  1. **Pelanggaran Aqidah:** Menghina Allah, mencela Rasulullah ﷺ, atau melakukan kemusyrikan.
-  2. **Pelanggaran Batas Seksualitas & Aurat:** Menyentuh area privat orang lain, membuka aurat di tempat umum, atau mengakses konten pornografi.
-  3. **Kekerasan Fisik yang Membahayakan:** Memukul kepala, melempar benda tajam/berat kepada orang lain, menyiksa binatang.
-  4. **Penistaan Adab Terang-terangan:** Memaki orang tua dengan kata-kata kotor, meludah, atau berbohong secara terencana.
-- **Sikap Pendidik:** **Nol Toleransi!** Intervensi seketika menggunakan [[Bahasa Tangan]] (tahan fisiknya dengan kokoh, tatap matanya, hentikan aktivitasnya). Tidak ada tawar-menawar di zona merah.
-
----
-
-## 2. Matriks Graduasi Batas Toleransi Berdasarkan Usia
-
-Ketegasan batas toleransi diselaraskan dengan bertambahnya kematangan akal dan tanggung jawab syariat anak:
-
-| Rentang Usia | Fase Perkembangan | Derajat Batas Toleransi | Respons Nabawiyah terhadap Pelanggaran |
-|---|---|---|---|
-| **0 – 7 Tahun** | [[Thufulah]] | **Paling Longgar (Penuh Pemaafan)** | Pelanggaran direspons dengan pengalihan perhatian (*redirection*), pelukan, dan keteladanan. Belum ada sanksi hukum. |
-| **7 – 10 Tahun** | [[Tamyiz]] | **Moderat (Edukasi Nalar & Adab)** | Ditegakkan aturan shalat dan adab harian. Pelanggaran direspons dengan dialog sebab-akibat (*Bahasa Lisan*) dan pencabutan hak istimewa sementara. |
-| **10 – Baligh** | [[Murahaqah]] | **Ketat (Disiplin Kesiapan Mukallaf)** | Mulai ditegakkan konsekuensi tegas jika sengaja meninggalkan shalat (HR. Abu Dawud No. 495), memisahkan tempat tidur, menuntut tanggung jawab ganti rugi atas kerusakan. |
-| **Pasca-Baligh** | [[Syabab]] | **Nol Toleransi Syariat (Mukallaf Penuh)** | Menanggung sendiri beban hisab dosa dan pahala di hadapan Allah; orang tua beralih peran menjadi sahabat penasihat. |
-
----
-
-## 3. Bahaya Inversi Batas: Keras di Zona Hijau, Lembek di Zona Merah
-
-Kekeliruan paling umum orang tua modern adalah **membalik batas toleransi**:
-- **Terlalu Keras di Zona Hijau:** Anak menumpahkan susu atau mencoret tembok dimarahi habis-habisan bagaikan penjahat besar, padahal itu hanya kesalahan motorik wajar anak usia dini.
-- **Terlalu Lembek di Zona Merah:** Tatkala anak memukul wajah ibunya, menonton tontonan vulgar di gawai, atau meninggalkan shalat, orang tua hanya tersenyum dan berkata: *"Namanya juga anak-anak, maklumi saja."*
-
-Pembalikan ini membuat radar moral anak rusak: ia menganggap menumpahkan air lebih berdosa daripada meninggalkan shalat fardhu.
-
----
-
-## 4. Panduan Aplikatif bagi Ayah dan Bunda
-
-1. **Sepakati Batas Bersama Pasangan:** Jangan biarkan terjadi fenomena *"Ayah melarang, Ibu mengizinkan"* atau sebaliknya. Inkonsistensi batas antar-orang tua membuat anak pandai memanipulasi celah.
-2. **Katakan "Tidak" dengan Tenang tapi Tak Tergoyahkan:** Ketika anak menangis menjerit di kasir toko mainan meminta barang di luar kesepakatan, jangan menyerah demi meredakan malu. Peluk tubuhnya, bawa ke tempat tenang, dan katakan dengan tenang: *"Ayah tahu kamu sangat ingin mainan itu, tapi kesepakatan kita hari ini tidak membeli mainan. Kita akan pulang sekarang."* Konsistensi ini mengajarkan anak bahwa batas tidak bisa dihancurkan oleh tantrum.
-3. **Puji Kepatuhan Anak di Sekitar Pagar Hima:** Tatkala anak mampu menahan diri dari godaan zona merah (misal: segera mematikan video saat muncul adegan tak senonoh), berikan apresiasi setinggi-tingginya atas kematangan integritasnya.
-
-> [!reflection] Refleksi Pendidik: Menegakkan Pagar yang Kokoh
-> - Apakah selama ini kita marah kepada anak karena ia melanggar aturan Allah, atau semata-mata karena perbuatannya mengganggu kenyamanan dan istirahat kita?
-> - Sudahkah pagar batas di rumah kita berdiri kokoh dan jelas, ataukah pagar itu lentur tergantung mood dan emosi harian kita?
-
----
-
-## 5. Protokol Penegakan Nol Toleransi Terhadap Perundungan (*School Bullying*)
-
-Berdasarkan naskah kurikulum *Materi Khusus: Sekolah Bebas Bullying (KIPMI & Manhaj PKN)*, perundungan adalah pelanggaran zona merah paling berbahaya di lingkungan pendidikan yang menuntut intervensi seketika tanpa kompromi:
-
-### A. Empat Unsur Definitif Perundungan (*Bullying*)
-Sebuah insiden dikategorikan sebagai *bullying* apabila memenuhi 4 parameter yuridis dan psikologis (KemenPPPA RI & Riauskina dkk.):
-1. **Sengaja (*Intentionality*):** Dilakukan dengan kesadaran niat untuk mendominasi atau mempermalukan.
-2. **Ketimpangan Kuasa (*Power Imbalance*):** Pelaku merasa lebih kuat (secara fisik, usia, jumlah kelompok, atau status sosial) dibanding korban yang lebih lemah/rentan.
-3. **Menimbulkan Luka (*Harmful Intent*):** Bertujuan menyakiti fisik, merusak barang, atau melukai harga diri batin.
-4. **Terjadi Berulang (*Repetitive Nature*):** Dilakukan secara terus-menerus atau menciptakan ancaman teror psikologis yang berkepanjangan.
-
-### B. Empat Tipologi Perundungan di Lingkungan Pendidikan
-
-| Bentuk Bullying | Manifestasi Tindakan Teramati di Sekolah | Derajat Pelanggaran | Respons Intervensi Segera |
-|---|---|:---:|---|
-| **Bullying Fisik** | Memukul, menendang, mendorong, menjegal, merampas bekal, atau merusak alat tulis. | **Zona Merah Mutlak** | Tahan fisik pelaku secara tegas (*Bahasa Tangan*), amankan korban, dan libatkan orang tua seketika. |
-| **Bullying Verbal** | Mengejek kekurangan fisik (*body shaming*), memanggil dengan gelar buruk (*tanabuz bil-alqab*), mencela nasab/orang tua, membentak kasar. | **Zona Merah** | Hentikan ucapan seketika, tegaskan larangan syariat (*QS. Al-Hujurat: 11*), dan tuntut permintaan maaf tulus. |
-| **Bullying Sosial / Relasional** | Mengucilkan dari lingkaran bermain, menghasut kawan agar memboikot korban, menyebarkan desas-desus dusta (*ghibah/namimah*). | **Zona Merah Halus** | Bedah dinamika kelompok melalui dialog hati ke hati, bangun kembali empati ukhuwah (*Ulfah & Rahmah*). |
-| **Cyberbullying** | Menyebarkan aib di grup WhatsApp santri, membuat meme ejekan, atau meneror via pesan pribadi. | **Zona Merah** | Sita gawai sementara, audit jejak digital bersama wali santri, dan tegakkan tanggung jawab adab digital. |
-
-### C. Protokol Tripartit Penanganan Kasus
-1. **Bagi Korban:** Berikan perlindungan mutlak, pulihkan tangki cintanya, hadirkan rasa aman, dan latih keberanian asertif tanpa dendam.
-2. **Bagi Pelaku:** Hentikan perilakunya seketika, cari akar masalah di rumah (apakah ia korban kekerasan ayah/bunda?), lalu bimbing ia memulihkan kesalahannya dengan amal khidmah nyata.
-3. **Bagi Saksi (*Bystanders*):** Didik santri agar tidak menjadi penonton pasif; tanamkan pilar karakter **Syajaa'ah** (berani membela yang lemah) dan **Nushrah** (menolong saudara yang dizalimi).
-
----
-
-## Diagnosis Penyimpangan: Tafrith vs Ifrath dalam Batas Toleransi
-
-| Dimensi Pendekatan | Gejala Sikap yang Teramati | Dampak Psikospiritual pada Anak |
-| :--- | :--- | :--- |
-| **Tafrith (Meremehkan / Melalaikan)** | Membiarkan tanpa arahan, permisif berlebihan, takut menegur karena khawatir anak menangis, dan tidak ada batasan moral yang jelas. | Anak tumbuh tanpa pegangan nilai (*anomi*), berjiwa rapuh, mudah terseret arus negatif lingkungan, dan tidak menghargai otoritas orang tua. |
-| **Ifrath (Otoriter / Memaksa Berlebihan)** | Menuntut kesempurnaan mutlak, kaku tanpa toleransi, menghukum kesalahan dengan intimidasi, dan menafikan fitrah tahapan usia. | Jiwa anak terluka menahun (*trauma pengasuhan*), memendam dendam, mengalami krisis identitas, atau meledak memberontak saat dewasa. |
-| **Al-Wasathiyah (Jalan Tengah Nabawiyah)** | Mengayomi dengan limpahan kasih sayang hakiki, menanamkan kesadaran nalar dialogis, seraya menegakkan batas toleransi secara tegas dan beradab. | Tumbuh generasi mukallaf yang merdeka jiwanya, lurus fitrahnya, ikhlas amalnya, dan memiliki imunitas moral yang kokoh di tengah peradaban modern. |
-
----
-
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Orang tua tidak memiliki batas tegas, sehingga anak bebas bermain gawai hingga larut malam dan bolos shalat subuh tanpa konsekuensi.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Penghentian Celaan (Hari 1–3)**  
-   Orang tua/guru menghentikan semua hukuman dan bentakan verbal. Mengakui bahwa ketegangan yang terjadi adalah sinyal ausnya hubungan batin yang harus diperbaiki dari pihak dewasa terlebih dahulu.
-2. **Fase 2: Membuka Kembali Gerbang Jiwa (*Bahasa Hati*) (Hari 4–7)**  
-   Fokus memenuhi kebutuhan afeksi dasar anak: mendampingi tanpa menggurui, menyajikan makanan kegemaran, dan memeluk hangat di waktu-waktu mustajab (sebelum tidur dan selepas subuh).
-3. **Fase 3: Dialog Hikmah & Rekonstruksi Nalar (*Bahasa Lisan*) (Pekan 2)**  
-   Mengajak anak berdialog santai di luar rumah (*walking & talking*). Menggunakan kalimat terbuka: *"Apa yang bisa Ayah/Bunda bantu agar kamu merasa lebih nyaman dan bersemangat?"*
-4. **Fase 4: Penegasan Amanah & Adab Amal (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Merumuskan kesepakatan bersama yang adil dan realistis. Melatih tanggung jawab nyata dengan pendampingan penuh kasih sayang dan ketegasan tanpa kezaliman.
-
----
+Jelaskan batas perilaku sesuai fase usia. Saat seorang anak menyakiti anak lain, hentikan perbuatannya, amankan anak yang terdampak, lalu dengarkan penjelasan pihak yang terlibat. Libatkan keluarga dan pendidik untuk menetapkan tindak lanjut.
 
 ## Tautan Rujukan Terkait
 
 * [[Imunitas Sosial]] — Memperkuat ketahanan anak saat berada di luar pagar hima keluarga.
-* [[Bahasa Tangan]] — Instrumen penegakan ketegasan di zona merah tanpa kekerasan.
+* [[Bahasa Tangan]] — Instrumen penegakan ketegasan sesuai fase perkembangan.
 * [[Metode Mendidik]] — Seni memadukan kelembutan hati dengan ketegasan aturan.
 * [[Luka dan Hutang Pengasuhan]] — Dampak batas yang terlalu menindas atau terlalu abai.
 * [[Thufulah]] — Kebijakan kelonggaran pemaafan pada usia dini (0–7 tahun).
@@ -213,7 +102,6 @@ Sebuah insiden dikategorikan sebagai *bullying* apabila memenuhi 4 parameter yur
 > [!info] Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN
 > | 🔴 Kebiasaan Umum | ✅ Pendekatan PKN |
 > | :--- | :--- |
-> | **Menyamaratakan semua kekhilafan sebagai "kejahatan berat"**; menumpahkan susu atau aktif berlari dimarahi sama kerasnya dengan meninggalkan shalat. | **Membedakan tegas Zona Hijau/Kuning (toleransi fitrah anak & kekhilafan manusiawi) dari Zona Merah (pelanggaran syariat mutlak)**; memaafkan hal sepele, tegas pada batas Allah. |
 > | **Membiarkan anak melakukan penyimpangan akidah atau adab** dengan dalih *"masih kecil, nanti kalau sudah besar juga sadar sendiri"* (*sikap permisif abai*). | **Menegakkan benteng perlindungan (*Hima*) sejak dini secara bijak**; tidak berkompromi pada perkara haram, namun menanganinya dengan kelembutan hikmah dan dialog empati. |
 > | **Menerapkan sanksi hukuman atau menyita hak anak secara sepihak** tanpa pernah ada sosialisasi aturan dan kesepakatan bersama (*syura*) sebelumnya. | **Membangun kesepakatan aturan rumah/sekolah bersama anak (*Bahasa Lisan*)**; anak memahami filosofi batasan dan menyepakati konsekuensi logisnya secara adil. |
 > | **Menegakkan aturan secara reaktif mengikuti pasang-surut *mood* orang tua**; saat senang semua dibolehkan, saat stres kesalahan kecil dihukum keras. | **Menjaga konsistensi batasan (*istiqamah*) berlandaskan timbangan syariat dan keadilan fitrah**, bukan berdasar letupan emosi nafsu ammarah pendidik. |
@@ -349,7 +237,7 @@ Sebuah insiden dikategorikan sebagai *bullying* apabila memenuhi 4 parameter yur
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -358,7 +246,7 @@ Sebuah insiden dikategorikan sebagai *bullying* apabila memenuhi 4 parameter yur
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -368,12 +256,11 @@ Sebuah insiden dikategorikan sebagai *bullying* apabila memenuhi 4 parameter yur
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

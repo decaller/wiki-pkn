@@ -14,6 +14,9 @@ aliases:
 
 # Internal & Eksternal
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -34,7 +37,7 @@ aliases:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Internal & Eksternal</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -53,17 +56,14 @@ aliases:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Internal & Eksternal** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Internal & Eksternal** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 
@@ -100,7 +100,7 @@ Keberhasilan pembentukan karakter anak adalah hasil harmonisasi antara **Faktor 
 
 ### 💎 1. Dimensi Internal: [[Tazkiyatun Nafs]]
 * **Penyucian Jiwa Orang Tua Adalah Kunci:** Anak adalah spons spiritual yang menyerap energi batin orang tuanya. Jika hati orang tua dipenuhi kemarahan, kecemasan, atau riya, anak akan merespon dengan kegelisahan dan pembangkangan.
-* **Takhalliyah & Tahalliyah:** Membersihkan batin dari penyakit hati (*hasad, ujub, takabbur*) dan menghiasinya dengan kesabaran, syukur, serta prasangka baik (*husnuzhan*).
+* **Penyucian jiwa:** Membersihkan batin dari penyakit hati (*hasad, ujub, takabbur*) dan menghiasinya dengan kesabaran, syukur, serta prasangka baik (*husnuzhan*).
 
 ### 🛡️ 2. Dimensi Eksternal: [[Tawakkal dan Doa]]
 * **Ikhtiar Maksimal Diiringi Tawakkal Total:** Mendidik dengan teknik terbaik, namun meyakini bahwa hidayah taufiq mutlak berada di tangan Allah SWT.
@@ -132,7 +132,7 @@ Dalam menghadapi tantangan eksternal zaman modern, terdapat dua pendekatan yang 
 
 | Parameter Perbandingan | Pendekatan Isolasi Tertutup (Karantina Buta) | Pendekatan Imunitas Nabawiyah (PKN) |
 | :--- | :--- | :--- |
-| **Pola Asuh** | Mengurung anak di dalam rumah, melarang seluruh interaksi luar, dan mengawasi dengan kecemasan tinggi. | Membangun pondasi fitrah iman dan adab yang kokoh di rumah, lalu melepas anak secara bertahap (*tadarruj*). |
+| **Pola Asuh** | Mengurung anak di dalam rumah, melarang seluruh interaksi luar, dan mengawasi dengan kecemasan tinggi. | Membangun pondasi fitrah iman dan adab yang kokoh di rumah, lalu melepas anak secara bertahap (sesuai fase atau marhalah). |
 | **Respon terhadap Fitnah** | Menghindari realitas sosial; anak tidak dikenalkan pada bahaya dunia luar sama sekali. | Melatih anak mengidentifikasi bahaya syubhat dan syahwat, serta memberikan keterampilan menolaknya secara mandiri. |
 | **Dampak Jangka Panjang** | Ketika anak dewasa dan harus keluar rumah, ia mengalami *culture shock*, mudah terkontaminasi, dan rentan terseret arus. | Anak memiliki antibodi spiritual yang kebal; ke mana pun ia pergi, ia membawa lentera peradaban dan mewarnai lingkungannya. |
 
@@ -151,22 +151,6 @@ Dalam menghadapi tantangan eksternal zaman modern, terdapat dua pendekatan yang 
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Mendidik anak dengan keras di rumah namun membiarkannya bergaul bebas tanpa saringan di lingkungan yang toksik.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Introspeksi Spiritual Pendidik (Hari 1–3)**  
-   Orang tua memperbanyak taubat, shalat malam, dan memohon hidayah bagi anak. Menyadari bahwa hati anak berada di antara dua jemari ar-Rahman.
-2. **Fase 2: Pendekatan Welas Asih (*Sentuhan Ruhani*) (Hari 4–7)**  
-   Menghadirkan kelembutan tanpa syarat. Menemani anak dalam keheningan, mengusap kepalanya seraya mendoakan keberkahan, dan menciptakan rasa aman di rumah.
-3. **Fase 3: Dialog Makna Hidup (*Tadabbur Nalar*) (Pekan 2)**  
-   Mengajak anak berdiskusi santai mengenai hakikat penciptaan manusia, kasih sayang Allah yang melimpah, dan indahnya ampunan bagi hamba yang bertaubat.
-4. **Fase 4: Pembiasaan Amal & Keteladanan Nyata (Pekan 3 dst)**  
-   Membangun ritme ibadah keluarga yang menyenangkan (tilawah bersama, sedekah subuh, membantu dhuafa) sebagai wujud nyata kesucian jiwa.
-
----
 
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
@@ -193,8 +177,8 @@ Dinamika benteng ruhiyah internal dan lingkungan eksternal berevolusi di tiap fa
 
 1. **Fase Thufulah (0–7 Th):** Faktor internal keluarga 90%, eksternal 10%. Rumah harus menjadi lingkungan steril penuh kehangatan tauhid dan cinta.
 2. **Fase Tamyiz (7–10 Th):** Faktor internal 70%, eksternal 30%. Mulai mengenalkan anak pada lingkungan masjid dan sekolah dengan filter selektif dari orang tua.
-3. **Fase Murahaqah (10–15 Th):** Faktor internal 50%, eksternal 50%. Penguatan daya imun internal agar anak mampu menolak pengaruh negatif lingkungan pergaulan sebaya.
-4. **Fase Syabab (15+ Th):** Internal mandiri sebagai agen perbaikan (*Muslih*). Anak terjun ke medan sosial eksternal untuk memberi pengaruh kebaikan, bukan lagi sekadar mempertahankan diri.
+3. **Fase Murahaqah (10 tahun sampai baligh):** Faktor internal 50%, eksternal 50%. Penguatan daya imun internal agar anak mampu menolak pengaruh negatif lingkungan pergaulan sebaya.
+4. **Fase Syabab (pasca-baligh):** Internal mandiri sebagai agen perbaikan (*Muslih*). Anak terjun ke medan sosial eksternal untuk memberi pengaruh kebaikan, bukan lagi sekadar mempertahankan diri.
 
 ---
 
@@ -229,7 +213,6 @@ Dinamika benteng ruhiyah internal dan lingkungan eksternal berevolusi di tiap fa
 >   *Membangun benteng pertahanan moral anak dari pengaruh negatif luar.*
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -238,7 +221,7 @@ Dinamika benteng ruhiyah internal dan lingkungan eksternal berevolusi di tiap fa
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -247,7 +230,7 @@ Dinamika benteng ruhiyah internal dan lingkungan eksternal berevolusi di tiap fa
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -257,12 +240,11 @@ Dinamika benteng ruhiyah internal dan lingkungan eksternal berevolusi di tiap fa
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

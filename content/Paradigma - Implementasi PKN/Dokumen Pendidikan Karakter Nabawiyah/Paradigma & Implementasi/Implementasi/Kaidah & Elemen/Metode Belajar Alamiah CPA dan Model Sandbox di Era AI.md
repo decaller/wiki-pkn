@@ -21,6 +21,10 @@ aliases:
 
 # 🌿 Metode Belajar Alamiah CPA dan Model Sandbox di Era AI
 
+> [!NOTE]
+> CPA (*Concrete–Pictorial–Abstract*) adalah metode pedagogi umum di luar PKN yang dapat dipakai sebagai referensi pengembangan. Model *Sandbox* pendidikan pada halaman ini dikembangkan oleh Harridi Ilman Tovid.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca Panduan</span>
   <a href="/Kajian Video/Workshop Manajemen Implementasi PKN Lembaga Batch 1#sesi-8" class="wiki-action-item">🎬 Tonton Sesi 8 & 10 Workshop Batch 1</a>
@@ -69,7 +73,7 @@ aliases:
 > **Mengembalikan Pembelajaran ke Akarnya yang Alami dan Bermakna:**
 > Pendidikan konvensional kerap menjerumuskan anak ke dalam abstraksi dini—memaksa anak menghafal rumus angka dan simbol sebelum memahami wujud fisiknya di alam nyata. Fenomena ini melahirkan fobia belajar dan keterasingan dari ciptaan Allah.
 > 
-> Pendekatan PKN merestrukturisasi proses belajar melalui:
+> Artikel ini membahas tiga rujukan untuk merancang pembelajaran:
 > 1. **Metode CPA:** Meniti jembatan penalaran dari **Konkret** (benda fisik) $\rightarrow$ **Piktorial** (visual gambar) $\rightarrow$ **Abstrak** (simbol/rumus).
 > 2. **Model Sandbox:** Menyediakan ruang aman bagi santri untuk bereksperimen, membuat kekeliruan tanpa rasa takut, dan menanggung konsekuensi logis secara terbimbing.
 > 3. **Benteng Adab di Era AI:** Memposisikan kecerdasan buatan sebagai alat komputasi, seraya menajamkan keunggulan fitrah manusia yang tak tertandingi: *hati nurani, keteladanan qudwah, daya nalar hikmah, dan verifikasi kebenaran (tabayyun)*.
@@ -105,7 +109,7 @@ flowchart LR
 
 Dalam rekayasa perangkat lunak dan pendidikan, konsep **Sandbox** adalah area simulasi tertutup yang aman dari bahaya fatal, tempat pembelajar bebas mencoba hal baru tanpa takut sistem hancur:
 
-### Karakteristik Sandbox Pendidikan PKN:
+### Karakteristik Model Sandbox:
 1. **Ruang Eksplorasi Berbatas (*Safe Boundary*):** Guru menentukan batas-batas syariat, keselamatan fisik, dan alokasi waktu yang jelas.
 2. **Kemerdekaan Memilih & Mengambil Risiko:** Di dalam batas tersebut, santri bebas menentukan langkah, rancangan proyek, dan eksperimen mereka sendiri.
 3. **Konsekuensi Logis, Bukan Hukuman Marah:** Jika tanaman layu karena lupa disiram, konsekuensi logisnya tanaman mati dan santri belajar siklus air; guru tidak membentak melainkan mengajak refleksi muhasabah (*"Mengapa air penting bagi kehidupan?"*).

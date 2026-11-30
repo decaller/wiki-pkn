@@ -17,6 +17,9 @@ description: "Kajian komprehensif Panduan RPP dan Observasi Lapangan dalam keran
 
 # Panduan RPP dan Observasi Lapangan Karakter Nabawiyah
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -37,7 +40,7 @@ description: "Kajian komprehensif Panduan RPP dan Observasi Lapangan dalam keran
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Kaidah & Elemen</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -56,23 +59,19 @@ description: "Kajian komprehensif Panduan RPP dan Observasi Lapangan dalam keran
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Panduan RPP dan Observasi Lapangan Karakter Nabawiyah** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Panduan RPP dan Observasi Lapangan Karakter Nabawiyah** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Dokumen standarisasi ini merupakan ringkasan intisari dan kutipan resmi dari buku **Panduan Implementasi Standar PKN** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan dalam bentuk poin-poin standar kelembagaan siap pakai.
 > 📖 *Untuk pedoman teknis lengkap, instrumen akreditasi, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Panduan Implementasi Standar PKN|Ulasan Lengkap & Pemesanan Buku Panduan Implementasi Standar PKN ↗]]**.
-
 
 
 ![[assets/banners/banner_panduan_rpp_observasi.webp]]
@@ -128,7 +127,8 @@ Nama Lembaga     : Ma'had Himmatul Ummah
 Fase Perkembangan: Fase At-Tamyiz (Usia 8-9 Tahun / Kelas 3)
 Tema Kegiatan    : "Tadabbur Air Mengalir & Adab Memakmurkan Masjid"
 Alokasi Waktu    : 2 Pertemuan (4 x 45 Menit)
-Pilar Sasaran    : Ihsaan (Perfeksionis), Khidmah (Melayani), Syukur (Rasa Syukur)
+Butir TB-40      : Ihsaan
+Perilaku amatan  : Membantu dan mengungkapkan rasa syukur
 
 I. TUJUAN PENUMBUHAN JIWA:
    1. Afeksi    : Merasakan betapa Maha Pengasihnya Allah yang menurunkan air tawar 
@@ -162,7 +162,7 @@ III. LANGKAH-LANGKAH KEGIATAN:
 
 ## 2. Format Perencanaan Proyek Pembelajaran (*Project-Based Learning*)
 
-Untuk santri fase *Al-Murahaqah* (10–14 tahun) dan *Asy-Syabab* (>14 tahun), pembelajaran diorganisasikan melalui penugasan proyek peradaban. Format perencanaan proyek mencakup:
+Untuk santri fase *Al-Murahaqah* (10 tahun sampai baligh) dan *Asy-Syabab* (pasca-baligh), pembelajaran diorganisasikan melalui penugasan proyek peradaban. Format perencanaan proyek mencakup:
 
 ![[canvas/Panduan RPP dan Observasi Lapangan - Format Perencanaan Proyek Pembelajaran ( -.canvas]]
 
@@ -334,7 +334,7 @@ Menggabungkan preferensi kepribadian (*Introvert vs Ekstrovert*) dengan tiga dim
 
 | Dimensi Kecerdasan | Orientasi Introvert (Reflektif / Ke Dalam) | Orientasi Ekstrovert (Sosial / Ke Luar) |
 |:---|:---|:---|
-| **Jasad / Fisik (PQ)**<br>*Jiwa Hayawaniyah / Ammarah* | **Bekerja Keras**<br>- Gigih bekerja fisik<br>- Tahan banting & ulet<br>- Mandiri menyelesaikan tugas | **Memerintah / Mempengaruhi**<br>- Berambisi & berwibawa<br>- Motivator & penggerak tim<br>- Berani memimpin risiko |
+| **Jasad / Fisik (PQ)**<br>*Jiwa Hayawaniyah / Ammarah* | **Bekerja Keras**<br>- Gigih bekerja fisik<br>- Tahan banting & ulet<br>- Mandiri menyelesaikan tugas | **Memengaruhi**<br>- Berambisi & berwibawa<br>- Motivator & penggerak tim<br>- Berani memimpin risiko |
 | **Akal / Rasional (IQ)**<br>*Jiwa Nuthqiyah / Lawwamah* | **Berpikir**<br>- Analitis & konseptor<br>- Kuat riset & firasat<br>- Meneliti sebab-akibat | **Bekerja Sama**<br>- Diplomatis & kolaboratif<br>- Membangun jejaring (*networking*)<br>- Juru damai & mudah akrab |
 | **Hati / Emosi (EQ)**<br>*Jiwa Ruhaniyah / Muthmainnah* | **Berperasaan**<br>- Empati mendalam<br>- Menjaga adab & pemalu (*Hayaa'*<br>- Lemah lembut & pemaaf | **Melayani (*Khidmah*)**<br>- Dermawan (*Jud*) & suka menolong<br>- Mendahulukan orang lain (*Itsar*)<br>- Ramah & penyambut tamu (*Basyaasyah*) |
 
@@ -343,7 +343,7 @@ Menggabungkan preferensi kepribadian (*Introvert vs Ekstrovert*) dengan tiga dim
 ## 🔗 Keterkaitan Dokumen Terkait
 
 - [[8 Standar Implementasi PKN]]: Kerangka tata kelola mutu lembaga pendidikan karakter nabawiyah (Standar 11/2024).
-- [[4 Elemen Implementasi]]: Arsitektur rapor karakter model SKIS Semarang dan pilar implementasi ekosistem.
+- [[4 Elemen Implementasi]]: Klausul standar dan peran dalam penerapan PKN.
 - [[Panduan Asesmen dan Observasi TB40]]: Definisi komparatif 40 pilar bakat anak vs dewasa dan alur triangulasi asesmen.
 - [[Insan/Fitrah (Karakter)/Bakat/Kuisioner Asesmen 40 Bakat Nabawiyah|Kuisioner Asesmen 40 Bakat Nabawiyah]]: Instrumen baku 40 butir pernyataan self-assessment skala Likert.
 - [[Pendidikan Ideal/Menumbuhkan Kesadaran Beramal|Menumbuhkan Kesadaran Beramal]]: Filosofi dan tadabbur ekologi qolbu penumbuhan kesadaran internal.
@@ -364,22 +364,6 @@ Menggabungkan preferensi kepribadian (*Introvert vs Ekstrovert*) dengan tiga dim
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Guru merasa terbebani administrasi RPP tebal sehingga waktu interaksi hangat dengan santri tersita habis untuk mengetik dokumen formalitas.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 > [!info] Refleksi Lapangan: Realitas Penerapan Panduan RPP dan Observasi Lapangan
 > **Kondisi Faktual:** Dalam praktik nyata di lembaga dan rumah tangga, penerapan Panduan RPP dan Observasi Lapangan sering menghadapi tantangan resistensi budaya lama dan tuntutan hasil instan.  
@@ -489,7 +473,7 @@ Menggabungkan preferensi kepribadian (*Introvert vs Ekstrovert*) dengan tiga dim
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -498,7 +482,7 @@ Menggabungkan preferensi kepribadian (*Introvert vs Ekstrovert*) dengan tiga dim
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -508,12 +492,11 @@ Menggabungkan preferensi kepribadian (*Introvert vs Ekstrovert*) dengan tiga dim
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

@@ -34,7 +34,7 @@ aliases:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Insight</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -53,17 +53,14 @@ aliases:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Insight Wawasan PKN** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Insight Wawasan PKN** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 
@@ -133,7 +130,7 @@ Untuk memperdalam wawasan yang dibahas dalam halaman ini, lanjutkan penelusuran 
 Seringkali orang tua terburu-buru memberi label negatif pada perilaku anak yang sejatinya merupakan **sinyal awal bakat besar yang belum terarah**:
 * Anak yang cerewet dan gemar membantah sering dilabeli "anak pembangkang", padahal ia memiliki potensi bakat diplomasi, negosiasi, dan **[[Bekerja Sama]]** (*At-Ta'amul*).
 * Anak yang tidak bisa diam, suka memanjat, dan membongkar barang sering dilabeli "anak hiperaktif/nakal", padahal ia membawa energi bakat eksekutor tangguh dan **[[Bekerja Keras]]** (*Al-Hammasah*).
-* Anak yang senang mengatur teman-temannya sering dilabeli "anak sok kuasa", padahal ia membawa benih kepemimpinan adil dan **[[Memerintah]]** (*At-Ta'tsir*).
+* Anak yang senang mengatur teman-temannya sering dilabeli "anak sok kuasa", padahal ia membawa benih kepemimpinan adil dan **[[Memerintah|Memengaruhi]]** (*At-Ta'tsir*).
 * **Tugas Pendidik:** Jangan memotong cabang bakat tersebut! Berikan wadah penyaluran yang halal, bingkai dengan adab islami, dan dampingi hingga matang menjadi keahlian bermanfaat.
 
 ### 🌟 Insight 5: Sinergi Kognisi dan Spiritualitas dalam Khazanah Islam
@@ -161,22 +158,6 @@ Peradaban Islam di masa keemasan tidak pernah memisahkan antara kecerdasan sains
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Praktisi pendidikan mengadopsi teori psikologi Barat sekuler tanpa menyaringnya dengan timbangan wahyu dan sirah sahabat.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
@@ -227,8 +208,7 @@ Peradaban Islam di masa keemasan tidak pernah memisahkan antara kecerdasan sains
 >
 > - 💡 **[SOTAB] ANAK ITU BENIH, BUKAN BATA**  
 >   🔗 Sumber Asli: [https://sotabh.com/anak-itu-benih-bukan-bata/](https://sotabh.com/anak-itu-benih-bukan-bata/)  
->   *Khazanah artikel pemikiran mendalam Belajar Hati dan Manhaj PKN.*
-
+>   *Khazanah artikel pemikiran mendalam Belajar Hati dan Metode PKN.*
 
 
 ---
@@ -239,7 +219,7 @@ Peradaban Islam di masa keemasan tidak pernah memisahkan antara kecerdasan sains
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -248,7 +228,7 @@ Peradaban Islam di masa keemasan tidak pernah memisahkan antara kecerdasan sains
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -258,12 +238,11 @@ Peradaban Islam di masa keemasan tidak pernah memisahkan antara kecerdasan sains
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

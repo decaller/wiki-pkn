@@ -19,6 +19,9 @@ description: "Master blueprint dan peta arsitektur sistem utuh Pendidikan Karakt
 
 # PKN Blueprint: Arsitektur Sistem Pendidikan Karakter Nabawiyah
 
+**Atribusi.** Pengembangan penerapan maqashid dalam pendidikan yang dirujuk di halaman ini dilakukan oleh Harridi Ilman Tovid. Pengembangan ini berada di luar materi primer PKN.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -39,7 +42,7 @@ description: "Master blueprint dan peta arsitektur sistem utuh Pendidikan Karakt
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Paradigma & Implementasi</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -58,17 +61,14 @@ description: "Master blueprint dan peta arsitektur sistem utuh Pendidikan Karakt
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **PKN Blueprint: Arsitektur Sistem Pendidikan Karakter Nabawiyah** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **PKN Blueprint: Arsitektur Sistem Pendidikan Karakter Nabawiyah** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 
@@ -214,7 +214,7 @@ Dari dua penggalan sabda kenabian ini, tersingkap rahasia metode pendidikan PKN 
 |---|:---:|---|---|---|---|---|
 | **Thufulah** | 0–7 Th | Hati mekar, nalar & jasad awal | **Hubb (Cinta)** | Bermain & Keteladanan Mengagumkan | Ditoleransi penuh, dimaafkan | Suka → Tangki Cinta Penuh → **Karakter Iman** |
 | **Tamyiz** | 7–10 Th | Nalar melompat pesat | **Roja' (Harapan)** | Pengajaran, Eksplorasi, *Trial & Error* | Diberitahu kesalahannya, tanpa hukuman | Bisa → Suka Belajar → **Karakter Belajar** |
-| **Murahaqah** | 10–Baligh | Jasad & syahwat mekar | **Khauf (Ketegasan)** | Amal Nyata, Khidmah, Proyek Mandiri | Ditegakkan sanksi tegas (HR. Abu Dawud 495) | Berguna → Bakat Teruji → **Karakter Bakat** |
+| **Murahaqah** | 10 tahun sampai baligh | Jasad & syahwat mekar | **Khauf (Ketegasan)** | Amal Nyata, Khidmah, Proyek Mandiri | Ditegakkan sanksi tegas (HR. Abu Dawud 495) | Berguna → Bakat Teruji → **Karakter Bakat** |
 
 ### 2.3 Bobot Bahasa & Toleransi Kesalahan per Fase
 
@@ -222,7 +222,7 @@ Dari dua penggalan sabda kenabian ini, tersingkap rahasia metode pendidikan PKN 
 |---|:---:|---|---|
 | **Thufulah** | 0–7 Tahun | **[[Bahasa Hati]]** (Rasa, Pelukan, Kehangatan) | **Boleh Salah** (Toleransi Luas) |
 | **Tamyiz** | 7–10 Tahun | **[[Bahasa Lisan]]** (Dialog Nalar, Sebab-Akibat) | **Transisi Latihan** (Ditegur Lembut) |
-| **Murahaqah** | 10–Baligh | **[[Bahasa Tangan]]** (Aksi Tegas & Konsekuensi Nyata) | **Harus Benar** (Nol Toleransi Syariat) |
+| **Murahaqah** | 10 tahun sampai baligh | **[[Bahasa Tangan]]** (Aksi Tegas & Konsekuensi Nyata) | **Harus Benar** (Nol Toleransi Syariat) |
 
 ---
 
@@ -255,7 +255,7 @@ USIA 10–15 TH (Murahaqah) ─────►  RUKUN 3: BERGUNA (Al-Naf' lil Um
    Anak gemar mengulang aktivitas tersebut secara sukarela dengan mata berbinar tanpa bosan.
 2. **Rukun 2: Bisa (*Al-Itqan*) — Terlatih di Masa Tamyiz (7–10 Th):**  
    Anak menunjukkan kemudahan (*taisir*) menguasai keterampilan tersebut lebih cepat dan presisi dibanding anak lain.
-3. **Rukun 3: Berguna (*Al-Naf' lil Ummah*) — Diuji di Masa Murahaqah & Syabab (10+ Th):**  
+3. **Rukun 3: Berguna (*Al-Naf' lil Ummah*) — Diuji di Masa Murahaqah & Syabab (pasca-baligh):**
    Keahlian tersebut membuahkan manfaat nyata bagi umat manusia, meringankan beban sesama, dan bernilai jariyah di akhirat.
 
 ### 3.3 Fitrah Bakat & Bahaya Fitnah (Penyimpangan)
@@ -305,7 +305,7 @@ USIA 10–15 TH (Murahaqah) ─────►  RUKUN 3: BERGUNA (Al-Naf' lil Um
 
 | Fase | Kedekatan Perempuan | Kedekatan Laki-laki | Pondasi | Peran |
 |------|---------------------|---------------------|---------|-------|
-| Murahaqah (10–Baligh) | Ayah | Ibu | Khouf / Ketegasan | Raja Tega |
+| Murahaqah (10 tahun sampai baligh) | Ayah | Ibu | Khouf / Ketegasan | Raja Tega |
 | Tamyiz (7–10 thn) | Ibu | Ayah | Roja' / Harapan | Pengajar |
 | Thufulah (0–7 thn) | Ibu (0-2) lalu Ibu & Ayah (2-7) | — | Hub / Cinta | Penyayang |
 
@@ -392,22 +392,6 @@ USIA 10–15 TH (Murahaqah) ─────►  RUKUN 3: BERGUNA (Al-Naf' lil Um
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Implementasi sistem pendidikan tambal sulam tanpa memahami keterpaduan 5 level arsitektur kurikulum nabawiyah.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 ## Tautan Navigasi Terkait
 
@@ -417,7 +401,7 @@ USIA 10–15 TH (Murahaqah) ─────►  RUKUN 3: BERGUNA (Al-Naf' lil Um
 * [[Implementasi/Kaidah & Elemen/8 Standar Implementasi PKN|8 Standar Implementasi PKN]]
 * [[Insan/Fitrah (Karakter)/Perkembangan/Thufulah|Fase Perkembangan: Thufulah (0–7 Tahun)]]
 * [[Insan/Fitrah (Karakter)/Perkembangan/Tamyiz|Fase Perkembangan: Tamyiz (7–10 Tahun)]]
-* [[Insan/Fitrah (Karakter)/Perkembangan/Murahaqah|Fase Perkembangan: Murahaqah (10–Baligh)]]
+* [[Insan/Fitrah (Karakter)/Perkembangan/Murahaqah|Fase Perkembangan: Murahaqah (10 tahun sampai baligh)]]
 * [[Insan/Fitrah (Karakter)/Bakat/Panduan Asesmen dan Observasi TB40|Panduan Asesmen dan Observasi TB40]]
 * [[Insan/Fitrah (Karakter)/Bakat/Kuisioner Asesmen 40 Bakat Nabawiyah|Kuisioner Asesmen 40 Bakat Nabawiyah]]
 * [[Implementasi/Peran & Tanggung Jawab/Peran Ayah dan Bunda|Peran Ayah dan Bunda]]
@@ -485,7 +469,7 @@ USIA 10–15 TH (Murahaqah) ─────►  RUKUN 3: BERGUNA (Al-Naf' lil Um
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -494,7 +478,7 @@ USIA 10–15 TH (Murahaqah) ─────►  RUKUN 3: BERGUNA (Al-Naf' lil Um
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -504,12 +488,11 @@ USIA 10–15 TH (Murahaqah) ─────►  RUKUN 3: BERGUNA (Al-Naf' lil Um
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

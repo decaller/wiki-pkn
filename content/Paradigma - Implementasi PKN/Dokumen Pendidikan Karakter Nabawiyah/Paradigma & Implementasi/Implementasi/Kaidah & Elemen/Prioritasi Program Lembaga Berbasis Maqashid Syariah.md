@@ -18,6 +18,9 @@ description: "Kerangka kerja Fiqh Aulawiyyat dan Maqashid Syariah (Dharuriyyat, 
 
 # Prioritasi Program Lembaga Berbasis Maqashid Syariah
 
+**Atribusi.** Pengembangan penerapan maqashid dalam pendidikan yang dirujuk di halaman ini dilakukan oleh Harridi Ilman Tovid. Pengembangan ini berada di luar materi primer PKN.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -37,7 +40,7 @@ description: "Kerangka kerja Fiqh Aulawiyyat dan Maqashid Syariah (Dharuriyyat, 
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">⚖️ Maqashid</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Manajemen & Fiqh Aulawiyyat</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -99,7 +102,7 @@ Dalam dinamika persekolahan Islam kontemporer—baik Sekolah Islam Terpadu (SIT)
 
 ### Karakteristik Patologis Lembaga Tanpa Fiqh Prioritas:
 1. **Hipertrofi Seremonial (*Tahsiniyyat-Obsessed*):** Pimpinan sibuk merancang kegiatan gebyar, pentas akhir tahun berbiaya ratusan juta, branding media sosial yang gemerlap, dan perburuan piala kejuaraan, sementara adab shalat harian santri masih bolong-bolong dan toilet santri kotor tak terawat.
-2. **Kelelahan Kronis Pendidik (*Teacher Burnout*):** Guru dikejar-kejar puluhan lembar instrumen administratif, rapat evaluasi hingga larut malam, dan kepanitiaan beruntun. Waktu untuk duduk tenang mendengarkan keluh kesah santri binaan (*Koneksi Sebelum Koreksi*) habis tak bersisa.
+2. **Kelelahan Kronis Pendidik (*Teacher Burnout*):** Guru dikejar-kejar puluhan lembar instrumen administratif, rapat evaluasi hingga larut malam, dan kepanitiaan beruntun. Waktu untuk duduk tenang mendengarkan keluh kesah santri binaan (*Bahasa Hati*) habis tak bersisa.
 3. **Mekanisasi Ibadah Santri:** Shalat lima waktu, dzikir ma'tsurat, dan hafalan Al-Qur'an dijalankan di bawah ancaman hukuman dan pengawasan dingin, bukan atas dorongan cinta (*Mahabbah*) dan pengagungan kepada Allah (*Ta'zhim*).
 4. **Distorsi Anggaran Finansial:** Yayasan menggelontorkan dana miliaran rupiah untuk renovasi gerbang sekolah megah, sementara honor para asatidzah di bawah standar hidup layak, memaksa mereka mencari nafkah sampingan di luar jam sekolah.
 
@@ -195,7 +198,7 @@ graph TD
   - Shalat fardhu lima waktu berjamaah dengan penanaman adab dan thaharah yang benar (*Hifdzud Din*).
   - Makanan santri yang halal, thayyib, bergizi, dan higienis di dapur asrama (*Hifdzun Nafs*).
   - Upah pendidik dan tenaga kependidikan yang berkeadilan dan tepat waktu (*Hifdzul Mal*).
-  - Waktu tidur dan istirahat yang manusiawi bagi santri (minimal 7–8 jam) agar hormon pertumbuhan dan fitrah perkembangan bekerja optimal.
+  - Sediakan waktu tidur dan istirahat yang cukup bagi santri.
 
 ### 2. Tingkat Hajiyyat (Prioritas Penguat / *Friction Reducers*)
 * **Definisi:** Segala sarana dan sistem yang dibutuhkan untuk mewujudkan kelapangan, kemudahan, dan menghilangkan kesukaran (*Raf'ul Haraj*) dalam proses belajar mengajar. Jika pilar ini tidak terpenuhi, lembaga tidak langsung hancur, namun proses tarbiyah menjadi berat, kaku, dan lambat.
@@ -262,51 +265,6 @@ flowchart TD
 
 ---
 
-## 6. Studi Kasus Nyata & Solusi Kuratif Berbasis Maqashid
-
-### Studi Kasus 1: Ambisi Pentas Seni Akbar vs Kesejahteraan Asrama
-
-> **Kondisi Faktual:** Sebuah Sekolah Islam Menengah Berasrama merencanakan perhelatan akbar *"Gebyar Pentas Seni Budaya Islam"* berdurasi 3 hari dengan estimasi biaya Rp 150 juta. Untuk persiapan acara, santri dilatih menari saman, teater, dan nasyid setiap malam hingga pukul 23.30 selama 2 bulan berturut-turut. Guru-guru senior ditunjuk sebagai seksi acara dan dekorasi.  
-> 
-> **Dampak Lapangan:**  
-> - Santri kelelahan kronis: lebih dari 40% santri terlambat shalat subuh berjamaah di masjid karena tidur larut.
-> - KBM pagi hari tidak efektif: santri tertidur di meja kelas.
-> - Guru wali kelas kehilangan kesabaran: emosi membentak meningkat tajam karena guru kelelahan fisik.
-> - Sementara itu, atap asrama santri putra yang bocor selama 6 bulan belum diperbaiki karena "tidak ada anggaran".
-
-#### Analisis Maqashid Syariah:
-* **Pentas Seni:** Kategori *Tahsiniyyat* (sekadar syiar seni dan aksesoris hiburan).
-* **Shalat Subuh Tepat Waktu & Istirahat Santri:** Kategori *Dharuriyyat* (*Hifdzud Din* & *Hifdzun Nafs*).
-* **Perbaikan Atap Asrama:** Kategori *Dharuriyyat* (*Hifdzun Nafs* - perlindungan raga dari dingin dan penyakit).
-* **Kesimpulan Hukum Manajerial:** Terjadi pelanggaran kaidah Asy-Syathibi: *Tahsiniyyat membatalkan Dharuriyyat*. Program pentas seni tersebut berstatus **mafsadat yang terselubung**.
-
-#### Solusi Kuratif Pembenahan:
-1. **Pangkas Skala Acara (*Pruning*):** Batalkan perhelatan komersial 3 hari. Ganti dengan *Internal Sharing Day* 2 jam di hari Sabtu sore tanpa panggung megah berbayar.
-2. **Hentikan Latihan Malam Hari:** Kembalikan jam tidur santri pukul 21.30. Lindungi shalat subuh berjamaah sebagai prioritas tertinggi lembaga.
-3. **Realokasi Anggaran:** Alihkan dana Rp 150 juta untuk menuntaskan perbaikan atap asrama, perbaikan gizi dapur santri, dan bonus apresiasi guru asrama.
-
----
-
-### Studi Kasus 2: Target Hafalan Al-Qur'an 30 Juz Kaku vs Penegakan Adab Tamyiz
-
-> **Kondisi Faktual:** Sebuah Ma'had Tahfidz tingkat SD/MI menetapkan target hafalan 1 juz per semester dengan sistem setoran ketat 3 kali sehari. Santri usia 8 tahun yang tidak mencapai target setoran dikenakan sanksi berdiri di bawah terik matahari dan dilarang mengikuti jam bermain di lapangan.  
-> 
-> **Dampak Lapangan:**  
-> - Santri mengalami trauma psikologis terhadap Al-Qur'an; hafalan berjalan di bawah rasa takut.
-> - Timbul penyakit batin: santri menipu musyrif dengan mengaku sudah setoran, atau saling ejek terhadap santri yang hafalannya lambat (*hasad* dan *riya'*).
-> - Fitrah bermain (*fase tamyiz*) terampas habis.
-
-#### Analisis Maqashid Syariah:
-* **Hafalan Banyak (Kuantitas Kognitif):** Kategori *Hajiyyat* atau *Tahsiniyyat* bagi anak usia 8 tahun (belum baligh, belum mukallaf).
-* **Kecintaan pada Al-Qur'an, Kejujuran, & Kesehatan Mental:** Kategori *Dharuriyyat* (*Hifdzud Din* & *Hifdzun Nafs*).
-* **Kesimpulan Hukum Manajerial:** Mengorbankan adab kejujuran dan kecintaan anak demi mengejar kuantitas juz hafalan adalah kebodohan pedagogis yang bertentangan dengan sunnah nabawiyah.
-
-#### Solusi Kuratif Pembenahan:
-1. **Restrukturisasi Metode Sesuai Kaidah Tadarruj:** Hapus hukuman berdiri di bawah terik matahari. Ubah orientasi dari *"kejar setoran"* menjadi *"tadabbur gembira dan pembiasaan shalat 7 tahun"* sesuai hadits Nabi ﷺ.
-2. **Diferensiasi Beban (*Multi-Leveling*):** Sesuaikan target hafalan dengan fitrah bakat masing-masing anak (*syakilah*). Santri dengan bakat daya hafal tinggi difasilitasi, sedangkan santri dengan bakat motorik/logika tidak dipaksa melampaui batas fitrahnya.
-3. **Penyelamatan Adab:** Tanamkan bahwa 1 ayat yang dipahami maknanya dan diamalkan adabnya jauh lebih mulia daripada 30 juz yang dihafal dengan kepura-puraan.
-
----
 
 ## 7. Rubrik Evaluasi & Lembar Skor Prioritas Program (Raker Lembaga)
 
@@ -331,8 +289,8 @@ Gunakan lembar kerja ini pada setiap sesi pembahasan program kerja tahunan:
 
 * [[Kaidah Implementasi di Berbagai Lembaga]] — 5 Kaidah Emas strategi adopsi PKN di sekolah dan pesantren.
 * [[8 Standar Implementasi PKN]] — Standar audit mutu kelembagaan Standar 11/2024 Metode PKN.
-* [[4 Kaidah Implementasi]] — Prinsip *At-Taisir*, *Al-Qudwah*, *Ar-Rahmah*, dan *At-Tadarruj*.
-* [[4 Elemen Implementasi]] — Rancang bangun *Al-Ghayah*, *Al-Manhaj*, *Al-Uslub*, dan *At-Taqyim*.
+* [[4 Kaidah Implementasi]] — Lima prinsip penerapan di lembaga.
+* [[4 Elemen Implementasi]] — Klausul standar dan peran dalam penerapan PKN.
 * [[Program dan Kegiatan Pendidikan Karakter Nabawiyah]] — Katalog program kaderisasi dan standarisasi resmi PKN.
 * [[Peran Guru dan Lembaga Pendidikan]] — Kemitraan strategis sekolah, musyrif, dan orang tua.
 * [[Benang Merah Pendidikan]] — Dekonstruksi sistem persekolahan pabrik mekanik menuju pendidikan berbasis fitrah.

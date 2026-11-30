@@ -10,6 +10,9 @@ aliases:
 
 # Template
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -30,7 +33,7 @@ aliases:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Template</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -49,19 +52,15 @@ aliases:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **index** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **index** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
-
 
 
 Halaman ini merupakan pedoman standarisasi penulisan, format struktur, dan kriteria penilaian mutu artikel bagi seluruh kontributor yang menyusun konten di dalam **Wiki Pendidikan Karakter Nabawiyah (PKN)**.
@@ -145,7 +144,7 @@ aliases:
 ## 1. Definisi & Konsep Fondasional
 - Makna etimologi (bahasa) dari kamus mu'tabar (*Lisanul 'Arab, Al-Mufradat fi Gharibil Qur'an*).
 - Makna terminologi syar'i menurut para ulama salaf.
-- Kedudukan konsep dalam trilogi jiwa (*Muthmainnah, Lawwamah, Ammarah*).
+- Kedudukan konsep dalam Tiga Kondisi Jiwa (*Muthmainnah, Lawwamah, Ammarah*).
 
 ## 2. Relevansi Pedagogis & Syarah Ulama Klasik
 - Syarah mendalam dari karya ulama klasik (*Ibnul Qayyim, Al-Ghazali, Ibnu Katsir, Ibnu Hajar*).
@@ -167,10 +166,10 @@ aliases:
 ## 6. Penerapan Berdasarkan 4 Fase Usia Perkembangan
 - **Fase Thufulah (0–7 Tahun):** Limpahan kasih sayang, bermain aktif, teladan visual, tanpa tuntutan beban nalar formal.
 - **Fase Tamyiz (7–10 Tahun):** Pembiasaan adab shalat, tanggung jawab konkret harian, dialog nalar terpandu.
-- **Fase Murahaqah (10–15 Tahun):** Penegakan disiplin tegas berbatas syariat, penugasan proyek, pemagangan bakat.
-- **Fase Syabab (15+ Tahun):** Kemitraan dewasa, kemandirian finansial dan sosial, karya nyata peradaban.
+- **Fase Murahaqah (10 tahun sampai baligh):** Penegakan disiplin tegas berbatas syariat, penugasan proyek, pemagangan bakat.
+- **Fase Syabab (pasca-baligh):** Kemitraan dewasa, kemandirian finansial dan sosial, karya nyata peradaban.
 
-## 7. Studi Kasus Nyata & Solusi Kuratif Bertahap
+## 7. Kasus Terdokumentasi atau Ilustrasi Hipotetis Bertahap
 - Skenario nyata problematika pengasuhan era digital.
 - Langkah kuratif langkah-demi-langkah berlandaskan kaidah PKN (*Tangki Cinta → Bahasa Hati → Bahasa Lisan → Bahasa Tangan*).
 
@@ -194,7 +193,7 @@ aliases:
 
 > [!quote] Dokumen & Slide Presentasi Rujukan Resmi PKN
 > - **Materi Terkait:** Panduan Standar PKN & Kurikulum Lembaga Karakter.
-> - **Narasumber:** Ustadz Abdul Kholiq (Penggagas Manhaj Pendidikan Karakter Nabawiyah).
+> - **Narasumber:** [nama narasumber, judul rekaman, dan waktu kutipan setelah diperiksa]
 > - **Korpus Dalil:** OpenBayan Hadith Dataset (62.169 riwayat terverifikasi).
 
 ---
@@ -271,7 +270,6 @@ Sebelum mengajukan pull request atau mempublikasikan artikel di Wiki PKN, lakuka
 - [ ] **Kerapian Quartz:** Apakah frontmatter YAML valid dan tidak memicu warning pada `npx quartz build`?
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -280,7 +278,7 @@ Sebelum mengajukan pull request atau mempublikasikan artikel di Wiki PKN, lakuka
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -289,7 +287,7 @@ Sebelum mengajukan pull request atau mempublikasikan artikel di Wiki PKN, lakuka
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -299,12 +297,11 @@ Sebelum mengajukan pull request atau mempublikasikan artikel di Wiki PKN, lakuka
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

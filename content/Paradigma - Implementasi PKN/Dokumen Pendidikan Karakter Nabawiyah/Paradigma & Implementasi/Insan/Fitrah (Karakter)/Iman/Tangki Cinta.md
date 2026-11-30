@@ -8,6 +8,9 @@ title: "Tangki Cinta"
 
 # Tangki Cinta
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -28,7 +31,7 @@ title: "Tangki Cinta"
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Iman</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -47,17 +50,14 @@ title: "Tangki Cinta"
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Tangki Cinta** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Tangki Cinta** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
@@ -65,13 +65,11 @@ title: "Tangki Cinta"
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
 
 
-
-
 ![Pengisian Tangki Cinta: Menumbuhkan Belas Kasih dan Kelembutan Fitrah](/assets/banners/banner-30.webp)
 
 Dalam psikologi pengasuhan Pendidikan Karakter Nabawiyah (PKN), **Tangki Cinta** (*Emotional Love Tank*) adalah metafora wadah batin penampung rasa aman, kasih sayang, dan penghargaan tanpa syarat yang mutlak dibutuhkan oleh setiap anak untuk tumbuh secara sehat. Sebagaimana kendaraan bermotor tidak akan pernah bisa melaju tanpa bahan bakar, demikian pula jiwa seorang anak tidak akan pernah mampu menapaki jalan taklif syariat, mematuhi adab, dan mengasah bakatnya jika tangki emosionalnya berada dalam kondisi kosong (*empty tank*).
 
-Rasulullah ﷺ adalah figur pendidik agung yang senantiasa memastikan tangki cinta para sahabat ciliknya terisi penuh meluap. Beliau memeluk, mencium, memangku, membonceng, mendengarkan curahan hati, hingga bermain kuda-kudaan bersama anak-anak. PKN meletakkan kaidah fundamental: **"Koneksi Sebelum Koreksi"** (*Connection before Correction*). Orang tua tidak akan pernah memiliki otoritas wibawa untuk mendidik dan menegur perilaku anak tatkala saluran koneksi cinta antara hati orang tua dan hati anak mengalami kebuntuan.
+Rasulullah ﷺ adalah figur pendidik agung yang senantiasa memastikan tangki cinta para sahabat ciliknya terisi penuh meluap. Beliau memeluk, mencium, memangku, membonceng, mendengarkan curahan hati, hingga bermain kuda-kudaan bersama anak-anak. PKN meletakkan kaidah fundamental: **"Bahasa Hati"** (*Connection before Correction*). Orang tua tidak akan pernah memiliki otoritas wibawa untuk mendidik dan menegur perilaku anak tatkala saluran koneksi cinta antara hati orang tua dan hati anak mengalami kebuntuan.
 
 > [!quote] Dalil & Rujukan Nabawiyah: Kasih Sayang Syarat Curahan Rahmat
 > **Teks Hadits Shahih:**  
@@ -95,7 +93,7 @@ Anak yang dibesarkan dalam keluarga dengan tangki cinta kering kerontang—meski
 
 Jika tangki cinta anak kosong:
 1. Anak menjadi sasaran empuk predator seksual dan doktrin menyimpang di luar rumah, karena siapa pun orang asing yang memberi sedikit perhatian palsu akan dianggap sebagai pahlawan penyelamat.
-2. Anak melarikan dahaga jiwanya pada dopamin instan layar gawai, pornografi, dan rokok/narkoba untuk menumpulkan rasa hampa di dadanya.
+2. Perhatikan kapan anak memilih memakai gawai atau menolak kegiatan bersama. Ajak anak bercerita dan tawarkan waktu untuk kegiatan yang disukainya.
 3. Nasihat agama dan perintah shalat dari orang tua dirasakan sebagai siksaan dan beban tirani, bukan sebagai kebaikan.
 
 ---
@@ -147,22 +145,6 @@ Orang tua wajib mengobservasi dan mengenali dialek cinta utama masing-masing ana
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Anak usia 9 tahun mencari perhatian di sekolah dengan cara mencuri alat tulis temannya meskipun keluarganya berkecukupan secara materi.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Penghentian Celaan (Hari 1–3)**  
-   Orang tua/guru menghentikan semua hukuman dan bentakan verbal. Mengakui bahwa ketegangan yang terjadi adalah sinyal ausnya hubungan batin yang harus diperbaiki dari pihak dewasa terlebih dahulu.
-2. **Fase 2: Membuka Kembali Gerbang Jiwa (*Bahasa Hati*) (Hari 4–7)**  
-   Fokus memenuhi kebutuhan afeksi dasar anak: mendampingi tanpa menggurui, menyajikan makanan kegemaran, dan memeluk hangat di waktu-waktu mustajab (sebelum tidur dan selepas subuh).
-3. **Fase 3: Dialog Hikmah & Rekonstruksi Nalar (*Bahasa Lisan*) (Pekan 2)**  
-   Mengajak anak berdialog santai di luar rumah (*walking & talking*). Menggunakan kalimat terbuka: *"Apa yang bisa Ayah/Bunda bantu agar kamu merasa lebih nyaman dan bersemangat?"*
-4. **Fase 4: Penegasan Amanah & Adab Amal (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Merumuskan kesepakatan bersama yang adil dan realistis. Melatih tanggung jawab nyata dengan pendampingan penuh kasih sayang dan ketegasan tanpa kezaliman.
-
----
 
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
@@ -200,7 +182,7 @@ Orang tua wajib mengobservasi dan mengenali dialek cinta utama masing-masing ana
 > | **Menuntut kepatuhan dan kedisiplinan ibadah saat tangki cinta anak kosong melontong** karena jarang disapa, dipeluk, atau didengarkan. | **Menegakkan kaidah "Isi Tangki Dahulu Sebelum Menuntut Kepatuhan"**; mengalirkan afeksi tulus dan rasa aman (*Al-Amn*) agar ketaatan lahir dari kerelaan cinta, bukan ketakutan. |
 > | **Mengira pemenuhan nafkah materi (uang jajan melimpah, gawai canggih, pakaian mahal)** sudah otomatis mengisi tangki cinta batiniah anak. | **Menyadari bahwa tangki cinta hanya terisi oleh kehadiran jiwa raga yang utuh**, tatapan mata penuh kasih, dekapan hangat, dan telinga yang tulus menyimak curahan hati. |
 > | **Merespons anak yang caper, rewel, atau membangkang dengan bentakan keras**, tidak peka bahwa perilaku itu adalah sinyal jeritan tangki cinta yang bocor. | **Menyelami akar perilaku dengan Bahasa Hati**; merangkul anak tatkala emosinya meledak, menyadari di saat itulah ia paling dahaga akan siraman cinta orang tuanya. |
-> | **Menghentikan sentuhan fisik (pelukan dan kecupan) saat anak beranjak remaja** karena merasa canggung atau menganggapnya sudah dewasa. | **Meneladani Rasulullah ﷺ yang tetap memeluk dan mencium putrinya Fatimah RA** meski telah berkeluarga; sentuhan berkah meredakan hormon stres dan merekatkan frekuensi batin. |
+> | **Menghentikan sentuhan fisik (pelukan dan kecupan) saat anak beranjak remaja** karena merasa canggung atau menganggapnya sudah dewasa. | **Meneladani Rasulullah ﷺ yang tetap memeluk dan mencium putrinya Fatimah RA** meski telah berkeluarga; tawarkan pelukan atau bentuk kasih sayang lain yang nyaman bagi anak. |
 > | **Menjadikan kasih sayang sebagai alat transaksi bersyarat (*conditional love*)**: *"Ayah/Bunda tidak sayang kalau kamu malas belajar atau nilaimu jelek!"*. | **Memberikan kasih sayang tulus tanpa syarat (*unconditional love*)**; anak dicintai karena ia adalah amanah Allah, seraya perilakunya dibimbing bertahap menuju adab yang lurus. |
 
 > [!warning] Peringatan Risiko Pengasuhan: Jebakan Fatal dalam Tangki Cinta
@@ -218,7 +200,7 @@ Orang tua wajib mengobservasi dan mengenali dialek cinta utama masing-masing ana
 > Pembahasan dalam artikel ini bersumber langsung dari materi tayang pelatihan dan dokumen kurikulum resmi PKN oleh **Ustadz Abdul Kholiq**:
 >
 > - **Materi:** *2. Mendidik Sesuai Fase Perkembangan Anak*
->   - 📖 **Rujukan Slide:** Slide Hal. 15–58 (Karakteristik 4 Fase Usia Nabawiyah: Thufulah 0-7, Tamyiz 7-10, Murahaqah 10-15, Syabab 15+)
+>   - 📖 **Rujukan Slide:** Slide Hal. 15–58 (Karakteristik 4 Fase Usia Nabawiyah: Thufulah 0-7, Tamyiz 7-10, Murahaqah 10 tahun sampai baligh, Syabab pasca-baligh)
 >   - 🔗 **Akses Berkas:** [📊 Unduh PPTX Asli (12.1 MB)](https://www.dropbox.com/scl/fi/3pr5u8ruro2a2n0b8nt33/2.-Mendidik-Sesuai-Fase-Perkembangan-Anak.pptx?rlkey=0twhm1fguyn6vyu77p9q2g7p1&dl=1) • [👁️ Buka di Dropbox](https://www.dropbox.com/scl/fi/3pr5u8ruro2a2n0b8nt33/2.-Mendidik-Sesuai-Fase-Perkembangan-Anak.pptx?rlkey=0twhm1fguyn6vyu77p9q2g7p1&dl=0)
 >
 > - **Materi:** *Mendidik Generasi Alfa & Transisi Pubertas (All About Puberty)*
@@ -279,7 +261,6 @@ Orang tua wajib mengobservasi dan mengenali dialek cinta utama masing-masing ana
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -288,7 +269,7 @@ Orang tua wajib mengobservasi dan mengenali dialek cinta utama masing-masing ana
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -297,7 +278,7 @@ Orang tua wajib mengobservasi dan mengenali dialek cinta utama masing-masing ana
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -307,12 +288,11 @@ Orang tua wajib mengobservasi dan mengenali dialek cinta utama masing-masing ana
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 
