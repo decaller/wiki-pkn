@@ -234,16 +234,26 @@ class TestAdversarialContentVerification(unittest.TestCase):
             self.fail(msg)
 
     def test_05_r2_callout_contrast_compliance(self):
-        """Adversarially verify R2 callout contrast table in target Paradigma files."""
+        """Verify retained R2 contrast tables and the three Gate 2 removals."""
+        callout_title = "Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN"
+        removed_at_gate_2 = {
+            "4 Kaidah Implementasi",
+            "4 Elemen Implementasi",
+            "Tazkiyatun Nafs",
+        }
         failures = []
         for file_rel in R2_RETROFIT_ARTICLES:
             target_path = PROJECT_ROOT / file_rel
             self.assertTrue(target_path.exists(), f"File {file_rel} must exist")
             content = target_path.read_text(encoding="utf-8")
 
-            # Check presence of callout header
-            if "Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN" not in content:
-                failures.append(f"{file_rel}: Missing callout 'Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN'")
+            if target_path.stem in removed_at_gate_2:
+                if callout_title in content:
+                    failures.append(f"{file_rel}: Callout '{callout_title}' was removed at Gate 2")
+                continue
+
+            if callout_title not in content:
+                failures.append(f"{file_rel}: Missing callout '{callout_title}'")
                 continue
 
             # Check table headers
