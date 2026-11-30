@@ -7,6 +7,9 @@ tags:
 
 # Riyadhus Shalihin
 
+> [!SUMMARY]
+> Petikan di bawah mencakup nasihat tentang kemungkaran, salat anak, adab, dan doa. Rujukan bab membantu pembaca menemukan letak tiap petikan dalam edisi yang dicatat.
+
 **Edisi dalam korpus:** رياض الصالحين - ت الفحل
 
 ## Cuplikan 18650

@@ -12,6 +12,11 @@ review_status: pending
 > [!WARNING] Usulan arsitektur dan agenda telaah
 > Bagan bukan standar resmi atau bukti validitas. Kotak proses tidak berarti proses tersebut telah dilaksanakan. Semua pekerjaan manusia yang belum dilakukan tetap terbuka. [Indeks paket](index.md).
 
+> [!SUMMARY]
+> Bagan menunjukkan alur dari pemilihan sumber hingga tindak lanjut. Daftar tugas mencatat pekerjaan yang masih perlu diperiksa sebelum paket dipakai.
+
+Mulailah dari bagan sumber untuk melihat hubungan antara dokumen observasi, draf rapor, dan evaluasi program. Setelah itu, gunakan daftar tugas untuk mengetahui bukti yang masih harus disiapkan dan hasil yang perlu ditelaah.
+
 ## 1. Hubungan sumber dan keluaran
 
 ```mermaid

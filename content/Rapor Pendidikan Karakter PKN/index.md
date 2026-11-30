@@ -12,6 +12,11 @@ review_status: pending
 > [!WARNING] Draf editorial — belum disahkan
 > Paket ini merupakan sintesis kontributor dan usulan rancangan, bukan arahan resmi pemateri, instrumen tervalidasi, fatwa, diagnosis, atau izin menggunakan data anak. Penambahan ke `content/` bukan persetujuan publikasi. Tidak ada persetujuan ahli atau uji lapangan yang diklaim.
 
+> [!SUMMARY]
+> Paket draf ini membantu tim pendidikan menelaah rapor naratif yang berangkat dari perilaku teramati, karya, dan dukungan yang diterima anak.
+
+Pilih jalur baca sesuai kebutuhan. Analisis komparatif menjelaskan dasar rancangan. Peta sumber membantu menemukan butir asal, sedangkan draf format dan contoh sintetis menunjukkan cara catatan pengamatan dapat dibahas bersama keluarga.
+
 ## Tujuan dan pembaca
 
 Untuk tim kurikulum, guru, pengelola lembaga, dan wali yang sedang menelaah laporan pendidikan berbasis PKN. Rapor yang diusulkan menjadi percakapan tentang perilaku teramati, karya, pengalaman, kesempatan, serta dukungan berikutnya. Ia tidak menetapkan derajat iman, niat, nilai diri, tipe jiwa permanen, atau peringkat anak.

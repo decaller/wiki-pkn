@@ -7,6 +7,9 @@ tags:
 
 # Isyruna Haditsan min Shahih al-Bukhari
 
+> [!SUMMARY]
+> Cuplikan tentang keikhlasan amal berasal dari bagian penjelasan hadis. Lokasi di bawah merujuk ke halaman kitab yang dikutip.
+
 **Edisi dalam korpus:** عشرون حديثا من صحيح البخاري دراسة أسانيدها وشرح متونها
 
 ## Cuplikan 11605

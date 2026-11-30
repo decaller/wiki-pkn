@@ -7,6 +7,9 @@ tags:
 
 # Al-Madkhal ila Shahih al-Bukhari
 
+> [!SUMMARY]
+> Halaman ini memuat petikan kaidah tentang tetap mengerjakan bagian yang sanggup diraih. Petikan berasal dari pengantar penulis.
+
 **Edisi dalam korpus:** المدخل إلى صحيح البخاري
 
 ## Cuplikan 59773

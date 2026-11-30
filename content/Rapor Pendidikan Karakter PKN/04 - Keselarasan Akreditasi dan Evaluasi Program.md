@@ -12,6 +12,11 @@ review_status: pending
 > [!WARNING] Draf editorial, bukan instrumen tervalidasi
 > Halaman ini belum memperoleh persetujuan ahli asesmen, ahli jenjang, penelaah hukum, atau BAN-PDM. **Status review: pending.** Keselarasan konseptual bukan pengesahan rapor PKN, bukti kepatuhan hukum, atau jaminan lolos akreditasi. Jangan gunakan halaman ini untuk menetapkan nilai atau keputusan individual anak.
 
+> [!SUMMARY]
+> Gunakan matriks ini untuk menelaah hubungan rapor naratif dengan bukti layanan dan evaluasi program. Statusnya masih draf.
+
+Perhatikan unit yang dinilai pada tiap baris matriks. Catatan individual membantu guru dan wali membahas dukungan anak. Penilaian praktik guru dan mutu layanan sekolah memerlukan bukti lain yang sesuai dengan unitnya.
+
 ## 1. Kesimpulan dan cara membaca
 
 **Temuan sumber:** panduan BAN-PDM untuk SD/MI, SMP/MTs, dan SMA/MA, IA2024 versi 2025, menilai kinerja layanan nyata. Panduan meminta triangulasi observasi, wawancara, dan telaah dokumen. Keberadaan rapor atau program saja tidak membuktikan mutu layanan.[^dasmen]

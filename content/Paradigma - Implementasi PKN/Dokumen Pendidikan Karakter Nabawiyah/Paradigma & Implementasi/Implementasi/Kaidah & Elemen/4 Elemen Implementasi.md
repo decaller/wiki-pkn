@@ -10,7 +10,12 @@ description: "Klausul dan peran dalam Panduan Implementasi Standar PKN."
 
 # 4 Elemen Implementasi
 
+> [!SUMMARY]
+> Klausul 7–13 mencakup tujuh standar dalam edisi yang memuat peran orang tua atau wali. Gunakan nomor klausul saat merujuk dokumen.
+
 Panduan Implementasi Standar PKN mengatur pelaksanaan pendidikan di lembaga melalui klausul tentang konteks dan kepemimpinan lembaga, standar pelaksanaan, serta peran pendidik dan wali. Dalam edisi yang memuat standar orang tua atau wali, daftar isinya memuat tujuh bagian berjudul “Standar” pada klausul 7–13.
+
+## Klausul 7–13
 
 | Klausul | Standar |
 | --- | --- |

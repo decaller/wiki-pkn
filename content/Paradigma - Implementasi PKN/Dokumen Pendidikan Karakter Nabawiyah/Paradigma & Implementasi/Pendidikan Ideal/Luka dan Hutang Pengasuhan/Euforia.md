@@ -9,6 +9,9 @@ tags:
 
 # Fase Euforia
 
+> [!SUMMARY]
+> Saat anak tampak terlalu bebas setelah mendapat kelonggaran, amati pemicunya dan tegakkan batas sesuai fase usia.
+
 Euforia adalah kegembiraan berlebihan yang dapat muncul ketika anak mulai merasakan kelonggaran setelah sebelumnya merasa ditekan. Ketika pendidik mempraktikkan [[Bahasa Hati]], anak dapat merasa terlalu bebas dan untuk sementara mengabaikan batas perilaku yang berlaku.
 
 ## Pendampingan saat euforia

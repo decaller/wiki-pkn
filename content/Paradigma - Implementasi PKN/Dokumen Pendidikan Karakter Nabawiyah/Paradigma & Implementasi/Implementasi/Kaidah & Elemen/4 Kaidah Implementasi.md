@@ -11,6 +11,11 @@ description: "Lima prinsip penerapan PKN dari arsip dan panduan implementasi."
 
 # 4 Kaidah Implementasi
 
+> [!SUMMARY]
+> Mulai penerapan dari diri sendiri. Pilih langkah yang sanggup dijalankan dan atur target sesuai kesiapan lembaga.
+
+Tim lembaga dapat memakai lima prinsip di bawah untuk menilai rencana perubahan. Sebelum menetapkan langkah, pertimbangkan dampaknya bagi kegiatan pendidikan dan orang yang menjalaninya.
+
 ## Lima prinsip penerapan di lembaga
 
 1. **Mulai dari pribadi.** Pelaksana memulai dari pembenahan cara mendidik dan keteladanannya sendiri.

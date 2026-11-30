@@ -22,15 +22,15 @@ tags:
 *Gambar: Khazanah Pustaka Rujukan Utama, Buku Resmi Metode PKN, dan Literatur Turats Klasik*
 
 > [!info] Landasan Rujukan Utama Metode PKN & SOTAB
-> Seluruh rekonstruksi konseptual, panduan pedagogis, rubrik observasi bakat, dan instrumen kurikulum dalam Wiki PKN berakar secara kokoh pada **delapan buku rujukan utama** yang disusun oleh perumus manhaj, **Ustadz Abdul Kholiq**, bersama jejaring lembaga **Pendidikan Karakter Nabawiyah (PKN)** dan **SOTAB HEBAT (Sekolah Orang Tua Ayah Bunda Hebat)**.  
-> 
-> Naskah-naskah ini memadukan kemurnian dalil wahyu Al-Qur'an dan As-Sunnah, atsar para sahabat radhiyallahu 'anhum, karya para ulama mu'tabar (*turats*), serta instrumen terapan lapangan yang telah teruji di berbagai sekolah karakter dan komunitas parenting Islam.
+> Delapan buku cetak dalam katalog ini menjadi rujukan untuk memahami Pendidikan Karakter Nabawiyah (PKN) dan SOTAB HEBAT (Sekolah Orang Tua Ayah Bunda Hebat).
+>
+> Buku-buku ini menghimpun dalil Al-Qur’an dan As-Sunnah, atsar sahabat, karya ulama, serta perangkat pendidikan untuk keluarga dan sekolah.
 
 ---
 
 # Buku-Buku Rujukan Utama Pendidikan Karakter Nabawiyah
 
-Untuk mendapatkan pemahaman yang utuh, mendalam, dan bersanad mengenai implementasi manhaj di rumah tangga maupun lembaga persekolahan, para pendidik, asatidz, dan orang tua sangat disarankan menelaah karya-karya cetak otoritatif berikut:
+Gunakan matriks untuk memilih buku sesuai kebutuhan. Kolom terakhir menunjukkan contoh topik wiki yang terkait. Bagian profil menjelaskan cakupan tiap buku sebelum Anda memilih bacaan untuk keluarga atau lembaga.
 
 ---
 

@@ -7,6 +7,9 @@ tags:
 
 # Bughyat al-Muqtashid
 
+> [!SUMMARY]
+> Petikan ini menyebut kaidah mendahulukan pencegahan kerusakan. Letaknya di bab tentang cara berkumur dan memasukkan air ke hidung.
+
 **Edisi dalam korpus:** بغية المقتصد شرح بداية المجتهد
 
 ## Cuplikan 67948

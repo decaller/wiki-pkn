@@ -17,6 +17,9 @@ description: "Fase atau marhalah pendidikan anak dan penahapan implementasi di l
 
 # Prinsip Tadarruj (Pentahapan Alami)
 
+> [!SUMMARY]
+> Sesuaikan cara mendampingi anak dengan fase perkembangan. Di lembaga, tentukan tahapan penerapan menurut kesiapan pelaksana.
+
 Pendidik menyesuaikan cara mendampingi anak dengan fase (*marhalah*) dan kondisi yang sedang dihadapi. Materi 0 slide 14–16 mengurutkan iman sebelum ilmu dan amal. Bahasa Hati menumbuhkan kesadaran melalui kasih sayang dan teladan. Bahasa Lisan mengajarkan ilmu dan adab. Pendidik menerapkan Bahasa Tangan sesuai fase dan kebutuhan pendisiplinan.
 
 ## Fase atau marhalah pendidikan anak

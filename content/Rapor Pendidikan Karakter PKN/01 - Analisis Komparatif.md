@@ -12,6 +12,11 @@ review_status: pending
 > [!WARNING] Draf riset — belum tervalidasi atau disahkan
 > **Temuan** melaporkan isi sumber; **interpretasi** menilai hubungan dan risikonya; **usulan** adalah keputusan editorial yang diajukan. Ketiganya bukan pengesahan instrumen. [Indeks paket](index.md).
 
+> [!SUMMARY]
+> Kajian ini mendukung draf rapor naratif yang dapat ditelusuri ke bukti. Validitas sebagai alat ukur karakter masih perlu diuji.
+
+Saat membaca perbandingan, perhatikan bukti yang mendukung tiap klaim. Sebuah sumber dapat memberi contoh format atau alur kerja meski belum membuktikan bahwa instrumennya mengukur karakter secara akurat.
+
 ## 1. Kesimpulan analisis
 
 **Interpretasi:** bahan repo cukup untuk menyusun paket telaah dan draf percakapan pendidikan, tetapi belum cukup untuk menetapkan satu alat ukur karakter yang teruji. Masalah utama bukan kurangnya kolom rapor: konstruk batin bercampur dengan perilaku, versi rubrik tidak selaras, status bukti kosong berbeda, serta dukungan lingkungan belum selalu dipisahkan dari capaian anak.[^riset]

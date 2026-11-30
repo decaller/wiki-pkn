@@ -12,6 +12,11 @@ review_status: pending
 > [!WARNING] Draf editorial — hanya untuk telaah
 > Belum tervalidasi, belum disahkan, dan belum diizinkan untuk penggunaan data anak. Struktur di bawah adalah **usulan informasi**, bukan instrumen baru atau pengganti rapor formal. Tidak ada kategori, skor, indikator, atau batas perkembangan tambahan. [Indeks paket](index.md).
 
+> [!SUMMARY]
+> Draf mengikuti alur dari pengamatan hingga dialog dengan keluarga. Setiap narasi perlu merujuk pada bukti dan menyebut dukungan berikutnya.
+
+Penyusun dapat memakai formulir kosong untuk menelaah alur kerja. Contoh sintetis menunjukkan cara menulis narasi dari catatan peristiwa dan cara membawa perbedaan laporan guru dan keluarga ke dalam dialog privat.
+
 ## 1. Tujuan, persiapan, dan tanggung jawab
 
 **Tujuan:** membantu pembaca memahami tindakan yang teramati, bantuan yang menyertai, batas bukti, serta satu langkah pendidikan berikutnya. Rujukan struktur adalah catatan anekdot dan narasi toolkit, jurnal editorial, RPP satu lembar, serta rapor narasi proyek fase.[^dasar]

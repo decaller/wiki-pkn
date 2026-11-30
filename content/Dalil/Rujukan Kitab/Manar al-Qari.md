@@ -7,6 +7,9 @@ tags:
 
 # Manar al-Qari
 
+> [!SUMMARY]
+> Tiga petikan memuat sapaan kepada Abu Umair, arahan saat matahari mulai terbenam, dan doa keberkahan. Buka artikel Dalil yang tertaut untuk melihat konteks tiap petikan.
+
 **Edisi dalam korpus:** منار القاري شرح مختصر صحيح البخاري
 
 ## Cuplikan 27093
@@ -25,7 +28,7 @@ tags:
 
 > يأمرنا أمر إرشاد وتوجيه أن نمنع أطفالنا عن الخروج من البيوت عند أول غروب الشمس
 
-**Terjemahan Indonesia:** Beliau memberi tuntunan dan arahan agar kita menahan anak-anak kita untuk tidak keluar rumah pada awal matahari terbenam.
+**Terjemahan Indonesia:** Beliau memberi arahan kepada kita untuk menahan anak-anak di rumah saat matahari mulai terbenam.
 
 **Dikutip oleh:** [[Dalil/dalil-menjaga-anak-waktu-senja]].
 

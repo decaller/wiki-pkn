@@ -7,6 +7,9 @@ tags:
 
 # Shahih al-Bukhari
 
+> [!SUMMARY]
+> Petikan mencakup pemilihan waktu nasihat, kemudahan dalam mengajar, dan seruan beribadah. Jilid, halaman, dan judul bab menunjukkan letak teks dalam edisi yang dicatat.
+
 **Edisi dalam korpus:** صحيح البخاري - ت البغا
 
 ## Cuplikan 11836
