@@ -100,9 +100,9 @@ sources:
 > 
 > Rekaman komprehensif Workshop **Manajemen Implementasi PKN (Ver 5.0)** ini mengurai tuntas strategi transformasi bertahap berbasis kaidah syar'i:
 > 1. **Persepsi ke Amal:** Mengubah sudut pandang murid dan guru melalui *Bahasa Hati* (*Connection Before Correction*) agar amal lahir dari dorongan iman internal, bukan keterpaksaan eksternal.
-> 2. **Kaidah Fiqih Perubahan:** Mengutamakan *Ibda' Binafsik* (mulai dari diri), menimbang *Dar'ul Mafasid* (menolak kerugian lebih utama dari mengejar program ideal), dan memprioritaskan apa yang mampu dijalankan secara bertahap (*Tadarruj*).
-> 3. **Kepemimpinan Berbasis Trust (BRAVING):** Membangun 7 pilar kepercayaan antara yayasan, manajemen sekolah, dan dewan guru guna memutus siklus "roda hamster administratif".
-> 4. **Metodologi Pembelajaran Alamiah:** Penerapan konsep Concrete-Pictorial-Abstract (CPA) pada matematika dan literasi, serta penataan *Sandbox Pembelajaran* di tengah tantangan disrupsi kecerdasan buatan (AI).
+> 2. **Perubahan bertahap:** Mulai dari diri sendiri, dahulukan pencegahan mudarat, dan jalankan perubahan sesuai kesiapan lembaga.
+> 3. **Kepercayaan dalam kepemimpinan:** Pada sesi 6, fasilitator memakai kerangka BRAVING sebagai materi pengembangan lokakarya.
+> 4. **Pembelajaran di kelas:** Pada sesi 8, fasilitator memakai pendekatan konkret, gambar, dan abstrak (CPA) untuk numerasi. Harridi Ilman Tovid mengembangkan adaptasi Sandbox yang dibahas dalam lokakarya.
 
 ---
 
@@ -132,9 +132,9 @@ Gunakan tabel navigator interaktif berikut untuk meninjau topik inti tiap sesi d
 | **[Sesi 3](#sesi-3)** | `00:47:00 – 01:15:00` | **Diskusi & Tanya Jawab: Persepsi, Kepercayaan, Batasan & Niat** | Pendalaman mengenai seni menyentuh hati anak, mengatasi persepsi negatif murid yang terlanjur terbentuk, dan membangun keterikatan batin sebelum melakukan koreksi (Connection Before Correction). |
 | **[Sesi 4](#sesi-4)** | `01:15:00 – 02:00:00` | **Standar sebagai Kompas, Kaidah Perubahan & Matriks Manfaat-Mudarat** | Mengapa sekolah butuh standar manajemen tanpa terjebak formalisme kaku, kaidah fiqih perubahan organisasi, dan analisis matriks manfaat vs mudarat sebelum menetapkan kebijakan. |
 | **[Sesi 5](#sesi-5)** | `02:00:00 – 02:45:00` | **Berbagi Pengalaman Sekolah: Penyesuaian Sistem, Portofolio & Beban Guru** | Diskusi terbuka antar pengelola sekolah mengenai realitas lapangan: beban administrasi dinas yang menumpuk, mengatasi kelelahan guru, dan pergeseran dari ujian angka ke portofolio otentik. |
-| **[Sesi 6](#sesi-6)** | `02:45:00 – 03:37:30` | **Analisis Organisasi (SWOT), Kepemimpinan BRAVING & Pemetaan Guru** | Metode mengaudit kekuatan dan kelemahan internal lembaga, membangun kepemimpinan amanah dengan 7 pilar BRAVING, serta memetakan bakat asatidzah agar tidak salah menempatkan amanah. |
+| **[Sesi 6](#sesi-6)** | `02:45:00 – 03:37:30` | **Analisis Organisasi (SWOT), Kepemimpinan BRAVING & Pemetaan Guru** | Fasilitator menerapkan BRAVING dalam pembahasan kepercayaan di lembaga. |
 | **[Sesi 7](#sesi-7)** | `04:50:00 – 05:15:00` | **Membangun Model Sekolah Alternatif & Standarisasi Pembelajaran** | Membuka sesi siang dengan desain tata ruang kelas ramah fitrah, perumusan tujuan pembelajaran terukur (SMART/OKR), dan standarisasi proses belajar yang membangkitkan rasa ingin tahu. |
-| **[Sesi 8](#sesi-8)** | `05:15:00 – 05:38:00` | **Metode Belajar Nyata: Matematika CPA, Literasi Berjenjang & Life Skills** | Teknis pedagogi nabawiyah di ruang kelas: tahapan Concrete-Pictorial-Abstract (CPA) pada numerasi, membaca terpadu berbasis sirah, dan penugasan proyek kemandirian hidup. |
+| **[Sesi 8](#sesi-8)** | `05:15:00 – 05:38:00` | **Metode Belajar Nyata: Matematika CPA, Literasi Berjenjang & Life Skills** | Fasilitator memperkenalkan CPA untuk numerasi, literasi berjenjang, dan proyek kemandirian. |
 | **[Sesi 9](#sesi-9)** | `05:38:00 – 05:52:00` | **Tanya Jawab Sesi Siang: Menghadapi Resistensi, Transisi & Laporan** | Menjawab studi kasus konkret peserta: bagaimana menghadapi orang tua yang menuntut les tambahan/ranking, transisi sistem bertahap di sekolah yang sudah berjalan lama, dan format pelaporan ke dinas. |
 | **[Sesi 10](#sesi-10)** | `05:52:00 – 06:15:00` | **Hakikat Belajar di Era AI, Model Sandbox & Fleksibilitas Rencana** | Tantangan era kecerdasan buatan bagi pendidikan karakter: mengapa AI tidak dapat menggantikan peran keteladanan guru, konsep 'Sandbox Pembelajaran', dan menjaga nalar kritis murid. |
 | **[Sesi 11](#sesi-11)** | `06:15:00 – 06:47:22` | **Ekosistem Pendukung (LMS, Wiki, Parenting), Manajemen & Penutupan** | Membangun ekosistem berkelanjutan melalui pemanfaatan Wiki PKN, jejaring antar sekolah, pembiasaan evaluasi berkala yayasan, dan doa penutup workshop penuh berkah. |
@@ -687,7 +687,7 @@ Jadi jadinya emang cuma sifatnya administrasi. Dan itu kalau bisa kita dari bias
 ### <a id="sesi-6"></a>⏱️ [02:45:00 – 03:37:30] Sesi 6: Analisis Organisasi (SWOT), Kepemimpinan BRAVING & Pemetaan Guru
 
 > [!INFO] Ikhtisar Sesi
-> **Fokus Bahasan:** Metode mengaudit kekuatan dan kelemahan internal lembaga, membangun kepemimpinan amanah dengan 7 pilar BRAVING, serta memetakan bakat asatidzah agar tidak salah menempatkan amanah.
+> **Fokus Bahasan:** Fasilitator membahas analisis organisasi, penggunaan BRAVING dalam lokakarya, dan pemetaan bakat guru.
 
 #### 💡 Poin-Poin Kunci & Pelajaran Manajerial:
 - **Audit Kendala Diri Lembaga:** Sebelum mengubah murid, pimpinan dan guru harus membereskan konflik internal, kesamaan niat, dan komitmen kesabaran.
@@ -964,7 +964,7 @@ Jadi segera situ itu harus ada, ini harus melingkar gitu ya, harus melingkar dan
 ### <a id="sesi-8"></a>⏱️ [05:15:00 – 05:38:00] Sesi 8: Metode Belajar Nyata: Matematika CPA, Literasi Berjenjang & Life Skills
 
 > [!INFO] Ikhtisar Sesi
-> **Fokus Bahasan:** Teknis pedagogi nabawiyah di ruang kelas: tahapan Concrete-Pictorial-Abstract (CPA) pada numerasi, membaca terpadu berbasis sirah, dan penugasan proyek kemandirian hidup.
+> **Fokus Bahasan:** Fasilitator membahas penggunaan CPA pada numerasi, membaca dengan bahan sirah, dan proyek kemandirian.
 
 #### 💡 Poin-Poin Kunci & Pelajaran Manajerial:
 - **Metode CPA (Concrete $\rightarrow$ Pictorial $\rightarrow$ Abstract):** Memulai matematika dan sains dari benda konkret (alam/keseharian), lalu visualisasi gambar, baru lambang abstrak/rumus matematika. Hal ini mencegah anak dari fobia matematika.
@@ -1458,7 +1458,7 @@ nah dia mungkin izinkan karena sudah hasar kita tutup dulu, tapi Wicharo, satu a
 
 - **Panduan Terapan:** [[Panduan/lembaga-dan-guru|Panduan Lembaga & Guru: Implementasi Karakter Nabawiyah]]
 - **Standarisasi Lembaga:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/8 Standar Implementasi PKN|8 Standar Implementasi PKN]]
-- **Kaidah Manajemen:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/4 Kaidah Implementasi|4 Kaidah Pokok Implementasi]]
-- **Kepemimpinan Sekolah:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Kepemimpinan Lembaga Berbasis Kepercayaan (BRAVING)|Kepemimpinan Lembaga Berbasis Kepercayaan (BRAVING)]]
-- **Metode Belajar Modern:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Metode Belajar Alamiah CPA dan Model Sandbox di Era AI|Metode Belajar Alamiah CPA dan Model Sandbox di Era AI]]
+- **Kaidah Manajemen:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/4 Kaidah Implementasi|Prinsip Penerapan PKN]]
+- **Pengembangan lokakarya sesi 6:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Kepemimpinan Lembaga Berbasis Kepercayaan (BRAVING)|Kepemimpinan Lembaga Berbasis Kepercayaan (BRAVING)]]
+- **Pengembangan lokakarya sesi 8:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Metode Belajar Alamiah CPA dan Model Sandbox di Era AI|Metode Belajar Alamiah CPA dan Model Sandbox di Era AI]]
 - **Kembali ke Indeks:** [[Kajian Video|Direktori Arsip Kajian Video PKN]]

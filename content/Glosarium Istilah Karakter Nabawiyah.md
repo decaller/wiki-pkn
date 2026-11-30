@@ -72,286 +72,228 @@ tags:
 
 ---
 
-## 📌 Indeks Cepat Alfabetis
+## Indeks Alfabetis
 
-<div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 1rem 0; padding: 0.75rem; background: var(--light); border: 1px solid var(--lightgray); border-radius: 8px; justify-content: center; font-weight: 600;">
-  <a href="#a" style="padding: 0.2rem 0.5rem;">A</a> •
-  <a href="#b" style="padding: 0.2rem 0.5rem;">B</a> •
-  <a href="#d" style="padding: 0.2rem 0.5rem;">D</a> •
-  <a href="#e" style="padding: 0.2rem 0.5rem;">E</a> •
-  <a href="#f" style="padding: 0.2rem 0.5rem;">F</a> •
-  <a href="#g" style="padding: 0.2rem 0.5rem;">G</a> •
-  <a href="#h" style="padding: 0.2rem 0.5rem;">H</a> •
-  <a href="#i" style="padding: 0.2rem 0.5rem;">I</a> •
-  <a href="#j" style="padding: 0.2rem 0.5rem;">J</a> •
-  <a href="#k" style="padding: 0.2rem 0.5rem;">K</a> •
-  <a href="#l" style="padding: 0.2rem 0.5rem;">L</a> •
-  <a href="#m" style="padding: 0.2rem 0.5rem;">M</a> •
-  <a href="#n" style="padding: 0.2rem 0.5rem;">N</a> •
-  <a href="#p" style="padding: 0.2rem 0.5rem;">P</a> •
-  <a href="#q" style="padding: 0.2rem 0.5rem;">Q</a> •
-  <a href="#r" style="padding: 0.2rem 0.5rem;">R</a> •
-  <a href="#s" style="padding: 0.2rem 0.5rem;">S</a> •
-  <a href="#t" style="padding: 0.2rem 0.5rem;">T</a> •
-  <a href="#u" style="padding: 0.2rem 0.5rem;">U</a> •
-  <a href="#w" style="padding: 0.2rem 0.5rem;">W</a> •
-  <a href="#z" style="padding: 0.2rem 0.5rem;">Z</a>
-</div>
+[A](#a) · [B](#b) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [W](#w)
 
----
+## Kamus Istilah
 
-## 🧭 Pedoman Standarisasi & Purifikasi Kosakata
-
-Untuk menjaga orisinalitas manhaj dan kejelasan transmisi keilmuan, seluruh artikel dan komunikasi dalam Wiki PKN menerapkan kaidah purifikasi kosakata berikut:
-
-| Istilah Non-Sumber / Usang | Diksi Resmi Metode PKN | Alasan & Landasan Purifikasi |
-| :--- | :--- | :--- |
-| *Etape* (istilah serapan Prancis/balap sepeda) | **Fase** atau **Tahapan** | Kosakata asli yang dipakai Ustadz Abdul Kholiq dalam seluruh buku dan modul adalah *Fase* (misal: [[4 Fase Usia Nabawiyah]], *Fase Thufulah*, *Fase Tamyiz*). Kata *etape* tidak pernah dijumpai dalam naskah sumber. |
-| *Archetype* (istilah psikologi Jungian) | **Uswah Sahabat** / **Figur Teladan** | Karakter dan bakat Nabawiyah merujuk pada keteladanan nyata para sahabat Nabi ﷺ (*Ashabus Rasul*) sebagai *qudwah hasanah*, bukan arketipe mitologis fiktif. |
-| *Behavioral conditioning* / Modifikasi perilaku | **Penumbuhan Kesadaran Beramal** (*Wa'yu*) | PKN menolak pengkondisian perilaku mekanis ala Pavlov/Skinner yang menghasilkan kepatuhan semu; PKN membangkitkan kesadaran nurani batiniah anak. |
-| *Gallup CliftonStrengths* / Talents Mapping | **Tafsir Bakat 40 (TB-40)** | Taksonomi bakat PKN berlandaskan 40 pilar karakter nabawiyah yang disarikan dari Al-Qur'an dan Sunnah, terbebas dari dikotomi kekuatan-kelemahan sekuler. |
-| *Punishment* / Hukuman fisik reaktif | **Ta'dib** / **Bahasa Tangan Terukur** | Bukan pelampiasan emosi dendam, melainkan tindakan pendisiplinan berwibawa yang proporsional, mendidik, dan terikat batasan syariat tanpa melukai. |
-| *Parenting permisif / otoriter* | **Tarbiyah Wasathiyah** (Piramida Kasih Sayang & Disiplin) | Keseimbangan antara pemaafan (*ar-rifq*) dan ketegasan syariat (*al-itqan*) melalui panduan batas toleransi (*Al-Hima*). |
-
----
-
-## 📚 Kamus Istilah Alfabetis (A – Z)
+Definisi mengikuti kamus kanonis PKN versi 1.0.0-locked.
 
 ### A
-* <a id="a"></a>**'Abdullah (عَبْدُ الله):** Hakekat eksistensial manusia sebagai hamba Allah yang wajib tunduk mutlak kepada syariat dan mempersembahkan seluruh ibadah hanya kepada-Nya (QS. Adz-Dzariyat: 56). Pasangan tak terpisahkan dari mandat [[Tujuan Hidup Manusia|Khalifah fil Ardh]].
-* **Adaalah (عَدَالَة):** Pilar bakat TB-40 ke-27 (rumpun Melayani). Dorongan fitrah untuk menegakkan objektivitas, proporsionalitas, dan menempatkan segala sesuatu pada tempatnya yang hak tanpa pilih kasih ([[27-adaalah]]).
-* **Akil-Baligh (عَاقِل بَالِغ):** Titik temu kematangan sempurna manusia, mempertemukan kematangan biologis (*baligh*) dengan kematangan nalar moral, adab, serta kesiapan memikul tanggung jawab hukum syariat (*aqil*). Dalam PKN, fase [[Murahaqah]] dirancang agar anak telah *aqil* sebelum atau bersamaan saat ia *baligh*.
-* **Amanah (أَمَانَة):** Pilar bakat TB-40 ke-37 (rumpun Melayani). Komitmen batiniah yang teguh dalam menjaga titipan, memegang janji, dan menunaikan kewajiban moral dengan integritas tinggi ([[37-amaanah]]).
-* **Ammarah (النَّفْسُ الْأَمَّارَةُ بِالسُّوءِ):** Tingkatan jiwa paling dasar yang didominasi oleh dorongan fisik biologis, syahwat jasad, dan kesenangan instan (QS. Yusuf: 53). Dalam perkembangan anak, energi Ammarah bukan dipandang sebagai kejahatan, melainkan bahan bakar mentah yang wajib dibimbing menuju ketaatan ([[Ammarah]]).
-* **Anaah (أَنَاة):** Pilar bakat TB-40 ke-38 (rumpun Melayani). Sifat ketenangan, kehati-hatian, pertimbangan matang, dan tidak tergesa-gesa dalam mengambil keputusan maupun bertindak ([[38-anaah]]).
-* **Asah (Rukun 3A):** Langkah ketiga dalam pembinaan bakat: mempertajam, memfasilitasi, dan melatih potensi kekuatan dominan anak melalui jam terbang nyata hingga mencapai derajat kepakaran dan melahirkan karya peradaban ([[Bakat]]).
-* **Acuhkan (Rukun 3A):** Sikap bijak pendidik untuk tidak panik, tidak mencela, dan tidak menguras seluruh energi anak demi memperbaiki kelemahan minor yang bukan merupakan fardhu 'ain syariat ([[Bakat]]).
-* **Alami (Rukun 3A):** Memberikan ruang gerak dan kesempatan seluas-luasnya bagi anak untuk berinteraksi, mencoba, dan merasakan aneka aktivitas nyata di lingkungan tanpa paksaan prematur ([[Bakat]]).
-* **Aziimah (عَزِيمَة):** Pilar bakat TB-40 ke-05 (rumpun Bekerja Keras). Kekuatan tekad baja, daya lentur (*grit*), dan keteguhan hati untuk menuntaskan amanah besar hingga tuntas tanpa menyerah di tengah jalan ([[05-aziimah]]).
 
----
+<a id="a"></a>
+
+* **'Abdullah** — Hamba Allah. Penggunaan padanan secara bergantian diperbolehkan. [[Tujuan Hidup Manusia|Khalifah fil Ardh]]
+* **Adaalah** — ‘Adaalah (العَدَالَة), adil dan proporsional dalam menempatkan sesuatu. Nomor 27 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. [[27-adaalah]]
+* **Adab** — Adab adalah tata sikap dan perilaku patut yang dilatih dalam pendidikan PKN.
+* **AKG** — Akademi Guru.
+* **Akil Baligh** — Baligh ialah tercapainya kematangan fisik. Dalam pembinaan PKN, akil baligh juga menekankan kesiapan mental dan tanggung jawab. [[Murahaqah]]
+* **Alami** — Gunakan pembelajaran alamiah untuk keterlibatan anak dalam aktivitas dan peristiwa nyata. [[Bakat]]
+* **Amanah** — Amaanah (الأَمَانَة), senang menerima tanggung jawab dan menunaikan akad atau janji dengan sebaik-baiknya. Amanah sebagai alias. Nomor 37 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. [[37-amaanah]]
+* **Ammarah** — Kondisi jiwa yang mendorong kepada keburukan dan menjauhkan dari kebaikan. [[Ammarah]]
+* **Anaah** — Anaah (الأَنَاة), mempertimbangkan tindakan secara cermat tanpa tergesa-gesa. Nomor 38 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 3 TB-40, rumpun Melayani. [[38-anaah]]
+* **Asah** — Asah, melatih potensi yang menjadi kekuatan. Tangguhkan status tahap ketiga. [[Bakat]]
+* **Aziimah** — ‘Aziimah (العَزِيمَة), tekad kuat untuk menuntaskan pekerjaan atau tujuan. Pertahankan Aziimah sebagai alias. Nomor 05 dan rumpun Bekerja Keras adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. [[05-aziimah]]
 
 ### B
-* <a id="b"></a>**Bahasa Hati (لِسَانُ الْقَلْبِ):** Fondasi komunikasi pengasuhan primer. Interaksi batiniah yang mengalirkan kasih sayang, tatapan mata penuh penerimaan, pelukan hangat, empati tulus, serta doa malam orang tua untuk anaknya. Merupakan prasyarat mutlak sebelum nasihat lisan dapat diterima jiwa ([[Bahasa Hati]]).
-* **Bahasa Lisan (لِسَانُ الْمَقَالِ):** Komunikasi verbal edukatif berbasis enam kaidah bicara Al-Qur'an (*qaulan sadida, baligha, karima, ma'rufa, layyina, maysura*). Mengutamakan dialog nalar sebab-akibat, menjauhi celaan, dan membangun kesadaran kritis jiwa [[Lawwamah]] ([[Bahasa Lisan]]).
-* **Bahasa Tangan (لِسَانُ الْيَدِ):** Bentuk ketegasan otoritatif fisik-tindakan orang tua dalam membentengi lingkungan anak, menegakkan batas toleransi syariat, dan menetapkan konsekuensi logis secara konsisten tanpa kekerasan melukai ([[Bahasa Tangan]]).
-* **Bakat (الْفِطْرَةُ الْمَوْهِبِيَّةُ):** Ragam keunikan potensi fitrah berupa pola pikir, perasaan, dan perilaku alami yang produktif dan menetap, yang dianugerahkan Allah kepada setiap insan sebagai bekal spesifik memikul mandat peradaban ([[Bakat]]).
-* **Basyaasyah (بَشَاشَة):** Pilar bakat TB-40 ke-30 (rumpun Melayani). Keceriaan wajah, senyuman hangat, dan keramahtamahan alami yang menyamankan orang lain saat berjumpa ([[30-basyaasyah]]).
-* **Batas Toleransi:** Garis demarkasi yang membedakan antara perilaku yang boleh dieksplorasi secara lentur (Zona Hijau), perilaku yang butuh pengawasan dan dialog (Zona Kuning), dan perilaku pelanggaran syariat mutlak yang wajib dihentikan seketika (Zona Merah) ([[Batas Toleransi]]).
-* **Benang Merah Pendidikan:** Keterhubungan holistik tanpa putus antara fondasi tauhid, pemenuhan kasih sayang, tahapan usia perkembangan, pemetaan bakat, dan pembiasaan amal shalih menuju ridha Allah Ta'ala ([[Benang Merah Pendidikan]]).
 
----
+<a id="b"></a>
+
+* **Bahasa Hati** — Pendekatan pendidikan melalui hati untuk menumbuhkan cinta dan iman. [[Bahasa Hati]]
+* **Bahasa Lisan** — Pendekatan mendidik melalui ucapan untuk memberi pengertian. Labeli daftar qaulan sebagai pemetaan dalil. [[Lawwamah]] · [[Bahasa Lisan]]
+* **Bahasa Tangan** — Bahasa ketegasan melalui tindakan, teguran, dan pendisiplinan sesuai fase usia. Perincian tindakan fisik perlu rujukan dan peninjauan Asatidzah. [[Bahasa Tangan]]
+* **Bakat** — Potensi khas seseorang yang dikenali dan dikembangkan melalui pendidikan. Rujuk bab definisi untuk ciri teknis. [[Bakat]]
+* **Basyaasyah** — Basyaasyah (البَشَاشَة), menyambut dengan wajah berseri, senyum, dan tutur lembut. Nomor 30 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 5 TB-40, rumpun Bekerja Sama. [[30-basyaasyah]]
+* **Batas Toleransi** — Kelonggaran yang disesuaikan dengan fase perkembangan dan dibatasi oleh syariat ketika baligh. [[Batas Toleransi]]
+* **Batas Toleransi menurut Fase Usia** — Kelonggaran pendidikan yang semakin sempit dari Thufulah, Tamyiz, dan Murahaqah hingga batas syariat saat baligh.
+* **Benang Merah Pendidikan** — Urutan prioritas iman/kesadaran, ilmu, lalu amal melalui metode yang sesuai usia dan kondisi anak. [[Benang Merah Pendidikan]]
 
 ### D
-* <a id="d"></a>**Dzakaa (ذَكَاء):** Pilar bakat TB-40 ke-10 (rumpun Berpikir). Kecerdasan analitis yang tajam, kecepatan menangkap esensi masalah yang rumit, dan kecakapan mengurai benang kusut pemikiran ([[10-dzakaa]]).
 
----
+<a id="d"></a>
+
+* **Dzakaa** — Dzakaa’ (الذَّكَاء), kecerdasan. Dzakaa sebagai alias. Nomor 10 dan rumpun Berpikir adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. [[10-dzakaa]]
 
 ### E
-* <a id="e"></a>**EMISOL (Empati, Imajinasi, Solusi):** Protokol kuratif tiga langkah dalam menangani permasalahan karakter dan perilaku anak:
-  1. *Empati:* Mendengarkan perasaan batin anak tanpa menyalahkan (*Koneksi Sebelum Koreksi*).
-  2. *Imajinasi:* Membantu anak membayangkan kondisi ideal dan konsekuensi masa depan.
-  3. *Solusi:* Menyepakati langkah aksi nyata perbaikan yang realistis bersama anak ([[Materi SOTAB]]).
-* **Euforia Pengasuhan:** Jebakan psikologis orang tua yang merasa puas atau bangga sesaat atas perubahan perilaku instan anak, padahal perubahan tersebut baru berada di permukaan tanpa diiringi transformasi kesadaran batin yang menetap ([[Euforia]]).
 
----
+<a id="e"></a>
+
+* **Euforia** — Respons anak yang merasa terlalu bebas atau melampaui batas setelah menerima kelonggaran Bahasa Hati. [[Euforia]]
 
 ### F
-* <a id="f"></a>**Fase Perkembangan (مَرَاحِلُ التَّطَوُّرِ):** Pembagian tahapan usia tumbuh kembang anak berbasis petunjuk Rasulullah ﷺ. Dalam Metode PKN, terdiri dari **4 Fase Usia Nabawiyah**: [[Thufulah]] (0–7 tahun), [[Tamyiz]] (7–10 tahun), [[Murahaqah]] (10–15 tahun), dan [[Syabab]] (15+ tahun). *Catatan: Menggantikan istilah fase.*
-* **Fashaahah (فَصَاحَة):** Pilar bakat TB-40 ke-22 (rumpun Memengaruhi). Keterampilan orasi, kefasihan artikulasi lisan, dan kemampuan menyusun pesan yang memikat serta menggerakkan audiens ([[22-fashaahah]]).
-* **Firaasah (فِرَاسَة):** Pilar bakat TB-40 ke-07 (rumpun Berpikir). Ketajaman intuisi batiniah, kemampuan membaca motif tersembunyi manusia, dan kepekaan mendeteksi arah peristiwa sebelum tampak jelas di permukaan ([[07-firaasah]]).
-* **Fitrah (الْفِطْرَةُ):** Rancangan asal yang suci, lurus, dan sempurna yang Allah tanamkan pada setiap manusia saat diciptakan, mencakup fitrah keimanan, fitrah belajar, fitrah bakat, dan fitrah seksualitas (QS. Ar-Rum: 30) ([[Fitrah (Karakter)]]).
 
----
+<a id="f"></a>
+
+* **Fase / Marhalah** — Gunakan fase atau marhalah sesuai konteks pentahapan perkembangan. [[Prinsip Tadarruj|Pentahapan pendidikan]]
+* **Fase Perkembangan** — Fase perkembangan anak (marhalah) mencakup Thufulah, Tamyiz, dan Murahaqah. Syabab adalah fase pascabaligh. [[Thufulah]] · [[Tamyiz]] · [[Murahaqah]] · [[Syabab]]
+* **Fashaahah** — Fashaahah (الفَصَاحَة), menyampaikan hal rumit dengan ungkapan sederhana dan mudah dipahami. Nomor 22 dan rumpun Memerintah adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Gunakan label Memengaruhi apabila peta mengonfirmasi keanggotaan. Butir 7 TB-40, rumpun Memengaruhi. [[22-fashaahah]]
+* **Firaasah** — Firaasah (الفِرَاسَة), ketajaman firasat dalam menilai petunjuk yang tersedia. Nomor 07 dan rumpun Berpikir adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 8 TB-40, rumpun Berpikir. [[07-firaasah]]
+* **Fitrah** — Sifat asal yang Allah karuniakan, terkait kecondongan kepada Islam dan bekal kebaikan. [[Fitrah (Karakter)]]
 
 ### G
-* <a id="g"></a>**Ghairah (غَيْرَة):** Pilar bakat TB-40 ke-19 (rumpun Bekerja Keras). Cemburu syar'i, pembelaan harga diri yang membakar jiwa saat batas-batas kesucian Allah dilanggar, serta komitmen proteksi mutlak terhadap kehormatan ([[19-ghairah]]).
 
----
+<a id="g"></a>
+
+* **Ghairah** — Ghairah (الغَيْرَة), rasa tidak senang ketika syariat, aturan, hak, atau ketentuan dilanggar. Nomor 19 dan rumpun Bekerja Keras adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 9 TB-40, rumpun Memengaruhi. [[19-ghairah]]
 
 ### H
-* <a id="h"></a>**Hayaa (حَيَاء):** Pilar bakat TB-40 ke-15 (rumpun Berperasaan). Rasa malu yang berakar dari iman, menjadi benteng batin yang mencegah seseorang berbuat keji dan melanggar kesopanan syariat ([[15-hayaa]]).
-* **Hikmah (حِكْمَة):** Pilar bakat TB-40 ke-11 (rumpun Berpikir). Kebijaksanaan mendalam dalam menempatkan perkataan dan perbuatan sesuai konteks, proporsi, dan waktu yang tepat berdasarkan petunjuk syariat ([[11-hikmah]]).
-* **Hilm (حِلْم):** Pilar bakat TB-40 ke-39 (rumpun Melayani). Kelapangan dada yang luar biasa, kesabaran menahan amarah saat memiliki kekuatan untuk membalas, dan ketenangan jiwa menghadapi provokasi ([[39-hilm]]).
-* **Himmah (هِمَّة):** Pilar bakat TB-40 ke-01 (rumpun Bekerja Keras). Cita-cita luhur (*himmatul 'aliyah*), ambisi peradaban yang berorientasi akhirat, dan dorongan batin untuk tidak puas dengan pencapaian yang biasa-biasa saja ([[01-himmah]]).
-* **Husnuzhan (حُسْنُ الظَّنِّ):** Pilar bakat TB-40 ke-09 (rumpun Berperasaan). Sikap selalu mengedepankan prasangka baik, optimisme, dan mencari uzur positif terhadap sesama muslim serta bertawakkal penuh kepada ketetapan Allah ([[09-husnuzhan]]).
-* **Hutang Pengasuhan:** Akumulasi ketidakpenuhan hak-hak fitrah anak di masa lalu (seperti kekosongan pelukan di usia 0–7 tahun, kurangnya kehadiran ayah, atau kekerasan verbal) yang menumpuk menjadi ganjalan emosi dan memicu penyimpangan perilaku saat remaja ([[Luka dan Hutang Pengasuhan]]).
 
----
+<a id="h"></a>
+
+* **Hayaa** — Hayaa’ (الحَيَاء), rasa malu karena menyadari besarnya pemberian yang diterima dan keterbatasan diri. Nomor 15 dan rumpun Berperasaan adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. [[15-hayaa]]
+* **HCE** — Home Character Education, dibina langsung oleh Khusna Banaha.
+* **Hikmah** — Hikmah (الحِكْمَة), kebijaksanaan menilai dan bertindak sesuai keadaan. Nomor 11 dan rumpun Berpikir adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 11 TB-40, rumpun Berpikir. [[11-hikmah]]
+* **Hilm** — Hilm (الحِلْم), menahan amarah dan bersikap tenang ketika menghadapi provokasi. Nomor 39 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 12 TB-40, rumpun Melayani. [[39-hilm]]
+* **Himmah** — Himmah (الهِمَّة), cita-cita tinggi dan kemauan kuat untuk meraihnya. Nomor 01 dan rumpun Bekerja Keras adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 13 TB-40, rumpun Bekerja Keras. [[01-himmah]]
+* **Husnuzhan** — Husnuzhan (حُسْنُ الظَّنِّ), kecenderungan mendahulukan dugaan baik daripada dugaan buruk. Nomor 09 dan rumpun Berperasaan adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 14 TB-40, rumpun Berpikir. [[09-husnuzhan]]
+* **Hutang Pengasuhan** — Hak pengasuhan masa lalu yang tidak ditunaikan orang tua. [[Luka dan Hutang Pengasuhan]]
 
 ### I
-* <a id="i"></a>**'Iffah (عِفَّة):** Pilar bakat TB-40 ke-13 (rumpun Berperasaan). Kemampuan menahan diri, menjaga kehormatan kesucian diri, dan menolak perkara syubhat maupun dorongan syahwat yang merendahkan martabat ([[13-iffah]]).
-* **Ihsaan (إِحْسَان):** Pilar bakat TB-40 ke-02 (rumpun Bekerja Keras). Dorongan untuk selalu memberikan kualitas terbaik (*itqan*), melampaui standar minimal, dan beribadah seolah-olah melihat Allah ([[02-ihsaan]]).
-* **Iman (الْإِيمَانُ):** Fondasi tertinggi kepribadian insan yang tertanam di dalam ruh dan kalbu, memayungi seluruh bangunan adab, akhlak, dan ilmu pengetahuan ([[Iman]]).
-* **Imunitas Sosial:** Kekebalan moral dan mental santri dalam berinteraksi dengan lingkungan masyarakat luas tanpa mudah terbawa arus penyimpangan sosial, syubhat pemikiran, dan degradasi moral zaman ([[Imunitas Sosial]]).
-* **Insan (الْإِنْسَانُ):** Makhluk mulia ciptaan Allah yang terdiri atas perpaduan jasad tanah dan tiupan ruh suci, dipundaki amanah sebagai 'Abdullah dan Khalifah fil Ardh (QS. Al-Hijr: 28–29) ([[Insan]]).
-* **Itsaar (إِيثَار):** Pilar bakat TB-40 ke-34 (rumpun Melayani). Kedermawanan puncak yang mengutamakan kepentingan saudara seiman di atas kepentingan diri sendiri, meskipun dirinya sendiri sedang berada dalam kekurangan (QS. Al-Hasyr: 9) ([[34-itsaar]]).
-* **'Izzah (عِزَّة):** Pilar bakat TB-40 ke-03 (rumpun Bekerja Keras). Kemuliaan dan wibawa iman, tidak gentar menghadapi celaan, dan menolak tunduk kepada kehinaan selain kepada Allah Ta'ala ([[03-izzah]]).
 
----
+<a id="i"></a>
+
+* **'Iffah** — ‘Iffah (العِفَّة), menahan dorongan hawa nafsu agar terhindar dari larangan dalam harta, ucapan, dan perbuatan. Nomor 13 dan rumpun Berperasaan adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. [[13-iffah]]
+* **Ifrath** — Ifrath adalah sikap berlebihan atau melampaui kadar semestinya dalam mengamalkan sifat atau memanfaatkan bakat.
+* **Ihsaan** — Ihsaan (الإِحْسَان), berbuat sebaik mungkin dalam ibadah dan dalam memberi manfaat. Nomor 02 dan rumpun Bekerja Keras adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 16 TB-40, rumpun Bekerja Keras. [[02-ihsaan]]
+* **Iman** — Iman sebagai fondasi pendidikan PKN. [[Iman]]
+* **Imunitas Sosial** — Ketahanan jiwa terhadap pengaruh buruk lingkungan saat bersosial. [[Imunitas Sosial]]
+* **Insan** — Gunakan Insan sebagai padanan manusia; tahan rumusan teologis untuk Asatidzah. [[Insan]]
+* **Itsaar** — Itsaar (الإِيثَار), mendahulukan kebutuhan orang lain dan rela berkorban meskipun diri sendiri membutuhkan. Nomor 34 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 17 TB-40, rumpun Melayani. [[34-itsaar]]
+* **'Izzah** — ‘Izzah (العِزَّة), keteguhan dan ketegasan dalam mempertahankan kemuliaan diri. Nomor 03 dan rumpun Bekerja Keras adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. [[03-izzah]]
 
 ### J
-* <a id="j"></a>**Juud (جُود):** Pilar bakat TB-40 ke-24 (rumpun Bekerja Sama). Kemurahan hati yang lapang, kedermawanan harta dan tenaga secara spontan untuk meringankan beban sesama ([[24-juud]]).
 
----
+<a id="j"></a>
+
+* **Jasad** — Usulkan Jasad sebagai tubuh manusia; rujuk Ruh dan Nafs.
+* **Juud** — Juud (الجُود), kemurahan hati dalam memberi. Nomor 24 dan rumpun Bekerja Sama adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 19 TB-40, rumpun Memengaruhi. [[24-juud]]
 
 ### K
-* <a id="k"></a>**Kaidah Emas Pengasuhan:** Empat prinsip implementasi Metode PKN:
-  1. *Perbaiki diri sebelum menuntut anak (Ibda' binafsik).*
-  2. *Koneksi sebelum koreksi (Penuhi tangki cinta).*
-  3. *Kuatkan kelebihan bakat, kelemahan akan terangkat secara alami.*
-  4. *Terapkan bertahap dari yang mudah dari kondisi yang ada (*Maa laa yudraku kulluh laa yutraku julluh*)* ([[4 Kaidah Implementasi]]).
-* **Khalifah (خَلِيفَةٌ فِي الْأَرْضِ):** Mandat peradaban manusia untuk memakmurkan bumi, menegakkan keadilan, dan menyebarkan rahmat Islam seluas-luasnya sesuai hukum Allah Ta'ala (QS. Al-Baqarah: 30) ([[Tujuan Hidup Manusia]]).
-* **Kitmaanus-Sirr (كِتْمَانُ السِّرِّ):** Pilar bakat TB-40 ke-35 (rumpun Melayani). Kelihaian luar biasa dalam memegang rahasia, menjaga kerahasiaan strategi, dan dapat dipercaya dalam urusan-urusan konfidensial peradaban ([[35-kitmaanus-sirr]]).
-* **Koneksi Sebelum Koreksi:** Kaidah psikologis-ruhani di mana perbaikan perilaku (koreksi) seorang anak mustahil berhasil tanpa didahului keterikatan hati dan rasa aman batin (*koneksi*) antara pendidik dan anak.
 
----
+<a id="k"></a>
+
+* **Kalbu** — Kalbu, juga ditulis qalb atau qolb.
+* **Karakter Belajar** — Usulkan Karakter Belajar: karakter yang mendukung tumbuhnya Karakter Iman dan Karakter Bakat, dengan masa emas usia 7–10.
+* **Karakter Iman** — Usulkan Karakter Iman: karakter terkait iman dan akhlak, ditumbuhkan sejak lahir dengan masa emas 0–7.
+* **Khalifah** — Dalam tafsir, penerus di bumi dan, pada bacaan tentang Adam serta Daud, orang yang diberi amanah menjalankan hukum Allah dengan adil. Dalam PKN, manusia menjalankan peran beragam untuk memberi manfaat dan menegakkan syariat Allah sesuai kapasitasnya. [[Tujuan Hidup Manusia]]
+* **Kitmaanus-Sirr** — Kitmaanus sirr (كِتْمَانُ السِّرِّ), menjaga kerahasiaan kabar untuk mencegah keburukan. Gunakan Satr untuk menutupi aib. Nomor 35 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. [[35-kitmaanus-sirr]]
 
 ### L
-* <a id="l"></a>**Laboratorium Alamiah:** Lingkungan kehidupan nyata (keluarga, alam terbuka, pasar, masjid, masyarakat) yang diposisikan sebagai ruang belajar otentik tanpa sekat kaku kelas ([[Pembelajaran Alamiah]]).
-* **Lawwamah (النَّفْسُ اللَّوَّامَةُ):** Tingkatan jiwa yang senantiasa mencela dirinya sendiri atas kekurangan dan kesalahan (QS. Al-Qiyamah: 2). Menjadi motor nalar kritis, penyesalan taubat, dan kesadaran moral yang mulai mekar pada fase [[Tamyiz]] ([[Lawwamah]]).
-* **Luka Pengasuhan:** Cedera emosional pada jiwa anak akibat perkataan kasar, kekerasan fisik, penghakiman, atau penolakan orang tua yang menghambat optimalisasi fitrah dan membutuhkan pemulihan (*recovery*) ([[Luka dan Hutang Pengasuhan]]).
 
----
+<a id="l"></a>
+
+* **Lawwamah** — Kondisi jiwa yang mencela diri atas keburukan, menyesal dan dapat mendorong taubat. [[Tamyiz]] · [[Lawwamah]]
+* **Luka Pengasuhan** — Luka hati terkait pengalaman pengasuhan yang dibahas dalam pemulihan karakter. [[Luka dan Hutang Pengasuhan]]
 
 ### M
-* <a id="m"></a>**Mahabbah (مَحَبَّة):** Pilar bakat TB-40 ke-33 (rumpun Melayani). Kehangatan cinta kasih yang meluap, kelembutan dalam merawat hubungan persaudaraan, dan dorongan untuk selalu mendekatkan hati sesama manusia ([[33-mahabbah]]).
-* **Maqashid Syariah (مَقَاصِدُ الشَّرِيعَةِ):** Lima tujuan luhur penjagaan syariat Islam (Agama, Jiwa, Akal, Keturunan/Kehormatan, Harta) yang dijadikan kompas penyusunan kurikulum kemandirian santri ([[Kurikulum Kemandirian Berbasis Maqashid Syariah]]).
-* **Menumbuhkan Kesadaran Beramal:** Gerakan membangkitkan panggilan nurani (*bashirah / wa'yu*) di dalam jiwa anak agar mereka terdorong beramal shalih karena dorongan cinta dan ketaatan kepada Allah, bukan karena ancaman hukuman atau suap hadiah ([[Pendidikan Ideal/Menumbuhkan Kesadaran Beramal|Menumbuhkan Kesadaran Beramal]]).
-* **Munaafasah (مُنَافَسَة):** Pilar bakat TB-40 ke-20 (rumpun Bekerja Keras). Jiwa kompetisi positif (*fastabiqul khairat*), dorongan untuk berpacu dalam kebaikan dan prestasi tanpa rasa dengki ([[20-munaafasah]]).
-* **Murahaqah (مُرَاهَقَة):** Fase ketiga usia nabawiyah (usia 10–15 tahun / mendekati baligh). Masa penegakan disiplin amal melalui [[Bahasa Tangan]] terukur, pemisahan tempat tidur, eksplorasi karya bakat, dan pembiasaan memikul konsekuensi sebelum akil-baligh ([[Murahaqah]]).
-* **Muthmainnah (النَّفْسُ الْمُطْمَئِنَّةُ):** Puncak derajat ketenangan jiwa yang ridha kepada ketetapan Allah dan diridhai oleh-Nya (QS. Al-Fajr: 27–30). Buah dari keberhasilan proses penyucian jiwa (*tazkiyatun nafs*) ([[Muthmainnah]]).
-* **Muzaah (مُزَاح):** Pilar bakat TB-40 ke-29 (rumpun Melayani). Selera humor yang sehat, kemampuan mencairkan ketegangan suasana melalui canda yang benar tanpa dusta dan tidak menyakiti orang lain ([[29-muzaah]]).
 
----
+<a id="m"></a>
+
+* **Mahabbah** — Mahabbah (المَحَبَّة), kecintaan mendalam dan khusus yang memperkuat dan memperdalam hubungan. Nomor 33 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 21 TB-40, rumpun Melayani. [[33-mahabbah]]
+* **Maqashid Syariah** — Penerapan kerangka tujuan syariat dalam konteks PKN sebagai adaptasi pengembangan Harridi Ilman Tovid. [[Kurikulum Kemandirian Berbasis Maqashid Syariah]]
+* **Memengaruhi** — Memengaruhi (التَّأْثِير), sebutan rumpun pada konteks pemetaan bakat PKN.
+* **Menjaga dan memantau bakat lemah** — Jaga bakat lemah dalam batas yang wajar, pantau berkala, dan kuatkan perlahan sambil mengembangkan bakat utama. [[Bakat]]
+* **Menumbuhkan Kesadaran Beramal** — Menumbuhkan kesadaran anak untuk beramal sesuai potensinya. Tahan padanan Arab dan klaim tentang ganjaran. [[Pendidikan Ideal/Menumbuhkan Kesadaran Beramal|Menumbuhkan Kesadaran Beramal]]
+* **Metode Mendidik PKN** — Pendekatan yang menggunakan Bahasa Hati, Bahasa Lisan dan Bahasa Tangan sesuai usia serta kondisi anak.
+* **Metode PKN** — Metode Pendidikan Karakter Nabawiyah.
+* **Mukallaf** — Usulkan lema: orang yang terkena beban hukum syariat setelah syarat taklif terpenuhi; sahkan rumusan bersama Asatidzah.
+* **Munaafasah** — Munaafasah (المُنَافَسَة), kecenderungan berkompetisi. Tampilkan norma kompetisi sehat sebagai pedoman penerapan. Nomor 20 dan rumpun Bekerja Keras adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 22 TB-40, rumpun Memengaruhi. [[20-munaafasah]]
+* **Murahaqah** — Fase sejak usia 10 tahun hingga baligh, dengan batas maksimal baligh 15 tahun. [[Bahasa Tangan]] · [[Murahaqah]]
+* **Muraqabatullah** — Kesadaran akan pengawasan Allah.
+* **Muthmainnah** — Kondisi jiwa yang tenang; rujuk QS Al-Fajr 27–30 dan terangkan sifatnya yang dinamis. [[Muthmainnah]]
+* **Muzaah** — Muzaah (المُزَاح), kecenderungan bercanda untuk mencairkan suasana secara patut. Nomor 29 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 23 TB-40, rumpun Bekerja Sama. [[29-muzaah]]
 
 ### N
-* <a id="n"></a>**Nashiihah (نَصِيحَة):** Pilar bakat TB-40 ke-21 (rumpun Memengaruhi). Ketulusan hati dalam menginginkan kebaikan bagi orang lain, keberanian menyampaikan kebenaran dengan bijak, dan kepedulian mengarahkan sesama ke jalan yang lurus ([[21-nashiihah]]).
-* **Nasyaath (نَشَاط):** Pilar bakat TB-40 ke-06 (rumpun Bekerja Keras). Vitalitas fisik, kegesitan gerak, energi aktif yang tak kenal lelah, dan kegairahan tinggi dalam menuntaskan aktivitas lapangan ([[06-nasyaath]]).
-* **Nubl (نُبْل):** Pilar bakat TB-40 ke-08 (rumpun Berperasaan). Keanggunan budi pekerti, kemuliaan perangai, kedermawanan moral, dan wibawa ksatria yang disegani ([[08-nubl]]).
-* **Nushrah (نُصْرَة):** Pilar bakat TB-40 ke-23 (rumpun Memengaruhi). Jiwa pembelaan, keberpihakan tegas untuk menolong kaum yang lemah, terzalimi, atau teraniaya ([[23-nushrah]]).
 
----
+<a id="n"></a>
+
+* **Nafs** — Usulkan Nafs (Jiwa); rujuk Ammarah, Lawwamah, Muthmainnah dan Tazkiyatun Nafs.
+* **Nashiihah** — Nashiihah (النَّصِيحَة), kecenderungan memberi nasihat untuk kebaikan pihak lain. Nomor 21 dan rumpun Memerintah adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Gunakan label Memengaruhi apabila peta mengonfirmasi keanggotaan. Butir 24 TB-40, rumpun Memengaruhi. [[21-nashiihah]]
+* **Nasyaath** — Nasyaath (النَّشَاط), semangat dan kesungguhan menyelesaikan kegiatan yang sedang dilakukan. Nomor 06 dan rumpun Bekerja Keras adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 25 TB-40, rumpun Bekerja Keras. [[06-nasyaath]]
+* **Nubl** — Nubl (النُّبْل) adalah kecerdikan untuk cepat memahami situasi dan menemukan pemecahannya. Rumpun Berpikir, butir 26. [[08-nubl]]
+* **Nushrah** — Nushrah (النُّصْرَة), kecenderungan menolong dan membela pihak yang membutuhkan pertolongan. Nomor 23 dan rumpun Memerintah adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Gunakan label Memengaruhi apabila peta mengonfirmasi keanggotaan. Butir 27 TB-40, rumpun Memengaruhi. [[23-nushrah]]
 
 ### P
-* <a id="p"></a>**Pembelajaran Alamiah (*Natural Learning / Tarbiyah Thabi'iyyah*):** Paradigma pembelajaran yang menjadikan seluruh realitas kehidupan nyata yang otentik sebagai ruang kelas dan semesta sebagai laboratoriumnya, memadukan peristiwa spontan (*moment*) dan kegiatan proyek terencana (*project*). Bersifat kontekstual di lingkungan mana pun anak hidup (termasuk perkotaan), seraya mengakui keutamaan alam alami (*Tarbiyah Badiyyah*) sebagai inkubator ideal penjaga kemurnian fitrah dan sensomotorik anak ([[Pembelajaran Alamiah]]).
-* **Peristiwa (*Teachable Moment*):** Segala peristiwa harian yang tidak dirancang (tumpahan air, perselisihan saudara, kegagalan, rasa sakit) yang ditangkap seketika oleh pendidik sebagai pintu masuk menanamkan tauhid dan adab ([[Pembelajaran Alamiah]]).
-* **Piramida 4 Fase Usia:** Struktur piramida pengasuhan yang menegaskan bahwa proporsi kasih sayang dan ketegasan harus bergeser sesuai usia: 100% kasih sayang di fase [[Thufulah]], pembiasaan shalat dan dialog di fase [[Tamyiz]], penegakan batas di fase [[Murahaqah]], hingga kemitraan di fase [[Syabab]] ([[04 - Peran Pendidik & Kedisiplinan]]).
 
----
+<a id="p"></a>
+
+* **Panduan Implementasi Standar PKN** — Rujukan penerapan PKN berdasarkan klausul standar dan peran terkait.
+* **Pembelajaran Alamiah** — Pembelajaran yang melibatkan anak langsung dalam aktivitas dan peristiwa kehidupan nyata. [[Pembelajaran Alamiah]]
+* **Pendidikan Adab** — Dalam PKN, ilmu adab diajarkan pada Tamyiz dan praktik kedisiplinannya dikuatkan pada Murahaqah. [[Metode Mendidik]]
+* **Peristiwa** — Kejadian nyata yang dapat digunakan dalam Pembelajaran Alamiah. [[Pembelajaran Alamiah]]
+* **Piramida Pendidikan Anak** — Bagan yang menggambarkan penyempitan toleransi dari fase awal hingga batas syariat saat baligh. Angka 100% merupakan keterangan pemilik tentang kelonggaran awal. [[Thufulah]] · [[Tamyiz]] · [[Murahaqah]] · [[Syabab]] · [[04 - Peran Pendidik & Kedisiplinan]]
+* **PIS** — Panduan Implementasi Standar.
+* **Prinsip Penerapan PKN** — Prinsip penerapan perubahan menurut kesiapan, dengan mendahulukan pencegahan mudarat dan mengambil bagian yang mampu dijalankan.
 
 ### Q
-* <a id="q"></a>**Qanaa'ah (قَنَاعَة):** Pilar bakat TB-40 ke-16 (rumpun Berperasaan). Kerelaan hati menerima bagian rezeki yang telah Allah tetapkan, merasa cukup dengan yang halal, dan terhindar dari ketamakan duniawi ([[16-qanaaah]]).
-* **Qudwah Hasanah (قُدْوَة حَسَنَة):** Keteladanan nyata dalam perbuatan sehari-hari yang menjadi instrumen pendidikan paling ampuh, mendahului ribuan nasihat lisan ([[Tanggung Jawab Pendidikan]]).
 
----
+<a id="q"></a>
+
+* **Qanaa'ah** — Qanaa’ah (القَنَاعَة), merasa cukup dengan bagian yang diterima. Nomor 16 dan rumpun Berperasaan adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 28 TB-40, rumpun Berperasaan. [[16-qanaaah]]
+* **Qudwah Hasanah** — Gunakan «keteladanan» secara deskriptif. Tahan padanan dan klaim keutamaan untuk Asatidzah. [[Tanggung Jawab Pendidikan]]
 
 ### R
-* <a id="r"></a>**Rahmah (رَحْمَة):** Pilar bakat TB-40 ke-32 (rumpun Melayani). Rasa belas kasih yang mendalam, kelembutan nurani yang mudah terenyuh melihat penderitaan makhluk lain, dan dorongan kuat untuk menolong ([[32-rahmah]]).
-* **Recovery Berbasis Fitrah:** Proses pemulihan batin dan rekonsiliasi jiwa anak dari luka pengasuhan masa lalu melalui pengisian ulang tangki cinta, penerimaan tanpa syarat, dan permohonan maaf tulus dari orang tua ([[Recovery]]).
-* **Rifq (رِفْق):** Pilar bakat TB-40 ke-31 (rumpun Melayani). Sikap lemah lembut, halus dalam bertutur kata dan bersikap, serta menjauhi kekerasan dan kekasaran dalam segala urusan ([[31-rifq]]).
-* **Rukun 3A Bakat:** Metodologi tiga langkah dalam membina bakat anak: **Alami** (eksplorasi bebas), **Acuhkan** (abaikan kelemahan minor), dan **Asah** (pertajam kekuatan dominan) ([[Bakat]]).
 
----
+<a id="r"></a>
+
+* **Rahmah** — Rahmah (الرَّحْمَة), belas kasih dan kepedulian yang mendorong pertolongan. Nomor 32 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 29 TB-40, rumpun Bekerja Sama. [[32-rahmah]]
+* **Rapor Karakter** — Laporan perkembangan karakter santri.
+* **Recovery Berbasis Fitrah** — Pemulihan karakter melalui pengembangan potensi agar bermanfaat; bedakan dari penanganan masalah agar tidak mengganggu. [[Recovery]]
+* **Rifq** — Rifq (الرِّفْق), kelembutan dalam tutur dan tindakan. Nomor 31 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 30 TB-40, rumpun Bekerja Sama. [[31-rifq]]
+* **Ruh** — Usulkan Ruh sebagai ruh yang Allah tiupkan ke jasad; pertahankan batas pengetahuan dan sahkan redaksi Asatidzah.
 
 ### S
-* <a id="s"></a>**Satr (سَتْر):** Pilar bakat TB-40 ke-36 (rumpun Melayani). Kelihaian dan kepekaan tinggi dalam menutupi aib, cela, dan kekurangan saudara seiman tanpa membeberkannya ke muka umum ([[36-satr]]).
-* **Sekolah Tanpa OB:** Gerakan kurikulum pembiasaan di mana kebersihan dan perawatan lingkungan sekolah dikerjakan mandiri oleh santri dan guru, menghapus mentalitas feodal (*majikan-pelayan*) dan melatih adab berkhidmah ([[Program dan Kegiatan Pendidikan Karakter Nabawiyah]]).
-* **Shabr (صَبْر):** Pilar bakat TB-40 ke-17 (rumpun Bekerja Keras). Daya tahan batin dalam mengendalikan diri, bertahan menghadapi cobaan, dan konsisten menaati perintah Allah dalam rentang waktu yang panjang ([[17-shabr]]).
-* **Shamt (صَمْت):** Pilar bakat TB-40 ke-14 (rumpun Berpikir). Pengendalian lisan yang matang, kecenderungan untuk lebih banyak mendengar dan merenung daripada berbicara yang sia-sia ([[14-shamt]]).
-* **Shidq (صِدْق):** Pilar bakat TB-40 ke-12 (rumpun Berperasaan). Kejujuran paripurna lahir-batin, keselarasan antara perkataan, keyakinan hati, dan perbuatan nyata ([[12-shidq]]).
-* **Sholih & Muslih:** Dua tingkat luaran santri: *Sholih* adalah pribadi yang saleh untuk dirinya sendiri (akidah lurus dan ibadah tertib); *Muslih* adalah pribadi yang aktif menebarkan perbaikan dan memperjuangkan kemaslahatan umat ([[05 - Jejak Pendidik & Target]]).
-* **SOTAB HEBAT (Sekolah Orang Tua HEBAT dari HCE - Home Character Education):** Program pembinaan keluarga, buletin berkala, dan forum diskusi praktis asuhan Ustadz Abdul Kholiq yang membedah studi kasus nyata problematika pengasuhan harian berbasis fitrah di rumah tangga ([[Materi SOTAB]]).
-* **Syajaa'ah (شَجَاعَة):** Pilar bakat TB-40 ke-18 (rumpun Bekerja Keras). Keberanian moral dan fisik dalam membela kebenaran, mengambil risiko terukur, dan tidak gentar menghadapi rintangan peradaban ([[18-syajaaah]]).
-* **Syabab (شَبَاب):** Fase keempat usia nabawiyah (usia 15 tahun ke atas / akil-baligh mandiri). Masa kemandirian penuh, santri diperlakukan sebagai sahabat dan mitra musyawarah, serta memikul mandat dakwah dan karya peradaban ([[Syabab]]).
 
----
+<a id="s"></a>
+
+* **Sandbox** — Lingkungan latihan terbatas dengan pendampingan guru, sebagai adaptasi pengembangan Harridi Ilman Tovid.
+* **Satr** — Satr (السَّتْر), menutupi aib diri sendiri atau orang lain. Bedakan dari menjaga kabar pada Kitmaanus sirr. Nomor 36 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 31 TB-40, rumpun Melayani. [[36-satr]]
+* **Sekolah Tanpa OB** — Program atau workshop penyusunan kurikulum Sekolah Tanpa OB. Tambahkan rincian dari materi resmi. [[Program dan Kegiatan Pendidikan Karakter Nabawiyah]]
+* **Sekolah/ma’had/pondok yang mempesona** — Rumusan tujuan lembaga dalam dokumen lama, dengan sebutan ilustratif “pondok manusia”.
+* **Shabr** — Shabr (الصَّبْر), mampu menahan reaksi ketika menerima tekanan, kesulitan, atau hambatan. Nomor 17 dan rumpun Bekerja Keras adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 32 TB-40, rumpun Berperasaan. [[17-shabr]]
+* **Shamt** — Shamt (الصَّمْت), menahan lisan dan berbicara seperlunya atau ketika bermanfaat. Nomor 14 dan rumpun Berpikir adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 33 TB-40, rumpun Berperasaan. [[14-shamt]]
+* **Shidq** — Shidq (الصِّدْق), kejujuran atau berkata dan bertindak sesuai kenyataan. Nomor 12 dan rumpun Berperasaan adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 34 TB-40, rumpun Berperasaan. [[12-shidq]]
+* **Sholih & Muslih** — Sholih berkaitan dengan ibadah kepada Allah. Muslih berkaitan dengan peran seorang Muslim dalam memberi manfaat. [[05 - Jejak Pendidik & Target]]
+* **SKIS** — Sekolah Karakter Imam Syafi’i.
+* **SOTAB HEBAT** — SOTAB HEBAT, nama program atau materi pengasuhan. Tangguhkan alias panjang sampai ada sumber resmi. [[Materi SOTAB]]
+* **Standar Pendidik dan Kemitraan Orang Tua** — Pada edisi dengan delapan standar, masukkan Standar Pendidik dan Standar Wali Santri sebagai lema terpisah.
+* **sukA, bisA, bergunA** — Tiga pertimbangan pengamatan bakat, yaitu apa yang disukai, bisa dilakukan, dan berguna. [[Bakat]]
+* **Syabab** — Fase pasca-baligh. Kemandirian dibina sebagai sasaran pendidikan. [[Syabab]]
+* **Syajaa'ah** — Syajaa’ah (الشَّجَاعَة), keberanian menghadapi risiko atau kesulitan secara terukur. Nomor 18 dan rumpun Bekerja Keras adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 35 TB-40, rumpun Memengaruhi. [[18-syajaaah]]
+* **Syakilah** — Usulkan lema Syakilah: tabiat atau pembawaan seseorang (QS Al-Isra 84); jelaskan pemakaian terkait bakat.
 
 ### T
-* <a id="t"></a>**Ta'awun (تَعَاوُن):** Pilar bakat TB-40 ke-25 (rumpun Bekerja Sama). Keterampilan sinergi, senang bergotong-royong, dan kecakapan berkolaborasi dalam menyelesaikan misi-misi kebaikan bersama ([[25-taaawun]]).
-* **Ta'dib (تَأْدِيب):** Pendidikan adab dan pembentukan disiplin batiniah yang mengarahkan jiwa anak untuk tunduk secara sukarela kepada nilai-nilai kehormatan dan syariat Allah ([[Metode Mendidik]]).
-* **Ta'alluf (تَأَلُّف):** Tangga kedua kurikulum belajar alamiah PKN (usia 7–10 tahun). Pengikatan rasa cinta batin (*mahabbah*), ketakjuban tauhid kepada Allah, dan keteraturan nalar adab sebelum pembebanan karya formal ([[Prinsip Tadarruj]]).
-* **Ta'rif (تَعْرِيف):** Tangga pertama kurikulum belajar alamiah PKN (usia 0–7 tahun). Eksplorasi langsung dunia indrawi yang kaya sensomotorik di alam terbuka tanpa hafalan definisi abstrak atau drill lembar kerja ([[Prinsip Tadarruj]]).
-* **Tamkin (تَمْكِين):** Tangga ketiga kurikulum belajar alamiah PKN (usia 10–14 tahun ke atas). Pengokohan karya nyata berbasis 6 bakat terkuat santri (Rukun 3A), pemagangan sosial, dan kontribusi nyata bagi peradaban ([[Prinsip Tadarruj]]).
-* **Tadarruj (تَدَرُّج):** Sunnatullah pentahapan alami dalam Metode PKN yang menghormati ritme kematangan biologis dan fitrah anak melintasi 4 dimensi hierarkis: 4 fase usia, kurikulum 3T, disiplin ta'dib bertahap, dan transformasi kelembagaan ([[Prinsip Tadarruj]]).
-* **Tafsir Bakat 40 (TB-40):** Taksonomi 40 potensi karakteristik kepribadian nabawiyah yang disarikan dari Al-Qur'an, Sunnah, dan biografi para sahabat Nabi ﷺ, dirancang untuk memetakan arah karya peradaban santri ([[Bakat]]).
-* **Tamyiz (تَمْيِيز):** Fase kedua usia nabawiyah (usia 7–10 tahun). Gerbang melek nalar dan pembiasaan shalat (*amr* ~5.000 kali pengulangan) melalui dialog persuasif [[Bahasa Lisan]] tanpa ancaman pukulan ([[Tamyiz]]).
-* **Tangki Cinta:** Metafora ruang kebutuhan emosional dasar anak akan rasa aman, penerimaan utuh, dan kasih sayang yang wajib diisi penuh oleh kedua orang tua terutama pada fase usia 0–7 tahun ([[Tangki Cinta]]).
-* **Tawaadhu' (تَوَاضُع):** Pilar bakat TB-40 ke-40 (rumpun Melayani). Kerendahan hati yang tulus, tidak merasa lebih mulia dari orang lain, dan selalu siap menerima kebenaran dari siapa pun yang membawanya ([[40-tawaadhu]]).
-* **Tazkiyatun Nafs (تَزْكِيَةُ النَّفْسِ):** Proses penyucian jiwa dari kotoran syahwat dan penyakit batin (melalui fase *Takhalli* / pengosongan dosa dan *Tahalli* / penghiasan dengan amal shalih) ([[Tazkiyatun Nafs]]).
-* **Thufulah (طُفُولَة):** Fase pertama usia nabawiyah (usia 0–7 tahun). Masa pengisian penuh tangki cinta, kelekatan rasa dengan ibu dan ayah, serta eksplorasi bermain bebas tanpa beban taklif formal ([[Thufulah]]).
 
----
+<a id="t"></a>
+
+* **Ta'awun** — Ta’aawun (التَّعَاوُن), menjalin kerja sama untuk mencapai tujuan bersama. Ta’awun sebagai alias. Nomor 25 dan rumpun Bekerja Sama adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. [[25-taaawun]]
+* **Tafrith** — Tafrith adalah kelalaian atau kekurangan dalam mengamalkan kadar akhlak yang semestinya.
+* **Tafsir Bakat 40** — Tafsir Bakat (TB-40), metode tafsir bakat berdasarkan 40 sifat mulia yang bersumber dari Al-Qur’an dan Sunnah. Syukur tidak dijumpai sebagai entri pilar dalam shard. Khidmah terbukti sebagai nama rumpun Melayani. Verifikasi daftar resmi utuh sebelum menetapkan keanggotaan. [[Bakat]]
+* **Tamyiz** — Fase 7–10 tahun, masa emas Karakter Belajar. Beri rujukan tersendiri untuk pembiasaan salat. [[Bahasa Lisan]] · [[Tamyiz]]
+* **Tangki Cinta** — Metafora rasa disayangi dalam pembahasan Bahasa Hati dan pengaruh sosial. [[Tangki Cinta]]
+* **Tawaadhu'** — Tawaadhu’ (التَّوَاضُع), rendah hati dan tidak mencari penonjolan kelebihan diri. Nomor 40 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. [[40-tawaadhu]]
+* **Tawakkal** — Tawakkal adalah bersandar kepada Allah dalam menjalani ikhtiar. Tahan atribusi khusus PKN.
+* **Tazkiyatun Nafs** — Penyucian jiwa, termasuk membersihkan keburukan dan menghiasi diri dengan kebaikan; tauhid, doa, tadabur dan teladan termasuk kuncinya. [[Tazkiyatun Nafs]]
+* **TDK** — Temu Diskusi dan Komunikasi.
+* **Teladan Sahabat** — Teladan yang diambil dari kehidupan para sahabat. [[Bakat]]
+* **Thufulah** — Fase sejak lahir hingga batas usia 7, masa emas penumbuhan Karakter Iman. Usia 2 dicatat dalam uraian dalil. [[Thufulah]]
+* **Tiga Kondisi Jiwa** — Tiga kondisi pada satu jiwa yang dapat berubah, yaitu ammarah, lawwamah, dan muthmainnah.
 
 ### U
-* <a id="u"></a>**Ulfah (أُلْفَة):** Pilar bakat TB-40 ke-26 (rumpun Bekerja Sama). Daya rekat sosial yang kuat, kemampuan merangkul aneka perbedaan, dan kecakapan menyatukan hati manusia dalam ikatan ukhuwah islamiyah ([[26-ulfah]]).
-* **Uswah Sahabat:** Keteladanan konkret para sahabat Rasulullah ﷺ (*Shahabatun Nabi*) yang dijadikan model rujukan penerapan pilar-pilar karakter dan bakat nabawiyah dalam kehidupan nyata ([[Bakat]]).
 
----
+<a id="u"></a>
+
+* **Ulfah** — Ulfah (الأُلْفَة), menjalin keakraban dan menyatukan orang dalam hubungan baik. Nomor 26 dan rumpun Bekerja Sama adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 38 TB-40, rumpun Bekerja Sama. [[26-ulfah]]
 
 ### W
-* <a id="w"></a>**Wafaa' (وَفَاء):** Pilar bakat TB-40 ke-28 (rumpun Melayani). Kesetiaan tinggi, loyalitas pada ikatan janji dan ukhuwah, serta selalu membalas kebaikan orang lain dengan berlipat ganda ([[28-wafaa]]).
-* **Waqaar (وَقَار):** Pilar bakat TB-40 ke-04 (rumpun Bekerja Keras). Ketenangan sikap yang berwibawa, keagungan gerak-gerik, dan kemampuan menjaga kehormatan diri dalam segala situasi ([[04-waqaar]]).
 
----
+<a id="w"></a>
 
-### Z
-* <a id="z"></a>**Zonasi Al-Hima (الْحِمَى):** Konsep pembagian wilayah batasan perilaku pengasuhan yang diadaptasi dari hadits tanah larangan (*Al-Hima*):
-  - 🟢 **Zona Hijau (Leluasa):** Wilayah kebebasan fitrah, bermain, dan kreasi anak yang tidak boleh diintervensi berlebihan.
-  - 🟡 **Zona Kuning (Waspada & Dialog):** Wilayah perilaku berisiko atau adab yang belum sempurna; ditangani melalui pengawasan hangat dan dialog persuasif [[Bahasa Lisan]].
-  - 🔴 **Zona Merah (Larangan Mutlak):** Wilayah bahaya fatal fisik atau pelanggaran syariat tegas; ditangani melalui ketegasan proteksi [[Bahasa Tangan]] seketika ([[Batas Toleransi]]).
+* **Wafaa'** — Wafaa’ (الوَفَاء), kesetiaan dalam memelihara dan menunaikan ikatan atau janji. Nomor 28 dan rumpun Melayani adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. [[28-wafaa]]
+* **Waqaar** — Waqaar (الوَقَار), sikap tenang dan berwibawa. Nomor 04 dan rumpun Bekerja Keras adalah klaim glosarium yang perlu dicocokkan dengan peta berlabel. Butir 40 TB-40, rumpun Bekerja Keras. [[04-waqaar]]
 
----
-
-<!-- ========================================================================== -->
-<!-- ZONA 3: NAVBOX HUBUNGAN ANTAR-SEKTOR WIKI                                  -->
-<!-- ========================================================================== -->
-
-<div class="wiki-navbox">
-  <div class="wiki-navbox-title">Navigasi Utama Manhaj Pendidikan Karakter Nabawiyah (PKN)</div>
-  <div class="wiki-navbox-group">
-    <div class="wiki-navbox-label">Pintu Masuk & Indeks</div>
-    <div class="wiki-navbox-links">
-      [[Home|Beranda Utama]] • [[Peta Navigasi Wiki PKN|Peta Navigasi]] • [[Glosarium Istilah Karakter Nabawiyah|Glosarium Resmi]] • [[FAQ Ringkas]] • [[Referensi Kajian Video]]
-    </div>
-  </div>
-  <div class="wiki-navbox-group">
-    <div class="wiki-navbox-label">Kaidah & Elemen</div>
-    <div class="wiki-navbox-links">
-      [[4 Kaidah Implementasi]] • [[Prinsip Tadarruj]] • [[4 Elemen Implementasi]] • [[8 Standar Implementasi PKN]] • [[Panduan RPP dan Observasi Lapangan]]
-    </div>
-  </div>
-  <div class="wiki-navbox-group">
-    <div class="wiki-navbox-label">Sektor Arsitektur PKN</div>
-    <div class="wiki-navbox-links">
-      [[00 - Master Arsitektur PKN|00 Master Hub]] • [[01 - Komponen & Kurikulum PKN|01 Kurikulum]] • [[02 - Metode & Pendekatan Fisik-Ruh|02 Metode Fisik-Ruh]] • [[03 - Peran Pembelajaran & Model|03 Model Belajar]] • [[04 - Peran Pendidik & Kedisiplinan|04 Kedisiplinan]] • [[05 - Jejak Pendidik & Target|05 Target Santri]] • [[06 - Implementasi & Rantai Kausalitas|06 Kausalitas Amal]]
-    </div>
-  </div>
-  <div class="wiki-navbox-group">
-    <div class="wiki-navbox-label">4 Fase Usia Nabawiyah</div>
-    <div class="wiki-navbox-links">
-      [[Perkembangan|4 Fase Usia]] • [[Thufulah|Fase Thufulah (0–7 Th)]] • [[Tamyiz|Fase Tamyiz (7–10 Th)]] • [[Murahaqah|Fase Murahaqah (10–15 Th)]] • [[Syabab|Fase Syabab (15+ Th)]]
-    </div>
-  </div>
-  <div class="wiki-navbox-group">
-    <div class="wiki-navbox-label">Tiga Bahasa & Metode</div>
-    <div class="wiki-navbox-links">
-      [[Metode Mendidik]] • [[Bahasa Hati]] • [[Bahasa Lisan]] • [[Bahasa Tangan]] • [[Tangki Cinta]] • [[Batas Toleransi]] • [[Imunitas Sosial]] • [[Koneksi Sebelum Koreksi]]
-    </div>
-  </div>
-  <div class="wiki-navbox-group">
-    <div class="wiki-navbox-label">Tafsir Bakat 40 (TB-40)</div>
-    <div class="wiki-navbox-links">
-      [[Bakat]] • [[Panduan Asesmen dan Observasi TB40]] • [[Bekerja Keras]] • [[Bekerja Sama]] • [[Berpikir]] • [[Berperasaan]] • [[Memerintah]] • [[Melayani]]
-    </div>
-  </div>
-</div>
-
-<!-- ========================================================================== -->
-<!-- ZONA 4: TAKHRIJ, REFERENSI LITERATUR & METADATA EDITORIAL                  -->
-<!-- ========================================================================== -->
-
-## Takhrij & Referensi Literatur
+## Referensi Literatur
 
 1. **Buku Rujukan Utama Metode PKN (Karya Ustadz Abdul Kholiq):**
    - *Pendidikan Karakter Nabawiyah:* Epistemologi Insan, Ruh, Jasad, Nafs, dan Kerangka Fitrah.

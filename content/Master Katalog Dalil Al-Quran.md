@@ -53,9 +53,9 @@ Katalog ini memetakan ayat menurut tema Wiki PKN. Setiap callout memuat nas, ter
 - [**Bekerja Keras.md**](#-page-bekerja-kerasmd): *Sub-Bakat Bekerja Keras: Daya Tahan, Ketekunan Beramal (Itqan), dan Pantang Menyerah* (3 Ayat)
 - [**Berpikir.md**](#-page-berpikirmd): *Sub-Bakat Berpikir: Hikmah, Logika Ilmiah, Firasat Tajam, dan Tadabbur Mendalam* (3 Ayat)
 - [**Berperasaan.md**](#-page-berperasaanmd): *Sub-Bakat Berperasaan: Kepekaan Nurani, Empati Mendalam, Menjaga Kehormatan Batin (Qalbun Salim)* (3 Ayat)
-- [**Memerintah.md**](#-page-memerintahmd): *Sub-Bakat Memengaruhi: Kepemimpinan Adil, Keberanian Moral (Syaja'ah), Integritas, dan Tanggung Jawab* (3 Ayat)
+- [**Memengaruhi.md**](#-page-memerintahmd): *Sub-Bakat Memengaruhi: Kepemimpinan Adil, Keberanian Moral (Syaja'ah), Integritas, dan Tanggung Jawab* (3 Ayat)
 - [**Bekerja Sama.md**](#-page-bekerja-samamd): *Sub-Bakat Bekerja Sama: Sinergi Amal, Solidaritas Jama'ah, Tolong Menolong dalam Kebaikan* (3 Ayat)
-- [**Melayani.md**](#-page-melayanimd): *Sub-Bakat Melayani: Karakter Khidmah, Itsar (Mendahulukan Orang Lain), Kedermawanan, dan Keikhlasan* (3 Ayat)
+- [**Melayani.md**](#-page-melayanimd): *Tema adab pelayanan (khidmah), kedermawanan, dan keikhlasan, serta bakat Itsaar (mendahulukan orang lain)* (3 Ayat)
 - [**Panduan Asesmen dan Observasi TB40.md**](#-page-panduan-asesmen-dan-observasi-tb40md): *Metodologi Asesmen Bakat Nabawiyah: Menemukan Syakilah Insan, Menghargai Keragaman Potensi, dan Alokasi Peran Kekhalifahan* (2 Ayat)
 
 ### 5. Fase Perkembangan Usia Nabawiyah
@@ -672,7 +672,7 @@ Katalog ini memetakan ayat menurut tema Wiki PKN. Setiap callout memuat nas, ter
 ---
 
 <a id='page-memerintahmd'></a>
-### 16. 📄 `Memerintah.md`
+### 16. 📄 `Memengaruhi.md`
 **Tema Pokok Bahasan:** Sub-Bakat Memengaruhi: Kepemimpinan Adil, Keberanian Moral (Syaja'ah), Integritas, dan Tanggung Jawab
 
 > [!quote] Dalil Al-Qur'an 1: QS. Shad: 26
@@ -747,7 +747,7 @@ Katalog ini memetakan ayat menurut tema Wiki PKN. Setiap callout memuat nas, ter
 
 <a id='page-melayanimd'></a>
 ### 18. 📄 `Melayani.md`
-**Tema Pokok Bahasan:** Sub-Bakat Melayani: Karakter Khidmah, Itsar (Mendahulukan Orang Lain), Kedermawanan, dan Keikhlasan
+**Tema Pokok Bahasan:** Tema adab pelayanan (khidmah), kedermawanan, dan keikhlasan, serta bakat Itsaar (mendahulukan orang lain)
 
 > [!quote] Dalil Al-Qur'an 1: QS. Al-Hasyr: 9
 > **Naskah Ayat:**  

@@ -12,7 +12,7 @@ tags:
   - gontor
   - kh_abdullah_syukri_zarkasyi
   - ruhul_mudarris
-description: "Kaidah Pedagogis KH. Abdullah Syukri Zarkasyi dalam Manhaj PKN: trilogi hierarki pendidikan (Materi, Metode, Guru, dan Ruhul Mudarris) serta integrasinya dengan konsep Guru Manusia."
+description: "Kaidah Pedagogis KH. Abdullah Syukri Zarkasyi dalam Metode PKN: trilogi hierarki pendidikan (Materi, Metode, Guru, dan Ruhul Mudarris) serta integrasinya dengan konsep Guru Manusia."
 ---
 
 <!-- ========================================================================== -->
@@ -40,7 +40,7 @@ description: "Kaidah Pedagogis KH. Abdullah Syukri Zarkasyi dalam Manhaj PKN: tr
       <div style="font-size: 1.6rem; font-weight: 700; margin-bottom: 0.35rem;">رُوحُ الْمُدَرِّسِ</div>
       <div style="font-weight: 600; font-size: 0.9rem; color: rgb(241, 245, 249);">Trilogi Hierarki Kaidah Pedagogis</div>
     </div>
-    <div class="wiki-infobox-caption">Pondok Modern Darussalam Gontor & Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Pondok Modern Darussalam Gontor & Metode PKN</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -77,7 +77,7 @@ description: "Kaidah Pedagogis KH. Abdullah Syukri Zarkasyi dalam Manhaj PKN: tr
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
 > **Hakikat Konsep:** **Kaidah Pedagogis KH. Abdullah Syukri Zarkasyi** adalah trilogi aksioma pendidikan Islam. Kaidah ini merumuskan hierarki pengaruh pembelajaran ke dalam empat tingkatan berjenjang: **Materi (*Al-Māddah*)**, **Metode (*Ath-Tharīqah*)**, **Pendidik (*Al-Mudarris*)**, dan **Jiwa Pendidik (*Rūhul Mudarris*)**.
 > * **Hierarki Dampak:** Materi pembelajaran itu penting. Namun, metode jauh lebih penting daripada materi. Metode itu penting. Namun, sosok guru jauh lebih penting daripada metode. Guru itu penting. Namun, **jiwa guru (*rūhul mudarris*) jauh lebih penting dari guru itu sendiri**.
-> * **Konvergensi Manhaj PKN:** Trilogi ini diserap ke dalam konsep **Guru Manusia** karya Ustadz Abdul Kholiq. Transformasi adab anak tidak bermula dari kecanggihan silabus administratif. Perubahan adab lahir dari kesucian niat, keteladanan hidup (*qudwah hasanah*), serta munajat ruhani pendidik di hadapan Allah Ta'ala.
+> * **Konvergensi Metode PKN:** Trilogi ini diserap ke dalam konsep **Guru Manusia** karya Ustadz Abdul Kholiq. Transformasi adab anak tidak bermula dari kecanggihan silabus administratif. Perubahan adab lahir dari kesucian niat, keteladanan hidup (*qudwah hasanah*), serta munajat ruhani pendidik di hadapan Allah Ta'ala.
 
 Krisis terbesar dalam ekosistem pendidikan modern berakar pada disorientasi hierarki. Kurikulum dan materi kerap dijejalkan secara mekanis laksana memasang program komputer ke otak anak. Sementara itu, jiwa pendidik tereduksi menjadi sekadar operator kelas yang terbebani urusan administratif. KH. Abdullah Syukri Zarkasyi merumuskan kaidah ini guna mengembalikan ruh pendidikan Islam kepada fitrahnya. Keikhlasan kalbu dan pancaran adab seorang pendidik menempati kedudukan tertinggi. Dari sanalah mengalir keberkahan ilmu ke dalam dada para santri.
 
@@ -121,12 +121,12 @@ Hierarki ini membagi dinamika pendidikan ke dalam tiga dialektika komparatif yan
 ### A. Kaidah I: Materi vs. Metode (*Al-Māddah vs Ath-Tharīqah*)
 *Al-Māddatu muhimmah wa lākinnath-tharīqata ahammu minal māddah*. Materi ilmu adalah nutrisi bagi akal, hukum syariat bagi amal, dan pengetahuan bagi peradaban. Tanpa materi yang shahih dan bermanfaat, proses belajar kehilangan substansi. Namun, betapapun mulianya suatu materi, jika disampaikan dengan metode yang kaku, materi tersebut akan memicu kejenuhan. Beban di luar batas kesiapan anak dapat membuat fitrah menolak ilmu itu sendiri.
 
-Metode adalah jembatan penghubung antara hakikat ilmu dengan kesiapan jiwa santri. Metode nabawiyah menuntut dialog interaktif, perumpamaan (*amtsal*), pengamatan alam nyata, serta pentahapan yang berirama (*Prinsip Tadarruj*). Para ulama salaf mengibaratkan hal ini dengan hidangan lezat. Makanan bermutu tinggi yang disajikan secara kasar hanya akan membuat orang lapar enggan menyentuhnya.
+Sebagai sintesis redaksi, pendidik dapat memilih cara belajar dan contoh yang sesuai dengan fase perkembangan anak.
 
 ### B. Kaidah II: Metode vs. Guru (*Ath-Tharīqah vs Al-Mudarris*)
 *Ath-Tharīqatu muhimmah wa lakinnal mudarrisa ahammu minath-tharīqah*. Metode secanggih apa pun hanyalah instrumen mati. Efektivitas sebuah metode ditentukan sepenuhnya oleh sosok manusia yang menggerakkannya. Kurikulum terbaik di tangan pendidik yang pemarah akan berubah menjadi rutinitas mekanis yang dingin. Sebaliknya, metode sederhana di tangan pendidik yang berwibawa dan penuh antusiasme akan menggugah nalar dan rasa para santri.
 
-Guru adalah kurikulum yang berjalan (*al-manhaj al-mutaharrik*). Murid menyerap getaran ketenangan, kerapian, ketepatan waktu, dan tutur kata guru sebelum mencerna teks pelajaran. Hubungan rasa aman dan keterikatan emosional mendahului transfer instruksi (*koneksi sebelum koreksi*). Jika integritas moral guru rapuh, metode terbaik pun tidak mampu menyelamatkan martabat proses pendidikan.
+Dalam pembacaan redaksi, teladan guru dapat dihubungkan dengan Bahasa Hati, yakni menunjukkan cinta tanpa syarat melalui akhlak mulia.
 
 ### C. Kaidah III: Guru vs. Jiwa Guru (*Al-Mudarris vs Rūhul Mudarris*)
 *Al-Mudarrisu muhimmun wa lākinna rūhal mudarrisi ahammu minal mudarris*. Inilah puncak dari seluruh bangunan pedagogis. Sosok guru yang cerdas, fasih berbicara, dan berpenampilan rapi tetap belum mencukupi jika kalbunya hampa dari keikhlasan lillahi ta'ala. *Rūhul mudarris* adalah kedalaman spiritual pendidik. Hal ini mencakup kebersihan hati dari riya' dan sum'ah.

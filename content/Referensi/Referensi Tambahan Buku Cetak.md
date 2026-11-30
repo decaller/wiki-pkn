@@ -21,7 +21,7 @@ tags:
 ![[assets/banners/banner_katalog_quran.webp]]
 *Gambar: Khazanah Pustaka Rujukan Utama, Buku Resmi Metode PKN, dan Literatur Turats Klasik*
 
-> [!info] Landasan Rujukan Utama Manhaj PKN & SOTAB
+> [!info] Landasan Rujukan Utama Metode PKN & SOTAB
 > Seluruh rekonstruksi konseptual, panduan pedagogis, rubrik observasi bakat, dan instrumen kurikulum dalam Wiki PKN berakar secara kokoh pada **delapan buku rujukan utama** yang disusun oleh perumus manhaj, **Ustadz Abdul Kholiq**, bersama jejaring lembaga **Pendidikan Karakter Nabawiyah (PKN)** dan **SOTAB HEBAT (Sekolah Orang Tua Ayah Bunda Hebat)**.  
 > 
 > Naskah-naskah ini memadukan kemurnian dalil wahyu Al-Qur'an dan As-Sunnah, atsar para sahabat radhiyallahu 'anhum, karya para ulama mu'tabar (*turats*), serta instrumen terapan lapangan yang telah teruji di berbagai sekolah karakter dan komunitas parenting Islam.
@@ -39,8 +39,8 @@ Untuk mendapatkan pemahaman yang utuh, mendalam, dan bersanad mengenai implement
 | No | Judul Buku & Tautan Ulasan Ensiklopedis | Penulis / Penerbit | Domain & Fokus Manhaj | Relevansi Artikel Wiki |
 | :---: | :--- | :--- | :--- | :--- |
 | **1** | [[Review Buku Pendidikan Karakter Nabawiyah|📖 Buku Pendidikan Karakter Nabawiyah]] | Ustadz Abdul Kholiq / PKN | Pondasi Epistemologi, Hakikat Insan, Tiga Kondisi Jiwa & Roadmap Fitrah | [[PKN Blueprint Arsitektur Sistem]], [[Insan]], [[Fitrah (Karakter)]] |
-| **2** | [[Review Buku Tafsir Bakat|🎯 Buku Tafsir Bakat]] | Ustadz Abdul Kholiq / PKN | Taksonomi 40 Pilar Bakat Nabawiyah (TB40), Rukun 3A & Uswah Sahabat | [[Bakat]], [[Panduan Asesmen dan Observasi TB40]], [[Bekerja Keras]] |
-| **3** | [[Review Buku Recovery Berbasis Fitrah|🌱 Buku Recovery Berbasis Fitrah]] | Ustadz Abdul Kholiq / PKN | Terapi Batin, Pemulihan Luka & Hutang Pengasuhan, Metodologi Tadarruj | [[Recovery]], [[Luka dan Hutang Pengasuhan]], [[Bahasa Hati]] |
+| **2** | [[Review Buku Tafsir Bakat|🎯 Buku Tafsir Bakat]] | Ustadz Abdul Kholiq / PKN | Taksonomi 40 Pilar Bakat Nabawiyah (TB40), sukA, bisA, bergunA dan teladan sahabat | [[Bakat]], [[Panduan Asesmen dan Observasi TB40]], [[Bekerja Keras]] |
+| **3** | [[Review Buku Recovery Berbasis Fitrah|🌱 Buku Recovery Berbasis Fitrah]] | Ustadz Abdul Kholiq / PKN | Pemulihan luka dan utang pengasuhan dengan memperhatikan fase perkembangan anak | [[Recovery]], [[Luka dan Hutang Pengasuhan]], [[Bahasa Hati]] |
 | **4** | [[Review Buku Kurikulum Sekolah Karakter Islam|🏫 Buku Kurikulum Sekolah Karakter Islam]] | Ustadz Abdul Kholiq / PKN | Integrasi Kurikulum Berbasis Peristiwa, Desain RPP, Proyek Adab Sekolah | [[Kurikulum Kemandirian Berbasis Maqashid Syariah]], [[Panduan RPP dan Observasi Lapangan]] |
 | **5** | [[Review Buku Menumbuhkan Kesadaran Beramal|🕌 Buku Menumbuhkan Kesadaran Beramal]] | Ustadz Abdul Kholiq / PKN | Fondasi Ibadah Mandiri, Shalat Barometer Jiwa, Menolak Kepatuhan Semu | [[index|Beranda Wiki PKN]], [[Tamyiz]], [[Disiplin Positif PKN]] |
 | **6** | [[Review Buku Panduan Implementasi Standar PKN|📏 Buku Panduan Implementasi Standar]] | Ustadz Abdul Kholiq / PKN | Standar Operasional Kelembagaan (Standar 11/2024), Klausul 5–13 | [[8 Standar Implementasi PKN]], [[Kaidah Implementasi di Berbagai Lembaga]] |
@@ -68,7 +68,7 @@ Untuk mendapatkan pemahaman yang utuh, mendalam, dan bersanad mengenai implement
 * **Instrumen Tes Online Resmi:** [tafsirbakat.com](https://tafsirbakat.com/) (Asesmen Mandiri & Pemetaan 40 Bakat)  
 * **Platform Alternatif (Pengembangan):** [tb40.insanmustaqbal.or.id](https://tb40.insanmustaqbal.or.id/) (Aplikasi TB40 Insan Mustaqbal)  
 * **Intisari & Ruang Lingkup:**  
-  Buku panduan ensiklopedis yang mengurai taksonomi **Tafsir Bakat 40 (TB-40)** secara tuntas. Mengkorelasikan 2 energi sosial (*As-Sirr* / Introvert & *Al-'Alaniyah* / Extrovert) dan 3 potensi jiwa (Karsa, Cipta, Rasa) menjadi 6 rumpun bakat utama (*Bekerja Keras, Berpikir, Berperasaan, Memerintah, Bekerja Sama, Melayani*) serta 40 pilar karakter nabawiyah. Dilengkapi pemetaan profil sahabat Nabi ﷺ sebagai prototipe kepribadian, rumus **Rukun 3A** (*Alami, Acuhkan kelemahan minor, Asah kekuatan dominan*), serta rubrik pencegahan ekstrem *tafrith* (lalai) vs *ifrath* (berlebih).
+  Buku panduan ensiklopedis yang mengurai taksonomi **Tafsir Bakat 40 (TB-40)** secara tuntas. Mengkorelasikan 2 energi sosial (*As-Sirr* / Introvert & *Al-'Alaniyah* / Extrovert) dan 3 potensi jiwa (Karsa, Cipta, Rasa) menjadi 6 rumpun bakat utama (*Bekerja Keras, Berpikir, Berperasaan, Memengaruhi, Bekerja Sama, Melayani*) serta 40 pilar karakter nabawiyah. Dilengkapi pemetaan profil sahabat Nabi ﷺ sebagai prototipe kepribadian, rumus **Rukun 3A** (*sukA, bisA, bergunA*), serta rubrik pencegahan ekstrem *tafrith* (lalai) vs *ifrath* (berlebih).
 * **Topik Kunci Terkait di Wiki:** [[Bakat]], [[Panduan Asesmen dan Observasi TB40]], [[Pangkalan Data TB-40 (Bases)|TB40 Bases]], 6 Rumpun Bakat, dan 40 Catatan Pilar Karakter.
 
 ---

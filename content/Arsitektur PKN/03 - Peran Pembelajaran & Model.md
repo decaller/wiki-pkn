@@ -70,7 +70,7 @@ aliases:
     </tr>
     <tr>
       <th>Bagan Kanvas</th>
-      <td>[[03 - Peran Pembelajaran & Model.canvas]]</td>
+      <td>[[canvas/Arsitektur PKN/03 - Peran Pembelajaran & Model.canvas]]</td>
     </tr>
   </table>
 </div>
@@ -160,7 +160,7 @@ Setiap potensi fitrah manusia memiliki kecenderungan polarisasi kutub (Introvert
 | **Lawwamah**<br/>*(Dimensi Akal / Nalar Kritis Sedang)* | **Berpikir Analitis**, Teliti, Periset Mendalam | **Bekerja Sama**, Membangun Jaringan, Komunikator Ulung | **Syubhat Harta & Keserakahan**<br/>(Manipulasi, riba, mengejar laba bathil) | Memperdalam Fiqh Muamalah, sifat [[Lawwamah|Wara']], dan qana'ah terhadap rizki |
 | **Muthmainnah**<br/>*(Dimensi Qalb / Kepekaan Hati Halus)* | **Berperasaan Peka**, Empati Tinggi, Syahdu Merenung | **Melayani Sesama**, Dermawan, Pengasuh Penuh Cinta | **Syahwat Asmara & Kerapuhan Batin**<br/>(Bucin, cinta buta, histeria emosional) | Menegakkan adab [[13-iffah|Iffah]], *Ghadhdhul Bashar*, dan taqwa kepada batas mahram |
 
-> 🧭 **Kaidah Emas Asesmen TB-40:** Manhaj PKN tidak berfokus menambal kelemahan anak hingga ia rata-rata air di semua bidang. Manhaj ini memfokuskan 80% energi untuk **melejitkan 6 Bakat Terkuat** anak agar menjadi karya keunggulan ummah, sementara kelemahannya disiasati melalui kemitraan tim nabawi (rujukan: [[Kuisioner Asesmen 40 Bakat Nabawiyah]]).
+> 🧭 **Kaidah Emas Asesmen TB-40:** Metode PKN tidak berfokus menambal kelemahan anak hingga ia rata-rata air di semua bidang. Manhaj ini memfokuskan 80% energi untuk **melejitkan 6 Bakat Terkuat** anak agar menjadi karya keunggulan ummah, sementara kelemahannya disiasati melalui kemitraan tim nabawi (rujukan: [[Kuisioner Asesmen 40 Bakat Nabawiyah]]).
 
 ---
 
@@ -212,7 +212,7 @@ Pendidikan Karakter Nabawiyah memandang alam terbuka sebagai ruang kelas terbaik
    Pendidik menyediakan lingkungan alamiah yang kaya stimulasi sensori. Tidak ada buku teks akademis; orang tua mencontohkan adab makan, shalat, dan kasih sayang binatang di depan mata anak.
 2. **Fase Tajribah (Usia 7–10 Th):**
    Menyediakan bengkel kriya sederhana, kebun bercocok tanam, dan arena tantangan fisik. Mengajak anak melakukan 50+ eksperimen sains langsung di alam terbuka sambil mengamati kecenderungan bakat alaminya.
-3. **Fase Tafkir (Usia 10–14 Th):**
+3. **Fase Tafkir (Usia 10 tahun–baligh, batas maksimal baligh 15 tahun):**
    Menantang santri menyelesaikan proyek sosial kemasyarakatan (misal: merancang penjernih air untuk warga, mengelola agribisnis santri mandiri) seraya menanamkan pemahaman hukum fiqih halal-haram.
 
 ---

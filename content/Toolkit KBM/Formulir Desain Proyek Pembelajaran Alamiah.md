@@ -65,7 +65,7 @@ tags:
 </div>
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Formulir Desain Proyek Pembelajaran Alamiah** adalah panduan operasional bagi pendidik untuk merancang kegiatan belajar yang berakar langsung pada realitas empiris santri. Manhaj PKN menegaskan bahwa pembentukan karakter sejati hanya terjadi ketika anak bergulat dengan tantangan dunia nyata.
+> **Formulir Desain Proyek Pembelajaran Alamiah** membantu pendidik memilih kegiatan sehari-hari yang memberi anak kesempatan untuk mencoba, berlatih, dan melihat manfaat pekerjaannya.
 > * **Dua Pintu Realitas:** Pembelajaran diorganisasi melalui dua pintu. Pintu A adalah Proyek Terencana seperti pasar muamalah halal dan instalasi kompos madrasah. Pintu B adalah Respon Peristiwa Spontan seperti penyelesaian perselisihan asrama atau penanganan fasilitas yang rusak.
 > * **Distribusi Peran TB-40:** Tim santri disusun berdasarkan pemetaan fitrah bakat (Qiyadah, Tafakkur, Himmah, dan Fashahah). Setiap anak berkontribusi optimal sesuai potensi yang dianugerahkan Allah kepadanya.
 
@@ -149,7 +149,7 @@ III. INTEGRASI TIGA PILAR MANHAJ
 │ PILAR KURIKULUM         │ DESKRIPSI TARGET PEMBELAJARAN & PEMBINAAN JIWA               │
 ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
 │ 1. Pilar Iman & Tauhid  │ Hubungan proyek dengan tauhid rububiyah, tawakkal, dan niat │
-│                         │ khidmah lillahi ta'ala.                                      │
+│                         │ khidmah sebagai orientasi niat dan adab.                                      │
 │                         │ Dalil Rujukan: [QS. ................. / HR. ................]│
 ├─────────────────────────┼──────────────────────────────────────────────────────────────┤
 │ 2. Pilar Ibadah & Syariat│ Hukum fiqh praktis yang dipelajari dan diamalkan santri     │
@@ -228,7 +228,7 @@ III. INTEGRASI TIGA PILAR
 • Pilar Iman     : Mengimani bahwa rezeki berada di tangan Allah, menanamkan rasa takut 
                    mengurangi timbangan (*Khasyyah*), dalil QS. Al-Muthaffifin: 1–3.
 • Pilar Ibadah   : Mempraktikkan fiqh jual beli (ijab-qabul, syarat sah barang, khiyar).
-• Pilar Adab     : *Shidq* (Jujur mutu barang), *Juud* (Dermawan menakar), *Basyaasyah* (Murah senyum).
+• Nilai Adab     : *Shidq* (Jujur mutu barang), *Juud* (Dermawan menakar), *Basyaasyah* (Murah senyum).
 
 IV. DISTRIBUSI PERAN TB-40
 • Koordinator (Qiyadah)  : Umar Faruq (Mengatur zonasi stand bazar dan ketertiban waktu).
@@ -264,7 +264,7 @@ III. INTEGRASI TIGA PILAR
 • Pilar Iman     : Menghayati sifat Allah Al-Quddus (Maha Suci) dan menjaga amanah bumi, 
                    dalil hadits *"Kebersihan itu sebagian dari iman"* (HR. Muslim).
 • Pilar Ibadah   : Membersihkan najis dan kotoran (*Thaharah*) serta adab membuang sampah.
-• Pilar Adab     : *Ta'awun* (Tolong menolong), *Khidmah* (Melayani asrama), *Shabr* (Sabar bau).
+• Nilai Adab     : *Ta'awun* (Tolong menolong), *Khidmah* (Melayani asrama), *Shabr* (Sabar bau).
 
 IV. DISTRIBUSI PERAN TB-40
 • Koordinator (Hazm)     : Hamzah (Memimpin pembagian regu angkut dan keselamatan kerja).

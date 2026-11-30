@@ -1,6 +1,6 @@
 ---
-title: "Panduan Fase Usia Anak & Tadarruj Nabawiyah"
-description: "Panduan pentahapan pendidikan karakter berdasarkan 4 rentang usia: 0–7 tahun (Thufulah), 7–10 tahun (Tamyiz), 10–15 tahun (Murahaqah), dan 15+ tahun (Baligh/Syabab)."
+title: "Panduan Fase Usia Anak"
+description: "Panduan pentahapan pendidikan karakter berdasarkan 4 rentang usia: 0–7 tahun (Thufulah), 7–10 tahun (Tamyiz), 10 tahun–baligh, batas maksimal baligh 15 tahun (Murahaqah), dan pasca-baligh (Baligh/Syabab)."
 aliases:
   - "Panduan Fase Usia"
   - "Fase Perkembangan Usia"
@@ -12,10 +12,10 @@ tags:
   - fase-usia
 ---
 
-# 🪜 Panduan Fase Usia Anak & Tadarruj Nabawiyah
+# 🪜 Panduan Fase Usia Anak
 
 > [!SUMMARY] ⚡ Ringkasan Eksekutif
-> Pendidikan Karakter Nabawiyah menolak pendekatan seragam (*one size fits all*). Pendidikan dijalankan secara bertahap (*tadarruj*) selaras dengan kesiapan fitrah anak melalui empat fase utama: **Thufulah (0–7 tahun)**, **Tamyiz (7–10 tahun)**, **Murahaqah (10–15 tahun)**, dan **Syabab / Aqil Baligh (15+ tahun)**.
+> Pendidikan Karakter Nabawiyah menolak pendekatan seragam (*one size fits all*). Pendidikan dijalankan secara bertahap selaras dengan kesiapan fitrah anak melalui empat fase utama: **Thufulah (0–7 tahun)**, **Tamyiz (7–10 tahun)**, **Murahaqah (10 tahun–baligh, batas maksimal baligh 15 tahun)**, dan **Syabab / Aqil Baligh (pasca-baligh)**.
 
 ---
 
@@ -26,9 +26,9 @@ Gunakan tabel pemetaan berikut untuk mengidentifikasi fokus tarbiyah dan metode 
 | Rentang Usia | Nama Fase | Karakteristik Fitrah | Metode Utama Nabawiyah | Rujukan Utama |
 |---|---|---|---|---|
 | **0–7 Tahun** | **Thufulah** (Masa Kanak-kanak Awal) | Jiwa murni, peniru ulung, tangki cinta harus penuh, belum memiliki nalar beban hukum. | **Bahasa Hati:** Kelembutan penuh kasih (*ar-rifq*), bermain bermakna, keteladanan visual. | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Perkembangan/Thufulah\|Fase Thufulah]] |
-| **7–10 Tahun** | **Tamyiz** (Masa Pembeda Baik & Buruk) | Mulai mampu membedakan manfaat dan madharat, nalar logis awal tumbuh. | **Bahasa Lisan:** Perintah shalat berulang (~5.000 kali pengulangan), dialog sebab-akibat. | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Perkembangan/Tamyiz\|Fase Tamyiz]] |
-| **10–15 Tahun** | **Murahaqah** (Masa Menjelang Dewasa) | Transisi fisik dan hormonal, pencarian jati diri, butuh ketegasan berwibawa. | **Bahasa Tangan:** Penegakan batas (*ta'dib*), pisah tempat tidur, musyawarah dua arah. | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Perkembangan/Murahaqah\|Fase Murahaqah]] |
-| **15+ Tahun** | **Syabab** (Masa Pemuda & Aqil Baligh) | Mukallaf (memikul hisab syariat penuh), mandiri, siap menjadi pemimpin umat. | **Kemitraan Amanah:** Pendelegasian tanggung jawab nyata, karya produktif, dakwah. | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Perkembangan/Syabab\|Fase Syabab]] |
+| **7–10 Tahun** | **Tamyiz** (Masa Pembeda Baik & Buruk) | Mulai mampu membedakan manfaat dan madharat, nalar logis awal tumbuh. | **Bahasa Lisan:** Perintah shalat berulang, dialog sebab-akibat. | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Perkembangan/Tamyiz\|Fase Tamyiz]] |
+| **10 tahun–baligh, batas maksimal baligh 15 tahun** | **Murahaqah** (Masa Menjelang Dewasa) | Anak mengalami perubahan fisik menuju baligh dan mulai memikul tanggung jawab dalam latihan sehari-hari. | **Bahasa Tangan:** Penegakan batas (*ta'dib*), pisah tempat tidur, musyawarah dua arah. | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Perkembangan/Murahaqah\|Fase Murahaqah]] |
+| **pasca-baligh** | **Syabab** (Masa Pemuda & Aqil Baligh) | Mukallaf (memikul hisab syariat penuh), mandiri, siap menjadi pemimpin umat. | **Kemitraan Amanah:** Pendelegasian tanggung jawab nyata, karya produktif, dakwah. | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Perkembangan/Syabab\|Fase Syabab]] |
 
 ---
 
@@ -55,7 +55,7 @@ Fase ini bermula saat anak genap berusia 7 tahun hijriyah, ditandai dengan perin
   * [[Dalil/dalil-perintah-shalat-usia-7-dan-10|Takhrij & Syarah Hadits Perintah Shalat 7 & 10 Tahun]]
   * [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Batas Toleransi|Memahami Batas Toleransi Kesalahan Anak]]
 
-### 3. Fase 10–15 Tahun (Murahaqah: Ketegasan Berwibawa & Musyawarah)
+### 3. Fase 10 tahun–baligh, batas maksimal baligh 15 tahun (Murahaqah: Ketegasan Berwibawa & Musyawarah)
 Rentang usia pra-baligh di mana anak mulai mengalami gejolak emosi dan kemandirian berpikir.
 * **Fokus Pendidikan:** Ketegasan batas syariat (*hududullah*), pembiasaan memikul konsekuensi, dan pemisahan tempat tidur saudara kandung (*tafriq fil madhaji'*).
 * **Pendampingan Figur Lawan Jenis (*Cross Gender*) untuk Target [[Imunitas Sosial]]:**
@@ -67,7 +67,7 @@ Rentang usia pra-baligh di mana anak mulai mengalami gejolak emosi dan kemandiri
   * [[Dalil/dalil-fase-murahaqah-musyawarah-ayah-anak|Kajian Dalil Musyawarah Ayah dan Anak]]
   * [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Imunitas Sosial|Pondasi Ketahanan Moral (Imunitas Sosial)]]
 
-### 4. Fase 15+ Tahun (Syabab: Kematangan Aqil Baligh)
+### 4. Fase pasca-baligh (Syabab: Kematangan Aqil Baligh)
 Fase ketika seorang anak telah mencapai tanda baligh biologis dan siap memikul taklif syar'i.
 * **Fokus Pendidikan:** Tidak lagi menempatkan anak sebagai "objek didik", melainkan sebagai rekan sejawat (*partner*). Pengasuhan bergeser menjadi pendampingan kemandirian finansial, karya, dan penyiapan pernikahan.
 * **Materi Terkait:**
@@ -86,4 +86,4 @@ Fase ketika seorang anak telah mencapai tanda baligh biologis dan siap memikul t
 ---
 
 > [!NOTE] Batasan Syar'i & Metodologis
-> Angka usia (0–7, 7–10, 10–15) adalah panduan pentahapan pendidikan pedagogis (*tadarruj*). Usia kronologis bukan penetap tunggal status baligh secara syar'i, yang tetap terikat pada tanda biologis (ihtilam/haidh). Kasus trauma pengasuhan berat di usia dewasa dialihkan ke panduan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Luka dan Hutang Pengasuhan/Recovery|Recovery Pengasuhan]].
+> Angka usia (0–7, 7–10, 10–15) adalah panduan pentahapan pendidikan pedagogis. Usia kronologis bukan penetap tunggal status baligh secara syar'i, yang tetap terikat pada tanda biologis (ihtilam/haidh). Kasus trauma pengasuhan berat di usia dewasa dialihkan ke panduan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Luka dan Hutang Pengasuhan/Recovery|Recovery Pengasuhan]].

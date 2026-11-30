@@ -142,7 +142,7 @@ Naskah dokumen standar resmi ini tersusun dalam **13 Bab/Klausul Utuh** yang mem
 - Mengintegrasikan rujukan primer wahyu (Al-Qur'an dan As-Sunnah), regulasi hukum pendidikan nasional Indonesia (UU Sisdiknas No. 20/2003, Standar Nasional Pendidikan), serta konsensus asatidz dalam Temu Lembaga PKN Nasional.
 
 ### Bab 4: Istilah dan Definisi
-- Menetapkan standardisasi glosarium resmi: hakikat *Fitrah*, tahapan *Thufulah, Tamyiz, Murahaqah, Syabab*, formula *Rukun 3A Bakat*, konsep *Tiga Bahasa Pendidik*, serta definisi operasional *Kepatuhan Batiniah*.
+- Menetapkan standardisasi glosarium resmi: hakikat *Fitrah*, tahapan *Thufulah, Tamyiz, Murahaqah, Syabab*, pengamatan bakat melalui *sukA, bisA, bergunA* (manual Rev 04, slide 71), konsep *Tiga Bahasa Pendidik*, serta definisi operasional *Kepatuhan Batiniah*.
 
 ### Bab 5: Konteks Lembaga / Organisasi
 - Mewajibkan setiap lembaga memetakan tantangan internal dan eksternal, profil latar belakang santri, ketersediaan sarana ramah fitrah, serta kesiapan budaya asatidz sebelum mencanangkan transformasi PKN.
@@ -214,7 +214,7 @@ Naskah dokumen standar resmi ini tersusun dalam **13 Bab/Klausul Utuh** yang mem
 
 ---
 
-## Refleksi Penerapan & Takhrij Rujukan
+## Refleksi Penerapan & Rujukan
 
 > [!info] Refleksi Lapangan: Jebakan Ketergantungan Figur Tunggal (Founder-Centric)
 > **Kondisi Faktual:** Banyak pondok pesantren dan sekolah alam Islam yang berkembang pesat saat sang kyai pendiri masih hidup, namun seketika hancur berantakan atau kehilangan arah fitrahnya saat kepemimpinan berganti kepada generasi penerus.  
@@ -257,7 +257,7 @@ Naskah dokumen standar resmi ini tersusun dalam **13 Bab/Klausul Utuh** yang mem
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>📚 Khazanah 8 Buku Rujukan Utama Manhaj PKN & SOTAB HEBAT</span>
+    <span>📚 Khazanah 8 Buku Rujukan Utama Metode PKN & SOTAB HEBAT</span>
     <a href="/Referensi/Referensi-Tambahan-Buku-Cetak">Katalog Pustaka Lengkap</a>
   </div>
   <div class="wiki-navbox-group">

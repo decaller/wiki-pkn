@@ -80,16 +80,16 @@ Salah satu temuan krusial dalam evaluasi lapangan adalah fenomena *burnout* guru
 * **Kepemimpinan Berbasis Kepercayaan:** Pelajari 7 pilar kepemimpinan amanah di [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Kepemimpinan Lembaga Berbasis Kepercayaan (BRAVING)|Kepemimpinan Lembaga Berbasis Kepercayaan (BRAVING)]].
 
 ### 4. Skala Prioritas Program Berbasis Maqashid Syariah & Matriks Manfaat-Mudarat
-Cegah penumpukan program kegiatan yang melelahkan guru dan santri tanpa dampak nyata. Gunakan matriks evaluasi di [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Prioritasi Program Lembaga Berbasis Maqashid Syariah|Prioritasi Program Lembaga Berbasis Maqashid Syariah]].
+Cegah penumpukan program kegiatan yang melelahkan guru dan santri tanpa dampak nyata. Gunakan matriks evaluasi di [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Prioritasi Program Lembaga Berbasis Maqashid Syariah|Prioritasi Program Lembaga Berbasis Maqashid Syariah]]. Adaptasi dalam konteks PKN dikembangkan oleh Harridi Ilman Tovid.
 
 ### 5. Inovasi Pedagogi Alamiah di Era AI
-Di tengah disrupsi teknologi digital, sekolah PKN memadukan pembelajaran konkret-piktorial-abstrak dan ruang eksplorasi mandiri. Pelajari panduannya di [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Metode Belajar Alamiah CPA dan Model Sandbox di Era AI|Metode Belajar Alamiah CPA dan Model Sandbox di Era AI]].
+Di tengah disrupsi teknologi digital, sekolah PKN memadukan pembelajaran konkret-piktorial-abstrak dan ruang eksplorasi mandiri. Pelajari panduannya di [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Metode Belajar Alamiah CPA dan Model Sandbox di Era AI|Metode Belajar Alamiah CPA dan Model Sandbox di Era AI]]. Adaptasi dalam konteks PKN dikembangkan oleh Harridi Ilman Tovid.
 
 ---
 
 ## 🏛️ Dokumentasi & Rekaman Workshop Batch 1
 
-Untuk melihat studi kasus nyata penerapan di sekolah (SMK PKBM Teknologi Mustaqbal, SD Raudhatul Ilmi, dan Ma'had Himmatul Ummah), akses dokumentasi lengkap:
+Untuk melihat ilustrasi kasus penerapan di sekolah (SMK PKBM Teknologi Mustaqbal, SD Raudhatul Ilmi, dan Ma'had Himmatul Ummah), akses dokumentasi lengkap:
 * 🎬 **Halaman Rekaman & Transkrip 11 Sesi:** [[Kajian Video/Workshop Manajemen Implementasi PKN Lembaga Batch 1|Workshop Manajemen Implementasi PKN Lembaga Batch 1 (06:47:21)]]
 * 📥 **Unduh E-Book Panduan Aksi Lembaga (PDF):** [Panduan Manajemen Implementasi PKN Batch 1](/assets/dokumen/Panduan_Manajemen_Implementasi_PKN_Batch_1.pdf)
 * 📜 **Unduh Transkrip Lengkap Percakapan (PDF):** [Transkrip Lengkap Workshop PKN Batch 1](/assets/dokumen/Transkrip_Lengkap_Manajemen_Implementasi_PKN_Batch_1.pdf)

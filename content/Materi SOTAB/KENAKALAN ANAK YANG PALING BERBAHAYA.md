@@ -53,11 +53,11 @@ sources:
     </tr>
     <tr>
       <th>Pendekatan</th>
-      <td>Fitrah & Manhaj EMISOL</td>
+      <td>Artikel SOTAB</td>
     </tr>
     <tr>
       <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
+      <td>Pendidikan anak</td>
     </tr>
     <tr>
       <th>Tingkat Otoritas</th>
@@ -128,7 +128,7 @@ Catatan kaki:
 > [!HADITH] Nas Hadits
 > إِنَّ أَخْوَفَ مَا أَخَافُ عَلَيْكُمُ الشِّرْكُ الأَصْغَرُ ». قَالُوا وَمَا الشِّرْكُ الأَصْغَرُ يَا رَسُولَ اللَّهِ قَالَ « الرِّيَاءُ
 >
-> Penjelasan dan rujukan: [[dalil-tazkiyah-takhalli-mengikis-riya-syirik-ashghar]].
+> Rujukan Tazkiyatun Nafs tentang pembersihan jiwa dari riya: [[dalil-tazkiyah-takhalli-mengikis-riya-syirik-ashghar]].
 
  
 
@@ -187,7 +187,7 @@ Join Whatsapp Grup
 
 ## Hubungan & Penautan Konsep
 - Kembali ke: [[Indeks Utama]] | [[Materi SOTAB]]
-- Terkait: [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi]] | [[Tazkiyatun Nafs]]
+- Terkait: [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]] | [[Tazkiyatun Nafs]]
 
 
 ---
@@ -209,7 +209,7 @@ Join Whatsapp Grup
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[Materi SOTAB|Daftar Materi SOTAB]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Recovery|Protokol Recovery]]
     </div>
   </div>
@@ -219,12 +219,12 @@ Join Whatsapp Grup
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, RUJUKAN DAN CATATAN SUMBER                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[Materi SOTAB]] — Indeks lengkap materi Sekolah Orang Tua Ayah Bunda Hebat.
-* [[Koneksi Sebelum Koreksi]] — Manhaj membangun jembatan emosi sebelum meluruskan adab.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Cinta tanpa syarat yang ditunjukkan melalui akhlak mulia.
 * [[Luka dan Hutang Pengasuhan]] — Identifikasi akar luka batin dan hutang pengasuhan masa lalu.
 * [[Recovery]] — Protokol pemulihan psikospiritual keluarga berbasis fitrah.
 

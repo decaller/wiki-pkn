@@ -72,7 +72,7 @@ Halaman direktori ini merangkum khazanah pemikiran tokoh pendidikan Islam yang k
 Pemikiran para tokoh pendidikan Islam diserap ke dalam Metode PKN melalui penyelarasan dengan fitrah nabawiyah:
 
 1. **Prioritas Ruhaniyah:** Memastikan bahwa niat ikhlas pendidik senantiasa mendahului penguasaan teknis metode ajar.
-2. **Koneksi Sebelum Koreksi:** Mengutamakan jalinan kasih sayang dan keteladanan sebelum menuntut hasil belajar dari santri.
+2. **Bahasa Hati:** Pendidik menunjukkan cinta tanpa syarat melalui akhlak mulia.
 3. **Penjenjangan Fase Usia:** Menyelaraskan muatan materi dengan tahap perkembangan akal dan jiwa anak.
 
 ---

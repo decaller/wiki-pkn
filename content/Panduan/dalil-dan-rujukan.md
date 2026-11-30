@@ -65,7 +65,7 @@ Bagi santri, asatidz, dan peneliti yang ingin menelaah buku pegangan utama:
 ## 🎥 Arsip Transkrip & Kajian Video
 
 Untuk mempelajari pemaparan lisan dan rekaman daurah parenting:
-* **Pusat Direktori Video PKN:** Telusuri lebih dari 120 transkrip video ceramah bertema spesifik di **[[Kajian Video|Pusat Kajian Video PKN]]**.
+* **Pusat Direktori Video PKN:** Telusuri transkrip dan keterangan narasumber pada halaman masing-masing rekaman di **[[Kajian Video|Pusat Kajian Video PKN]]**.
 
 ---
 

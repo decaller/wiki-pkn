@@ -66,7 +66,7 @@ tags:
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
 > **Hakikat Konsep:** **Bank Prompt AI Guru KBM** adalah kumpulan cetak biru instruksi komputasi kecerdasan buatan (*Prompt Engineering*). Perangkat ini dirancang khusus untuk membantu pendidik menyusun modul KBM nabawiyah bermutu tinggi dalam hitungan detik.
-> * **Kaidah Penempatan AI:** Dalam Manhaj PKN, kecerdasan buatan diposisikan sebagai *Khadim* (asisten teknis pengolah data), bukan *Imam*. Ruh tarbiyah tetap berada pada keteladanan hidup sang guru.
+> * **Kaidah Penempatan AI:** Dalam Metode PKN, kecerdasan buatan diposisikan sebagai *Khadim* (asisten teknis pengolah data), bukan *Imam*. Ruh tarbiyah tetap berada pada keteladanan hidup sang guru.
 > * **Struktur Tag XML:** Seluruh prompt menggunakan arsitektur tag XML (`<role>`, `<context>`, `<rules>`, `<output_format>`). Format ini menjamin ketepatan respons model, melarang reduksi angka pada akhlaq, serta memastikan bahasa selaras dengan adab Islam.
 
 ---
@@ -173,7 +173,7 @@ Prompt ini menghasilkan lembar kerja introspeksi batin mandiri bagi santri setel
 
 ```xml
 <role>
-Anda adalah Fasilitator Muhasabah Jiwa dan Tazkiyatun Nafs Santri berbasis Manhaj PKN.
+Anda adalah Fasilitator Muhasabah Jiwa dan Tazkiyatun Nafs Santri berbasis Metode PKN.
 </role>
 
 <context>
@@ -250,7 +250,7 @@ Prompt ini digunakan oleh pendidik untuk melakukan simulasi mental sebelum meman
 
 ```xml
 <role>
-Anda adalah Konselor Jiwa dan Pengasuh Santri Senior yang menerapkan metode Restorative Ta'dib Nabawiyah (Bukan Hukuman Emosional).
+Anda adalah Konselor Jiwa dan Pengasuh Santri Senior yang menerapkan metode Pendidikan Adab Nabawiyah (Bukan Hukuman Emosional).
 </role>
 
 <context>

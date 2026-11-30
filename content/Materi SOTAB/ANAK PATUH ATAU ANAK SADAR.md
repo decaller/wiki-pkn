@@ -53,11 +53,11 @@ sources:
     </tr>
     <tr>
       <th>Pendekatan</th>
-      <td>Fitrah & Manhaj EMISOL</td>
+      <td>Artikel SOTAB</td>
     </tr>
     <tr>
       <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
+      <td>Pendidikan anak</td>
     </tr>
     <tr>
       <th>Tingkat Otoritas</th>
@@ -114,7 +114,7 @@ Rasulullah ﷺ bersabda:
 > [!HADITH] Nas Hadits
 > إنَّمَا الأعمَال بالنِّيَّاتِ وإِنَّما لِكُلِّ امريءٍ ما نَوَى
 >
-> Penjelasan dan rujukan: [[dalil-tazkiyah-tahalli-keikhlasan-niat-amal]].
+> Rujukan Tazkiyatun Nafs tentang penghiasan jiwa dengan keikhlasan: [[dalil-tazkiyah-tahalli-keikhlasan-niat-amal]].
 
 “Sesungguhnya setiap amal tergantung pada niatnya, dan setiap orang akan mendapatkan sesuai dengan apa yang ia niatkan.”(HR. Bukhari dan Muslim)
 
@@ -180,7 +180,7 @@ Rasulullah ﷺ juga bersabda:
 > [!HADITH] Nas Hadits
 > أَلاَ وَإِنَّ فِى الْجَسَدِ مُضْغَةً إِذَا صَلَحَتْ صَلَحَ الْجَسَدُ كُلُّهُ ، وَإِذَا فَسَدَتْ فَسَدَ الْجَسَدُ كُلُّهُ . أَلاَ وَهِىَ الْقَلْبُ
 >
-> Penjelasan dan rujukan: [[dalil-tazkiyah-takhalli-menjauhi-syubhat-dan-makanan-haram]].
+> Rujukan Tazkiyatun Nafs tentang pembersihan jiwa dengan menjauhi perkara syubhat: [[dalil-tazkiyah-takhalli-menjauhi-syubhat-dan-makanan-haram]].
 
 “Ingatlah bahwa di dalam jasad itu ada segumpal daging. Jika ia baik, maka baik pula seluruh jasad. Jika ia rusak, maka rusak pula seluruh jasad. Ketahuilah bahwa ia adalah hati (jantung)” (HR. Bukhari dan Muslim)
 
@@ -220,7 +220,7 @@ Join Whatsapp Grup
 
 ## Hubungan & Penautan Konsep
 - Kembali ke: [[Indeks Utama]] | [[Materi SOTAB]]
-- Terkait: [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi]] | [[Tazkiyatun Nafs]]
+- Terkait: [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]] | [[Tazkiyatun Nafs]]
 
 
 ---
@@ -242,7 +242,7 @@ Join Whatsapp Grup
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[Materi SOTAB|Daftar Materi SOTAB]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Recovery|Protokol Recovery]]
     </div>
   </div>
@@ -252,12 +252,12 @@ Join Whatsapp Grup
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, RUJUKAN DAN CATATAN SUMBER                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[Materi SOTAB]] — Indeks lengkap materi Sekolah Orang Tua Ayah Bunda Hebat.
-* [[Koneksi Sebelum Koreksi]] — Manhaj membangun jembatan emosi sebelum meluruskan adab.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Cinta tanpa syarat yang ditunjukkan melalui akhlak mulia.
 * [[Luka dan Hutang Pengasuhan]] — Identifikasi akar luka batin dan hutang pengasuhan masa lalu.
 * [[Recovery]] — Protokol pemulihan psikospiritual keluarga berbasis fitrah.
 

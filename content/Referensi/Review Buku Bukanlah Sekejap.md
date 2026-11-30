@@ -1,6 +1,6 @@
 ---
 title: "Review Buku Bukanlah Sekejap"
-description: "Ulasan ensiklopedis buku Bukanlah Sekejap karya Tim SOTAB HEBAT: risalah kesabaran, dinamika mendidik generasi, prinsip pentahapan tadarruj, dan konsistensi adab harian."
+description: "Ulasan buku Bukanlah Sekejap karya Tim SOTAB HEBAT tentang kesabaran, pendidikan bertahap, dan konsistensi dalam pembinaan adab."
 aliases:
   - "Ulasan Buku Bukanlah Sekejap"
   - "Resensi Buku Bukanlah Sekejap"
@@ -200,7 +200,7 @@ Buku risalah ini tersusun dalam 8 bab perenungan mendalam dan arahan praktis:
 
 ---
 
-## Refleksi Penerapan & Takhrij Rujukan
+## Refleksi Penerapan & Rujukan
 
 > [!info] Refleksi Lapangan: Krisis Ketahanan Mental Orang Tua Zaman Now
 > **Kondisi Faktual:** Begitu banyak orang tua muda masa kini yang mudah stres (*burnout*), membentak anak balitanya, atau bahkan tega melakukan kekerasan fisik hanya karena anak rewel atau menolak makan.  
@@ -243,7 +243,7 @@ Buku risalah ini tersusun dalam 8 bab perenungan mendalam dan arahan praktis:
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>📚 Khazanah 8 Buku Rujukan Utama Manhaj PKN & SOTAB HEBAT</span>
+    <span>📚 Khazanah 8 Buku Rujukan Utama Metode PKN & SOTAB HEBAT</span>
     <a href="/Referensi/Referensi-Tambahan-Buku-Cetak">Katalog Pustaka Lengkap</a>
   </div>
   <div class="wiki-navbox-group">

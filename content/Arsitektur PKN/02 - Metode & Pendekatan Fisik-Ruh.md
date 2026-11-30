@@ -70,7 +70,7 @@ aliases:
     </tr>
     <tr>
       <th>Bagan Kanvas</th>
-      <td>[[02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
+      <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
   </table>
 </div>
@@ -176,8 +176,8 @@ Menggambarkan hubungan berbanding terbalik antara tingkat pemaafan dan ketegasan
 |:---|:---|:---|:---|
 | **0–7 Tahun (Thufulah)** | **100% Penuh (Bebas)** | Nol Hisab | Dekapan Kasih Sayang Murni, Bahasa Hati |
 | **7–10 Tahun (Tamyiz)** | **50% Menengah** | Latihan Shalat Lembut | Dialog Nalar, Pembiasaan Adab (*Maw'izhah*) |
-| **10–15 Tahun (Murahaqah)**| **10% Sempit (Kritis)** | Penegakan Disiplin | Ketegasan Ta'dib Syar'i (Pisah Ranjang, Sanksi Terukur) |
-| **15+ Tahun (Syabab/Baligh)**| **0% (Nol Kompromi)** | Mukallaf Penuh | Pertanggungjawaban Mandiri di Hadapan Allah |
+| **10 tahun–baligh, batas maksimal baligh 15 tahun (Murahaqah)**| **10% Sempit (Kritis)** | Penegakan Disiplin | Ketegasan Ta'dib Syar'i (Pisah Ranjang, Sanksi Terukur) |
+| **pasca-baligh (Syabab/Baligh)**| **0% (Nol Kompromi)** | Mukallaf Penuh | Pertanggungjawaban Mandiri di Hadapan Allah |
 
 ### Kurva 2: Pemulihan Hutang Pengasuhan (*Parenting Debt & Recovery Dip*)
 Menggambarkan lintasan pemulihan jiwa anak yang pernah mengalami salah asuh sebelum mencapai kestabilan fitrah:
@@ -201,7 +201,7 @@ Menjelaskan proporsi penerapan Bahasa Hati, Bahasa Lisan, dan Bahasa Tangan:
 |:---|:---:|:---:|:---:|:---|
 | **0–7 Tahun (Thufulah)** | **100%** | Minimal (Teladan) | 0% (Diharamkan) | Cinta, Sentuhan Fisik, Tatapan Hangat, Senyuman |
 | **7–10 Tahun (Tamyiz)** | 40% | **50% (Puncak)** | 10% (Arahan Ringan)| Diskusi Logika Sebab-Akibat, Kisah Hikmah |
-| **10–14 Tahun (Murahaqah)**| 20% | 30% | **50% (Puncak)** | Ketegasan Batas, Penegakan Janji, Sanksi Ta'dib |
+| **10 tahun–baligh, batas maksimal baligh 15 tahun (Murahaqah)**| 20% | 30% | **50% (Puncak)** | Ketegasan Batas, Penegakan Janji, Sanksi Ta'dib |
 
 ### Kurva 4: Bobot Toleransi Kesalahan (Boleh Salah vs Harus Benar)
 * **Usia 0–7 Tahun:** 100% Area Boleh Salah. Tumpah air, memecahkan piring, atau kotor lumpur adalah media belajar eksplorasi motorik yang harus dimaklumi penuh.
@@ -226,8 +226,8 @@ Menjelaskan proporsi penerapan Bahasa Hati, Bahasa Lisan, dan Bahasa Tangan:
 1. **Fase Thufulah (0–7 Th):**
    Pendidik dilarang memberikan sanksi fisik atau bentakan verbal. Tugas utama: memenuhi tangki cinta anak hingga tumpah ruah, membacakan kisah nabi dengan intonasi hangat, dan memberikan keteladanan ibadah nyata di depan mata anak.
 2. **Fase Tamyiz (7–10 Th):**
-   Memerintahkan shalat dengan penuh kesabaran selama 3 tahun penuh (sekitar 5.000 kali shalat berjamaah bersama). Menggunakan Bahasa Lisan untuk menjelaskan mengapa kita harus beradab, berwudhu, dan berbakti kepada orang tua.
-3. **Fase Murahaqah (10–14 Th):**
+   Memengaruhikan shalat dengan penuh kesabaran selama 3 tahun penuh (sekitar 5.000 kali shalat berjamaah bersama). Menggunakan Bahasa Lisan untuk menjelaskan mengapa kita harus beradab, berwudhu, dan berbakti kepada orang tua.
+3. **Fase Murahaqah (10 tahun–baligh, batas maksimal baligh 15 tahun):**
    Memisahkan tempat tidur putra dan putri. Menegakkan konsekuensi tegas jika sengaja meninggalkan kewajiban shalat fardhu. Melatih kemandirian ekonomi dan tanggung jawab proyek nyata.
 
 ---

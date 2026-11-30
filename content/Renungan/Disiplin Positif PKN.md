@@ -101,7 +101,7 @@ Hukuman dalam disiplin iman tidak bisa dipaksakan oleh orang luar; sanksi disipl
 
 Pendidikan nabawiyah wajib diselenggarakan secara berurutan: dimulai dari pendidikan **Iman & Hati** menggunakan **Bahasa Cinta**, dilanjutkan pendidikan **Ilmu & Akal** menggunakan **Bahasa Lisan**, dan disempurnakan dengan pendidikan **Amal & Fisik** menggunakan **Bahasa Tangan**.
 
-Dengan alur bertahap (*tadarruj*) ini, potensi fitrah anak mekar secara alami pada masa keemasannya masing-masing:
+Dengan alur bertahap ini, potensi fitrah anak mekar secara alami pada masa keemasannya masing-masing:
 * Menumbuhkan **fitrah iman** menjadi *Karakter Iman* pada masa *Thufulah*.
 * Mengasah **fitrah belajar** menjadi *Karakter Belajar* pada masa *Tamyiz*.
 * Mengarahkan **fitrah bakat** menjadi *Karakter Bakat* pada masa *Murahaqah*.
@@ -338,7 +338,7 @@ Bagi orang tua yang merasa telah melompati tahapan di atas, pintu pemulihan (*re
 ---
 
 > [!info] Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN
-> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Manhaj PKN |
+> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Metode PKN |
 > | :--- | :--- |
 > | **Menegakkan disiplin fisik secara keras sejak usia balita** dengan asumsi keliru bahwa semakin dini dipukul/dibentak, anak akan semakin disiplin. | **Mematuhi penahapan nabawi:** usia 0–7 tahun (*Thufulah*) adalah masa penanaman **Disiplin Iman** lewat Bahasa Hati; sanksi fisik haram ditegakkan sebelum usia 10 tahun (*Murahaqah*). |
 > | **Langsung menjatuhkan sanksi dan memarahi anak** saat terjadi pelanggaran, tanpa memeriksa apakah anak sudah memahami ilmunya atau belum. | **Mendahulukan Disiplin Ilmu** lewat Bahasa Lisan (nasihat hikmah dan dialog nalar); sanksi Bahasa Tangan hanya sah diberlakukan atas kelalaian (rasa malas), bukan atas ketidaktahuan. |

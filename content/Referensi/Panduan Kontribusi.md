@@ -110,7 +110,7 @@ Setiap artikel materi wajib mengikuti urutan baku penempatan elemen demi penyera
    ```
 2. **Banner Ilustrasi:** Disematkan di awal artikel: `![[assets/banners/nama_banner.webp]]`.
 3. **Catatan Metodologi & Rekonstruksi AI:** Blok callout `> [!note]` sebelum judul utama `#`.
-4. **Dalil Pokok & Takhrij:** Blok callout `> [!quote]` di bawah paragraf pembuka.
+4. **Dalil pokok dan rujukan:** Blok callout `> [!quote]` di bawah paragraf pembuka.
 5. **Isi Pembahasan Utama:** Terstruktur dengan heading `##`, `###`, poin teratur, tabel matriks, dan visualisasi relasional.
    > [!tip] Format Diagram Visual
    > **Wajib menggunakan Obsidian Canvas (`.canvas`)** atau tabel Markdown terstruktur. **Dilarang keras menggunakan blok Mermaid** karena rawan terjadi kegagalan render (*parsing error*) dan layout shift pada perangkat mobile.

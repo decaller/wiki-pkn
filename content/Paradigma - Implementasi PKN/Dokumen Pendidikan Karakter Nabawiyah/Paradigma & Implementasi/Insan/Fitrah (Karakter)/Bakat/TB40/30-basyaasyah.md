@@ -1,6 +1,7 @@
 ---
 title: "Basyaasyah (البَشَاشَة) - Berseri-seri"
-no: 30
+"no": 5
+indeks_wiki: 30
 name: "Basyaasyah"
 arab: "البَشَاشَة"
 arti: "berseri-seri"
@@ -12,7 +13,7 @@ tafrith: "Abush (العَبُوْس) (muka masam)"
 ifrath: "Dzull (الذُّلّ)(Lemah)"
 profesi: "Bakat ini merupakan salah satu bakat yang banyak terdapat pada peran: guru, konselor, presenter, trainer, motivator, pemandu kegiatan anak, pelayan publik, tour leader (pemandu wisata)."
 jurusan: "Jurusan studi yang sesuai dengan bakat basyaasyah antara lain: Ilmu Keguruan, Ilmu Komunikasi, PGTK (Pendidikan Guru TK), Keperawatan, Psikologi, Kepariwisataan, Pelayanan Publik."
-description: "Pilar 30 TB-40: Basyaasyah (البَشَاشَة) - berseri-seri. Uraian lengkap 9 aspek bakat fitrah berdasarkan naskah master Buku Tafsir Bakat karya Ustadz Abdul Kholiq."
+description: "Butir 5 TB-40: Basyaasyah (البَشَاشَة) - berseri-seri. Uraian lengkap 9 aspek bakat fitrah berdasarkan naskah master Buku Tafsir Bakat karya Ustadz Abdul Kholiq."
 tags:
   - tb40
   - bakat
@@ -28,7 +29,7 @@ aliases:
 <!-- ZONA 1: HEADER, ACTION BAR & METADATA                                      -->
 <!-- ========================================================================== -->
 
-# 30. Basyaasyah / البَشَاشَة (Berseri-seri)
+# 05. Basyaasyah / البَشَاشَة (Berseri-seri)
 
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
@@ -47,14 +48,14 @@ aliases:
   <div class="wiki-infobox-image">
     <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(30, 58, 138), rgb(13, 148, 136)); color: white; text-align: center; border-radius: 6px;">
       <div style="font-size: 1.75rem; font-weight: 700; margin-bottom: 0.35rem;">البَشَاشَة</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Pilar #30 • Berseri-seri</div>
+      <div style="font-weight: 600; font-size: 0.9rem;">Butir 5 • Berseri-seri</div>
     </div>
     <div class="wiki-infobox-caption">Taksonomi 40 Bakat Fitrah Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Nomor Pilar</th>
-      <td><b>Pilar #30 dari 40</b></td>
+      <th>Nomor Butir</th>
+      <td><b>Butir 5 dari 40 (indeks wiki 30)</b></td>
     </tr>
     <tr>
       <th>Kutub Energi</th>
@@ -74,7 +75,7 @@ aliases:
     </tr>
     <tr>
       <th>Bagan Kanvas</th>
-      <td>[[03 - Peran Pembelajaran & Model.canvas]]</td>
+      <td>[[canvas/Arsitektur PKN/03 - Peran Pembelajaran & Model.canvas]]</td>
     </tr>
     <tr>
       <th>Jurang Tafrith</th>
@@ -88,12 +89,12 @@ aliases:
 </div>
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Bakat:** Basyaasyah (البَشَاشَة) adalah potensi fitrah jiwa yang berorientasi pada **berseri-seri**, dikelompokkan ke dalam rumpun **[[Bekerja Sama]]** (Suka membuat hubungan baru).
-> * **Rukun 3A:** Anak berbakat ini secara alamiah *Suka* (berseri-seri), *Bisa* berkembang melampaui rata-rata tanpa paksaan, dan *Berguna* bagi kemaslahatan umat serta penegakan peradaban Islam.
+> **Hakikat Bakat:** Bakat basyaasyah adalah sifat yang menjadikan wajah selalu berseri-seri, murah senyum, berkata lembut, dan memberikan penyambutan yang baik karena rasa gembira ketika bertemu orang lain. Rumpun **Bekerja Sama**.
+> * **Rukun 3A:** Apakah anak **sukA** melakukan kegiatan yang mencerminkan bakat ini? Apa yang sudah **bisA** ia lakukan? Bagi siapa kegiatan itu **bergunA**, dan apa manfaatnya?
 > * **Jalan Wasathiyah:** Menumbuhkan bakat ini dengan landasan iman tauhid agar terhindar dari penyakit hati, serta mengimbanginya dengan pilar adab syariat penyeimbang (*'ilaj*).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
-> Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
+> Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Buku Tafsir Bakat** karya Ustadz Abdul Kholiq (Edit 31, Bab XI–XII). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
 
 
@@ -248,22 +249,9 @@ Mintalah saran kepadanya jika anda kesulitan untuk membuka hubungan baru dengan 
 
 ---
 
-## 8. Instrumen Observasi Terapan
+## 8. Catatan Observasi
 
-### A. Rubrik Observasi 3-Level (Non-Angka)
-| No | Indikator Perilaku Fitrah | Belum Terlihat | Mulai Terlihat | Membudaya |
-| :-: | :--- | :-: | :-: | :-: |
-| 1 | Menunjukkan minat antusias alami terhadap aktivitas berseri-seri | [ ] | [ ] | [ ] |
-| 2 | Tekun menyelesaikan tantangan tanpa perlu diintimidasi | [ ] | [ ] | [ ] |
-| 3 | Menghubungkan keberhasilan aktivitas dengan rasa syukur kepada Allah | [ ] | [ ] | [ ] |
-
-### B. Tiga Pertanyaan Muhasabah Malam
-1. *Apakah hari ini saya memfasilitasi ruang tumbuh bagi bakat Basyaasyah anak saya, atau justru membungkamnya karena ketidaksabaran saya?*
-2. *Sudahkah saya mengarahkan potensi berseri-seri ini menuju keridhaan Allah Ta'ala?*
-3. *Adakah tanda-tanda ifrath (berlebihan) atau tafrith (meremehkan) yang perlu saya luruskan dengan Bahasa Hati esok hari?*
-
-### C. Aksi Cepat (*Quick Win*) Hari Ini
-* **Lakukan Sekarang:** Luangkan waktu 5 menit untuk mengapresiasi satu tindakan konkret anak hari ini yang mencerminkan pilar **Basyaasyah**, tatap matanya dengan hangat, dan katakan: *"Ayah/Ibu bersyukur Allah menganugerahkan kebaikan ini kepadamu."*
+Catat kegiatan, situasi, dan perilaku yang terlihat. Gunakan tiga pertanyaan pada ringkasan sesuai fase usia anak. Panduan ini disusun redaksi berdasarkan contoh observasi dalam Bab XI *Buku Tafsir Bakat*.
 
 ---
 
@@ -289,7 +277,7 @@ Mintalah saran kepadanya jika anda kesulitan untuk membuka hubungan baru dengan 
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
+<!-- Rujukan dan catatan sumber -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
@@ -305,15 +293,10 @@ Mintalah saran kepadanya jika anda kesulitan untuk membuka hubungan baru dengan 
 [^1]: **Abdul Kholiq**, *Buku Tafsir Bakat (TB-40): Transformasi Fitrah Menuju Amal Peradaban*, Bab 12 (Uraian 40 Bakat). Rujukan primer kanonikal Tier 1 (Active Truth).
 [^2]: Korpus Syarah Hadits & Atsar Sahabat, terverifikasi melalui OpenBayan Qdrant ID `shamela_11m` dan Kutubut Tis'ah.
 
-<details>
-<summary><b>📜 Makna Fiqih dan Maqashid Syariah Pilar Basyaasyah</b></summary>
+### Pengamatan menurut fase usia
 
-* **Landasan Maqashid:** Penumbuhan pilar Basyaasyah berfungsi menjaga kelestarian agama (*hifzhud din*), akal (*hifzhul 'aql*), dan martabat kehormatan (*hifzhul 'irdh*), sehingga setiap keahlian teknis terikat dengan pertanggungjawaban di hadapan Mahkamah Ilahi di Yaumil Qiyamah.
-* **Prinsip Tadarruj:** Di fase *Thufulah* (0-7 tahun), fokus pada penumbuhan rasa suka dan cinta; di fase *Tamyiz* (7-10 tahun), latih kemampuan nalar dan keteraturan; di fase *Murahaqah* (10-14 tahun), tuntut kemandirian dan penyaluran kemanfaatan.
-</details>
+Dalam Bab XI (*Tahapan Pemetaan Bakat Anak*), Abdul Kholiq menyarankan pengamatan **sukA** pada Thufulah, **sukA** dan **bisA** pada Tamyiz, serta ketiga rukun pada Murahaqah.
 
 ---
 
 **Kategori Direktori:** [[Kategori:Taksonomi TB40]] • [[Kategori:Bakat Bekerja Sama]] • [[Kategori:Pilar Karakter Nabawiyah]]
-
-*Editorial Notes: Naskah Pilar #30 (Basyaasyah) dimutakhirkan secara komprehensif mengintegrasikan naskah kanonikal Buku Tafsir Bakat Master Bab 12 karya Ustadz Abdul Kholiq. Terakhir dimutakhirkan pada September 2026.*

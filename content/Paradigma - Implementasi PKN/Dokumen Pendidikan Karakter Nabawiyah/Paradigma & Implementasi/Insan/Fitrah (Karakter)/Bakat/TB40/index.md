@@ -108,7 +108,7 @@ Peta visual interaktif yang menggambarkan peran pembelajaran, gaya belajar Qur'a
 
 ### 2. Rumpun Berpikir
 * [[07-firaasah|07. Firaasah (الفِرَاسَة) - Ketajaman Intuisi]]
-* [[08-nubl|08. Nubl (النُّبْل) - Kecerdikan & Gagasan Mulia]]
+* [[08-nubl|Indeks wiki 08, butir 26. Nubl (النُّبْل) - Cepat memahami situasi dan menemukan pemecahannya]]
 * [[09-husnuzhan|09. Husnuzhan (حُسْنُ الظَّن) - Berpikir Positif Objektif]]
 * [[10-dzakaa|10. Dzakaa’ (الذَّكَاء) - Kecerdasan Analitis & Cepat Tanggap]]
 * [[11-hikmah|11. Hikmah (الحِكْمَة) - Ketepatan Keputusan & Kebijaksanaan]]
@@ -132,7 +132,7 @@ Peta visual interaktif yang menggambarkan peran pembelajaran, gaya belajar Qur'a
 
 ### 5. Rumpun Bekerja Sama
 * [[25-taaawun|25. Ta'aawun (التَّعَاوُن) - Sinergi Kolaborasi Produktif]]
-* [[26-ulfah|26. Ulfah (الاُلْفَة) - Kelekatan Kasih Sayang & Keakraban]]
+* [[26-ulfah|Indeks wiki 26, butir 38. Ulfah (الاُلْفَة) - Kelekatan Kasih Sayang & Keakraban]]
 * [[27-adaalah|27. ‘Adaalah (العَدَالَة) - Keadilan Proporsional]]
 * [[28-wafaa|28. Wafaa' (الوَفَاء) - Kesetiaan Menepati Janji]]
 * [[29-muzaah|29. Muzaah (المُزَاح) - Keceriaan Humor yang Mendidik]]

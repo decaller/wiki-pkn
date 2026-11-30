@@ -82,8 +82,8 @@ sources:
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
 | [05:00](https://www.youtube.com/watch?v=cx3ARMUEILo&t=300s) | **Definisi Gadget dan Fenomena Kecanduan** | Penjelasan tentang gadget sebagai perangkat elektronik yang terus diperbarui. Ustadz membahas indikator kecanduan gadget pada anak dan orang tua, termasuk kebiasaan membuka gadget saat bangun tidur atau waktu luang. |
-| [10:01](https://www.youtube.com/watch?v=cx3ARMUEILo&t=601s) | **Proses Kecanduan Menurut Kinerja Otak** | Pembahasan dari sudut pandang psikologi umum tentang bagaimana dopamin bekerja dalam otak saat merasakan kesenangan. Ketika gadget memberikan kesenangan berulang, otak depan (PFC) mengecil dan anak kehilangan kontrol diri. |
-| [15:01](https://www.youtube.com/watch?v=cx3ARMUEILo&t=901s) | **Tahapan Proses Kecanduan Gadget** | Ustadz menjelaskan tahapan kecanduan: coba-coba, pelepasan dopamin, kecanduan, naik level terus-menerus, hingga menjadi tidak terkendali. Beliau menekankan bahwa anak-anak kita belum sampai tahap parah. |
+| [10:01](https://www.youtube.com/watch?v=cx3ARMUEILo&t=601s) | **Kebiasaan memakai gawai** | Narasumber membahas risiko ketika anak terbiasa mencari hiburan dari gawai. |
+| [15:01](https://www.youtube.com/watch?v=cx3ARMUEILo&t=901s) | **Pola penggunaan gawai** | Narasumber menggambarkan bagaimana penggunaan gawai bisa makin sulit dikendalikan. |
 | [20:05](https://www.youtube.com/watch?v=cx3ARMUEILo&t=1205s) | **Fitrah Anak dalam Pandangan Islam** | Pembahasan tentang fitrah anak yang lahir dalam keadaan suci dan sudah condong kepada Islam. Setiap anak lahir hebat, bukan kertas kosong. Jika ada masalah, orang tua perlu introspeksi karena merekalah yang bertanggung jawab. |
 | [25:06](https://www.youtube.com/watch?v=cx3ARMUEILo&t=1506s) | **Empat Kebutuhan Dasar Jiwa Anak** | Ustadz menjelaskan kebutuhan fitrah anak: dicintai dan mencintai, dituntaskan rasa ingin tahunya, diakui keunikannya, dan diperlakukan sesuai perkembangannya. Jika tidak terpenuhi, anak akan mencari ke gadget. |
 | [30:08](https://www.youtube.com/watch?v=cx3ARMUEILo&t=1808s) | **Generasi Alfa dan Pikiran Bawah Sadar** | Penjelasan tentang perbedaan generasi: generasi 80-90an dengan TV, generasi Z dengan HP awal, dan generasi Alfa yang lahir dengan gadget canggih. Pembiasaan sejak kecil membentuk pikiran bawah sadar anak. |
@@ -128,7 +128,7 @@ Transkrip belum tersedia.
 ### ⏱️ [10:01](https://www.youtube.com/watch?v=cx3ARMUEILo&t=601s) - Proses Kecanduan Menurut Kinerja Otak
 
 > [!info] Ringkasan Bab
-> Pembahasan dari sudut pandang psikologi umum tentang bagaimana dopamin bekerja dalam otak saat merasakan kesenangan. Ketika gadget memberikan kesenangan berulang, otak depan (PFC) mengecil dan anak kehilangan kontrol diri.
+> Narasumber membahas kebiasaan memakai gawai dan kesulitan anak mengalihkan perhatian ke kegiatan lain.
 
 <details>
 <summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
@@ -140,7 +140,7 @@ Transkrip belum tersedia.
 ### ⏱️ [15:01](https://www.youtube.com/watch?v=cx3ARMUEILo&t=901s) - Tahapan Proses Kecanduan Gadget
 
 > [!info] Ringkasan Bab
-> Ustadz menjelaskan tahapan kecanduan: coba-coba, pelepasan dopamin, kecanduan, naik level terus-menerus, hingga menjadi tidak terkendali. Beliau menekankan bahwa anak-anak kita belum sampai tahap parah.
+> Narasumber menggambarkan bagaimana penggunaan gawai bisa makin sulit dikendalikan.
 
 <details>
 <summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
@@ -441,7 +441,7 @@ Transkrip belum tersedia.
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
 
 ---
 
@@ -461,7 +461,7 @@ Transkrip belum tersedia.
       [[Kajian Video|Daftar Video Kajian]] <span class="wiki-navbox-sep">•</span>
       [[Materi SOTAB]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]]
+      [[Bahasa Hati]]
     </div>
   </div>
 </div>
@@ -470,7 +470,7 @@ Transkrip belum tersedia.
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, RUJUKAN DAN CATATAN SUMBER                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
