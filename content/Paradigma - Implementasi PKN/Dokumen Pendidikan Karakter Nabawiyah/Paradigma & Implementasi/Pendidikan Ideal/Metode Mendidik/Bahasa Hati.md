@@ -1,6 +1,7 @@
 ---
 aliases:
   - "Bahasa Hati"
+  - "Koneksi Sebelum Koreksi"
 title: "Bahasa Hati"
 tags:
   - pkn
