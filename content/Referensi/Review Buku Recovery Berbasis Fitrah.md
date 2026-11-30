@@ -1,6 +1,6 @@
 ---
 title: "Review Buku Recovery Berbasis Fitrah"
-description: "Ulasan ensiklopedis buku Recovery Berbasis Fitrah karya Ustadz Abdul Kholiq: terapi psikospiritual pemulihan jiwa anak, penanganan luka pengasuhan, dan metodologi tadarruj."
+description: "Ulasan buku Recovery Berbasis Fitrah karya Abdul Kholiq tentang pemulihan luka dan utang pengasuhan."
 aliases:
   - "Ulasan Buku Recovery Berbasis Fitrah"
   - "Resensi Buku Recovery Berbasis Fitrah"
@@ -107,10 +107,10 @@ Dalam buku ini, Ustadz Abdul Kholiq memadukan diagnosa kejiwaan kitab *Ar-Ruh* k
 
 ## Peta Visual Obsidian Canvas
 
-Peta visual interaktif yang merangkum metode pemulihan EMISOL dan tiga pilar pemulihan fitrah jiwa anak dalam buku *Recovery Berbasis Fitrah*:
+Redaksi wiki menambahkan bagan berikut untuk menggambarkan gagasan pemulihan secara terpisah dari isi buku.
 
 ![[canvas/Recovery - Metode EMISOL - Tiga Pilar Pemulihan.canvas]]
-*Bagan 2.0: Peta Konsep Metode EMISOL dan Tiga Pilar Pemulihan Fitrah Jiwa Anak.*
+*Bagan 2.0: Ilustrasi tambahan dari redaksi wiki tentang pemulihan. Bagan ini disusun di luar naskah buku.*
 
 ---
 
@@ -209,7 +209,7 @@ Buku *Recovery Berbasis Fitrah* tersusun dalam 8 bab klinis-spiritual yang meman
 
 ---
 
-## Refleksi Penerapan & Takhrij Rujukan
+## Refleksi Penerapan & Rujukan
 
 > [!info] Refleksi Lapangan: Jebakan Skorsing dan DO Santri
 > **Kondisi Faktual:** Lembaga pendidikan Islam sering mengambil jalan pintas mengeluarkan (*Drop Out* / DO) santri yang ketahuan merokok atau merusak fasilitas demi menjaga nama baik dan akreditasi lembaga.  
@@ -252,7 +252,7 @@ Buku *Recovery Berbasis Fitrah* tersusun dalam 8 bab klinis-spiritual yang meman
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>📚 Khazanah 8 Buku Rujukan Utama Manhaj PKN & SOTAB HEBAT</span>
+    <span>📚 Khazanah 8 Buku Rujukan Utama Metode PKN & SOTAB HEBAT</span>
     <a href="/Referensi/Referensi-Tambahan-Buku-Cetak">Katalog Pustaka Lengkap</a>
   </div>
   <div class="wiki-navbox-group">

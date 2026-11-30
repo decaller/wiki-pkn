@@ -40,7 +40,7 @@ Berikut adalah 6 Sektor Arsitektur Makro PKN yang berkorespondensi 1-to-1 dengan
 ## Panduan & Jalur Belajar
 
 - [[Panduan/mulai-di-sini|Mulai di Sini: Peta Orientasi & Jalur Belajar]]
-- [[Panduan/fase-usia|Panduan Fase Usia Anak & Tadarruj Nabawiyah]]
+- [[Panduan/fase-usia|Panduan Fase Usia Anak]]
 - [[Panduan/fitrah-dan-bakat|Panduan Fitrah & Penelusuran Bakat Nabawiyah (TB-40)]]
 - [[Panduan/praktik-keluarga|Panduan Praktik Keluarga & Pengasuhan Rumah Tangga]]
 - [[Panduan/lembaga-dan-guru|Panduan Lembaga & Guru: Implementasi Karakter Nabawiyah]]
@@ -208,7 +208,7 @@ Bagan visual spasial untuk memahami keterhubungan konsep secara global sebelum m
 | 3 | **Bahasa Hati - Tiga Modalitas Operasional Bahasa Hati dalam Evaluasi Santri (Manh** | ![[canvas/Bahasa Hati - Tiga Modalitas Operasional Bahasa Hati dalam Evaluasi Santri (Manh.canvas]] |
 | 4 | **Bahasa Lisan - Visualisasi Filter Tutur Lisan Nabawi (Tiga Saringan Kata)** | ![[canvas/Bahasa Lisan - Visualisasi Filter Tutur Lisan Nabawi (Tiga Saringan Kata).canvas]] |
 | 5 | **Bahasa Tangan - Empat Syarat Syar'i Mutlak Penggunaan Bahasa Tangan** | ![[canvas/Bahasa Tangan - Empat Syarat Syar'i Mutlak Penggunaan Bahasa Tangan.canvas]] |
-| 6 | **Bakat - Syarat & Rukun 3A Bakat Nabawiyah** | ![[canvas/Bakat - Syarat & Rukun 3A Bakat Nabawiyah.canvas]] |
+| 6 | **Bakat - Pengamatan Bakat: sukA, bisA, bergunA** | ![[canvas/Bakat - Syarat & Rukun 3A Bakat Nabawiyah.canvas]] |
 | 7 | **Bank Studi Kasus - Kerangka Kerja Restorasi - Metode Empat Langkah ( - The 4 - S** | ![[canvas/Bank Studi Kasus - Kerangka Kerja Restorasi - Metode Empat Langkah ( - The 4 - S.canvas]] |
 | 8 | **Batas Toleransi - Tiga Zonasi Perilaku dalam PKN - Hijau, Kuning, dan Merah** | ![[canvas/Batas Toleransi - Tiga Zonasi Perilaku dalam PKN - Hijau, Kuning, dan Merah.canvas]] |
 | 9 | **Bekerja Keras - Enam Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ** | ![[canvas/Bekerja Keras - Enam Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ.canvas]] |
@@ -247,7 +247,7 @@ Bagan visual spasial untuk memahami keterhubungan konsep secara global sebelum m
 | 42 | **Luka dan Hutang Pengasuhan - Kurva Toleransi vs Batasan Syariat - Hubungan Tekan** | ![[canvas/Luka dan Hutang Pengasuhan - Kurva Toleransi vs Batasan Syariat - Hubungan Tekan.canvas]] |
 | 43 | **Luka dan Hutang Pengasuhan - Mekanisme Terjadinya Hutang per Fase Usia** | ![[canvas/Luka dan Hutang Pengasuhan - Mekanisme Terjadinya Hutang per Fase Usia.canvas]] |
 | 44 | **Melayani - Delapan Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ** | ![[canvas/Melayani - Delapan Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ.canvas]] |
-| 45 | **Memerintah - Tujuh Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ** | ![[canvas/Memerintah - Tujuh Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ.canvas]] |
+| 45 | **Memengaruhi - Tujuh Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ** | ![[canvas/Memerintah - Tujuh Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ.canvas]] |
 | 46 | **Menumbuhkan Kesadaran Beramal - Menghadapi Tanah Keras - Komunikasi 3 Bahasa** | ![[canvas/Menumbuhkan Kesadaran Beramal - Menghadapi Tanah Keras - Komunikasi 3 Bahasa.canvas]] |
 | 47 | **Menumbuhkan Kesadaran Beramal - Metafora Pertanian - Mendidik Layaknya Bertani** | ![[canvas/Menumbuhkan Kesadaran Beramal - Metafora Pertanian - Mendidik Layaknya Bertani.canvas]] |
 | 48 | **Metode Mendidik - Arsitektur Piramida Tiga Bahasa Pengasuhan** | ![[canvas/Metode Mendidik - Arsitektur Piramida Tiga Bahasa Pengasuhan.canvas]] |
@@ -318,9 +318,9 @@ Bagan visual spasial untuk memahami keterhubungan konsep secara global sebelum m
 * **Hub Utama:** [[Materi SOTAB|Portal Direktori Materi SOTAB ↗]]
 * Menghimpun seluruh refleksi kelembutan Bahasa Hati, perbaikan luka asuh, dan dialog kelekatan ayah-bunda karya Ustadz Abdul Kholiq.
 
-### 🎥 B. Koleksi Rekaman Kajian Video (122 Rekaman & 1.159 Bab)
+### 🎥 B. Arsip Rekaman Kajian Video
 * **Hub Utama:** [[Kajian Video|Portal Kajian Video & Indeks Timestamp ↗]]
-* Memuat transkrip tematik, pembahasan studi kasus nyata, dan tautan langsung ke menit video YouTube.
+* Memuat transkrip tematik, pembahasan ilustrasi kasus, dan tautan langsung ke menit video YouTube.
 
 ### 📜 C. Koleksi Halaman Dalil Mandiri (4 Dalil)
 * **Pondasi Syar'i:** [[Master Katalog Dalil Al-Quran]], [[Master Katalog Dalil Hadits dan Sunnah]], serta halaman takhrij mandiri di folder `content/Dalil/`.
@@ -377,7 +377,7 @@ Indeks ini diperbarui dengan `python3 scripts/update_content_index.py` setelah p
 - [[canvas/Bahasa Hati - Tiga Modalitas Operasional Bahasa Hati dalam Evaluasi Santri (Manh.canvas|Bahasa Hati - Tiga Modalitas Operasional Bahasa Hati dalam Evaluasi Santri (Manh]] — Canvas
 - [[canvas/Bahasa Lisan - Visualisasi Filter Tutur Lisan Nabawi (Tiga Saringan Kata).canvas|Bahasa Lisan - Visualisasi Filter Tutur Lisan Nabawi (Tiga Saringan Kata)]] — Canvas
 - [[canvas/Bahasa Tangan - Empat Syarat Syar'i Mutlak Penggunaan Bahasa Tangan.canvas|Bahasa Tangan - Empat Syarat Syar'i Mutlak Penggunaan Bahasa Tangan]] — Canvas
-- [[canvas/Bakat - Syarat & Rukun 3A Bakat Nabawiyah.canvas|Bakat - Syarat & Rukun 3A Bakat Nabawiyah]] — Canvas
+- [[canvas/Bakat - Syarat & Rukun 3A Bakat Nabawiyah.canvas|Pengamatan Bakat: sukA, bisA, bergunA]] — Canvas
 - [[canvas/Bank Studi Kasus - Kerangka Kerja Restorasi - Metode Empat Langkah ( - The 4 - S.canvas|Bank Studi Kasus - Kerangka Kerja Restorasi - Metode Empat Langkah ( - The 4 - S]] — Canvas
 - [[canvas/Batas Toleransi - Tiga Zonasi Perilaku dalam PKN - Hijau, Kuning, dan Merah.canvas|Batas Toleransi - Tiga Zonasi Perilaku dalam PKN - Hijau, Kuning, dan Merah]] — Canvas
 - [[canvas/Bekerja Keras - Enam Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ.canvas|Bekerja Keras - Enam Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ]] — Canvas
@@ -832,7 +832,7 @@ Indeks ini diperbarui dengan `python3 scripts/update_content_index.py` setelah p
 ### Panduan
 
 - [[Panduan/dalil-dan-rujukan|Panduan Dalil & Kepustakaan Rujukan Karakter Nabawiyah]]
-- [[Panduan/fase-usia|Panduan Fase Usia Anak & Tadarruj Nabawiyah]]
+- [[Panduan/fase-usia|Panduan Fase Usia Anak]]
 - [[Panduan/fitrah-dan-bakat|Panduan Fitrah & Penelusuran Bakat Nabawiyah (TB-40)]]
 - [[Panduan/lembaga-dan-guru|Panduan Lembaga & Guru: Implementasi Pendidikan Karakter Nabawiyah]]
 - [[Panduan/mulai-di-sini|Mulai di Sini: Peta Orientasi & Jalur Belajar Wiki PKN]]
@@ -869,7 +869,7 @@ Indeks ini diperbarui dengan `python3 scripts/update_content_index.py` setelah p
         - [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Kaidah Implementasi di Berbagai Lembaga|Kaidah Implementasi PKN dalam Berbagai Lembaga]]
         - [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Panduan RPP dan Observasi Lapangan|Panduan RPP dan Observasi Lapangan Karakter Nabawiyah]]
         - [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Prinsip Tadarruj|Prinsip Tadarruj]]
-        - [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Prioritasi Program Lembaga Berbasis Maqashid Syariah|Prioritasi Program Lembaga Berbasis Maqashid Syariah]]
+        - [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Prioritasi Program Lembaga Berbasis Maqashid Syariah|Prioritasi Program Lembaga Berbasis Maqashid Syariah]] Adaptasi dalam konteks PKN dikembangkan oleh Harridi Ilman Tovid.
         - [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Kaidah & Elemen/Program dan Kegiatan Pendidikan Karakter Nabawiyah|Program dan Kegiatan Pendidikan Karakter Nabawiyah]]
       - **Peran & Tanggung Jawab**
         - [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Implementasi/Peran & Tanggung Jawab/index|Peran & Tanggung Jawab]]

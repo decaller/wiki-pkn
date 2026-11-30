@@ -474,7 +474,7 @@ Untuk memastikan narasi sirah di atas berfungsi efektif sebagai apersepsi dan bu
 ## Penautan Konsep Terkait (Cross-Links)
 
 - **Portal KBM & Perencanaan:** [[Toolkit KBM/index|Portal Toolkit KBM]] • [[Template RPP Karakter Nabawiyah 1 Lembar]] • [[Instrumen Observasi Pertumbuhan Karakter 19 Butir]]
-- **Pilar Metodologis:** [[Bahasa Hati]] • [[Pembelajaran Alamiah]] • [[Koneksi Sebelum Koreksi]] • [[Prinsip Tadarruj]] • [[Firasat]]
+- **Pilar Metodologis:** [[Bahasa Hati]] • [[Pembelajaran Alamiah]] • [[Koneksi Sebelum Koreksi]] • [[Prinsip Tadarruj|Pentahapan pendidikan]] • [[Firasat]]
 - **Penjenjangan Usia:** [[4 Fase Usia Nabawiyah]] ([[Thufulah]], [[Tamyiz]], [[Murahaqah]], [[Syabab]])
 - **Katalog Dalil Induk:** [[Master Katalog Dalil Hadits dan Sunnah]] • [[Master Katalog Dalil Al-Quran]]
 

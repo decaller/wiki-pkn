@@ -99,7 +99,7 @@ Buku ini menegaskan dengan landasan neurosains perkembangan dan riwayat salaf ba
 ## Intisari Eksekutif & Gagasan Utama
 
 > [!summary] ⚡ TL;DR: Intisari Eksekutif Buku
-> *Panduan Kurikulum PAUD/TK Karakter Islam* menetapkan bahwa kurikulum usia 0–7 tahun bukanlah kurikulum kognitif-akademik, melainkan **Kurikulum Pendidikan Hati (*Tarbiyatul Qalb*) dan Sensori Motorik**. Tesis sentral buku ini membuktikan bahwa anak yang tangki cintanya penuh, fisiknya bebas bergerak di alam, dan jiwanya merasa aman dalam dekapan orang tua akan memiliki pondasi nalar (*tamyiz*) yang jauh lebih tajam, stabil, dan beradab saat memasuki usia sekolah dasar.
+> Buku ini mengusulkan pendidikan hati dan kegiatan sensorimotor sebagai dasar rancangan kurikulum PAUD dan TK.
 > 
 > **Poin Kunci yang Wajib Dipahami:**
 > - 🎯 **Hukum Asal Usia 0–7 Tahun: Bermain dan Meniru (*Taqlid*):** Anak usia dini belum memiliki nalar logika sebab-akibat (*belum tamyiz*). Cara belajar alami mereka adalah meniru apa yang dilihat dari ayah-bundanya dan menjelajahi dunia fisik melalui bermain bebas.
@@ -206,7 +206,7 @@ Buku kurikulum praktis ini tersusun dalam 8 bab komprehensif yang dirancang khus
 
 ---
 
-## Refleksi Penerapan & Takhrij Rujukan
+## Refleksi Penerapan & Rujukan
 
 > [!info] Refleksi Lapangan: Ledakan Speech Delay di Era Smartphone
 > **Kondisi Faktual:** Ribuan anak balita zaman sekarang mengalami keterlambatan bicara (*speech delay*), ketiadaan kontak mata (*lack of eye contact*), dan gejala spektrum autisme semu akibat paparan layar ponsel sejak usia bayi.  
@@ -249,7 +249,7 @@ Buku kurikulum praktis ini tersusun dalam 8 bab komprehensif yang dirancang khus
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>📚 Khazanah 8 Buku Rujukan Utama Manhaj PKN & SOTAB HEBAT</span>
+    <span>📚 Khazanah 8 Buku Rujukan Utama Metode PKN & SOTAB HEBAT</span>
     <a href="/Referensi/Referensi-Tambahan-Buku-Cetak">Katalog Pustaka Lengkap</a>
   </div>
   <div class="wiki-navbox-group">

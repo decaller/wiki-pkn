@@ -1,6 +1,6 @@
 ---
 title: "Lembar Dialog Evaluasi Hati Guru-Santri"
-description: "Panduan respon dialogis 4 langkah pemulihan adab dan formulir pencatatan rekonsiliasi fitrah santri saat terjadi pelanggaran syariat atau masalah perilaku berbasis Restorative Ta'dib."
+description: "Panduan respon dialogis 4 langkah pemulihan adab dan formulir pencatatan rekonsiliasi fitrah santri saat terjadi pelanggaran syariat atau masalah perilaku berbasis Pendidikan Adab."
 aliases:
   - /dialog-evaluasi-hati
   - /pemulihan-adab-guru-santri
@@ -36,14 +36,14 @@ tags:
   <div class="wiki-infobox-image">
     <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(225, 29, 72), rgb(30, 58, 138)); color: white; text-align: center; border-radius: 6px;">
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">❤️ PEMULIHAN ADAB</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Restorative Ta'dib & Pemulihan Fitrah</div>
+      <div style="font-weight: 600; font-size: 0.9rem;">Pendidikan Adab & Pemulihan Fitrah</div>
     </div>
     <div class="wiki-infobox-caption">Protokol Respon 4 Langkah Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
       <th>Pendekatan</th>
-      <td><b>Restorative Ta'dib (Bukan Hukuman Emosional)</b></td>
+      <td><b>Pendidikan Adab (Bukan Hukuman Emosional)</b></td>
     </tr>
     <tr>
       <th>Prinsip Utama</th>
@@ -65,19 +65,19 @@ tags:
 </div>
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Lembar Dialog Evaluasi Hati Guru-Santri** adalah instrumen dan protokol komunikasi batin untuk memulihkan adab santri yang tergelincir dalam pelanggaran tata tertib atau hukum syariat. Manhaj PKN menolak tegas tradisi buku poin pelanggaran dan kekerasan fisik yang mempermalukan anak di depan umum.
+> **Hakikat Konsep:** **Lembar Dialog Evaluasi Hati Guru-Santri** adalah instrumen dan protokol komunikasi batin untuk memulihkan adab santri yang tergelincir dalam pelanggaran tata tertib atau hukum syariat. Metode PKN menolak tegas tradisi buku poin pelanggaran dan kekerasan fisik yang mempermalukan anak di depan umum.
 > * **Prinsip Dasar:** Setiap perilaku menyimpang santri dipandang sebagai sinyal adanya luka batin, kekosongan tangki cinta, atau ketidaktahuan ilmu. Pendidik wajib mengisi tangki cinta batinnya sendiri terlebih dahulu (*Tazkiyah*) sebelum mendialogi santri.
 > * **SOP Empat Langkah:** Mengikuti uswah Rasulullah ﷺ melalui empat urutan sistematis: (1) Penataan Niat Guru, (2) Validasi Rasa lewat Bahasa Hati, (3) Penyadaran Nurani lewat Dialog Maieutik, dan (4) Akad Restitusi Pemulihan Hak Korban lewat Tindakan Nyata.
 
 ---
 
-## 1. Paradigma Pemulihan Adab (*Restorative Ta'dib*) vs Hukuman Emosional
+## 1. Paradigma Pemulihan Adab (*Pendidikan Adab*) vs Hukuman Emosional
 
 Dalam banyak institusi pendidikan, pelanggaran kedisiplinan diselesaikan dengan pendekatan represif: pemberian poin minus, skorsing, teriakan kemarahan, atau sanksi fisik yang mempermalukan. Pola ini tidak menyembuhkan penyakit hati anak, melainkan memicu sifat munafik: anak hanya taat bila ada guru dan menjadi semakin lihai bersembunyi saat berbuat dosa.
 
-Sebaliknya, Metode PKN menegakkan prinsip **Pemulihan Adab Berbasis Fitrah (*Restorative Ta'dib*)**:
+Sebaliknya, Metode PKN menegakkan prinsip **Pemulihan Adab Berbasis Fitrah (*Pendidikan Adab*)**:
 
-| Parameter Perbandingan | Hukuman Emosional Konvensional | Pemulihan Adab Nabawiyah (*Restorative Ta'dib*) |
+| Parameter Perbandingan | Hukuman Emosional Konvensional | Pemulihan Adab Nabawiyah (*Pendidikan Adab*) |
 |---|---|---|
 | **Fokus Sasaran** | Menghukum perbuatan lahiriah semata. | Menyadarkan hati nurani (*Qalb*) dan fitrah tauhid. |
 | **Kondisi Pendidik** | Reaktif, meluapkan amarah ego, ingin ditakuti. | Tenang, penuh kasih sayang, berniat menyelamatkan santri. |

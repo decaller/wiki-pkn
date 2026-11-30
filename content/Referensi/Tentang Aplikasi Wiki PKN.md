@@ -467,11 +467,11 @@ Wiki PKN bukan berdiri sendiri, melainkan bagian dari **ekosistem digital PKN** 
 ---
 
 > [!quote] Naskah Sumber Asli & Khazanah Artikel Terkait
-> Materi dalam artikel ini memiliki keterkaitan sanad keilmuan dan disintesis dari naskah/tulisan asli narasumber pada situs resmi berikut:
+> Profil narasumber di bawah menjelaskan asal materi pendidikan. Rincian teknis dan keputusan pengembangan aplikasi berasal dari dokumentasi proyek dan pengelola Wiki PKN.
 >
 > - 🌐 **[PKN] Profil Ustadz Abdul Kholiq**  
 >   🔗 Sumber Asli: [https://karakternabawiyah.com/profil-ustadz-abdul-kholiq/](https://karakternabawiyah.com/profil-ustadz-abdul-kholiq/)  
->   *Profil narasumber utama dan perumus Manhaj PKN Ustadz Abdul Kholiq.*  
+>   *Profil narasumber utama dan perumus Metode PKN Ustadz Abdul Kholiq.*
 >
 > - 🏫 **[SKIS] Sekilas Pandang**  
 >   🔗 Sumber Asli: [https://sekolahkarakter.com/sekilas-pandang/](https://sekolahkarakter.com/sekilas-pandang/)  

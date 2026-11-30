@@ -57,7 +57,7 @@ Semua lokasi berikut adalah **path repositori**, bukan tautan halaman publik. Be
 
 ### Artikel pendamping observasi
 
-`side-project/artikel-observasi-karakter/README.md`, bagian “Hasil dan sumber” serta “Status draf & etika syariat”, menunjuk `artikel_observasi_karakter.typ` sebagai naskah buletin. Artikel membahas rubrik 19 butir, catatan anekdot, triangulasi dan narasi. Status sumber sendiri **draf, tahan publikasi luas sampai verifikasi asatidzah dan ahli**. Perannya membantu orientasi, bukan instrumen tambahan atau validasi independen atas toolkit yang dirujuknya. Klaim firasat, riwayat, takhrij dan penyembuhan batin dalam artikel memerlukan pemeriksaan primer tersendiri; jangan menggunakannya sebagai izin menilai hati atau menebak sebab perilaku anak.
+`side-project/artikel-observasi-karakter/README.md`, bagian “Hasil dan sumber” serta “Status draf & etika syariat”, menunjuk `artikel_observasi_karakter.typ` sebagai naskah buletin. Artikel membahas rubrik 19 butir, catatan anekdot, triangulasi dan narasi. Status sumber sendiri **draf, tahan publikasi luas sampai verifikasi asatidzah dan ahli**. Perannya membantu orientasi, bukan instrumen tambahan atau validasi independen atas toolkit yang dirujuknya. Klaim firasat, riwayat, penelusuran sumber dalil dan penyembuhan batin dalam artikel memerlukan pemeriksaan primer tersendiri; jangan menggunakannya sebagai izin menilai hati atau menebak sebab perilaku anak.
 
 
 ## 4. Peta seluruh 19 indikator toolkit

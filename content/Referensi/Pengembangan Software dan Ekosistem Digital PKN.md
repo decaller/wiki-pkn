@@ -109,7 +109,7 @@ Fondasi seluruh modul kurikulum PKN berdiri di atas otentisitas dalil Al-Qur'an 
 * **Repositori:** [decaller/PKN-videoDB](https://github.com/decaller/PKN-videoDB) • [decaller/sqlite-vector-video-db](https://github.com/decaller/sqlite-vector-video-db)
 * **Kategori:** *Video Caption Pipeline & Vector Database*
 * **Teknologi:** Turso SQLite, Vector Search, GitHub Pages, YouTube Transcript API
-* **Fungsi:** Mengotomatiskan transkripsi dan ekstraksi teks dari ratusan jam rekaman kajian parenting Ustadz Abdul Kholiq di YouTube, memungkinkannya dicari per detik pembahasan (*deep video search*).
+* **Fungsi:** Mengotomatiskan transkripsi dan ekstraksi teks dari rekaman kajian parenting Ustadz Abdul Kholiq di YouTube, memungkinkannya dicari per detik pembahasan (*deep video search*).
 
 ---
 
@@ -133,7 +133,7 @@ Untuk mendukung implementasi **Tafsir Bakat 40 (TB-40)** di sekolah, pesantren, 
 * **Teknologi:** Node.js, Express, SQLite, RESTful API
 * **Kapabilitas:**
   * Penyimpanan jawaban santri secara *auto-save* tanpa risiko kehilangan data di tengah pengisian.
-  * Mesin kalkulasi bobot skor 40 pilar dan 6 rumpun (*Bekerja Keras, Berpikir, Berperasaan, Memerintah, Bekerja Sama, Melayani*).
+  * Mesin kalkulasi bobot skor 40 pilar dan 6 rumpun (*Bekerja Keras, Berpikir, Berperasaan, Memengaruhi, Bekerja Sama, Melayani*).
   * Penyediaan endpoint analitik untuk dashboard sekolah dan komite pendidikan.
 
 ### D. API TB40 Explore & Peta Bakat Visual

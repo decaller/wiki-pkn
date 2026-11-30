@@ -65,7 +65,7 @@ aliases:
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
 > **Hakikat Portal:** **Toolkit KBM Guru Karakter Nabawiyah** adalah pusat perkakas operasional siap pakai untuk membebaskan pendidik dari jeratan beban administratif formalitas. Dokumen ini mengalihkan energi guru menuju hadirnya kehangatan tatap muka dan pendampingan fitrah santri (*Tarbiyah bil-Mu'ayasyah*).
-> * **Prinsip Utama:** Setiap instrumen mengharamkan reduksi akhlaq menjadi angka. Format kurikulum memadukan tiga pilar (Iman, Adab, Ilmu) dan menegakkan pemulihan adab berbasis fitrah (*Restorative Ta'dib*).
+> * **Prinsip Utama:** Setiap instrumen mengharamkan reduksi akhlaq menjadi angka. Format kurikulum memadukan tiga pilar (Iman, Adab, Ilmu) dan menegakkan pemulihan adab berbasis fitrah (*Pendidikan Adab*).
 > * **Orientasi Terapan:** Seluruh format berformat markdown bersih yang siap disalin (*copy-to-clipboard*). Dokumen dapat dicetak pada kertas A4 atau diolah bersama kecerdasan buatan melalui bank prompt terstruktur.
 
 ---
@@ -89,7 +89,7 @@ Sesuai aturan tata kelola konten pada *User Journey Tahap 4*, berkas pada direkt
 │                              ┌──────────────────────┐                           │
 │                              │ Respon Masalah Adab: │                           │
 │                              │ Lembar Dialog Batin  │                           │
-│                              │ (Restorative Ta'dib) │                           │
+│                              │ (Pendidikan Adab) │                           │
 │                              └──────────────────────┘                           │
 └─────────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -186,7 +186,7 @@ Untuk memperdalam landasan filosofis di balik setiap instrumen, para pendidik di
 * **Landasan Epistemologi & Kaidah KBM:** [[Panduan RPP dan Observasi Lapangan]] — Kajian komprehensif mengenai arsitektur RPP dan pemantauan karakter.
 * **Konsep Pemetaan Bakat Syar'i:** [[Panduan Asesmen dan Observasi TB40|Tafsir Bakat 40]] — Panduan 40 pilar karakter nabawiyah dan fitrah bakat santri.
 * **Kerangka Kurikulum Utuh:** [[Review Buku Kurikulum Sekolah Karakter Islam|Kurikulum Sekolah Karakter Islam]] — Struktur kelembagaan dan penjenjangan usia nabawiyah.
-* **Pemulihan Jiwa dan Nafs:** [[Tazkiyatun Nafs]] — Konsep pembersihan hati melalui *Takhalli* dan *Tahalli*.
+* **Pemulihan Jiwa dan Nafs:** [[Tazkiyatun Nafs]] membahas pembersihan sifat tercela dan penumbuhan akhlak terpuji.
 * **Katalog Rujukan Wahyu:** [[Master Katalog Dalil Al-Quran]] dan [[Master Katalog Dalil Hadits dan Sunnah]].
 
 ---

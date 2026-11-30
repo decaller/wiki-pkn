@@ -225,13 +225,13 @@ Ketika pendidik malas membangun Bahasa Hati dan memilih jalan pintas berupa repr
 | **Titik Tolak Awal** | Mengabaikan batin, langsung menuntut perilaku lahir. | Membenahi **Persepsi** melalui Bahasa Hati dan keteladanan. |
 | **Metode Komunikasi** | Instruksi searah, bentakan, ancaman, dan pemantauan ketat. | Melayani, membersamai, memberi hadiah tanpa pamrih, dan empati. |
 | **Bentuk Niat** | **Niat Eksternal:** Takut hukuman atau pamrih pujian/hadiah. | **Niat Internal:** Didominasi cinta (*Mahabbah*), harap (*Roja'*), dan takut (*Khouf*). |
-| **Suasana Pengawalan** | Tegang, curiga, menuntut kesempurnaan instan. | Rabbani: Bertahap (*tadarruj*), menghormati hak anak, harmonis. |
+| **Suasana Pengawalan** | Tegang, curiga, menuntut kesempurnaan instan. | Rabbani: Bertahap, menghormati hak anak, harmonis. |
 | **Sifat Ketaatan** | Semu dan kondisional (taat hanya selama diawasi). | Otonom, mandiri, dan lahir dari kerinduan batin. |
 | **Muara Akhir** | **Berhenti** (*rebel*, putus asa, dendam psikis). | **Amal Konsisten** sepanjang hayat menuju derajat **Sholih & Muslih**. |
 
 ---
 
-## Studi Kasus Nyata: Mengubah Siklus Amal dalam Keseharian
+## ilustrasi kasus: Mengubah Siklus Amal dalam Keseharian
 
 ### Skenario: Ananda (Usia 9 Tahun) Menolak Shalat Ashar Karena Asyik Menggambar
 
@@ -260,7 +260,7 @@ Ketika pendidik malas membangun Bahasa Hati dan memilih jalan pintas berupa repr
 ---
 
 > [!info] Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN
-> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Manhaj PKN |
+> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Metode PKN |
 > | :--- | :--- |
 > | **Langsung menuntut tindakan fisik (*Amal*) secara instan** dengan instruksi kering (*"Pokoknya kamu harus shalat sekarang, jangan membantah!"*). | **Membenahi Persepsi Hati terlebih dahulu** menggunakan Bahasa Hati; memastikan anak memandang shalat sebagai perjumpaan penuh cinta dengan Allah, bukan beban yang merenggut kesenangannya. |
 > | **Mengandalkan Jalur Merah** (ancaman hukuman, pengawasan melekat, atau iming-iming sogokan hadiah materi) agar anak mau taat beribadah. | **Membangun Jalur Biru** melalui keteladanan dan pemenuhan tangki cinta; menyalakan *Niat Internal* yang digerakkan oleh pilar cinta (*Mahabbah*), harap (*Roja'*), dan takut (*Khouf*). |

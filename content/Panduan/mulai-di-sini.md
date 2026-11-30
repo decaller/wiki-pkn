@@ -44,7 +44,7 @@ Bagi Anda yang baru pertama kali mengenal PKN dan ingin memahami landasan episte
 ### 2. Lintasan 2: Lakukan Hari Ini (Aksi Cepat Lapangan)
 Bagi Anda yang menghadapi tantangan nyata dalam keseharian:
 * **Mengatasi Masalah Pengasuhan di Rumah:** Masuk ke [[Panduan/praktik-keluarga|Panduan Praktik Keluarga]] untuk panduan mengatasi tantrum balita, komunikasi hati, dan pengisian tangki jiwa.
-* **Menyesuaikan Pendekatan Sesuai Usia Anak:** Masuk ke [[Panduan/fase-usia|Panduan Fase Usia Anak]] untuk panduan metodologis rentang 0–7, 7–10, 10–15, dan 15+ tahun.
+* **Menyesuaikan Pendekatan Sesuai Usia Anak:** Masuk ke [[Panduan/fase-usia|Panduan Fase Usia Anak]] untuk panduan metodologis rentang 0–7, 7–10, 10–15, dan pasca-baligh.
 * **Menyiapkan Pembelajaran di Sekolah/Pesantren:** Masuk ke [[Panduan/lembaga-dan-guru|Panduan Lembaga & Guru]] untuk templat RPP 1 lembar, apersepsi sirah, dan standar mutu pendidikan.
 
 ### 3. Lintasan 3: Periksa Rujukan (Validasi Ilmiah & Dalil)
@@ -102,7 +102,7 @@ flowchart TD
 Kunjungi salah satu dari enam pusat navigasi tematik (*Maps of Content*) di bawah ini:
 
 1. 🚀 **[[Panduan/mulai-di-sini|Mulai di Sini: Peta Orientasi & Jalur Belajar]]** *(Halaman ini)*
-2. 🪜 **[[Panduan/fase-usia|Panduan Fase Usia Anak & Tadarruj Nabawiyah]]** (0–7, 7–10, 10–15, 15+ tahun)
+2. 🪜 **[[Panduan/fase-usia|Panduan Fase Usia Anak]]** (0–7, 7–10, 10–15, pasca-baligh)
 3. 🎯 **[[Panduan/fitrah-dan-bakat|Panduan Fitrah & Penelusuran Bakat Nabawiyah (TB-40)]]**
 4. 👨‍👩‍👧 **[[Panduan/praktik-keluarga|Panduan Praktik Keluarga & Pengasuhan Rumah Tangga]]**
 5. 🏫 **[[Panduan/lembaga-dan-guru|Panduan Lembaga & Guru: Implementasi Karakter Nabawiyah]]**

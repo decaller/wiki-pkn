@@ -74,10 +74,10 @@ Selamat datang di basis pengetahuan digital **Pendidikan Karakter Nabawiyah (PKN
 > * **Ketepatan Pendekatan Pentahapan (*Tadarruj* Tiga Bahasa):**
 >   * **Usia 0–7 Tahun ([[Thufulah]]):** Utamakan pemenuhan [[Tangki Cinta]] tanpa batas, bermain bersama, dan keteladanan rasa lewat [[Bahasa Hati]]. Jauhkan dari intimidasi hukuman atau beban taklif kaku.
 >   * **Usia 7–10 Tahun ([[Tamyiz]]):** Latih perintah shalat berulang-ulang (~5.000 kali pengulangan) melalui dialog persuasif [[Bahasa Lisan]] dan pembiasaan nalar sebab-akibat ([[Lawwamah]]), tanpa pukulan fisik.
->   * **Usia 10–15 Tahun ([[Murahaqah]]):** Tegakkan batas syariat, pendisiplinan berwibawa (*ta'dib*) melalui [[Bahasa Tangan]] tanpa kekerasan, dan pemisahan tempat tidur untuk menyiapkan kemandirian akil-baligh ([[Syabab]]).
+>   * **[[Murahaqah]] (10 tahun–baligh, batas maksimal baligh 15 tahun):** Tegakkan batas syariat, pendisiplinan berwibawa (*ta'dib*) melalui [[Bahasa Tangan]] tanpa kekerasan, dan pemisahan tempat tidur untuk menyiapkan kemandirian akil-baligh ([[Syabab]]).
 > 
 > #### 3️⃣ Fokus Menguatkan Kelebihan dalam Bakat, Niscaya Kelemahan akan Membaik Perlahan
-> * **Formula Rukun 3A:** Amati keunikan 40 pilar bakat fitrah ([[Bakat]]) setiap anak dengan prinsip: **Alami** (beri keleluasaan mencoba ragam aktivitas), **Acuhkan** kelemahan minor yang bukan fardhu 'ain, dan **Asah** potensi kekuatan dominan hingga melahirkan karya peradaban.
+> * **Rukun 3A:** Amati apa yang anak **sukA** lakukan, apa yang sudah **bisA** ia lakukan, dan bagi siapa kegiatannya **bergunA**.
 > * 🌐 **Eksplorasi Interaktif:** Jelajahi pemetaan sifat, fitrah, dan 40 pilar bakat secara visual melalui aplikasi web resmi [Peta Bakat & Sifat Manusia (Insan Taqwa)](https://pub.insantaqwa.org/bakat/).
 > * **Sunnatullah Pengangkatan Kelemahan:** Energi manusia terbatas; menguras energi untuk memaksa memperbaiki kelemahan minor hanya melahirkan stres, rendah diri, dan penolakan belajar. Sebaliknya, ketika anak difasilitasi mengasah bakat terbaiknya hingga berdaya guna bagi sesama ([[Melayani]] / *Al-Khidmah*), rasa percaya diri dan kematangan jiwanya akan bangkit, sehingga kelemahan-kelemahan perilakunya akan membaik dan terangkat secara alami (*Tazkiyah bil 'Amal*).
 > 
@@ -115,10 +115,7 @@ Pendidikan Karakter Nabawiyah menolak reduksi pendidikan menjadi sekadar transfe
 
 Pendidikan sejati terjadi di laboratorium alamiah kehidupan melalui dua wahana terpadu:
 * ⚡ **Peristiwa (*Teachable Moment* Spontan):** Segala peristiwa harian di rumah dan lingkungan (perselisihan antarsaudara, tumpahan minuman, kegagalan lomba, rasa sakit, atau perjumpaan sosial) ditangkap seketika sebagai **pintu masuk penanaman Tauhid dan Adab** melalui sentuhan [[Bahasa Hati]] dan dialog empatik [[Bahasa Lisan]].
-* 🛠️ **Kegiatan (*Real-World Project* Terencana):** Tantangan dunia nyata yang dirancang dan disepakati bersama anak (wirausaha mandiri, bercocok tanam, riset eksploratif, magang karya, atau penulisan buku) sebagai **wahana mengasah fitrah bakat** melalui formula **Rukun 3A Bakat**:
-  1. **Alami:** Memberikan ruang eksplorasi dan interaksi seluas-luasnya pada berbagai aktivitas bermakna.
-  2. **Acuhkan:** Tidak panik atau menghabiskan energi untuk memaksa memperbaiki kelemahan minor yang bukan fardhu 'ain.
-  3. **Asah:** Mempertajam dan melatih potensi kekuatan dominan hingga melahirkan karya kebermanfaatan peradaban (*Al-Khidmah* / [[Melayani]]).
+* 🛠️ **Kegiatan (*Real-World Project* Terencana):** Tantangan dunia nyata yang dirancang dan disepakati bersama anak (wirausaha mandiri, bercocok tanam, riset eksploratif, magang karya, atau penulisan buku) sebagai **wahana mengasah fitrah bakat** dengan mengamati **Rukun 3A Bakat**. Amati apa yang anak **sukA** lakukan, apa yang sudah **bisA** ia lakukan, dan bagi siapa kegiatannya **bergunA**.
 
 Untuk mengkaji panduan operasional kurikulum, siklus 4 tahap proyek alamiah, serta rancangan RPP berbasis peristiwa, pelajari ulasan lengkapnya di:  
 👉 **[[Pembelajaran Alamiah|Pelajari Selengkapnya: Manhaj & Implementasi Pembelajaran Alamiah ↗]]**
@@ -149,7 +146,7 @@ Sebagai mitra pengembang amanah orang tua (*Waratsatul Anbiya'*), pendidik forma
 2. Pelajari kaidah operasional kurikulum berbasis fitrah dalam [[4 Kaidah Implementasi]], [[4 Elemen Implementasi]], serta [[8 Standar Implementasi PKN]].
 3. Pelajari katalog kaderisasi dan standardisasi resmi lembaga di [[Program dan Kegiatan Pendidikan Karakter Nabawiyah]] (Akademi Guru / AKG 17 batch, PIS, TDK, Talent Camp, dan Sekolah Tanpa OB).
 4. Terapkan prinsip pembelajaran dunia nyata tanpa sekat kaku kelas melalui [[Pembelajaran Alamiah]] dan [[Panduan RPP dan Observasi Lapangan]].
-5. Lakukan pemetaan dan observasi 40 bakat anak menggunakan instrumen Rukun 3A di [[Bakat]], [[Bekerja Keras]], [[Berpikir]], [[Berperasaan]], [[Memerintah]], [[Bekerja Sama]], dan [[Melayani]].
+5. Lakukan pemetaan dan observasi 40 bakat anak menggunakan instrumen Rukun 3A di [[Bakat]], [[Bekerja Keras]], [[Berpikir]], [[Berperasaan]], [[Memerintah|Memengaruhi]], [[Bekerja Sama]], dan [[Melayani]].
 
 ---
 
@@ -160,10 +157,10 @@ Sebagai mitra pengembang amanah orang tua (*Waratsatul Anbiya'*), pendidik forma
 | **Pondasi Insan** | [[Insan]], [[Tujuan Hidup Manusia]], [[Bersatunya Ruh dan Jasad Membentuk Jiwa]] | Hakikat penciptaan manusia, pertemuan tanah dan tiupan ruh, serta taksonomi Tiga Kondisi Jiwa. |
 | **Tiga Kondisi Jiwa (Nafs)** | [[Pembagian Jiwa]], [[Ammarah]], [[Lawwamah]], [[Muthmainnah]] | Memahami pertarungan dorongan fisik (Ammarah), nalar kritis (Lawwamah), dan spiritualitas hati (Muthmainnah). |
 | **Fitrah & Belajar** | [[Fitrah (Karakter)]], [[Iman]], [[Tangki Cinta]], [[Belajar]], [[Pembelajaran Alamiah]] | Menjaga kesucian fitrah lahiriah, menumbuhkan cinta sebelum hukum, dan fitrah belajar alamiah anak. |
-| **Fase Usia Perkembangan** | [[Perkembangan]], [[Thufulah]], [[Tamyiz]], [[Murahaqah]], [[Syabab]] | Panduan mendidik bertahap dari usia 0–7 tahun (bermain), 7–10 tahun (adab shalat), 10–15 tahun (disiplin & karya), hingga 15+ tahun (akil-baligh mandiri). |
+| **Fase Usia Perkembangan** | [[Perkembangan]], [[Thufulah]], [[Tamyiz]], [[Murahaqah]], [[Syabab]] | Panduan mendidik bertahap dari usia 0–7 tahun (bermain), 7–10 tahun (adab shalat), Murahaqah (10 tahun–baligh, batas maksimal baligh 15 tahun), lalu Syabab (pasca-baligh). |
 | **Metodologi Pengasuhan** | [[Metode Mendidik]], [[Bahasa Hati]], [[Bahasa Lisan]], [[Bahasa Tangan]] | Hirarki tiga bahasa tarbiyah: kehangatan batin, 6 kaidah komunikasi Al-Qur'an, dan ta'dib ketegasan terukur. |
 | **Penyembuhan & Proteksi** | [[Luka dan Hutang Pengasuhan]], [[Recovery]], [[Euforia]], [[Batas Toleransi]], [[Imunitas Sosial]] | Memulihkan fitrah anak yang terluka, mengatasi sindrom euforia sesaat, serta benteng proteksi pergaulan. |
-| **40 Pilar Bakat (TB40)** | [[Bakat]], [[Bekerja Keras]], [[Berpikir]], [[Berperasaan]], [[Memerintah]], [[Bekerja Sama]], [[Melayani]] | Pemetaan bakat nabawiyah terinspirasi figur sahabat Nabi ﷺ, rubrik observasi 3A, dan pencegahan tafrith-ifrath. |
+| **40 Pilar Bakat (TB40)** | [[Bakat]], [[Bekerja Keras]], [[Berpikir]], [[Berperasaan]], [[Memerintah|Memengaruhi]], [[Bekerja Sama]], [[Melayani]] | Pemetaan bakat nabawiyah terinspirasi figur sahabat Nabi ﷺ, rubrik observasi 3A, dan pencegahan tafrith-ifrath. |
 | **Implementasi Lapangan** | [[Implementasi]], [[4 Kaidah Implementasi]], [[4 Elemen Implementasi]], [[8 Standar Implementasi PKN]], [[Program dan Kegiatan Pendidikan Karakter Nabawiyah]], [[Tanggung Jawab Pendidikan]] | Standar operasional eksekusi kurikulum keluarga, standarisasi lembaga (AKG/PIS/TDK/TC), dan sinergi segitiga emas pendidikan. |
 
 ---
@@ -171,9 +168,9 @@ Sebagai mitra pengembang amanah orang tua (*Waratsatul Anbiya'*), pendidik forma
 ## 5. Master Rujukan Dalil, Buku Utama & Basis Data Ilmiah
 
 Wiki PKN terintegrasi penuh dengan khazanah rujukan otoritatif, basis data dalil, dan literatur resmi peradaban:
-* 📚 **[[Referensi Tambahan Buku Cetak|Delapan Buku Rujukan Utama Manhaj PKN & SOTAB]]:** Karya tulis dan modul resmi perumus manhaj, **Ustadz Abdul Kholiq**:
+* 📚 **[[Referensi Tambahan Buku Cetak|Delapan Buku Rujukan Utama Metode PKN & SOTAB]]:** Karya tulis dan modul resmi perumus manhaj, **Ustadz Abdul Kholiq**:
   - [[Review Buku Pendidikan Karakter Nabawiyah|📖 Buku Pendidikan Karakter Nabawiyah]] — *Cetak biru epistemologi insan, ruh-jasad, dan roadmap fitrah.*
-  - [[Review Buku Tafsir Bakat|🎯 Buku Tafsir Bakat]] — *Taksonomi 40 pilar bakat nabawiyah (TB40), rukun 3A, dan uswah sahabat.* ([Tes Online](https://tafsirbakat.com/) • [Alternatif TB40](https://tb40.insanmustaqbal.or.id/))
+  - [[Review Buku Tafsir Bakat|🎯 Buku Tafsir Bakat]] — *Taksonomi 40 pilar bakat nabawiyah (TB40), pengamatan sukA, bisA, bergunA, dan uswah sahabat.* ([Tes Online](https://tafsirbakat.com/) • [Alternatif TB40](https://tb40.insanmustaqbal.or.id/))
   - [[Review Buku Recovery Berbasis Fitrah|🌱 Buku Recovery Berbasis Fitrah]] — *Terapi batin, pemulihan luka pengasuhan, dan hirarki bahasa hati.*
   - [[Review Buku Kurikulum Sekolah Karakter Islam|🏫 Buku Kurikulum Sekolah Karakter Islam]] — *Integrasi kurikulum berbasis peristiwa, RPP 3 pilar, dan proyek adab.*
   - [[Review Buku Menumbuhkan Kesadaran Beramal|🕌 Buku Menumbuhkan Kesadaran Beramal]] — *Membangun kesadaran nurani, shalat barometer jiwa, menolak kepatuhan semu.*
@@ -183,7 +180,7 @@ Wiki PKN terintegrasi penuh dengan khazanah rujukan otoritatif, basis data dalil
 * 📖 **[[Glosarium Istilah Karakter Nabawiyah|Glosarium Istilah Karakter Nabawiyah]]:** Kamus rujukan istilah resmi Metode PKN (A–Z), memuat definisi syar'i, terminologi pedagogis, serta panduan purifikasi diksi autentik sumber.
 * 📖 **[[Master Katalog Dalil Al-Quran|Master Katalog Dalil Al-Qur'an]]:** Memuat lebih dari 110 ayat Al-Qur'an berharakat lengkap, terjemahan resmi, takhrij surah/ayat, serta syarah klasik dari **Tafsir Ibnu Katsir** melalui korpus **OpenBayan**.
 * 📜 **[[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits & Sunnah]]:** Memuat hadits-hadits shahih dari Kutubus Sunnah (*Shahih Bukhari, Shahih Muslim, Riyadush Shalihin, dll.*) yang menjadi pijakan setiap topik.
-* 🎥 **[[Referensi Kajian Video]]:** Indeks komprehensif berisi 122 judul rekaman kajian dan 1.159 bab transkrip pembahasan video Ustadz Abdul Kholiq untuk pendalaman materi audio-visual.
+* 🎥 **[[Referensi Kajian Video]]:** Arsip rekaman dan transkrip. Lihat halaman tiap rekaman untuk keterangan narasumber.
 * 📊 **[[Bahan Tayang & Slide PPTX]]:** Katalog 39 modul presentasi resmi berformat PowerPoint (.pptx) dengan penampil interaktif Microsoft Office Web Viewer.
 * 🎯 **Platform Asesmen & Peta Bakat TB40:** [Tes Online Tafsir Bakat Resmi (tafsirbakat.com)](https://tafsirbakat.com/) • [Platform Alternatif TB40 Insan Mustaqbal (Tahap Dev)](https://tb40.insanmustaqbal.or.id/) • [Peta Visual Bakat & Sifat Manusia (pub.insantaqwa.org/bakat)](https://pub.insantaqwa.org/bakat/)
 * 💻 **[[Pengembangan Software dan Ekosistem Digital PKN]]:** Peta pengembangan aktif software, repositori GitHub, dan arsitektur edutech Metode PKN (TB40, OpenBayan, Rapor Karakter, Mading Digital, dan Quran Sekejap).

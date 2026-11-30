@@ -68,7 +68,7 @@ Berikut adalah daftar 41 berkas tayang utama presentasi **Ustadz Abdul Kholiq** 
 ## 🛠️ Kelompok 4: Implementasi Lembaga, Pemulihan, & Rumah Tangga
 
 * **24. 4 Kaidah & 4 Elemen Implementasi PKN**  
-  *Topik:* Taisir, Qudwah, Rahmah, Tadarruj; Ghayah, Manhaj, Uslub, Taqyim.  
+  *Topik:* Kemudahan, keteladanan, kasih sayang, pentahapan penerapan, tujuan, metode, cara, dan evaluasi.
   *Akses Berkas:* [📥 Unduh PPTX](https://wikipkn.insanmustaqbal.or.id/presentations/24-kaidah-dan-elemen-implementasi.pptx) • [🖥️ Buka di PowerPoint Online](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fwikipkn.insanmustaqbal.or.id%2Fpresentations%2F24-kaidah-dan-elemen-implementasi.pptx)
 * **32. Menumbuhkan Kesadaran Beramal (Edisi 2025)**  
   *Topik:* Menjadikan amal saleh sebagai kebutuhan jiwa anak, bukan beban kewajiban yang ditakuti.  

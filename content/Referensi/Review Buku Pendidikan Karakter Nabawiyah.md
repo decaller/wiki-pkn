@@ -177,7 +177,7 @@ Secara sistematika naskah, buku ini disusun dalam 8 pokok bahasan strategis (Bab
 
 ### A. Bagi Rumah Tangga (Pola Asuh Orang Tua)
 - **Rekonstruksi Peran Ayah:** Mengembalikan ayah ke panggung pengasuhan bukan sekadar sebagai pencari nafkah (*ATM berjalan*), melainkan sebagai perancang visi peradaban keluarga dan hakim penegak hukum adab.
-- **Koneksi Sebelum Koreksi:** Mengingatkan orang tua agar tidak terburu-buru menghukum anak sebelum membangun jembatan emosional dan memastikan [[Tangki Cinta]] anak terpenuhi.
+- **Bahasa Hati:** Pendidik menunjukkan cinta tanpa syarat melalui akhlak mulia untuk menumbuhkan kesadaran dan imaji positif.
 - **Manajemen Ekspektasi Sesuai Fase:** Menghilangkan ambisi keliru orang tua yang memaksakan hafalan kognitif tinggi di usia balita (0–7 tahun) dengan mengorbankan kesehatan saraf dan kematangan motorik anak.
 
 ### B. Bagi Lembaga Persekolahan & Asatidz
@@ -215,7 +215,7 @@ Secara sistematika naskah, buku ini disusun dalam 8 pokok bahasan strategis (Bab
 
 ---
 
-## Refleksi Penerapan & Takhrij Rujukan
+## Refleksi Penerapan & Rujukan
 
 > [!info] Refleksi Lapangan: Krisis Disorientasi Pendidikan Islam
 > **Kondisi Faktual:** Banyak madrasah dan pesantren modern memenangkan berbagai olimpiade sains dan sains robotik, namun para santrinya masih gemar melakukan perundungan (*bullying*), kecanduan game online secara sembunyi-sembunyi, dan malas mendirikan shalat subuh berjamaah.  
@@ -258,7 +258,7 @@ Secara sistematika naskah, buku ini disusun dalam 8 pokok bahasan strategis (Bab
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>📚 Khazanah 8 Buku Rujukan Utama Manhaj PKN & SOTAB HEBAT</span>
+    <span>📚 Khazanah 8 Buku Rujukan Utama Metode PKN & SOTAB HEBAT</span>
     <a href="/Referensi/Referensi-Tambahan-Buku-Cetak">Katalog Pustaka Lengkap</a>
   </div>
   <div class="wiki-navbox-group">

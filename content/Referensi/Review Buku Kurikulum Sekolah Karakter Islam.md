@@ -153,10 +153,10 @@ Secara struktural, buku ini tersusun dalam 8 bab kurikulum terpadu:
 - Santri dilibatkan dalam proyek nyata: mengelola kebun hidroponik sekolah, merawat anak yatim di sekitar lingkungan, menerbitkan buku antologi karya, atau merancang robotika sederhana.
 - Penegakan disiplin tegas shalat dan pemisahan tempat tidur santri putra dan putri.
 
-### Bab 6: Desain Kurikulum SMP - SMA / Pesantren (Usia 15+ Tahun)
+### Bab 6: Desain Kurikulum SMP, SMA, dan Pesantren
 - Menerapkan prinsip *Pendidikan Kemandirian Syabab* ([[Syabab]]).
 - Santri magang langsung kepada maestro di luar sekolah (arsitek, petani sukses, ulama hadits, mekanik profesional, pengusaha muslim).
-- Tugas akhir kelulusan bukan sekadar ujian nasional, melainkan pendirian unit rintisan (*start-up* dakwah/sosial/bisnis) yang memberi dampak nyata bagi umat.
+- Bab 6 membahas contoh proyek kemandirian pada jenjang sekolah dan pesantren.
 
 ### Bab 7: Format RPP Tematik Tiga Pilar & Integrasi Peristiwa
 - Menghadirkan template Rencana Pelaksanaan Pembelajaran (RPP) khas PKN yang memadukan 3 komponen utama:
@@ -210,7 +210,7 @@ Secara struktural, buku ini tersusun dalam 8 bab kurikulum terpadu:
 
 ---
 
-## Refleksi Penerapan & Takhrij Rujukan
+## Refleksi Penerapan & Rujukan
 
 > [!info] Refleksi Lapangan: Kelelahan Guru Menyusun Dokumen Administrasi Kaku
 > **Kondisi Faktual:** Para guru di banyak sekolah Islam menghabiskan 70% energinya di depan laptop menyusun lembar administrasi perangkat ajar rumit yang hanya disimpan di lemari arsip untuk kebutuhan akreditasi, sementara interaksi hati dengan santri terabaikan.  
@@ -253,7 +253,7 @@ Secara struktural, buku ini tersusun dalam 8 bab kurikulum terpadu:
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>📚 Khazanah 8 Buku Rujukan Utama Manhaj PKN & SOTAB HEBAT</span>
+    <span>📚 Khazanah 8 Buku Rujukan Utama Metode PKN & SOTAB HEBAT</span>
     <a href="/Referensi/Referensi-Tambahan-Buku-Cetak">Katalog Pustaka Lengkap</a>
   </div>
   <div class="wiki-navbox-group">

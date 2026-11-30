@@ -70,7 +70,7 @@ aliases:
     </tr>
     <tr>
       <th>Bagan Kanvas</th>
-      <td>[[06 - Implementasi & Rantai Kausalitas.canvas]]</td>
+      <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
   </table>
 </div>
@@ -162,7 +162,7 @@ Kesadaran amal santri digerakkan oleh energi kasih sayang yang mengalir melalui 
 ## 5. Empat Kaidah Emas Implementasi PKN
 
 1. **Pentahapan Alami (*[[Prinsip Tadarruj|At-Tadarruj]]*):**
-   Mendidik fitrah mengikuti sunnatullah pertumbuhan biologis dan nalar melintasi 4 dimensi hierarkis; tidak menuntut buah sebelum pohon berakar kokoh, dan tidak membebani hisab taklif sebelum waktunya (rujukan: [[Prinsip Tadarruj]] dan [[4 Kaidah Implementasi]]).
+   Mendidik fitrah mengikuti sunnatullah pertumbuhan biologis dan nalar melintasi 4 dimensi hierarkis; tidak menuntut buah sebelum pohon berakar kokoh, dan tidak membebani hisab taklif sebelum waktunya (rujukan: [[Prinsip Tadarruj|Pentahapan pendidikan]] dan [[4 Kaidah Implementasi]]).
 2. **Koneksi Sebelum Koreksi (*Al-Washlu qablal Qath'*):**
    Memastikan jalinan hati tersambung erat dan tangki cinta terisi penuh sebelum melayangkan teguran adab atau koreksi disiplin.
 3. **Keteladanan Sebelum Tuntutan (*Al-Qudwah qablad Da'wah*):**
@@ -290,7 +290,7 @@ Untuk menjamin mutu penyelenggaraan sekolah dan pesantren jejaring PKN, dirumusk
 <!-- ========================================================================== -->
 
 ## Lihat Pula
-* [[Prinsip Tadarruj]] — Sunnatullah pentahapan alami 4 dimensi dan larangan ketergesaan instan.
+* [[Prinsip Tadarruj|Pentahapan pendidikan]] — Sunnatullah pentahapan alami 4 dimensi dan larangan ketergesaan instan.
 * [[4 Kaidah Implementasi]] — Empat pilar kaidah emas operasional penerapan Metode PKN.
 * [[4 Elemen Implementasi]] — Ekosistem iman, adab, nalar belajar, dan aktualisasi bakat.
 * [[8 Standar Implementasi PKN]] — Panduan implementasi standar lembaga dan instrumen asesmen sekolah.

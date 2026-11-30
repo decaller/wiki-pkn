@@ -131,7 +131,7 @@ Buku ini tersusun dalam 8 bab komprehensif yang mengurai alur transformasi batin
 
 ### Bab 2: Struktur Kesadaran Manusia
 - Membandingkan teori kesadaran kognitif Barat (David Chalmers dkk.) dengan epistemologi Islam.
-- Menegaskan bahwa kesadaran tertinggi (*Atas Sadar*) bersemayam di dalam **Kalbu** (*Al-Qalb*). Jika hati telah hidup dengan iman, maka otak akan terdorong mencari ilmu, dan tubuh akan dengan ringan menjalankan amal kebajikan. Sebaliknya, pembiasaan fisik tanpa keterlibatan hati hanya menghasilkan robot-robot ketaatan yang hampa ruh.
+- Dalam kerangka pendidikan yang dipaparkan buku, kesadaran berawal dari kalbu dan tampak dalam kemauan untuk belajar dan beramal.
 
 ### Bab 3: Tiga Bahasa Pendidik Nabawiyah
 - Menjelaskan formula operasional komunikasi tarbiyah:
@@ -202,7 +202,7 @@ Buku ini tersusun dalam 8 bab komprehensif yang mengurai alur transformasi batin
 
 ---
 
-## Refleksi Penerapan & Takhrij Rujukan
+## Refleksi Penerapan & Rujukan
 
 > [!info] Refleksi Lapangan: Tragedi Lepas Shalat Pasca-Kelulusan
 > **Kondisi Faktual:** Seorang santri yang selama 6 tahun di pondok pesantren tidak pernah masbuq shalat berjamaah, seketika berhenti shalat 5 waktu begitu lulus dan mulai hidup mandiri di kota besar.  
@@ -245,7 +245,7 @@ Buku ini tersusun dalam 8 bab komprehensif yang mengurai alur transformasi batin
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>📚 Khazanah 8 Buku Rujukan Utama Manhaj PKN & SOTAB HEBAT</span>
+    <span>📚 Khazanah 8 Buku Rujukan Utama Metode PKN & SOTAB HEBAT</span>
     <a href="/Referensi/Referensi-Tambahan-Buku-Cetak">Katalog Pustaka Lengkap</a>
   </div>
   <div class="wiki-navbox-group">

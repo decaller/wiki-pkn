@@ -68,7 +68,7 @@ aliases:
     </tr>
     <tr>
       <th>Bagan Kanvas</th>
-      <td>[[00 - Master Arsitektur PKN.canvas]]</td>
+      <td>[[canvas/Arsitektur PKN/00 - Master Arsitektur PKN.canvas]]</td>
     </tr>
     <tr>
       <th>Cakupan Sektor</th>
@@ -177,7 +177,7 @@ Master Hub ini mengoordinasikan 6 sektor fungsional yang saling mengunci (*inter
 Setiap kelemahan dalam ekosistem pendidikan dapat dilacak pada ketidakseimbangan orientasi manhaj:
 
 * **Jurang Tafrith (Meremehkan / Ketiadaan Sistem & Visi):**
-  Pendidikan diselenggarakan tanpa panduan tahapan usia (*tadarruj*), membiarkan anak tumbuh liar tanpa batas syariat (*al-hima*), mengabaikan pemenuhan tangki cinta, dan tidak memiliki standar capaian yang jelas. Akibatnya, anak menjadi generasi lembek, rapuh batin (*fragile*), gamang menentukan peran hidup, dan hanyut terseret arus fitnah akhir zaman.
+  Pendidikan diselenggarakan tanpa panduan tahapan usia, membiarkan anak tumbuh liar tanpa batas syariat (*al-hima*), mengabaikan pemenuhan tangki cinta, dan tidak memiliki standar capaian yang jelas. Akibatnya, anak menjadi generasi lembek, rapuh batin (*fragile*), gamang menentukan peran hidup, dan hanyut terseret arus fitnah akhir zaman.
 * **Jurang Ifrath (Berlebihan / Kekakuan Militeristik & Industri):**
   Pendidikan diperlakukan layaknya pabrik perakitan robot mekanik: penyeragaman silabus secara paksa, pembebanan hafalan kognitif sebelum anak berakal matang, penegakan disiplin berbasis kekerasan fisik atau bentakan mental, serta penilaian berbasis angka rapor semu. Akibatnya, anak mengalami luka pengasuhan (*parenting debt*), memendam kebencian tersembunyi pada agama, dan meledak menjadi pemberontak saat menginjak masa pubertas.
 * **Jalan Wasathiyah Nabawiyah:**
@@ -241,8 +241,8 @@ Setiap kelemahan dalam ekosistem pendidikan dapat dilacak pada ketidakseimbangan
       [[Tangki Cinta]] <span class="wiki-navbox-sep">•</span>
       [[Thufulah|Thufulah (0–7 Th)]] <span class="wiki-navbox-sep">•</span>
       [[Tamyiz|Tamyiz (7–10 Th)]] <span class="wiki-navbox-sep">•</span>
-      [[Murahaqah|Murahaqah (10–14 Th)]] <span class="wiki-navbox-sep">•</span>
-      [[Syabab|Syabab (15+ Th)]] <span class="wiki-navbox-sep">•</span>
+      [[Murahaqah|Murahaqah (10 tahun–baligh, batas maksimal baligh 15 tahun)]] <span class="wiki-navbox-sep">•</span>
+      [[Syabab|Syabab (pasca-baligh)]] <span class="wiki-navbox-sep">•</span>
       [[Kuisioner Asesmen 40 Bakat Nabawiyah|40 Bakat TB-40]]
     </div>
   </div>

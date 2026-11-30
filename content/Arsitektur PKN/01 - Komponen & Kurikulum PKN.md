@@ -67,7 +67,7 @@ aliases:
     </tr>
     <tr>
       <th>Bagan Kanvas</th>
-      <td>[[01 - Komponen & Kurikulum PKN.canvas]]</td>
+      <td>[[canvas/Arsitektur PKN/01 - Komponen & Kurikulum PKN.canvas]]</td>
     </tr>
     <tr>
       <th>Pilar Komplementer</th>
@@ -223,8 +223,8 @@ Proses pembelajaran karakter dan ilmu bertingkat meniti tiga anak tangga alami:
    Fokus 100% pada penanaman rasa aman, teladan adab orang tua, kecintaan kepada Rasulullah ﷺ, dan eksplorasi sensori-motorik alam terbuka tanpa beban akademis formal ([[Thufulah]]).
 2. **Fase Ta'alluf (Pembiasaan Nalar & Sains Terapan — Usia 7–10 Th):**
    Mulai melatih shalat 5 waktu dengan kelembutan dialogis (rentang toleransi edukatif 3 tahun), eksplorasi laboratorium sains alam, percobaan mekanika dan kriya, serta observasi awal 40 Bakat Nabawiyah ([[Tamyiz]]).
-3. **Fase Tamkin (Penegakan Syariat & Proyek Spesialisasi — Usia 10–14 Th):**
-   Penegakan disiplin syariat secara tegas, pemisahan ranjang tidur, magang kerja mandiri, dan penajaman proyek karya berbasis 6 bakat terkuat santri ([[Murahaqah]]). Detail manhaj dapat ditelaah di [[Prinsip Tadarruj]].
+3. **Fase Tamkin (Penegakan Syariat & Proyek Spesialisasi — Usia 10 tahun–baligh, batas maksimal baligh 15 tahun):**
+   Penegakan disiplin syariat secara tegas, pemisahan ranjang tidur, magang kerja mandiri, dan penajaman proyek karya berbasis 6 bakat terkuat santri ([[Murahaqah]]). Detail manhaj dapat ditelaah di [[Prinsip Tadarruj|Pentahapan pendidikan]].
 
 ---
 
@@ -296,7 +296,7 @@ Proses pembelajaran karakter dan ilmu bertingkat meniti tiga anak tangga alami:
 <!-- ========================================================================== -->
 
 ## Lihat Pula
-* [[Prinsip Tadarruj]] — Sunnatullah pentahapan alami dalam 4 dimensi kurikulum dan pengasuhan.
+* [[Prinsip Tadarruj|Pentahapan pendidikan]] — Sunnatullah pentahapan alami dalam 4 dimensi kurikulum dan pengasuhan.
 * [[PKN Blueprint Arsitektur Sistem]] — Blueprint sistemik kurikulum dan komponen manhaj.
 * [[Kuisioner Asesmen 40 Bakat Nabawiyah]] — Instrumen pemetaan 40 pilar bakat fardhu kifayah santri.
 * [[JANGAN MEMBEBANI IMAN ANAK]] — Panduan mendidik aqidah tanpa doktrin kaku yang mematikan fitrah.

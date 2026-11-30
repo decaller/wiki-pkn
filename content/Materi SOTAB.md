@@ -12,7 +12,7 @@ tags:
 
 Halaman ini merupakan portal pengindeksan untuk **121 artikel dan materi resmi** dari program **SOTAB HEBAT (Sekolah Orang Tua HEBAT)** yang bernaung di bawah **HCE (Home Character Education)**, diasuh dan dirumuskan langsung oleh perumus Pendidikan Karakter Nabawiyah, **Ustadz Abdul Kholiq, S.Pd**.
 
-Materi-materi ini menekankan pendekatan **Bahasa Hati (*Lisanul Qalb*)**, membedah fitrah anak, dan menyelaraskan pola asuh orang tua dengan sunnah nabawiyah.
+Materi-materi ini menekankan pendekatan **Bahasa Hati** dan peran kalbu, membedah fitrah anak, dan menyelaraskan pola asuh orang tua dengan sunnah nabawiyah.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Peran Pendidik & Kedisiplinan Pendidikan Karakter Nabawiyah"
-description: "Piramida spasial 4 fase usia, proporsi Tiga Bahasa pengasuhan, zonasi toleransi perilaku Al-Hima, serta kurva kedisiplinan wasathiyah antara pemaafan dan ketegasan syariat."
+description: "Piramida spasial 4 fase usia, proporsi Tiga Bahasa pengasuhan, batas toleransi menurut fase usia, serta kurva kedisiplinan wasathiyah antara pemaafan dan ketegasan syariat."
 tags:
   - pkn/arsitektur
   - pkn/pendidik
@@ -11,7 +11,7 @@ authority_score: 1.0
 aliases:
   - "Peran Pendidik & Kedisiplinan"
   - "Piramida 4 Fase Usia"
-  - "Zonasi Toleransi Al-Hima"
+  - "Batas Toleransi menurut Fase Usia"
 ---
 
 <!-- ZONA 1: HEADER & ACTION BAR -->
@@ -29,9 +29,9 @@ aliases:
 <!-- ZONA 2: KONTEN UTAMA & INFOBOX -->
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Definisi Inti:** Peran Pendidik & Kedisiplinan PKN adalah arsitektur penegakan karakter bertahap (*tadarruj*) yang memadukan kehangatan cinta tanpa batas di masa kanak-kanak dengan ketegasan pagar syariat (*Al-Hima*) menjelang masa akil-baligh, menggunakan proporsi Tiga Bahasa pengasuhan (Bahasa Hati, Bahasa Lisan, dan Bahasa Tangan) yang tepat.
-> * **Piramida 4 Fase Usia:** Bertumpu pada kelekatan kasih sayang 100% pada fase [[Thufulah]] (0–7 tahun), pembiasaan shalat dan dialog nalar pada fase [[Tamyiz]] (7–10 tahun), penegakan ta'dib tegas pada fase [[Murahaqah]] (10–15 tahun), dan bermuara pada kemitraan mukallaf mandiri pada fase [[Syabab]] (15+ tahun).
-> * **Tiga Zonasi Al-Hima:** Memisahkan secara tegas zona eksplorasi fitrah yang bebas dari intervensi (Zona Hijau), zona negosiasi dialog adab (Zona Kuning), dan pagar batas syariat mutlak nol toleransi (Zona Merah).
+> **Definisi Inti:** Peran Pendidik & Kedisiplinan PKN adalah arsitektur penegakan karakter bertahap yang memadukan kehangatan cinta tanpa batas di masa kanak-kanak dengan ketegasan pagar syariat menjelang masa akil-baligh, menggunakan proporsi Tiga Bahasa pengasuhan (Bahasa Hati, Bahasa Lisan, dan Bahasa Tangan) yang tepat.
+> * **Piramida 4 Fase Usia:** Bertumpu pada kelekatan kasih sayang 100% pada fase [[Thufulah]] (0–7 tahun), pembiasaan shalat dan dialog nalar pada fase [[Tamyiz]] (7–10 tahun), penegakan ta'dib tegas pada fase [[Murahaqah]] (10 tahun–baligh, batas maksimal baligh 15 tahun), dan bermuara pada kemitraan mukallaf mandiri pada fase [[Syabab]] (pasca-baligh).
+> * **Batas Toleransi menurut Fase Usia:** Kelonggaran menyempit dari Thufulah, Tamyiz, dan Murahaqah hingga batas syariat saat baligh.
 > * **Piramida Kesadaran vs Pola Rapuh:** Disiplin sejati ditegakkan di atas fondasi kesadaran iman batin, bukan atas dasar kepatuhan semu karena takut hukuman fisik atau pengawasan CCTV sekolah.
 
 <div class="wiki-infobox">
@@ -39,14 +39,14 @@ aliases:
   <div class="wiki-infobox-image">
     <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(180, 83, 9), rgb(217, 119, 6)); color: white; text-align: center; border-radius: 6px;">
       <div style="font-size: 2rem; margin-bottom: 0.35rem;">👶 ➔ 👦 ➔ 🧑 ➔ 👨‍🎓</div>
-      <div style="font-weight: 700; font-size: 0.9rem;">Piramida 4 Fase & Al-Hima</div>
+      <div style="font-weight: 700; font-size: 0.9rem;">Piramida Pendidikan Anak</div>
     </div>
     <div class="wiki-infobox-caption">Penahapan Disiplin Wasathiyah Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
       <th>Konsep Disiplin</th>
-      <td><span dir="rtl" lang="ar"><b>التَّأْدِيبُ النَّبَوِيُّ وَالحِمَى</b></span><br/>(Ta'dib Nabawi & Al-Hima)</td>
+      <td>Pendidikan adab sesuai fase usia</td>
     </tr>
     <tr>
       <th>Tingkat Otoritas</th>
@@ -61,8 +61,8 @@ aliases:
       <td>Bahasa Hati, Bahasa Lisan, Bahasa Tangan</td>
     </tr>
     <tr>
-      <th>Zonasi Toleransi</th>
-      <td>🟢 Hijau (Bebas) • 🟡 Kuning (Nalar) • 🔴 Merah (Hima)</td>
+      <th>Batas Toleransi</th>
+      <td>Kelonggaran sesuai fase usia hingga batas syariat saat baligh</td>
     </tr>
     <tr>
       <th>Fondasi Disiplin</th>
@@ -70,7 +70,7 @@ aliases:
     </tr>
     <tr>
       <th>Bagan Kanvas</th>
-      <td>[[04 - Peran Pendidik & Kedisiplinan.canvas]]</td>
+      <td>[[canvas/Arsitektur PKN/04 - Peran Pendidik & Kedisiplinan.canvas]]</td>
     </tr>
   </table>
 </div>
@@ -83,10 +83,10 @@ Pendidikan Karakter Nabawiyah menawarkan jalan tengah (*wasathiyah*) yang agung:
 
 ## 1. Arsitektur Visual Peran Pendidik & Kedisiplinan (Obsidian Canvas)
 
-Piramida spasial 4 fase, zonasi Al-Hima, kurva kedisiplinan, dan perbandingan piramida kesadaran vs pola rapuh dipetakan dalam kanvas berikut:
+Piramida spasial 4 fase, batas toleransi menurut fase usia, kurva kedisiplinan, dan perbandingan piramida kesadaran vs pola rapuh dipetakan dalam kanvas berikut:
 
 ![[canvas/Arsitektur PKN/04 - Peran Pendidik & Kedisiplinan.canvas]]
-*Bagan 1.0: Sektor 4 — Piramida 4 Fase Usia, Tiga Bahasa, Zonasi Al-Hima, dan Kedisiplinan Wasathiyah.*
+*Bagan 1.0: Sektor 4 — Piramida 4 Fase Usia, Tiga Bahasa, Batas Toleransi menurut Fase Usia, dan Kedisiplinan Wasathiyah.*
 
 ---
 
@@ -127,10 +127,10 @@ Metode PKN membagi perjalanan pertumbuhan kedisiplinan ke dalam 4 tingkatan pira
 ```
                   ▲
                  / \
-                /   \     TIER 4: SYABAB (15+ Th / Baligh)
+                /   \     TIER 4: SYABAB (pasca-baligh)
                /-----\    Kemitraan Setara • Mukallaf Mandiri Penuh
               /       \
-             /---------\  TIER 3: MURAHAQAH (10–15 Th / Pra-Baligh)
+             /---------\  TIER 3: MURAHAQAH (10 tahun–baligh, batas maksimal baligh 15 tahun / Pra-Baligh)
             /           \ Bahasa Tangan • Ketegasan Pagar Syariat • Pisah Ranjang
            /-------------\
           /               \ TIER 2: TAMYIZ (7–10 Th)
@@ -163,15 +163,9 @@ Metode PKN membagi perjalanan pertumbuhan kedisiplinan ke dalam 4 tingkatan pira
 
 ---
 
-## 4. Tiga Zonasi Toleransi Perilaku (*Al-Hima*)
+## 4. Batas Toleransi menurut Fase Usia
 
-Dalam interaksi harian di rumah maupun sekolah, pendidik wajib memetakan perilaku anak ke dalam 3 zonasi lampu lalu lintas (*Al-Hima*):
-
-| Zonasi | Klasifikasi Perilaku Santri | Sikap & Respon Pendidik | Bahasa yang Digunakan |
-|:---|:---|:---|:---|
-| 🟢 **Zona Hijau**<br/>*(Eksplorasi Fitrah Bebas)* | Bermain lumpur, memanjat pohon, berlarian, menumpahkan air saat belajar, berantakan kreatif saat merakit karya. | **Dibiarkan Leluasa & Didampingi.** Pendidik tersenyum, memberi ruang gerak motorik, dan memaklumi fitrah tumbuh kembangnya. | **Bahasa Hati** (Penerimaan tanpa syarat) |
-| 🟡 **Zona Kuning**<br/>*(Negosiasi Nalar & Pelatihan)* | Terlambat bangun tidur, perselisihan kecil berebut mainan, lupa merapikan kamar, makan sambil berjalan, adab bicara kurang santun. | **Dilatih & Diberi Peringatan Lembut.** Pendidik berdialog nalar, mengajak anak melihat sebab-akibat, dan membimbing cara memperbaiki kesalahan. | **Bahasa Lisan** (Nasihat hikmah & dialog logis) |
-| 🔴 **Zona Merah**<br/>*(Pagar Al-Hima / Nol Toleransi)* | Melakukan kesyirikan/percaya ramalan, membuka aurat/pornografi, perundungan fisik (*bullying*), mencuri, sengaja meninggalkan shalat, durhaka membangkang orang tua. | **Intervensi Seketika & Ketegasan Mutlak.** Pendidik menghentikan perilaku detik itu juga, menegakkan konsekuensi syar'i tanpa kompromi. | **Bahasa Tangan** (Ketegasan ta'dib syar'i) |
+Bagan *Piramida Pendidikan Anak* menggambarkan kelonggaran yang paling luas pada Thufulah dan menyempit melalui Tamyiz dan Murahaqah. Saat baligh, batas syariat berlaku bagi anak sebagai mukallaf. Pada Tamyiz pendidik mengajarkan ilmu adab, lalu menguatkan praktiknya pada Murahaqah.
 
 ---
 
@@ -197,12 +191,11 @@ Mengapa banyak anak pesantren yang rajin shalat saat di asrama, tetapi langsung 
   Orang tua takut menegur anak remaja yang melalaikan shalat karena takut anak marah atau depresi. Membiarkan anak gadis keluar rumah tanpa menutup aurat dengan dalih 'menunggu kesadaran sendiri'. Sikap ini adalah bentuk pengkhianatan amanah yang menjerumuskan anak ke dalam siksa api neraka (QS. At-Tahrim: 6).
 * **Jurang Ifrath (Berlebihan / Kedisiplinan Militeristik yang Menindas):**
   Menggunakan sanksi fisik yang mempermalukan anak di depan umum, memukul wajah, mencaci maki martabat anak, dan menyamakan kesalahan kecil eksplorasi anak balita dengan kejahatan kriminal. Akibatnya membunuh sifat percaya diri anak (*'izzah*), merusak fitrah kepemimpinannya, dan menumbuhkan bibit dendam batin.
-* **Jalan Wasathiyah Nabawiyah:**
-  Tegas bagaikan karang terhadap pelanggaran batas syariat (*Zona Merah*), namun seluas samudra dalam memaafkan kekhilafan eksplorasi anak (*Zona Hijau*).
+* **Jalan Wasathiyah Nabawiyah:** Sesuaikan pendampingan dengan fase usia dan perilaku yang perlu dibimbing.
 
 ---
 
-## 7. Protokol Operasional & Manhaj [[Prinsip Tadarruj|Tadarruj Ta'dib (Kedisiplinan Bertahap)]]
+## 7. Protokol Operasional & Manhaj [[Prinsip Tadarruj|Pendidikan Adab secara Bertahap]]
 
 Kedisiplinan nabawiyah mengharamkan lompatan sanksi (*al-qafz*). Penanganan deviasi santri ditegakkan secara gradual menapaki 5 tingkatan:
 
@@ -215,7 +208,7 @@ Kedisiplinan nabawiyah mengharamkan lompatan sanksi (*al-qafz*). Penanganan devi
 4. **Tingkat 4: Pemisahan Fasilitas / Sosial Edukatif (*Al-Hajr Al-Waqti*):**
    Mendiamkan secara wajar atau menarik hak fasilitas tertentu (maksimal 3 hari) sebagai sinyal kekecewaan mendalam atas pelanggaran adab yang disengaja.
 5. **Tingkat 5: Ketegasan Fisik Simbolik Berbatas Syariat (*Adh-Dharb Ghairul Mubarrih*):**
-   Khusus anak usia $\ge 10$ tahun yang meninggalkan shalat setelah 3 tahun pembiasaan (1.095 hari). Syarat mutlak: tidak melukai, tidak pada wajah, maksimal 3 kali pukulan ringan pada betis dengan siwak/tangan terbuka, dan bukan luapan amarah ego pendidik. Panduan komprehensif tersedia di [[Prinsip Tadarruj]].
+   Khusus anak usia $\ge 10$ tahun yang meninggalkan shalat setelah 3 tahun pembiasaan (1.095 hari). Syarat mutlak: tidak melukai, tidak pada wajah, maksimal 3 kali pukulan ringan pada betis dengan siwak/tangan terbuka, dan bukan luapan amarah ego pendidik. Panduan komprehensif tersedia di [[Prinsip Tadarruj|Pentahapan pendidikan]].
 
 ---
 
@@ -236,7 +229,7 @@ Kedisiplinan nabawiyah mengharamkan lompatan sanksi (*al-qafz*). Penanganan devi
 3. *Ketika anak melakukan kesalahan, apakah saya memperlakukannya sebagai seorang terdakwa kriminal, ataukah sebagai pasien jiwa yang sedang membutuhkan obat kasih sayang?*
 
 ### C. Quick Win Aksi Hari Ini
-* **Lakukan Sekarang:** Buatlah kesepakatan tertulis bersama anak atau santri mengenai "3 Aturan Pagar Merah (Al-Hima)" yang disepakati bersama konsekuensinya secara tenang dan penuh kasih sayang di meja makan malam ini.
+* Pilih satu kebiasaan sehari-hari untuk dilatih bersama anak. Jelaskan batasnya dan sesuaikan pendampingan dengan fase usianya.
 
 ---
 
@@ -274,8 +267,8 @@ Kedisiplinan nabawiyah mengharamkan lompatan sanksi (*al-qafz*). Penanganan devi
     <div class="wiki-navbox-links">
       [[Thufulah|Thufulah (0–7 Th)]] <span class="wiki-navbox-sep">•</span>
       [[Tamyiz|Tamyiz (7–10 Th)]] <span class="wiki-navbox-sep">•</span>
-      [[Murahaqah|Murahaqah (10–14 Th)]] <span class="wiki-navbox-sep">•</span>
-      [[Syabab|Syabab (15+ Th)]] <span class="wiki-navbox-sep">•</span>
+      [[Murahaqah|Murahaqah (10 tahun–baligh, batas maksimal baligh 15 tahun)]] <span class="wiki-navbox-sep">•</span>
+      [[Syabab|Syabab (pasca-baligh)]] <span class="wiki-navbox-sep">•</span>
       [[Disiplin Positif PKN|Disiplin Positif]]
     </div>
   </div>
@@ -288,7 +281,7 @@ Kedisiplinan nabawiyah mengharamkan lompatan sanksi (*al-qafz*). Penanganan devi
 <!-- ========================================================================== -->
 
 ## Lihat Pula
-* [[Prinsip Tadarruj]] — Kaidah pentahapan alami 4 dimensi, toleransi edukatif 3 tahun, dan ta'dib berjenjang.
+* [[Prinsip Tadarruj|Pentahapan pendidikan]] — Penerapan pendidikan adab sesuai fase perkembangan.
 * [[Disiplin Positif PKN]] — Panduan operasional disiplin tanpa kekerasan dan penghinaan martabat.
 * [[Batas Toleransi]] — Konsepsi batas toleransi kesalahan dan penegakan hukum syariat.
 * [[Menumbuhkan Kesadaran Beramal]] — Grand theory menanamkan motivasi internal ketaatan ibadah.

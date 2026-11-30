@@ -147,7 +147,7 @@ Versi 2.5.2 menghadirkan penguatan substantif manhaj pedagogis serta pembenahan 
 
 * 🏛️ **Penerbitan Naskah Master Prinsip Tadarruj & Bagan Canvas:**
   - Menerbitkan artikel ensiklopedis MediaWiki 4-Zone `Prinsip Tadarruj.md` dan diagram visual `Prinsip Tadarruj.canvas` yang mengintegrasikan 4 dimensi pentahapan alami PKN: 4 Fase Usia (0–7 th, 7–10 th, 10–14 th, 15+ th), Kurikulum 3T (*Ta'rif* $\to$ *Ta'alluf* $\to$ *Tamkin*), Gradasi Ta'dib 5 Tingkat, serta Transformasi Lembaga.
-  - Memutakhirkan Sektor 01, Sektor 04, Sektor 06, dan Glosarium Resmi dengan terminologi baku Tadarruj.
+  - Memutakhirkan Sektor 01, Sektor 04, Sektor 06, dan Glosarium dengan uraian tentang fase perkembangan.
 * 🔗 **Konversi Masif 5.233 Tautan Navbox Bawah:**
   - Menormalisasi 5.233 tag link fisik `<a href="/content/...">` di 464 berkas markdown menjadi wikilink Quartz `[[...]]`, mengeliminasi 100% potensi broken link (HTTP 404) pada baris navigasi bawah (`.wiki-navbox`).
 * 🎨 **Resolusi Tag-Leak Hex Color pada Atribut HTML Inline:**
@@ -246,7 +246,7 @@ Versi 2.3.0 menandai transformasi arsitektur informasi wiki menjadi taman digita
 Fokus pada pengayaan khazanah lapangan dan media audio-visual:
 
 * 📰 **Ingestion 121 Artikel SOTAB HEBAT (`content/Materi SOTAB/`):**
-  - Mengonversi seluruh artikel parenting buletin SOTAB HEBAT ke format Markdown lengkap dengan protokol solusi kuratif EMISOL (Empati, Imajinasi, Solusi).
+  - Mengonversi 121 artikel buletin SOTAB HEBAT ke Markdown. Tim penyunting saat itu menambahkan blok pemulihan di luar naskah narasumber. Blok tersebut kemudian dicabut dalam audit.
 * 🎥 **Indeks 122 Halaman Kajian Video (`content/Kajian Video/`):**
   - Mengindeks 122 rekaman ceramah Ustadz Abdul Kholiq dengan 1.159 bab transkrip lengkap bertaut timestamp YouTube.
 * 📊 **106 Visual Flowchart Alur Materi (`content_flow/`):**

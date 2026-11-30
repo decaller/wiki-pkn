@@ -72,7 +72,7 @@ Katalog ini memetakan nas menurut tema Wiki PKN; isinya mencakup ayat, hadits, d
 > **Takhrij, tafsir/syarah, dan jejak sumber:** [[dalil-trilogi-jiwa-ammarah-lawwamah-muthmainnah|Halaman khusus nas dan penjelasan lintas kitab]].
 > **Status rujukan:** Nomor dan derajat mengikuti pembahasan pada halaman khusus; daftar rujukan katalog bukan bukti verifikasi tersendiri.
 
-> 💡 **Analisis kontributor — relevansi PKN:** Fondasi taksonomi trilogi jiwa dalam PKN yang menjadi dasar pendekatan tarbiyah sesuai dinamika batiniah anak.
+> **Analisis kontributor — relevansi PKN:** Tiga Kondisi Jiwa menggambarkan ammarah, lawwamah, dan muthmainnah sebagai kondisi yang dapat berubah pada satu jiwa.
 
 ---
 

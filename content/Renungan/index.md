@@ -108,7 +108,7 @@ Akhirilah setiap renungan dengan merendahkan hati di hadapan Allah, memohon agar
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
+## ilustrasi kasus & Solusi Kuratif Tadarruj
 
 ### Skenario Permasalahan
 > **Kasus:** Kehidupan keluarga berjalan seperti rutinitas mekanis yang hampa tanpa ada jeda waktu untuk merenungi tanda-tanda kebesaran Allah.

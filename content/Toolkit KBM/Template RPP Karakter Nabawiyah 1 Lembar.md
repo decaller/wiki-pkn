@@ -182,7 +182,7 @@ Fase Usia      : [X] Tamyiz (Kelas 4 / Usia 9–10 Tahun)
 Kelas / Semester: Kelas 4-A / Semester Ganjil        Alokasi Waktu : 2 JP (2 x 35 Menit)
 Tema / Topik     : Keajaiban Daur Air, Siklus Hujan, dan Adab Penghematan Air Wudhu
 Nilai Adab Pokok : Syukur (Menghargai Nikmat Air) & Khidmah (Kepedulian Fasilitas Umum)
-Pilar Bakat TB-40: Ihsaan (#02 - Ketelitian Mutu), Anaah (#38 - Ketenangan / Tertib), Itsaar (#34 - Mendahulukan Teman)
+Pilar Bakat TB-40: Ihsaan (memeriksa hasil kerja), Anaah (mempertimbangkan langkah sebelum bertindak), Itsaar (mendahulukan teman yang membutuhkan)
 
 II. INTEGRASI TIGA PILAR & TIGA BAHASA
 ┌────────────────────┬───────────────────────────────────────────────────────────────────┐
@@ -196,7 +196,7 @@ II. INTEGRASI TIGA PILAR & TIGA BAHASA
 │ 2. Pilar Adab      │ • Nilai Adab Pokok: Menumbuhkan kesadaran syukur atas nikmat air, │
 │    (Adab & TB-40 / │   menghindari sifat mubazir (*Israf*), dan adab khidmah merawat   │
 │    Bahasa Amaliyah)│   kebersihan sarana tempat wudhu sekolah.                         │
-│                    │ • Bakat Fitrah TB-40: Melatih ketelitian mutu (*Ihsaan #02*)      │
+│                    │ • Bakat Fitrah TB-40: Melatih ketelitian mutu (*Ihsaan*)      │
 │                    │   dalam meratakan air wudhu sesuai rukun syariat, ketenangan      │
 │                    │   tanpa tergesa-gesa (*Anaah #38*), dan mendahulukan teman dalam  │
 │                    │   antrean (*Itsaar #34*).                                         │

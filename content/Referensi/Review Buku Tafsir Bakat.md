@@ -102,13 +102,13 @@ Berbeda dengan psikotes sekuler yang acap kali menuntut keseragaman kemampuan da
 > *Tafsir Bakat 40 (TB-40)* merumuskan taksonomi kepribadian Islam terlengkap yang mengklasifikasikan fitrah manusia ke dalam **2 Energi Sosial** (*As-Sirr* / Introvert & *Al-'Alaniyah* / Extrovert), **3 Potensi Jiwa** (Karsa, Cipta, Rasa), **6 Rumpun Bakat Utama**, dan **40 Pilar Karakter Nabawiyah**. Buku ini menolak keras doktrin sekuler "semua anak bisa jadi apa saja dengan latihan keras", dan menggantinya dengan kaidah nabawi: *"Bekerjalah kalian, karena masing-masing akan dimudahkan untuk apa ia diciptakan"* (HR. Bukhari & Muslim).
 > 
 > **Poin Kunci yang Wajib Dipahami:**
-> - 🎯 **Rukun 3A Bakat:** Formula keberhasilan pengembangan bakat terdiri atas 3 langkah sakral: **Alami** dorongan alami fitrah tanpa dipaksa, **Acuhkan** kelemahan minor yang tidak berkaitan dengan fardhu 'ain, dan **Asah** kekuatan dominan hingga mencapai level maestro peradaban.
-> - 🔍 **Taksonomi 6 Rumpun:** 40 bakat dipetakan secara simetris ke dalam 6 kluster aktivitas: *[[Bekerja Keras]]*, *[[Berpikir]]*, *[[Berperasaan]]*, *[[Memerintah]]*, *[[Bekerja Sama]]*, dan *[[Melayani]]*.
-> - 💡 **Uswah Sahabat sebagai Prototipe:** Setiap pilar dari 40 bakat memiliki teladan otentik dari generasi sahabat Nabi ﷺ, sehingga santri tidak meneladani figur pop sekuler, melainkan generasi terbaik umat (*khairul qurun*).
+> - **Rukun 3A Bakat:** Amati apa yang anak **sukA** lakukan, apa yang sudah **bisA** ia lakukan, dan bagi siapa kegiatannya **bergunA**. Pertahankan dan pantau bakat yang lemah sambil mengembangkan bakat utama. Lihat Bab XI *Buku Tafsir Bakat*.
+> - 🔍 **Taksonomi 6 Rumpun:** 40 bakat dipetakan secara simetris ke dalam 6 kluster aktivitas: *[[Bekerja Keras]]*, *[[Berpikir]]*, *[[Berperasaan]]*, *[[Memerintah|Memengaruhi]]*, *[[Bekerja Sama]]*, dan *[[Melayani]]*.
+> - **Teladan:** Bab XII menghimpun teladan dari nabi, sahabat, dan salaf pada uraian masing-masing bakat.
 
 ## Peta Visual Obsidian Canvas
 
-Peta visual interaktif yang merangkum formula Syarat & Rukun 3A (*Alami*, *Acuhkan*, *Asah*), dinamika fitrah bakat, dan taksonomi rumpun karakter dalam buku *Tafsir Bakat*. Kanvas ini menguraikan tiga pilar kematangan bakat nabawi: antusiasme belajar (*Al-Hirsh* / الحِرْص), konsistensi berkelanjutan (*Ad-Dawam / Istiqamah*), dan buah kebermanfaatan nyata bagi ummah (*Al-Mufid* / المُفِيد):
+Peta visual interaktif yang merangkum formula Syarat & Rukun 3A (*sukA*, *bisA*, *bergunA*), dinamika fitrah bakat, dan taksonomi rumpun karakter dalam buku *Tafsir Bakat*. Kanvas ini menguraikan tiga pilar kematangan bakat nabawi: antusiasme belajar (*Al-Hirsh* / الحِرْص), konsistensi berkelanjutan (*Ad-Dawam / Istiqamah*), dan buah kebermanfaatan nyata bagi ummah (*Al-Mufid* / المُفِيد):
 
 ![[canvas/Bakat - Syarat & Rukun 3A Bakat Nabawiyah.canvas]]
 *Bagan 2.0: Peta Konsep Syarat & Rukun 3A Bakat Nabawiyah.*
@@ -135,10 +135,7 @@ Buku *Tafsir Bakat* tersusun secara runut dan sistematis dalam **12 Bab Utama** 
 - Menegaskan bahwa Allah tidak pernah menciptakan manusia cacat potensi. Ketiadaan bakat yang tampak pada anak hanyalah akibat terkuburnya potensi tersebut di bawah tumpukan luka pengasuhan dan tekanan lingkungan yang salah.
 
 ### Bab III: Syarat dan Rukun Bakat
-- Menguraikan kaidah **Rukun 3A Bakat**:
-  1. **Alami:** Menemukan dorongan murni yang muncul secara spontan dan membahagiakan jiwa (*enjoy, easy, excellent, earn*).
-  2. **Acuhkan:** Mengabaikan kelemahan pada ranah yang bukan bakatnya (selama tidak melanggar kewajiban syar'i), agar energi jiwa tidak terkuras habis untuk memperbaiki kekurangan yang tidak substansial.
-  3. **Asah:** Melipatgandakan latihan, magang pada maestro, dan mengalokasikan ribuan jam terbang untuk mematangkan bakat terkuat.
+- Menguraikan syarat dan rukun bakat. Amati kegiatan yang anak sukA, sudah bisA ia lakukan, dan bergunA bagi dirinya atau orang lain.
 
 ### Bab IV: Jiwa Manusia dan Bakat
 - Membedah dua kutub energi sosial:
@@ -151,7 +148,7 @@ Buku *Tafsir Bakat* tersusun secara runut dan sistematis dalam **12 Bab Utama** 
   1. *[[Bekerja Keras]] (Al-'Amal Al-Jadd):* Ketahanan fisik, ketekunan, daya juang tinggi.
   2. *[[Berpikir]] (At-Tafakkur):* Analisis data, strategi logis, riset keilmuan, konseptualisasi.
   3. *[[Berperasaan]] (Al-Idrak Al-Wijdani):* Empati batin, kepekaan emosi sesama, intuisi seni, penghiburan.
-  4. *[[Memerintah]] (Al-Qiyadah):* Keberanian memimpin, mengarahkan orang lain, mengambil keputusan kritis di saat krisis.
+  4. *[[Memerintah|Memengaruhi]] (Al-Qiyadah):* Keberanian memimpin, mengarahkan orang lain, mengambil keputusan kritis di saat krisis.
   5. *[[Bekerja Sama]] (At-Ta'awun):* Diplomasi, jejaring relasi, mediasi konflik, fleksibilitas tim.
   6. *[[Melayani]] (Al-Khidmah):* Ketulusan membantu di balik layar, kesabaran melayani kebutuhan orang lain, loyalitas.
 
@@ -194,7 +191,7 @@ Buku *Tafsir Bakat* tersusun secara runut dan sistematis dalam **12 Bab Utama** 
 - **Dukungan Spesialisasi (Usia 10–14 Th):** Setelah bakat dominan terpetakan, orang tua memfokuskan energi dan dana untuk memagangkan anak pada guru ahli (*maestro*) di bidang bakatnya.
 
 ### B. Bagi Lembaga Persekolahan & Asatidz
-- **Diferensiasi Pembelajaran:** Guru tidak menuntut semua santri menghasilkan karya yang sama. Dalam proyek sejarah Islam, santri berbakat *Berpikir* menulis makalah analisis, santri berbakat *Berperasaan* membuat narasi sastra/teater, dan santri berbakat *Memerintah* memimpin kepanitiaan pameran.
+- **Diferensiasi Pembelajaran:** Guru tidak menuntut semua santri menghasilkan karya yang sama. Dalam proyek sejarah Islam, santri berbakat *Berpikir* menulis makalah analisis, santri berbakat *Berperasaan* membuat narasi sastra/teater, dan santri berbakat *Memengaruhi* memimpin kepanitiaan pameran.
 - **Asesmen Non-Angka:** Melengkapi penilaian akademik dengan Rapor Bakat TB-40 yang melaporkan 5 bakat terkuat santri serta rekomendasi peran tim.
 
 ### C. Bagi Komunitas & Kebijakan Lembaga
@@ -226,7 +223,7 @@ Buku *Tafsir Bakat* tersusun secara runut dan sistematis dalam **12 Bab Utama** 
 
 ---
 
-## Refleksi Penerapan & Takhrij Rujukan
+## Refleksi Penerapan & Rujukan
 
 > [!info] Refleksi Lapangan: Tragedi Ijazah Formal Tanpa Karya Nyata
 > **Kondisi Faktual:** Jutaan sarjana muslim lulus setiap tahun dari perguruan tinggi dengan gelar mentereng, namun bingung harus berbuat apa, menganggur bertahun-tahun, atau bekerja di bidang yang dibenci jiwanya.  
@@ -236,7 +233,7 @@ Buku *Tafsir Bakat* tersusun secara runut dan sistematis dalam **12 Bab Utama** 
 > [!warning] Peringatan Risiko: Bahaya Meremehkan Rukun 3A
 > * **Bentuk Kesalahan:** Pendidik memaksa anak menghabiskan 80% waktunya untuk les bimbingan belajar mata pelajaran yang paling ia benci dan paling lemah nilainya.
 > * **Dampak Terhadap Jiwa:** Anak kehilangan kesempatan mengasah bakat terbesarnya, mengalami kelelahan mental (*mental exhaustion*), dan tumbuh menjadi pribadi medioker tanpa keunggulan khas.
-> * **Pencegahan Nabawiyah:** Terapkan formula Acuhkan kelemahan minor, alokasikan 80% energi untuk mengasah potensi dominan anak.
+> * Jaga dan pantau bakat lemah sambil mengembangkan bakat utama.
 
 > [!tip] Tips Praktis Hari Ini
 > * **Aksi Sederhana:** Buka platform [tafsirbakat.com](https://tafsirbakat.com/) atau diskusikan bersama ananda: *"Aktivitas apa yang membuatmu sangat bersemangat hingga lupa waktu dan hasilnya selalu dipuji orang lain?"*
@@ -269,7 +266,7 @@ Buku *Tafsir Bakat* tersusun secara runut dan sistematis dalam **12 Bab Utama** 
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>📚 Khazanah 8 Buku Rujukan Utama Manhaj PKN & SOTAB HEBAT</span>
+    <span>📚 Khazanah 8 Buku Rujukan Utama Metode PKN & SOTAB HEBAT</span>
     <a href="/Referensi/Referensi-Tambahan-Buku-Cetak">Katalog Pustaka Lengkap</a>
   </div>
   <div class="wiki-navbox-group">
@@ -317,6 +314,6 @@ Buku *Tafsir Bakat* tersusun secara runut dan sistematis dalam **12 Bab Utama** 
 - [[Bekerja Keras]] — Rumpun bakat ketahanan fisik, eksekusi lapangan, dan militansi amal.
 - [[Berpikir]] — Rumpun bakat analisis logika, riset data, dan formulasi strategi.
 - [[Berperasaan]] — Rumpun bakat kepekaan hati, empati sosial, dan ekspresi rasa.
-- [[Memerintah]] — Rumpun bakat kepemimpinan, komando strategis, dan pengambilan keputusan.
+- [[Memerintah|Memengaruhi]] — Rumpun bakat kepemimpinan, komando strategis, dan pengambilan keputusan.
 - [[Bekerja Sama]] — Rumpun bakat diplomasi, kehangatan relasi, dan kolaborasi sinergis.
 - [[Melayani]] — Rumpun bakat ketulusan khidmat, fasilitasi tim, dan dedikasi di balik layar.

@@ -21,7 +21,7 @@ Setiap video telah dilengkapi dengan pemutar video (*embed*), tabel topik per se
 - [[Membayar Hutang Pengasuhan - Ustadz Abdul Kholiq]]
 - [[Ceramah Parenting - Ustadz Abdul Kholiq (lTrVXBUVnSM)|Mendidik Anak Sesuai Fitrahnya - Ustadz Abdul Kholiq]]
 - [[Ceramah Parenting (0HwQQqQpZVM)|Tafsir Tarbawi Surah Luqman - Ustadz Abdul Kholiq]]
-- [[Ceramah Parenting (hBsvSggryo8)|Koneksi Sebelum Koreksi dalam Perspektif Nabawi - Ustadz Abdul Kholiq]]
+- [[Ceramah Parenting (hBsvSggryo8)|Bahasa Hati dalam Pengasuhan - Ustadz Abdul Kholiq]]
 
 ### 2. Penanganan Kasus & Terapi Jiwa
 - [[Membayar Hutang Pengasuhan - Ustadz Abdul Kholiq]]

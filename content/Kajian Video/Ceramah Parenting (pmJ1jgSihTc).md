@@ -363,7 +363,7 @@ Transkrip belum tersedia.
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
 
 ---
 
@@ -383,7 +383,7 @@ Transkrip belum tersedia.
       [[Kajian Video|Daftar Video Kajian]] <span class="wiki-navbox-sep">•</span>
       [[Materi SOTAB]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]]
+      [[Bahasa Hati]]
     </div>
   </div>
 </div>
@@ -392,7 +392,7 @@ Transkrip belum tersedia.
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, RUJUKAN DAN CATATAN SUMBER                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
