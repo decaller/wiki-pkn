@@ -33,7 +33,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Dokumen Pendidikan Karakter Nabawiyah</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -52,17 +52,14 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **FAQ Ringkas** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **FAQ Ringkas** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 
@@ -141,7 +138,7 @@ Sesuai rancangan syariat dalam **[[Peran Ayah dan Bunda]]**:
 ### Q6: Bagaimana mendidik anak yang menunjukkan tanda-tanda kecanduan gawai (gadget) dan games?
 **Jawaban:**  
 PKN memandang kecanduan gawai bukan semata masalah teknologi, melainkan gejala **keringnya tangki cinta** dan **tersumbatnya energi bakat jasad**:
-1. **Evaluasi Tangki Cinta:** Anak yang haus validasi dan kesepian di rumah akan mencari pelarian dopamin instan di dunia virtual. Penuhi kehadiran jiwa orang tua terlebih dahulu.
+1. **Perhatikan kebutuhan anak.** Ajak anak bercerita tentang kebiasaannya menggunakan gawai dan sediakan waktu untuk kegiatan bersama.
 2. **Tegakkan [[Batas Toleransi]] (Zonasi Batas):** Buat kesepakatan tegas tanpa negosiasi mengenai waktu dan tempat bebas gawai (*device-free zone* di meja makan dan kamar tidur).
 3. **Substitusi dengan Karya Nyata:** Salurkan energi dorongan gerak anak ke aktivitas fisik yang menantang: olahraga memanah/berkuda/berenang, pertukangan kayu, pemagangan proyek, atau eksplorasi [[Pembelajaran Alamiah]].
 
@@ -197,22 +194,6 @@ Tidak. PKN adalah **paradigma cara pandang manusia**, bukan semata format teknis
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Masyarakat keliru mengira PKN menolak sains modern atau menganggap PKN hanya cocok untuk pesantren pedesaan.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
@@ -298,7 +279,6 @@ Tidak. PKN adalah **paradigma cara pandang manusia**, bukan semata format teknis
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -307,7 +287,7 @@ Tidak. PKN adalah **paradigma cara pandang manusia**, bukan semata format teknis
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -316,7 +296,7 @@ Tidak. PKN adalah **paradigma cara pandang manusia**, bukan semata format teknis
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -326,12 +306,11 @@ Tidak. PKN adalah **paradigma cara pandang manusia**, bukan semata format teknis
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

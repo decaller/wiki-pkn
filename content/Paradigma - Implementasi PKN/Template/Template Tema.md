@@ -9,6 +9,9 @@ draft: true
 
 # Template Tema
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -29,7 +32,7 @@ draft: true
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Template</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -48,19 +51,15 @@ draft: true
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Template Tema** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Template Tema** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
-
 
 
 Gunakan template ini untuk menulis atau mengembangkan artikel tema materi pokok dalam Wiki Pendidikan Karakter Nabawiyah. Setiap bagian dirancang untuk memastikan kedalaman materi akademik, keotentikan dalil syariat, dan aplikabilitas praktis bagi orang tua.
@@ -108,16 +107,16 @@ aliases:
 
 ## 5. Panduan Praktis untuk Ayah, Bunda & Guru
 - Langkah konkret penerapan di rumah dan ruang kelas.
-- Rubrik Observasi Rukun 3A (*Suka, Bisa, Bermanfaat*).
+- Rubrik Observasi Rukun 3A (*sukA, bisA, bergunA*).
 - Penyelarasan doa dan kebersihan batin (*tazkiyatun nafs*) pendidik sebelum mendidik anak.
 
 ## 6. Penerapan Berdasarkan Fase Perkembangan Usia
 - **Fase Thufulah (0–7 Tahun):** Pendekatan bermain aktif, keteladanan visual, dan limpahan kasih sayang tanpa syarat.
 - **Fase Tamyiz (7–10 Tahun):** Pembiasaan adab shalat, latihan tanggung jawab terstruktur, dan dialog nalar dua arah.
-- **Fase Murahaqah (10–15 Tahun):** Penegakan disiplin tegas berbatas syariat, mentoring bakat, dan pemagangan proyek nyata.
-- **Fase Syabab (15+ Tahun):** Kemitraan dewasa, kemandirian finansial dan sosial, serta karya peradaban penegak ummah.
+- **Fase Murahaqah (10 tahun sampai baligh):** Penegakan disiplin tegas berbatas syariat, mentoring bakat, dan pemagangan proyek nyata.
+- **Fase Syabab (pasca-baligh):** Kemitraan dewasa, kemandirian finansial dan sosial, serta karya peradaban penegak ummah.
 
-## 7. Studi Kasus Nyata & Solusi Kuratif
+## 7. Kasus Terdokumentasi atau Ilustrasi Hipotetis
 - Cantumkan sumber nyata yang dapat diperiksa untuk setiap kasus faktual. Beri label **Ilustrasi Hipotetis** pada setiap contoh rekaan.
 - Tahapan solusi kuratif langkah-demi-langkah berlandaskan kaidah PKN (*Tangki Cinta → Bahasa Hati → Bahasa Lisan → Bahasa Tangan*).
 
@@ -141,7 +140,7 @@ aliases:
 
 > [!quote] Dokumen & Slide Presentasi Rujukan Resmi PKN
 > - **Materi Terkait:** Materi Kajian Standar PKN & Modul Pelatihan Asatidz.
-> - **Narasumber:** Ustadz Abdul Kholiq.
+> - **Narasumber:** [nama narasumber, judul rekaman, dan waktu kutipan setelah diperiksa]
 > - **Korpus Hadits:** OpenBayan Shamela Database.
 
 ---
@@ -201,10 +200,10 @@ Agar naskah yang dihasilkan mencapai standar emas (≥ 5.000 karakter), perhatik
 * Berikan langkah konkret harian: apa yang harus dikatakan ayah saat pulang kerja, bagaimana bunda mendengarkan cerita anak, dan bagaimana guru mengelola kelas berbasis fitrah.
 
 ### Bagian 6: Penerapan Berdasarkan 4 Fase Usia Perkembangan
-* Uraikan secara spesifik perbedaan pendekatan di fase Thufulah (0–7 th), Tamyiz (7–10 th), Murahaqah (10–15 th), dan Syabab (15+ th).
+* Uraikan secara spesifik perbedaan pendekatan di fase Thufulah (0–7 th), Tamyiz (7–10 th), Murahaqah (10 tahun sampai baligh), dan Syabab (pasca-baligh).
 
-### Bagian 7: Studi Kasus Nyata & Solusi Kuratif
-* Sajikan kasus faktual dengan sumber nyata yang dapat diperiksa, atau beri label **Ilustrasi Hipotetis** bila skenarionya rekaan. Susun langkah solusinya secara bertahap (*tadarruj*).
+### Bagian 7: Kasus Terdokumentasi atau Ilustrasi Hipotetis
+* Sajikan kasus faktual dengan sumber nyata yang dapat diperiksa, atau beri label **Ilustrasi Hipotetis** bila skenarionya rekaan. Susun langkah solusinya secara bertahap (sesuai fase atau marhalah).
 
 ### Bagian 8: Trio Refleksi Lapangan (Penutup Konten)
 * Letakkan 3 blok callout (`[!info]`, `[!warning]`, `[!tip]`) secara berurutan di ujung naskah konten sebelum daftar pustaka. Trio callout ini berfungsi sebagai jembatan kontemplatif bagi pembaca.
@@ -212,7 +211,6 @@ Agar naskah yang dihasilkan mencapai standar emas (≥ 5.000 karakter), perhatik
 ### Bagian 9: Penempatan Mutlak Media Presentasi (Iframe Slide)
 * **Kaidah Mutlak:** Blok `<!-- START_OFFICE_PPTX_EMBED -->` hingga `<!-- END_OFFICE_PPTX_EMBED -->` adalah **elemen penutup paling bawah dari seluruh file**.
 * Hal ini menjaga agar proses pembacaan teks tidak terdistorsi oleh iframe berat, menghindari pergeseran tata letak halaman (*layout shift*), dan memberikan kenyamanan penuh bagi pengguna perangkat mobile.
-
 
 
 ---
@@ -223,7 +221,7 @@ Agar naskah yang dihasilkan mencapai standar emas (≥ 5.000 karakter), perhatik
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -232,7 +230,7 @@ Agar naskah yang dihasilkan mencapai standar emas (≥ 5.000 karakter), perhatik
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -242,12 +240,11 @@ Agar naskah yang dihasilkan mencapai standar emas (≥ 5.000 karakter), perhatik
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

@@ -13,7 +13,7 @@ tags:
   - metode_mendidik
   - pembacaan_bakat
   - psikospiritual
-description: "Metodologi pedagogis Firasat Nabawiyah dalam Manhaj PKN: seni membaca jiwa, bakat syakilah, kutub energi ego, dan luka pengasuhan santri berbasis tanda lahiriah."
+description: "Metodologi pedagogis Firasat Nabawiyah dalam Metode PKN: seni membaca jiwa, bakat syakilah, kutub energi ego, dan luka pengasuhan santri berbasis tanda lahiriah."
 ---
 
 <!-- ========================================================================== -->
@@ -21,6 +21,9 @@ description: "Metodologi pedagogis Firasat Nabawiyah dalam Manhaj PKN: seni memb
 <!-- ========================================================================== -->
 
 # Firasat Nabawiyah (الفِرَاسَة)
+
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
 
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
@@ -41,7 +44,7 @@ description: "Metodologi pedagogis Firasat Nabawiyah dalam Manhaj PKN: seni memb
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">👁️ الفِرَاسَة</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Metodologi Pembacaan Jiwa</div>
     </div>
-    <div class="wiki-infobox-caption">Kaidah Operasional Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Kaidah Operasional Metode PKN</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -76,7 +79,7 @@ description: "Metodologi pedagogis Firasat Nabawiyah dalam Manhaj PKN: seni memb
 </div>
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Firasat Nabawiyah (الفِرَاسَةُ النَّبَوِيَّةُ)** adalah metodologi pedagogis universal dalam Manhaj Pendidikan Karakter Nabawiyah yang digunakan oleh pendidik dan orang tua untuk membaca realitas batiniah anak melalui pencermatan tanda-tanda lahiriah (*al-istidlāl bisy-syāhid 'alal ghā'ib*) secara objektif, jernih, dan penuh kasih sayang.
+> **Hakikat Konsep:** **Firasat Nabawiyah (الفِرَاسَةُ النَّبَوِيَّةُ)** adalah metodologi pedagogis universal dalam Metode Pendidikan Karakter Nabawiyah yang digunakan oleh pendidik dan orang tua untuk membaca realitas batiniah anak melalui pencermatan tanda-tanda lahiriah (*al-istidlāl bisy-syāhid 'alal ghā'ib*) secara objektif, jernih, dan penuh kasih sayang.
 > * **Tiga Dimensi Pembacaan:** Meliputi (1) *Firasat Bakat (Syakilah)* untuk mengenali potensi peran peradaban sejak balita tanpa kuesioner kaku, (2) *Firasat Ego dan Kutub Energi* (3 tingkat jiwa $\times$ 2 kutub energi = 6 rumpun bakat induk), serta (3) *Firasat Kondisi Jiwa* untuk mendeteksi dini kekeringan tangki cinta dan luka pengasuhan.
 > * **Aksioma Pokok:** Firasat bersandar pada cahaya taufiq ilahi (*nūrullāh*) dan ketajaman bashirah hati. Metode ini terikat pagar syariat yang tegas: mengharamkan prasangka buruk (*su'ūzh-zhan*), melarang memata-matai aib (*tajassus*), mewajibkan klarifikasi (*tabayyun*), serta semata-mata berorientasi pada bimbingan (*tarbiyah*) dan penyembuhan (*'ilāj*).
 
@@ -202,7 +205,7 @@ Dimensi ini menuntut kepekaan tertinggi pendidik untuk membedakan antara perilak
   - *Sorot Mata:* Tatapan sayu tanpa binar, mata yang selalu waspada menghindar, atau tatapan tajam membangkang (*defensif*).
   - *Bahasa Tubuh:* Bahu tegang terangkat, kepalan jari yang kaku, kebiasaan menggigit kuku, atau gemetar saat mendengar suara keras.
   - *Intonasi Lisan:* Nada merengek berkepanjangan pada anak tamyiz, nada ketus menantang, atau bungkam total saat diajak dialog.
-- **Kaidah Penanganan:** Menegakkan prinsip *Koneksi Sebelum Koreksi*. Pendidik yang berfirasat tidak akan menghukum anak yang mengamuk sebelum memeluknya dan memastikan rasa aman di dalam dadanya.
+- **Kaidah Penanganan:** Menegakkan prinsip *Bahasa Hati*. Pendidik yang berfirasat tidak akan menghukum anak yang mengamuk sebelum memeluknya dan memastikan rasa aman di dalam dadanya.
 
 ---
 
@@ -212,7 +215,7 @@ Berikut matriks konversi pengamatan empiris menjadi tindakan tarbiyah:
 
 | No | Pengamatan Tanda Lahiriah | Analisis Kesimpulan Batiniyah | Respon Pendekatan Nabawiyah |
 | :-: | :--- | :--- | :--- |
-| 1 | Balita suka membongkar benda, memanjat pagar tinggi, menolak dituntun. | Potensi Ego Tinggi + Motorik Kuat (*Rumpun Bekerja Keras/Memerintah*). | Berikan ruang eksplorasi aman di alam terbuka; alihkan ke proyek fisik nyata tanpa membentak. |
+| 1 | Balita suka membongkar benda, memanjat pagar tinggi, menolak dituntun. | Potensi Ego Tinggi + Motorik Kuat (*Rumpun Bekerja Keras/Memengaruhi*). | Berikan ruang eksplorasi aman di alam terbuka; alihkan ke proyek fisik nyata tanpa membentak. |
 | 2 | Anak usia 8 tahun sering merengek, menempel berlebihan, menangis saat ditinggal. | Defisit Tangki Cinta pada fase Thufulah (*Hutang Pengasuhan Bahasa Hati*). | Penuhi kembali tangki cinta dengan pelukan hangat harian; hindari melabelinya cengeng. |
 | 3 | Anak menunduk dalam-dalam, menolak kontak mata saat diajak bicara guru. | Jiwa terluka akibat sering dipermalukan di muka umum atau kritik tajam berulang. | Bangun harga diri fitrahnya melalui apresiasi tulus empat mata (*Qaulan Sadida Sirran*). |
 | 4 | Santri cepat marah, memukul teman saat mainannya disentuh sedikit saja. | Pertahanan ego rapuh akibat perlakuan kasar di rumah atau rasa tidak aman batin. | Dekap tubuhnya hingga tenang (*ar-rifq*), validasi rasa marahnya, baru ajarkan adab berbagi. |
@@ -304,10 +307,10 @@ Penerapan firasat wajib beradaptasi dengan tingkat kematangan fitrah santri:
 2. **Fase [[Tamyiz]] (7–10 Tahun — Masa Dikasih Tahu):**
    - *Fokus Firasat:* Membaca keteraturan adab, daya tangkap nalar kausalitas, dan munculnya minat awal terhadap rumpun ilmu tertentu.
    - *Instrumen:* [[Bahasa Lisan]]. Pendidik mencermati respon anak terhadap perintah shalat 3 tahun penuh (1.095 hari) serta gaya dialog santri.
-3. **Fase [[Murahaqah]] (10–14 Tahun — Masa Ditegasi Menuju Baligh):**
+3. **Fase [[Murahaqah]] (10 tahun sampai baligh — Masa Ditegasi Menuju Baligh):**
    - *Fokus Firasat:* Membaca gejolak energi ego, pergulatan hormonal, serta pembuktian kemandirian memikul konsekuensi amal.
    - *Instrumen:* [[Bahasa Tangan]]. Mengamati kesiapan pemisahan tempat tidur (*tafrīq fil madhāji'*), kepatuhan batas pergaulan, dan daya tahan memikul amanah fisik.
-4. **Fase [[Syabab]] (15+ Tahun — Masa Kemitraan):**
+4. **Fase [[Syabab]] (pasca-baligh — Masa Kemitraan):**
    - *Fokus Firasat:* Membaca kematangan kesadaran mukallaf mandiri (*rusyd*), orientasi kontribusi ummah, serta kecocokan peran peradaban.
    - *Instrumen:* Kemitraan Syura. Pendidik menempatkan diri sebagai sahabat musyawarah dalam merancang karya dan dakwah nyata.
 
@@ -321,7 +324,7 @@ Penerapan firasat wajib beradaptasi dengan tingkat kematangan fitrah santri:
 > | Mengandalkan lembar tes kuesioner kaku untuk menilai watak balita usia dini | Mengamati pola konsentrasi alami dan pilihan aktivitas spontan santri di alam terbuka |
 > | Langsung melabeli anak yang tidak mau diam sebagai anak "nakal" atau "hiperaktif" | Membaca limpahan energi Ego Tinggi yang membutuhkan wadah amanah kepemimpinan dan proyek nyata |
 > | Menganggap anak yang pendiam dan pemalu sebagai pribadi minder atau tidak percaya diri | Mengenali kekuatan kutub Introvert (*As-Sirr*) yang berdaya batin kuat, reflektif, dan teliti |
-> | Segera menjatuhkan sanksi saat santri menunjukkan perilaku agresif atau pembangkang | Menyelami jeritan luka batin dan kekeringan tangki cinta di balik sorot matanya (*Koneksi Sebelum Koreksi*) |
+> | Segera menjatuhkan sanksi saat santri menunjukkan perilaku agresif atau pembangkang | Menyelami jeritan luka batin dan kekeringan tangki cinta di balik sorot matanya (*Bahasa Hati*) |
 > | Menilai masa depan anak semata-mata dari deretan angka nilai rapor ujian mata pelajaran | Menangkap kilau potensi unik (*Syakilah*) dan mengarahkannya menjadi karya kontribusi peradaban |
 
 ---
@@ -391,7 +394,6 @@ Penerapan firasat wajib beradaptasi dengan tingkat kematangan fitrah santri:
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
@@ -409,7 +411,7 @@ Penerapan firasat wajib beradaptasi dengan tingkat kematangan fitrah santri:
 ---
 
 <div class="wiki-navbox">
-  <div class="wiki-navbox-title">Navigasi Utama Manhaj Pendidikan Karakter Nabawiyah (PKN)</div>
+  <div class="wiki-navbox-title">Navigasi Utama Metode Pendidikan Karakter Nabawiyah (PKN)</div>
   <div class="wiki-navbox-group">
     <div class="wiki-navbox-label">Pintu Masuk & Indeks</div>
     <div class="wiki-navbox-links">
@@ -425,13 +427,13 @@ Penerapan firasat wajib beradaptasi dengan tingkat kematangan fitrah santri:
   <div class="wiki-navbox-group">
     <div class="wiki-navbox-label">4 Fase Usia Nabawiyah</div>
     <div class="wiki-navbox-links">
-      [[Perkembangan|4 Fase Usia]] • [[Thufulah|Fase Thufulah (0–7 Th)]] • [[Tamyiz|Fase Tamyiz (7–10 Th)]] • [[Murahaqah|Fase Murahaqah (10–14 Th)]] • [[Syabab|Fase Syabab (15+ Th)]]
+      [[Perkembangan|4 Fase Usia]] • [[Thufulah|Fase Thufulah (0–7 Th)]] • [[Tamyiz|Fase Tamyiz (7–10 Th)]] • [[Murahaqah|Fase Murahaqah (10 tahun sampai baligh)]] • [[Syabab|Fase Syabab (pasca-baligh)]]
     </div>
   </div>
   <div class="wiki-navbox-group">
     <div class="wiki-navbox-label">Tiga Bahasa & Metode</div>
     <div class="wiki-navbox-links">
-      [[Metode Mendidik]] • [[Bahasa Hati]] • [[Bahasa Lisan]] • [[Bahasa Tangan]] • [[Tangki Cinta]] • [[Batas Toleransi]] • [[Imunitas Sosial]] • [[Bahasa Hati|Koneksi Sebelum Koreksi]]
+      [[Metode Mendidik]] • [[Bahasa Hati]] • [[Bahasa Lisan]] • [[Bahasa Tangan]] • [[Tangki Cinta]] • [[Batas Toleransi]] • [[Imunitas Sosial]] • [[Bahasa Hati]]
     </div>
   </div>
 </div>

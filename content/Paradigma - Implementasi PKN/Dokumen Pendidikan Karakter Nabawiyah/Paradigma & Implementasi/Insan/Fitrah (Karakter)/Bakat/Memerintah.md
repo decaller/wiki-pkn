@@ -13,7 +13,10 @@ tags:
 <!-- ZONA 1: HEADER, ACTION BAR & METADATA                                      -->
 <!-- ========================================================================== -->
 
-# Memerintah
+# Memengaruhi
+
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
 
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
@@ -29,18 +32,18 @@ tags:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Memerintah</div>
+  <div class="wiki-infobox-header">Memengaruhi</div>
   <div class="wiki-infobox-image">
     <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(30, 58, 138), rgb(13, 148, 136)); color: white; text-align: center; border-radius: 6px;">
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Bakat</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
       <th>Topik Inti</th>
-      <td><b>Memerintah</b></td>
+      <td><b>Memengaruhi</b></td>
     </tr>
     <tr>
       <th>Tingkat Otoritas</th>
@@ -54,24 +57,19 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Memerintah** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Memengaruhi** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
-
 
 
 ![Karakter Al-Qiyadah: Kepemimpinan Nabawiyah dan Pengaruh Peradaban](/assets/banners/banner-35.webp)
@@ -83,7 +81,7 @@ tags:
 > *"Setiap kalian adalah pemimpin (penggembala), dan setiap kalian akan dimintai pertanggungjawaban atas apa yang dipimpinnya."*
 >
 > 📚 **Sumber Rujukan OpenBayan:** HR. Al-Bukhari No. 893 & Muslim No. 1829; Syarah Riyadush Shalihin (Juz 3 Hal. 412); Sunan Abi Dawud.  
-> 💡 **Relevansi PKN:** Bakat Memerintah (*At-Ta'tsir*) adalah energi kepemimpinan ekstrovert yang menggerakkan gerbong dakwah, menegakkan amar ma'ruf nahi munkar, membela kaum mustadh'afin, dan mengambil keputusan strategis di garis terdepan.
+> 💡 **Relevansi PKN:** Bakat Memengaruhi (*At-Ta'tsir*) adalah energi kepemimpinan ekstrovert yang menggerakkan gerbong dakwah, menegakkan amar ma'ruf nahi munkar, membela kaum mustadh'afin, dan mengambil keputusan strategis di garis terdepan.
 > 🔍 **Telusuri di OpenBayan:** [🔍 Telusuri di OpenBayan ↗](https://openbayan.insanmustaqbal.or.id/search?q=%D9%83%D9%8F%D9%84%D9%8F%D9%91%D9%83%D9%8F%D9%85%D9%92%20%D8%B1%D9%8E%D8%A7%D8%B9%D9%8D%D8%8C%20%D9%88%D9%8E%D9%83%D9%8F%D9%84%D9%8F%D9%91%D9%83%D9%8F%D9%85%D9%92%20%D9%85%D9%8E%D8%B3%D9%92%D8%A6%D9%8F%D9%88%D9%84%D9%8C%20%D8%B9%D9%8E%D9%86%D9%92%20%D8%B1%D9%8E%D8%B9%D9%90%D9%8A%D9%8E%D9%91%D8%AA%D9%90%D9%87%D9%90&lang=id)
 
 ---
@@ -93,9 +91,9 @@ tags:
 ![Matriks Silsilah 6 Rumpun Bakat: Introvert (Sirr) vs Extrovert ('Alaniyah)](/assets/slides/slide-matriks-polarisasi-bakat.webp)
 *Matriks Silsilah 6 Rumpun Bakat: Introvert (Sirr) vs Extrovert ('Alaniyah)*
 
-Dalam sistematika Pendidikan Karakter Nabawiyah, **Bakat Memerintah / Mempengaruhi** lahir dari persilangan antara **Kutub Ekstrovert** (dorongan energi keluar menuju interaksi publik) dan **Dimensi Karsa / Jasad** (*Al-Hawa* yang disublimasikan menjadi ghirah dakwah pada jiwa ammarah).
+Dalam sistematika Pendidikan Karakter Nabawiyah, **Bakat Memengaruhi** lahir dari persilangan antara **Kutub Ekstrovert** (dorongan energi keluar menuju interaksi publik) dan **Dimensi Karsa / Jasad** (*Al-Hawa* yang disublimasikan menjadi ghirah dakwah pada jiwa ammarah).
 
-Karakteristik dominan anak berbakat Memerintah:
+Karakteristik dominan anak berbakat Memengaruhi:
 * **Keberanian Tampil (*Presence*):** Percaya diri tinggi berbicara di depan orang banyak, berani mengambil risiko, tidak gentar menghadapi konfrontasi terbuka.
 * **Naluri Mengatur & Melindungi:** Suka mengorganisir teman bermainnya, membagi tugas, membela kawan yang diintimidasi, dan mengarahkan tujuan kelompok.
 * **Bukan Otoriter Diktator:** Kepemimpinan Nabawiyah (*Qiyadah Nabawiyah*) bukan penindasan ego, melainkan **Sayyidul Qaumi Khaadimuhum**—pemimpin sejati adalah pelayan paling depan bagi kaum yang dipimpinnya.
@@ -104,7 +102,7 @@ Karakteristik dominan anak berbakat Memerintah:
 
 ## 2. Tujuh Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ
 
-Bakat Memerintah membawahi **7 Pilar Karakter Mulia (TB40)** yang terbagi ke dalam 3 sub-kelompok Level 18:
+Bakat Memengaruhi membawahi **7 Pilar Karakter Mulia (TB40)** yang terbagi ke dalam 3 sub-kelompok Level 18:
 
 ![[canvas/Memerintah - Tujuh Turunan Pilar Karakter TB40 & Inspirasi Shahabat Nabi ﷺ.canvas]]
 
@@ -244,12 +242,12 @@ Berdasarkan rumusan instrumen asesmen **Tafsir Bakat TB-40 (Manhaj SKIS Semarang
 * Jadikan anak ketua regu saat berkemah atau imam shalat di antara kawan sebayanya.
 * Latih seni retorika santun: membedakan antara ketegasan (*Syajaa'ah*) dan kekasaran (*Ghilzhah*).
 
-### C. Fase Murahaqah (10–15 Tahun: Mentoring Tanggung Jawab Nyata)
+### C. Fase Murahaqah (10 tahun sampai baligh: Mentoring Tanggung Jawab Nyata)
 * Libatkan dalam kepanitiaan dakwah remaja masjid atau OSIS sekolah Islam.
 * Ajarkan adab syura (musyawarah): mendengarkan masukan anggota sebelum memutuskan.
 * Berikan sanksi mendidik jika ia menyalahgunakan kekuasaan untuk menekan rekannya.
 
-### D. Fase Syabab (15+ Tahun: Panglima Muda Peradaban)
+### D. Fase Syabab (pasca-baligh: Panglima Muda Peradaban)
 * Siapkan menjadi organisator dakwah kampus, pimpinan ekspedisi kemanusiaan, atau politisi muslim berintegritas.
 * Dampingi dengan ulama berilmu agar kepemimpinannya selalu berlandaskan fatwa syar'i yang kokoh.
 
@@ -305,39 +303,23 @@ Berdasarkan telaah kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
 
-### Skenario Permasalahan
-> **Kasus:** Thoriq (11 tahun) memiliki dorongan memimpin yang kuat namun sering bertindak tiran, memerintah teman-temannya layaknya pelayan.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Evaluasi Diri Pendidik (Hari 1–3)**  
-   Orang tua menahan diri dari amarah dan celaan verbal. Memperbanyak istighfar dan meluruskan niat dalam mendidik.
-2. **Fase 2: Pemulihan Jembatan Hati (*Bahasa Hati*) (Hari 4–7)**  
-   Mengalirkan nutrisi ke dalam [[Tangki Cinta]] anak melalui kehadiran fisik utuh, pelukan tulus, dan mendengarkan keluh kesah tanpa menghakimi.
-3. **Fase 3: Dialog Nalar & Penyadaran Fitrah (*Bahasa Lisan*) (Pekan 2)**  
-   Membuka diskusi hikmah dua arah (*qaulan sadida*) untuk membedah akar masalah dan menumbuhkan kesadaran tanggung jawab pribadi anak.
-4. **Fase 4: Penegasan Amanah & Pembiasaan Amal (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Menyepakati aturan bersama dan mengawal pelaksanaannya secara konsisten dengan penuh kasih sayang dan ketegasan beradab.
-
----
-
-> [!info] Refleksi Lapangan: Tantangan Penerapan Rumpun Memerintah di Era Modern
-> **Kondisi Faktual:** Dalam dinamika keseharian, banyak pendidik dan orang tua menghadapi kesulitan dalam mengimplementasikan nilai Rumpun Memerintah karena benturan budaya serba instan dan tekanan lingkungan pergaulan bebas.  
+> [!info] Refleksi Lapangan: Tantangan Penerapan Rumpun Memengaruhi di Era Modern
+> **Kondisi Faktual:** Dalam dinamika keseharian, banyak pendidik dan orang tua menghadapi kesulitan dalam mengimplementasikan nilai Rumpun Memengaruhi karena benturan budaya serba instan dan tekanan lingkungan pergaulan bebas.
 > **Akar Masalah PKN:** Ketidakselarasan antara teladan batin pendidik (*tazkiyatun nafs*) dengan metode komunikasi yang digunakan, sering kali memicu resistensi dan penolakan fitrah pada anak.  
 > **Langkah Penanganan Nabawiyah:**  
 > 1. Mulai dari pembenahan diri pendidik (*ibda' binafsik*) sebelum menuntut perubahan pada anak.  
 > 2. Bangun kelekatan jiwa melalui [[Bahasa Hati]] dan dialog beradab [[Bahasa Lisan]].  
-> 3. Terapkan prinsip penahapan (*tadarruj*) dan kemudahan (*taisir*) sesuai kapasitas fitrah usia anak.
+> 3. Terapkan prinsip penahapan (sesuai fase atau marhalah) dan kemudahan (*taisir*) sesuai kapasitas fitrah usia anak.
 
-> [!warning] Peringatan Risiko Pengasuhan: Distorsi Nilai Rumpun Memerintah
+> [!warning] Peringatan Risiko Pengasuhan: Distorsi Nilai Rumpun Memengaruhi
 > * **Bentuk Kesalahan:** Mengabaikan pembiasaan bertahap atau memaksakan kepatuhan semu dengan ancaman kekerasan.
 > * **Dampak Terhadap Jiwa:** Melahirkan luka batin menahun, memicu kepalsuan karakter, dan merusak rasa percaya anak kepada orang tua.
 > * **Pencegahan Nabawiyah:** Berpegang teguh pada manhaj kenabian: mengutamakan cinta kasih, ketegasan tanpa kezaliman, dan doa istiqamah di sepertiga malam.
 
 > [!tip] Tips Praktis Pengasuhan Hari Ini
 > * **Aksi Sederhana:** Luangkan waktu khusus 15 menit hari ini untuk berdialog intim dari hati ke hati bersama anak tanpa menyentuh gawai sama sekali.
-> * **Tujuan:** Menjaga kebersihan saluran batin (*wasilah qalbiyah*) agar nilai-nilai mulia Rumpun Memerintah dapat terserap dengan indah.
+> * **Tujuan:** Menjaga kebersihan saluran batin (*wasilah qalbiyah*) agar nilai-nilai mulia Rumpun Memengaruhi dapat terserap dengan indah.
 
 ---
 
@@ -398,7 +380,6 @@ Berdasarkan telaah kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -407,7 +388,7 @@ Berdasarkan telaah kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -416,7 +397,7 @@ Berdasarkan telaah kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -426,12 +407,11 @@ Berdasarkan telaah kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

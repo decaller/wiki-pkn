@@ -1,6 +1,6 @@
 ---
 title: Program dan Kegiatan Pendidikan Karakter Nabawiyah
-description: "Katalog komprehensif program kaderisasi, standarisasi lembaga, dan kegiatan resmi Manhaj Pendidikan Karakter Nabawiyah (AKG, PIS, TDK, Talent Camp, Workshop Sekolah Tanpa OB, dan Inspirasi Pembelajaran)."
+description: "Katalog komprehensif program kaderisasi, standarisasi lembaga, dan kegiatan resmi Metode Pendidikan Karakter Nabawiyah (AKG, PIS, TDK, Talent Camp, Workshop Sekolah Tanpa OB, dan Inspirasi Pembelajaran)."
 tags:
   - pendidikan-karakter
   - program-kegiatan
@@ -17,6 +17,9 @@ tags:
 <!-- ========================================================================== -->
 
 # Program dan Kegiatan Pendidikan Karakter Nabawiyah
+
+**Atribusi.** Pengembangan penerapan maqashid dalam pendidikan yang dirujuk di halaman ini dilakukan oleh Harridi Ilman Tovid. Pengembangan ini berada di luar materi primer PKN.
+
 
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
@@ -38,7 +41,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Kaidah & Elemen</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -57,17 +60,14 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Program dan Kegiatan Pendidikan Karakter Nabawiyah** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Program dan Kegiatan Pendidikan Karakter Nabawiyah** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
@@ -75,9 +75,8 @@ tags:
 > 📖 *Untuk pedoman teknis lengkap, instrumen akreditasi, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Panduan Implementasi Standar PKN|Ulasan Lengkap & Pemesanan Buku Panduan Implementasi Standar PKN ↗]]**.
 
 
-
 ![[assets/banners/banner_hub_implementasi.webp]]
-*Gambar: Ekosistem Program Pembinaan, Standarisasi Kelembagaan, dan Gerakan Kaderisasi Manhaj Pendidikan Karakter Nabawiyah*
+*Gambar: Ekosistem Program Pembinaan, Standarisasi Kelembagaan, dan Gerakan Kaderisasi Metode Pendidikan Karakter Nabawiyah*
 
 # Program dan Kegiatan Pendidikan Karakter Nabawiyah
 
@@ -85,7 +84,7 @@ tags:
 
 ## 1. Peta Visual Arsitektur Implementasi & Rantai Kausalitas (Obsidian Canvas)
 
-Peta visual interaktif yang menggambarkan arsitektur implementasi, 4 kaidah emas, 4 elemen ekosistem, dan rantai kausalitas kesadaran beramal:
+Peta visual interaktif yang menggambarkan arsitektur implementasi, prinsip penerapan dan klausul standar, dan rantai kausalitas kesadaran beramal:
 
 ![[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]
 *Bagan 1.0: Peta Konsep Arsitektur Sektor 6 — Implementasi & Rantai Kausalitas Amal Nabawiyah.*
@@ -127,7 +126,7 @@ Untuk menjembatani jurang pemisah antara idealisme konsep fitrah nabawiyah denga
 
 ```
                            ┌────────────────────────────────────────────────────────┐
-                           │      EKOSISTEM PROGRAM PEMBINAAN MANHAJ PKN            │
+                           │      EKOSISTEM PROGRAM PEMBINAAN Metode PKN            │
                            └────────────────────────────────────────────────────────┘
                                                        │
         ┌───────────────────────────┬──────────────────┴─────────────────┬───────────────────────────┐
@@ -327,7 +326,7 @@ Selain kegiatan berkala di atas, Metode PKN menggerakkan ragam program pembelaja
 
 ## 8. Matriks Arsitektur Program & Kegiatan PKN
 
-Berikut adalah ikhtisar komprehensif seluruh program resmi yang diselenggarakan dalam ekosistem Manhaj Pendidikan Karakter Nabawiyah:
+Berikut adalah ikhtisar program yang dibahas dalam dokumentasi Pendidikan Karakter Nabawiyah:
 
 | Program Resmi | Sasaran Utama | Durasi Pelaksanaan | Output / Capaian Kunci | Wilayah & Rekam Jejak |
 | :--- | :--- | :--- | :--- | :--- |
@@ -405,7 +404,6 @@ Berikut adalah ikhtisar komprehensif seluruh program resmi yang diselenggarakan 
 >   *Profil perjalanan dakwah Ustadz Abdul Kholiq membina program-program PKN.*
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -414,7 +412,7 @@ Berikut adalah ikhtisar komprehensif seluruh program resmi yang diselenggarakan 
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -423,7 +421,7 @@ Berikut adalah ikhtisar komprehensif seluruh program resmi yang diselenggarakan 
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -433,12 +431,11 @@ Berikut adalah ikhtisar komprehensif seluruh program resmi yang diselenggarakan 
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

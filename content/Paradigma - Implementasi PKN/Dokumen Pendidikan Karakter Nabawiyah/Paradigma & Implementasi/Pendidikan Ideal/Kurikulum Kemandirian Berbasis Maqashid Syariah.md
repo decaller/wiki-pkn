@@ -20,6 +20,12 @@ description: "Rekonstruksi kurikulum dan standar kompetensi kemandirian hidup an
 
 # Kurikulum Kemandirian Berbasis Maqashid Syari'ah
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
+**Atribusi.** Pengembangan penerapan maqashid dalam pendidikan yang dirujuk di halaman ini dilakukan oleh Harridi Ilman Tovid. Pengembangan ini berada di luar materi primer PKN.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -40,7 +46,7 @@ description: "Rekonstruksi kurikulum dan standar kompetensi kemandirian hidup an
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Pendidikan Ideal</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -59,17 +65,14 @@ description: "Rekonstruksi kurikulum dan standar kompetensi kemandirian hidup an
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/01 - Komponen & Kurikulum PKN.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Kurikulum Kemandirian Berbasis Maqashid Syari'ah** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Kurikulum Kemandirian Berbasis Maqashid Syari'ah** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 
@@ -348,7 +351,7 @@ USIA 10–15 TH (Murahaqah) ─────►  RUKUN 3: BERGUNA (Al-Naf' lil Um
    Anak menikmati dan menyukai aktivitas tersebut secara alami, dikerjakan dengan mata berbinar tanpa harus diiming-imingi imbalan materi atau diancam hukuman.
 2. **Rukun 2: Bisa (*Al-Itqan*) — Fase Tamyiz (7–10 Tahun)**  
    Setelah diberi ruang mencoba (*trial and error*), anak menunjukkan kecakapan dan ketangkasan belajar yang lebih cepat dan mendalam dibanding rata-rata sebayanya. Pertemuan antara *Suka* dan *Bisa* membentuk poros cikal bakal bakat.
-3. **Rukun 3: Berguna bagi Masyarakat (*Al-Naf' lil Ummah*) — Fase Murahaqah & Syabab (10–15+ Tahun)**  
+3. **Rukun 3: Berguna bagi Masyarakat (*Al-Naf' lil Ummah*) — Fase Murahaqah (10 tahun sampai baligh) dan Syabab (pasca-baligh)**
    Bakat sejati dalam Islam bukan untuk kesombongan pribadi (*ujub*) atau sekadar hobi nir-manfaat, melainkan mampu dikonversi menjadi solusi nyata bagi problematika umat (profesi, karya, dakwah, dan khidmah).
 
 ---
@@ -447,7 +450,7 @@ Kesadaran akhirat (*Al-Wa'yu bil Akhirah*) inilah yang mengubah:
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -456,7 +459,7 @@ Kesadaran akhirat (*Al-Wa'yu bil Akhirah*) inilah yang mengubah:
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -466,12 +469,11 @@ Kesadaran akhirat (*Al-Wa'yu bil Akhirah*) inilah yang mengubah:
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

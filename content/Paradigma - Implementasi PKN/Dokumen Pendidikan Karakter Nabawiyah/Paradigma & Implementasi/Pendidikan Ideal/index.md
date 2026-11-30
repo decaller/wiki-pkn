@@ -15,6 +15,12 @@ description: "Kajian komprehensif index dalam kerangka manhaj Pendidikan Karakte
 
 # Pendidikan Ideal
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
+**Atribusi.** Pengembangan penerapan maqashid dalam pendidikan yang dirujuk di halaman ini dilakukan oleh Harridi Ilman Tovid. Pengembangan ini berada di luar materi primer PKN.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -35,7 +41,7 @@ description: "Kajian komprehensif index dalam kerangka manhaj Pendidikan Karakte
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Pendidikan Ideal</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -54,17 +60,14 @@ description: "Kajian komprehensif index dalam kerangka manhaj Pendidikan Karakte
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Pendidikan Ideal** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Pendidikan Ideal** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 
@@ -147,8 +150,8 @@ Pendidikan ideal adalah pendidikan yang tunduk pada tahapan fitrah penciptaan, b
 
 1. **Fase Thufulah (0–7 Th):** Rumah cinta dan kelekatan; bermain adalah sarana belajar terbaik.
 2. **Fase Tamyiz (7–10 Th):** Sekolah dasar kehidupan; pembiasaan shalat, adab bertutur, dan penemuan bakat.
-3. **Fase Murahaqah (10–15 Th):** Ma'had tarbiyah dan pemagangan; penempaan daya juang (*adversity quotient*) dan ketahanan syahwat.
-4. **Fase Syabab (15+ Th):** Universitas peradaban; kemandirian karya, penegakan sunnah, dan pembinaan keluarga sakinah.
+3. **Fase Murahaqah (10 tahun sampai baligh):** Ma'had tarbiyah dan pemagangan; penempaan daya juang (*adversity quotient*) dan ketahanan syahwat.
+4. **Fase Syabab (pasca-baligh):** Universitas peradaban; kemandirian karya, penegakan sunnah, dan pembinaan keluarga sakinah.
 
 ---
 
@@ -194,22 +197,6 @@ Pendidikan ideal adalah pendidikan yang tunduk pada tahapan fitrah penciptaan, b
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Sekolah Islam modern terjebak dalam orientasi bisnis dan piala lomba semu, mengabaikan ketenangan jiwa (*muthmainnah*) dan adab santri.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Penghentian Celaan (Hari 1–3)**  
-   Orang tua/guru menghentikan semua hukuman dan bentakan verbal. Mengakui bahwa ketegangan yang terjadi adalah sinyal ausnya hubungan batin yang harus diperbaiki dari pihak dewasa terlebih dahulu.
-2. **Fase 2: Membuka Kembali Gerbang Jiwa (*Bahasa Hati*) (Hari 4–7)**  
-   Fokus memenuhi kebutuhan afeksi dasar anak: mendampingi tanpa menggurui, menyajikan makanan kegemaran, dan memeluk hangat di waktu-waktu mustajab (sebelum tidur dan selepas subuh).
-3. **Fase 3: Dialog Hikmah & Rekonstruksi Nalar (*Bahasa Lisan*) (Pekan 2)**  
-   Mengajak anak berdialog santai di luar rumah (*walking & talking*). Menggunakan kalimat terbuka: *"Apa yang bisa Ayah/Bunda bantu agar kamu merasa lebih nyaman dan bersemangat?"*
-4. **Fase 4: Penegasan Amanah & Adab Amal (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Merumuskan kesepakatan bersama yang adil dan realistis. Melatih tanggung jawab nyata dengan pendampingan penuh kasih sayang dan ketegasan tanpa kezaliman.
-
----
 
 > [!info] Refleksi Lapangan: Problematika Nyata dalam Dinamika Pendidikan Ideal
 > **Kondisi Faktual:** Banyak keluarga dan institusi pendidikan menghadapi benturan nyata saat menerapkan Pendidikan Ideal, di mana niat baik mendidik sering kali berujung pada perlawanan anak atau hasil yang semu.  
@@ -217,7 +204,7 @@ Pendidikan ideal adalah pendidikan yang tunduk pada tahapan fitrah penciptaan, b
 > **Langkah Penanganan Nabawiyah:**  
 > 1. Mulai dari pemulihan keheningan kalbu pendidik (*tazkiyatun nafs*) dan doa yang tulus.  
 > 2. Penuhi tangki cinta anak agar terjalin rasa aman (*trust*) yang kokoh.  
-> 3. Terapkan prinsip penahapan (*tadarruj*) dan kelembutan hikmah (*rifq*) dalam menegakkan batasan syariat.
+> 3. Terapkan prinsip penahapan (sesuai fase atau marhalah) dan kelembutan hikmah (*rifq*) dalam menegakkan batasan syariat.
 
 > [!warning] Peringatan Risiko Pengasuhan: Jebakan Fatal dalam Pendidikan Ideal
 > * **Bentuk Kesalahan:** Menggunakan ancaman, amarah tanpa kendali, atau menuntut perubahan instan dalam waktu semalam.
@@ -287,7 +274,6 @@ Pendidikan ideal adalah pendidikan yang tunduk pada tahapan fitrah penciptaan, b
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -296,7 +282,7 @@ Pendidikan ideal adalah pendidikan yang tunduk pada tahapan fitrah penciptaan, b
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -305,7 +291,7 @@ Pendidikan ideal adalah pendidikan yang tunduk pada tahapan fitrah penciptaan, b
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -315,12 +301,11 @@ Pendidikan ideal adalah pendidikan yang tunduk pada tahapan fitrah penciptaan, b
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

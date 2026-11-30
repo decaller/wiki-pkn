@@ -11,6 +11,8 @@ aliases:
 
 # Peran Ayah dan Bunda
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -31,7 +33,7 @@ aliases:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Peran & Tanggung Jawab</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -50,24 +52,19 @@ aliases:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/04 - Peran Pendidik & Kedisiplinan.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Peran Ayah dan Bunda** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Peran Ayah dan Bunda** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
-
 
 
 ![Nakhoda Keluarga: Musyawarah dan Penyelarasan Peran Ayah Bunda](/assets/banners/banner-34.webp)
@@ -146,7 +143,7 @@ flowchart TD
 ### A. Keistimewaan Ibu: Marah yang Tidak Melukai Hati
 Berkat limpahan kasih sayang raksasa yang telah ditanamkan ibu sejak masa buaian (dekapan, belaian, dan air susu di usia Thufulah), jiwa anak memiliki *peredam alami* terhadap kemarahan ibu:
 * Ketika ibu marah, menegur dengan nada agak keras, atau menuntut disiplin, **anak tidak mengalami kerusakan ikatan batin (*attachment*)**. Beberapa saat setelah ditegur, anak akan tetap mencari ibunya, memeluk, dan ingin tidur di samping ibunya.
-* **Aplikasi Praktis bagi Bunda:** Keistimewaan fitrah ini memberi ruang lapang bagi ibu untuk terus-menerus mendidik, mengarahkan, dan mengulang-ulang pembiasaan adab (*tadarruj*) dengan sabar dan tegas, tanpa perlu dihantui kecemasan berlebih bahwa ketegasannya akan melahirkan trauma batin pada anak.
+* **Aplikasi Praktis bagi Bunda:** Keistimewaan fitrah ini memberi ruang lapang bagi ibu untuk terus-menerus mendidik, mengarahkan, dan mengulang-ulang pembiasaan adab (sesuai fase atau marhalah) dengan sabar dan tegas, tanpa perlu dihantui kecemasan berlebih bahwa ketegasannya akan melahirkan trauma batin pada anak.
 
 ### B. Kewaspadaan Ayah: Wibawa yang Menuntut Pengendalian Amarah
 Sebaliknya, seorang ayah memegang simbol wibawa (*haibah*), kekuatan pelindung, dan otoritas tertinggi di mata anak:
@@ -163,8 +160,8 @@ Sinergi ayah dan bunda bergulir secara dinamis mengikuti kebutuhan perkembangan 
 |---|---|---|---|
 | **Fase Thufulah** | **0–7 Tahun** | **Bersama Keduanya (Ayah & Bunda)** | Pemenuhan kebutuhan rasa aman batin (*attachment*), bermain bersama, dan penyerapan adab keteladanan tanpa pembebanan kognitif kaku. |
 | **Fase Tamyiz** | **7–10 Tahun** | **Bersama Orang Tua Sejenis (*Same Gender*)** | **Pengokohan Fitrah Seksualitas & Gender:**<br/>• **Anak Laki-laki intens bersama Ayah:** Meneladani shalat berjamaah ke masjid, etos ksatria, keberanian, dan tanggung jawab pria.<br/>• **Anak Perempuan intens bersama Bunda:** Belajar keanggunan, rasa malu (*haya'*), tata kelola rumah tangga, dan keterampilan wanita. |
-| **Fase Murahaqah** | **10–15 Tahun** | **Bersama Orang Tua Lawan Jenis (*Cross Gender*)** | **Pengisian Tangki Cinta untuk Membangun [[Imunitas Sosial]]:**<br/>• **Anak Perempuan dekat dengan Ayah:** Ayah melimpahkan cinta, pujian tulus, dan rasa bangga agar putrinya kenyang kasih sayang pria dan kebal dari rayuan lelaki asing di luar rumah.<br/>• **Anak Laki-laki dekat dengan Bunda:** Bunda menjadi tempat curhat yang menenangkan, melatih kepekaan empati terhadap wanita, dan meredam gejolak pubertas. |
-| **Fase Syabab** | **15+ Tahun** | **Kemitraan Mandiri (Keluarga Utuh)** | Pendampingan kemandirian mukallaf, persiapan memikul amanah nafkah, dan penyiapan pernikahan syar'i. |
+| **Fase Murahaqah** | **10 tahun sampai baligh** | **Bersama Orang Tua Lawan Jenis (*Cross Gender*)** | **Pengisian Tangki Cinta untuk Membangun [[Imunitas Sosial]]:**<br/>• **Anak Perempuan dekat dengan Ayah:** Ayah melimpahkan cinta, pujian tulus, dan rasa bangga agar putrinya kenyang kasih sayang pria dan kebal dari rayuan lelaki asing di luar rumah.<br/>• **Anak Laki-laki dekat dengan Bunda:** Bunda menjadi tempat curhat yang menenangkan, melatih kepekaan empati terhadap wanita, dan meredam gejolak pubertas. |
+| **Fase Syabab** | **pasca-baligh** | **Kemitraan Mandiri (Keluarga Utuh)** | Pendampingan kemandirian mukallaf, persiapan memikul amanah nafkah, dan penyiapan pernikahan syar'i. |
 
 ---
 
@@ -214,25 +211,9 @@ Ketika anak perempuan memasuki usia 10–15 tahun (Fase Murahaqah), peran ayah m
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Ayah menyerahkan 100% urusan pendidikan anak kepada ibu dengan dalih sudah lelah bekerja mencari nafkah, memicu sindrom *fatherless*.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Penghentian Celaan (Hari 1–3)**  
-   Orang tua/guru menghentikan semua hukuman dan bentakan verbal. Mengakui bahwa ketegangan yang terjadi adalah sinyal ausnya hubungan batin yang harus diperbaiki dari pihak dewasa terlebih dahulu.
-2. **Fase 2: Membuka Kembali Gerbang Jiwa (*Bahasa Hati*) (Hari 4–7)**  
-   Fokus memenuhi kebutuhan afeksi dasar anak: mendampingi tanpa menggurui, menyajikan makanan kegemaran, dan memeluk hangat di waktu-waktu mustajab (sebelum tidur dan selepas subuh).
-3. **Fase 3: Dialog Hikmah & Rekonstruksi Nalar (*Bahasa Lisan*) (Pekan 2)**  
-   Mengajak anak berdialog santai di luar rumah (*walking & talking*). Menggunakan kalimat terbuka: *"Apa yang bisa Ayah/Bunda bantu agar kamu merasa lebih nyaman dan bersemangat?"*
-4. **Fase 4: Penegasan Amanah & Adab Amal (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Merumuskan kesepakatan bersama yang adil dan realistis. Melatih tanggung jawab nyata dengan pendampingan penuh kasih sayang dan ketegasan tanpa kezaliman.
-
----
 
 > [!info] Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN
-> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Manhaj PKN |
+> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Metode PKN |
 > | :--- | :--- |
 > | **Menganggap urusan pengasuhan anak adalah 100% domain ibu**, sementara ayah membatasi perannya hanya sebagai penyedia nafkah uang. | **Menegakkan kepemimpinan tarbiyah di pundak Ayah sebagai Qawwam**; sebagaimana teladan Nabi Ibrahim dan Luqman, ayah adalah arsitek utama visi tauhid, arah masa depan, dan penegak batasan syariat. |
 > | **Ayah dan ibu saling mendebat aturan, bertengkar, atau membatalkan instruksi satu sama lain di depan anak**. | **Menjaga Satu Suara di Depan Anak**; perbedaan pandangan diselesaikan di ruang tertutup lewat *syura*, menghadirkan kepemimpinan keluarga yang berwibawa dan memberi rasa aman batin. *(Lihat Pengecualian Kedaruratan KDRT & Keselamatan Fisik di bawah)*. |
@@ -385,7 +366,6 @@ Ketika anak perempuan memasuki usia 10–15 tahun (Fase Murahaqah), peran ayah m
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -394,7 +374,7 @@ Ketika anak perempuan memasuki usia 10–15 tahun (Fase Murahaqah), peran ayah m
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -403,7 +383,7 @@ Ketika anak perempuan memasuki usia 10–15 tahun (Fase Murahaqah), peran ayah m
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -413,12 +393,11 @@ Ketika anak perempuan memasuki usia 10–15 tahun (Fase Murahaqah), peran ayah m
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

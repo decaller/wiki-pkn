@@ -35,7 +35,7 @@ description: "Instrumen resmi kuisioner self-assessment 40 bakat nabawiyah berba
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Bakat</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -54,23 +54,19 @@ description: "Instrumen resmi kuisioner self-assessment 40 bakat nabawiyah berba
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Kuisioner Asesmen 40 Bakat Nabawiyah** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Kuisioner Asesmen 40 Bakat Nabawiyah** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
 
 
 ![[assets/banners/banner_asesmen_bakat.webp]]
@@ -84,7 +80,7 @@ description: "Instrumen resmi kuisioner self-assessment 40 bakat nabawiyah berba
 > [!tip] 🌐 Platform Tes Online & Eksplorasi Interaktif
 > Untuk pengalaman pengisian yang lebih praktis, otomatis, dan terstruktur, Anda dapat memanfaatkan platform digital resmi berikut:  
 > * 🎯 **[Tes Online Tafsir Bakat Resmi (tafsirbakat.com)](https://tafsirbakat.com/)** — Ikuti asesmen mandiri online 40 pilar bakat dengan rekapitulasi hasil otomatis.
-> * 🛠️ **[Aplikasi Asesmen TB40 Insan Mustaqbal (tb40.insanmustaqbal.or.id)](https://tb40.insanmustaqbal.or.id/)** — Platform asesmen alternatif berbasis manhaj PKN *(Catatan: Masih dalam tahap pengembangan lanjutan)*.
+> * 🛠️ **[Aplikasi Asesmen TB40 Insan Mustaqbal (tb40.insanmustaqbal.or.id)](https://tb40.insanmustaqbal.or.id/)** — Platform asesmen alternatif berbasis Metode PKN *(Catatan: Masih dalam tahap pengembangan lanjutan)*.
 > * 🗺️ **[Peta Visual Bakat & Sifat Manusia (pub.insantaqwa.org/bakat)](https://pub.insantaqwa.org/bakat/)** — Eksplorasi interaktif keterkaitan 40 pilar bakat dan spektrum sifat insan.
 
 ## 1. Petunjuk Teknis Pelaksanaan Asesmen
@@ -277,22 +273,6 @@ Dalam kaidah PKN, **bakat rendah bukanlah aib atau kebodohan**, melainkan penunj
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Orang tua menjadikan hasil kuisioner bakat sebagai label mati yang membatasi potensi anak, bukan sebagai peta eksplorasi dinamis.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 ## Visualisasi Alur Pengisian dan Scoring Kuisioner TB-40
 
@@ -307,7 +287,7 @@ Dalam kaidah PKN, **bakat rendah bukanlah aib atau kebodohan**, melainkan penunj
 * [[Insan/Fitrah (Karakter)/Bakat/Panduan Asesmen dan Observasi TB40|Panduan Komprehensif Asesmen dan Observasi TB40]]
 * [[Implementasi/Kaidah & Elemen/Panduan RPP dan Observasi Lapangan|Panduan RPP dan Lembar Observasi Lapangan]]
 * [[Insan/Fitrah (Karakter)/Bakat/Bekerja Keras|Rumpun Bakat: Bekerja Keras]]
-* [[Insan/Fitrah (Karakter)/Bakat/Memerintah|Rumpun Bakat: Memerintah / Mempengaruhi]]
+* [[Insan/Fitrah (Karakter)/Bakat/Memerintah|Rumpun Bakat: Memengaruhi]]
 * [[Insan/Fitrah (Karakter)/Bakat/Berpikir|Rumpun Bakat: Berpikir]]
 * [[Insan/Fitrah (Karakter)/Bakat/Bekerja Sama|Rumpun Bakat: Bekerja Sama]]
 * [[Insan/Fitrah (Karakter)/Bakat/Berperasaan|Rumpun Bakat: Berperasaan]]
@@ -346,8 +326,7 @@ Dalam kaidah PKN, **bakat rendah bukanlah aib atau kebodohan**, melainkan penunj
 > - **Materi:** *Materi Seminar 2: Kupas Tuntas Tafsir Bakat TB-40*
 >   - 📖 **Rujukan Slide:** Slide Hal. 30–120 (Formula Asesmen, Analisis Tafrith vs Ifrath, Rukun 3A, dan Pemetaan Karir Peradaban)
 
-![Formula Rukun 3A Pengembangan Bakat (Alami, Acuhkan Kelemahan Minor, Asah Kekuatan Dominan)](/assets/slides/slide-rukun-3a-bakat.webp)
-*Formula Rukun 3A Pengembangan Bakat (Alami, Acuhkan Kelemahan Minor, Asah Kekuatan Dominan)*
+Gunakan bukti pengamatan atas tiga kriteria bakat: sukA, bisA, dan bergunA.
 
 >   - 🔗 **Akses Berkas:** [📥 Unduh PDF (24.6 MB)](https://www.dropbox.com/scl/fi/of5hkad2jl8evdbx86o2y/Materi-Seminar-2_-Tafsir-Bakat-TB-40.pdf?rlkey=m1qcgt0bmcwsjsmtvuw58m3q0&dl=1) • [👁️ Buka di Dropbox](https://www.dropbox.com/scl/fi/of5hkad2jl8evdbx86o2y/Materi-Seminar-2_-Tafsir-Bakat-TB-40.pdf?rlkey=m1qcgt0bmcwsjsmtvuw58m3q0&dl=0)
 >
@@ -425,7 +404,7 @@ Dalam kaidah PKN, **bakat rendah bukanlah aib atau kebodohan**, melainkan penunj
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -434,7 +413,7 @@ Dalam kaidah PKN, **bakat rendah bukanlah aib atau kebodohan**, melainkan penunj
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -444,12 +423,11 @@ Dalam kaidah PKN, **bakat rendah bukanlah aib atau kebodohan**, melainkan penunj
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

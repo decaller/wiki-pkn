@@ -15,6 +15,9 @@ tags:
 
 # Syabab
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -35,7 +38,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Perkembangan</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -54,24 +57,19 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Syabab** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Syabab** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
-
 
 
 ![Fase Syabab: Kemandirian Pemuda Akil Baligh Pembawa Risalah](/assets/banners/banner-36.webp)
@@ -230,7 +228,7 @@ Dalam kajian *Pendidikan Lestari*, Prof. Dr. Iman Harymawan mengkritik sistem pe
 
 ---
 
-## Diagnosis Penyimpangan: Tafrith vs Ifrath dalam Nilai Fase Syabab (15+ Tahun)
+## Diagnosis Penyimpangan: Tafrith vs Ifrath dalam Nilai Fase Syabab (pasca-baligh)
 
 | Dimensi Sikap | Gejala Lapangan yang Teramati | Dampak Psikospiritual pada Anak |
 | :--- | :--- | :--- |
@@ -240,39 +238,23 @@ Dalam kajian *Pendidikan Lestari*, Prof. Dr. Iman Harymawan mengkritik sistem pe
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
 
-### Skenario Permasalahan
-> **Kasus:** Pemuda usia 17 tahun belum memiliki tujuan hidup, gamang memilih jurusan, dan sepenuhnya bergantung finansial serta emosional pada ibunya.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Evaluasi Diri Pendidik (Hari 1–3)**  
-   Orang tua menahan diri dari amarah dan celaan verbal. Memperbanyak istighfar dan meluruskan niat dalam mendidik.
-2. **Fase 2: Pemulihan Jembatan Hati (*Bahasa Hati*) (Hari 4–7)**  
-   Mengalirkan nutrisi ke dalam [[Tangki Cinta]] anak melalui kehadiran fisik utuh, pelukan tulus, dan mendengarkan keluh kesah tanpa menghakimi.
-3. **Fase 3: Dialog Nalar & Penyadaran Fitrah (*Bahasa Lisan*) (Pekan 2)**  
-   Membuka diskusi hikmah dua arah (*qaulan sadida*) untuk membedah akar masalah dan menumbuhkan kesadaran tanggung jawab pribadi anak.
-4. **Fase 4: Penegasan Amanah & Pembiasaan Amal (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Menyepakati aturan bersama dan mengawal pelaksanaannya secara konsisten dengan penuh kasih sayang dan ketegasan beradab.
-
----
-
-> [!info] Refleksi Lapangan: Tantangan Penerapan Fase Syabab (15+ Tahun) di Era Modern
-> **Kondisi Faktual:** Dalam dinamika keseharian, banyak pendidik dan orang tua menghadapi kesulitan dalam mengimplementasikan nilai Fase Syabab (15+ Tahun) karena benturan budaya serba instan dan tekanan lingkungan pergaulan bebas.  
+> [!info] Refleksi Lapangan: Tantangan Penerapan Fase Syabab (pasca-baligh) di Era Modern
+> **Kondisi Faktual:** Dalam dinamika keseharian, banyak pendidik dan orang tua menghadapi kesulitan dalam mengimplementasikan nilai Fase Syabab (pasca-baligh) karena benturan budaya serba instan dan tekanan lingkungan pergaulan bebas.
 > **Akar Masalah PKN:** Ketidakselarasan antara teladan batin pendidik (*tazkiyatun nafs*) dengan metode komunikasi yang digunakan, sering kali memicu resistensi dan penolakan fitrah pada anak.  
 > **Langkah Penanganan Nabawiyah:**  
 > 1. Mulai dari pembenahan diri pendidik (*ibda' binafsik*) sebelum menuntut perubahan pada anak.  
 > 2. Bangun kelekatan jiwa melalui [[Bahasa Hati]] dan dialog beradab [[Bahasa Lisan]].  
-> 3. Terapkan prinsip penahapan (*tadarruj*) dan kemudahan (*taisir*) sesuai kapasitas fitrah usia anak.
+> 3. Terapkan prinsip penahapan (sesuai fase atau marhalah) dan kemudahan (*taisir*) sesuai kapasitas fitrah usia anak.
 
-> [!warning] Peringatan Risiko Pengasuhan: Distorsi Nilai Fase Syabab (15+ Tahun)
+> [!warning] Peringatan Risiko Pengasuhan: Distorsi Nilai Fase Syabab (pasca-baligh)
 > * **Bentuk Kesalahan:** Mengabaikan pembiasaan bertahap atau memaksakan kepatuhan semu dengan ancaman kekerasan.
 > * **Dampak Terhadap Jiwa:** Melahirkan luka batin menahun, memicu kepalsuan karakter, dan merusak rasa percaya anak kepada orang tua.
 > * **Pencegahan Nabawiyah:** Berpegang teguh pada manhaj kenabian: mengutamakan cinta kasih, ketegasan tanpa kezaliman, dan doa istiqamah di sepertiga malam.
 
 > [!tip] Tips Praktis Pengasuhan Hari Ini
 > * **Aksi Sederhana:** Luangkan waktu khusus 15 menit hari ini untuk berdialog intim dari hati ke hati bersama anak tanpa menyentuh gawai sama sekali.
-> * **Tujuan:** Menjaga kebersihan saluran batin (*wasilah qalbiyah*) agar nilai-nilai mulia Fase Syabab (15+ Tahun) dapat terserap dengan indah.
+> * **Tujuan:** Menjaga kebersihan saluran batin (*wasilah qalbiyah*) agar nilai-nilai mulia Fase Syabab (pasca-baligh) dapat terserap dengan indah.
 
 ---
 
@@ -280,7 +262,7 @@ Dalam kajian *Pendidikan Lestari*, Prof. Dr. Iman Harymawan mengkritik sistem pe
 > Pembahasan dalam artikel ini bersumber langsung dari materi tayang pelatihan dan dokumen kurikulum resmi PKN oleh **Ustadz Abdul Kholiq**:
 >
 > - **Materi:** *2. Mendidik Sesuai Fase Perkembangan Anak*
->   - 📖 **Rujukan Slide:** Slide Hal. 15–58 (Karakteristik 4 Fase Usia Nabawiyah: Thufulah 0-7, Tamyiz 7-10, Murahaqah 10-15, Syabab 15+)
+>   - 📖 **Rujukan Slide:** Slide Hal. 15–58 (Karakteristik 4 Fase Usia Nabawiyah: Thufulah 0-7, Tamyiz 7-10, Murahaqah 10 tahun sampai baligh, Syabab pasca-baligh)
 >   - 🔗 **Akses Berkas:** [📊 Unduh PPTX Asli (12.1 MB)](https://www.dropbox.com/scl/fi/3pr5u8ruro2a2n0b8nt33/2.-Mendidik-Sesuai-Fase-Perkembangan-Anak.pptx?rlkey=0twhm1fguyn6vyu77p9q2g7p1&dl=1) • [👁️ Buka di Dropbox](https://www.dropbox.com/scl/fi/3pr5u8ruro2a2n0b8nt33/2.-Mendidik-Sesuai-Fase-Perkembangan-Anak.pptx?rlkey=0twhm1fguyn6vyu77p9q2g7p1&dl=0)
 >
 > - **Materi:** *Mendidik Generasi Alfa & Transisi Pubertas (All About Puberty)*
@@ -399,7 +381,7 @@ Dalam kajian *Pendidikan Lestari*, Prof. Dr. Iman Harymawan mengkritik sistem pe
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -408,7 +390,7 @@ Dalam kajian *Pendidikan Lestari*, Prof. Dr. Iman Harymawan mengkritik sistem pe
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -418,12 +400,11 @@ Dalam kajian *Pendidikan Lestari*, Prof. Dr. Iman Harymawan mengkritik sistem pe
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

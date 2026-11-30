@@ -14,6 +14,9 @@ aliases:
 
 # Kaidah & Elemen Implementasi
 
+**Atribusi.** Pengembangan model Sandbox dan penerapan maqashid dalam pendidikan yang dirujuk di halaman ini dilakukan oleh Harridi Ilman Tovid. Pengembangan ini berada di luar materi primer PKN.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -34,7 +37,7 @@ aliases:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Kaidah & Elemen</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -53,17 +56,14 @@ aliases:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Kaidah & Elemen Implementasi** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Kaidah & Elemen Implementasi** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 
@@ -90,34 +90,10 @@ Halaman ini merupakan sintesis induk yang merangkum kaidah operasional dan kompo
 
 ---
 
-## 1. Matriks Sinergi: 4 Kaidah Emas x 4 Elemen Operasional
+## Prinsip dan standar penerapan
 
-Keberhasilan implementasi PKN ditentukan oleh bertemunya **4 Kaidah Emas** (nilai-nilai penuntun) dengan **4 Elemen Operasional** (instrumen teknis):
-
-| Elemen Operasional (Al-Arkan) | Kaidah 1: Kemudahan (*At-Taisir*) | Kaidah 2: Keteladanan (*Al-Qudwah*) | Kaidah 3: Kasih Sayang (*Ar-Rahmah*) | Kaidah 4: Bertahap (*At-Tadarruj*) |
-| :--- | :--- | :--- | :--- | :--- |
-| **1. Tujuan (*Al-Ghayah*)** | Menetapkan target ibadah yang realistis dan membahagiakan anak. | Pendidik mencontohkan orientasi akhirat dalam keseharian nyata. | Menjadikan ridha Allah dan cinta keluarga sebagai motivasi utama. | Target kematangan disesuaikan dengan kesiapan fase usia anak. |
-| **2. Kurikulum (*Al-Manhaj*)** | Materi aplikatif, fungsional, dan tidak membebani nalar berlebih. | Kurikulum adab diajarkan melalui praktik hidup orang tua di rumah. | Kurikulum memprioritaskan penuntasan tangki cinta sebelum hukum. | Materi disusun terstruktur: Adab ➡️ Iman ➡️ Al-Qur'an ➡️ Keahlian. |
-| **3. Metode (*Al-Uslub*)** | Menggunakan sarana bermain, visual, dan dialog santun yang menyenangkan. | Guru/orang tua menjadi figur hidup (*living curriculum*) yang ditiru. | Menghindari bentakan, celaan, dan kekerasan fisik dalam mengajar. | Hirarki metode: Bahasa Hati ➡️ Bahasa Lisan ➡️ Bahasa Tangan. |
-| **4. Evaluasi (*At-Taqyim*)** | Menilai proses dan daya juang, bukan sekadar skor angka ujian formal. | Evaluasi dimulai dari muhasabah diri pendidik sebelum menilai anak. | Memberikan apresiasi tulus atas setiap kemajuan kecil anak. | Evaluasi kualitatif jangka panjang menuju kematangan Akil-Baligh. |
-
----
-
-## 2. Penjelasan Rinci Sub-Dokumen
-
-### 📜 1. [[4 Kaidah Implementasi]]
-Membedah empat pilar metodologis yang menjadi pagar pengaman tarbiyah:
-1. **At-Taisir (Prinsip Kemudahan):** *“Yassiru wa la tu'assiru”*—agama disajikan secara menggembirakan tanpa mempersulit.
-2. **Al-Qudwah (Prinsip Keteladanan):** Anak adalah cermin; keshalihan orang tua adalah kurikulum paling berpengaruh.
-3. **Ar-Rahmah (Prinsip Kasih Sayang):** Kasih sayang tanpa syarat menjadi prasyarat diterimanya nasihat.
-4. **At-Tadarruj (Prinsip Bertahap):** Pendidikan mengikuti sunnatullah pertumbuhan biologis dan kesiapan mental.
-
-### ⚙️ 2. [[4 Elemen Implementasi]]
-Membedah empat instrumen operasional peradaban:
-1. **Al-Ghayah (Tujuan Tertinggi):** Menghamba kepada Allah dan memakmurkan bumi (*ibadah & khilafah*).
-2. **Al-Manhaj (Rancang Bangun Jalur):** Kurikulum terintegrasi yang mengharmoniskan fardhu 'ain dan fardhu kifayah.
-3. **Al-Uslub (Metodologi Terapan):** Fleksibilitas metode mengajar sesuai karakteristik gaya belajar anak.
-4. **At-Taqyim (Monitoring & Evaluasi):** Pengukuran berkelanjutan menggunakan instrumen observasi autentik Rukun 3A.
+- [[4 Kaidah Implementasi|Prinsip penerapan di lembaga]] merangkum lima butir dari arsip.
+- [[4 Elemen Implementasi|Klausul standar dan peran]] menjelaskan lingkup panduan serta peran pelaksana.
 
 ### 🏛️ 3. [[8 Standar Implementasi PKN]]
 Standarisasi menyeluruh mutu lembaga pendidikan Islam berbasis Standar 11/2024 Metode PKN.
@@ -148,21 +124,6 @@ Gunakan checklist berkala ini untuk memastikan program pendidikan tidak menyimpa
 - [ ] Apakah evaluasi belajar sudah menghargai keberagaman potensi unik 40 bakat anak tanpa penyeragaman kaku?
 ---
 
-## 4. Studi Kasus Penerapan: Mengurai Kebuntuan Disiplin Anak
-
-Berikut adalah skenario penerapan nyata bagaimana 4 Kaidah dan 4 Elemen bekerja serentak menyelesaikan problem pengasuhan:
-
-### Kasus: Anak Usia 8 Tahun (Fase Tamyiz) Enggan Shalat Berjamaah
-* **Diagnosis Masalah:** Anak menolak diajak shalat berjamaah ke masjid, menangis, dan memilih asyik bermain balok lego.
-* **Penyelesaian Menggunakan 4 Kaidah Emas:**
-  1. **Qudwah (Keteladanan):** Ayah tidak berteriak dari jauh. Ayah berwudhu rapi, beraroma wangi, dan tersenyum mengajak anak. Anak melihat ayah antusias menyambut panggilan adzan.
-  2. **Rahmah (Kasih Sayang):** Ayah mendekati anak, membelai kepalanya, dan memvalidasi perasaannya: *"Bagus sekali menara balok yang abang buat. Ayah tahu abang sedang asyik bermain."*
-  3. **Taisir (Kemudahan):** Ayah menawarkan solusi yang meringankan: *"Kita rapikan dulu sebentar atau kita tinggalkan dulu menaranya di tempat aman, nanti pulang shalat kita lanjutkan bersama ayah."*
-  4. **Tadarruj (Bertahap):** Di usia 8 tahun, shalat belum dikenai sanksi fisik; ayah mendahulukan dialog logis sebab-akibat (*Bahasa Lisan*) dan apresiasi atas setiap langkah kaki anak ke masjid.
-* **Hasil:** Anak berangkat ke masjid dengan kerelaan hati tanpa trauma bentakan, dan ikatan cinta dengan ayah semakin menguat.
-
----
-
 ## Diagnosis Penyimpangan: Tafrith vs Ifrath dalam Kaidah dan Elemen Implementasi
 
 | Dimensi Operasional | Gejala Sikap yang Teramati | Dampak Psikospiritual pada Ekosistem |
@@ -173,22 +134,6 @@ Berikut adalah skenario penerapan nyata bagaimana 4 Kaidah dan 4 Elemen bekerja 
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Penerapan PKN di sekolah terhenti di level slogan spanduk tanpa pernah diterjemahkan ke dalam panduan teknis operasional harian.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 > [!info] Refleksi Lapangan: Realitas Penerapan Kaidah dan Elemen Implementasi
 > **Kondisi Faktual:** Dalam praktik nyata di lembaga dan rumah tangga, penerapan Kaidah dan Elemen Implementasi sering menghadapi tantangan resistensi budaya lama dan tuntutan hasil instan.  
@@ -255,7 +200,7 @@ Berikut adalah skenario penerapan nyata bagaimana 4 Kaidah dan 4 Elemen bekerja 
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -264,7 +209,7 @@ Berikut adalah skenario penerapan nyata bagaimana 4 Kaidah dan 4 Elemen bekerja 
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -274,12 +219,11 @@ Berikut adalah skenario penerapan nyata bagaimana 4 Kaidah dan 4 Elemen bekerja 
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

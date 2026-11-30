@@ -32,7 +32,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Pendidikan Ideal</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -51,17 +51,14 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/06 - Implementasi & Rantai Kausalitas.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
 > **Hakikat Konsep:** **Bank Studi Kasus** membantu orang tua dan guru membaca peristiwa harian sebagai kesempatan membina adab, bukan sekadar pelanggaran yang harus dihukum. Artikel ini menguraikan respons melalui **Tangki Cinta, Bahasa Hati, Bahasa Lisan, dan Bahasa Tangan**.
-> * **Prinsip Utama:** Dahulukan *Koneksi Sebelum Koreksi* dan sesuaikan pendampingan dengan tahapan fitrah anak (*Tadarruj*).
+> * **Prinsip Utama:** Dahulukan *Bahasa Hati* dan sesuaikan pendampingan dengan tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Membina pribadi *Sholih* (selamat akidah dan ibadahnya) dan *Muslih* (bermanfaat bagi ummah).
 
 
@@ -163,19 +160,19 @@ Konflik saudara adalah laboratorium keluarga untuk membangun akhlak pribadi (*sy
 
 ---
 
-## 5. Studi Kasus 3: Adiksi Layar Gawai (*Gadget Screen Time*)
+## 5. Ilustrasi Hipotetis: Kebiasaan Menggunakan Gawai
 
-Gawai dalam konteks digital sering berfungsi sebagai *"Aqil-delayer"* (penghambat kematangan akal) karena membanjiri otak anak dengan dopamin instan tanpa proses perjuangan nyata.
+Catat durasi dan waktu penggunaan gawai, kegiatan yang tertunda, dan tanggapan anak ketika diajak beralih kegiatan.
 
-* **Tangki Cinta:** Anak yang tangki cintanya kosong di rumah akan mencari pelarian dan pengakuan semu di dunia maya. Gantikan dopamin digital dengan dopamin alami melalui kehadiran fisik, kebersamaan bermain, dan dialog hangat bersama orang tua.
+* **Kebersamaan keluarga:** Ajak anak memilih kegiatan bersama, misalnya bermain, berjalan kaki, atau berbincang.
 * **Bahasa Hati:** Pahami apa yang dicari anak di balik layar (apakah hiburan, pelarian dari rasa kesepian, atau kebutuhan diakui kehebatannya). Jangan memusuhi gawai sebagai benda, melainkan arahkan pemanfaatannya.
 * **Bahasa Lisan:** Buat *aqad* (kesepakatan tertulis) bersama anak mengenai batas waktu, zona bebas layar di rumah, dan konsekuensi jika dilanggar.
 * **Bahasa Tangan:** Pengaturan kata sandi, filter konten, atau penyimpanan gawai di tempat khusus orang tua adalah bentuk *"Amanah Protection"*—perlindungan orang tua terhadap fitrah jiwa anak dari polusi digital.
 
-### 3 Prinsip Kunci Restorasi Gawai:
+### Langkah pendampingan keluarga
 1. **Gawai sebagai Aqil-Delayer:** Batasi stimulasi digital berlebih untuk mempercepat kematangan akal dan daya juang (*Himmah*).
 2. **Amanah Protection:** Pembatasan dan penyitaan bukan bentuk dendam atau hukuman, melainkan mandat penjagaan fitrah.
-3. **Restorasi Dopamin Alami:** Hubungan nyata manusia adalah penawar utama kecanduan layar digital.
+3. **Tinjau kebiasaan:** Amati perubahan pada penggunaan gawai dan keterlibatan anak dalam kegiatan bersama.
 
 > [!TIP]
 > **Rujukan Kajian Video Ustadz Abdul Kholiq (PKN Video Database):**
@@ -382,7 +379,6 @@ Skenario ini merupakan ilustrasi untuk pembahasan, bukan laporan kejadian yang t
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -391,7 +387,7 @@ Skenario ini merupakan ilustrasi untuk pembahasan, bukan laporan kejadian yang t
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -400,7 +396,7 @@ Skenario ini merupakan ilustrasi untuk pembahasan, bukan laporan kejadian yang t
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -410,12 +406,11 @@ Skenario ini merupakan ilustrasi untuk pembahasan, bukan laporan kejadian yang t
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

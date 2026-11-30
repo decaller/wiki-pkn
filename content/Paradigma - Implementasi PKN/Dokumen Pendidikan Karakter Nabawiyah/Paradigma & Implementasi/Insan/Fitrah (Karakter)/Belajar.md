@@ -28,7 +28,7 @@ title: "Fitrah Belajar"
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Fitrah (Karakter)</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -47,24 +47,19 @@ title: "Fitrah Belajar"
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Belajar** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Belajar** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
-
 
 
 ![Fitrah Belajar Anak: Ketekunan Menuntut Ilmu](/assets/banners/banner-06.webp)
@@ -185,26 +180,10 @@ Berdasarkan instrumen baku **Lembar Observasi Pertumbuhan Karakter Santri (Akade
 | :--- | :--- | :--- |
 | **Tafrith (Meremehkan / Lalai)** | Membiarkan anak kecanduan gawai tanpa batas, mengabaikan adab menuntut ilmu, dan tidak melatih ketekunan membaca (*iqra'*). | Anak tumbuh dengan rentang konsentrasi pendek (*short attention span*), tidak memiliki ketahanan nalar, dan malas berpikir mendalam (*anti-intellectualism*). |
 | **Ifrath (Memaksa / Berlebihan)** | Memaksa balita membaca calistung dengan ancaman, menjejali les privat non-stop, dan menuntut anak selalu menjadi ranking 1. | Terjadinya *academic burnout*, hilangnya kelekatan batin dengan orang tua, kepalsuan budi pekerti, dan keputusasaan jiwa saat menghadapi kegagalan. |
-| **Al-Wasathiyah (Jalan Tengah Nabawiyah)** | Memfasilitasi belajar berbasis fitrah alamiah, menghormati ritme perkembangan usia (*tadarruj*), dan mengintegrasikan ilmu dengan amal shalih. | Tumbuh insan pembelajar mandiri (*autodidact*), memiliki kepekaan nalar tajam, berakhlak mulia, dan menjadikan ilmu sebagai sarana taqarrub ilallah. |
+| **Al-Wasathiyah (Jalan Tengah Nabawiyah)** | Memfasilitasi belajar berbasis fitrah alamiah, menghormati ritme perkembangan usia (sesuai fase atau marhalah), dan mengintegrasikan ilmu dengan amal shalih. | Tumbuh insan pembelajar mandiri (*autodidact*), memiliki kepekaan nalar tajam, berakhlak mulia, dan menjadikan ilmu sebagai sarana taqarrub ilallah. |
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Rayhan (9 tahun, fase Tamyiz) dipindahkan oleh orang tuanya ke sekolah berasrama modern. Di pekan ketiga, Rayhan mogok masuk kelas, menyobek buku tugas matematika, dan menunjukkan agresi verbal kepada ustadz pembimbing. Orang tua merasa malu dan berencana memberikan hukuman fisik.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Introspeksi Orang Tua (Hari 1–3)**  
-   Orang tua membatalkan rencana hukuman fisik. Ayah mengambil cuti untuk menjenguk Rayhan tanpa membawa tuntutan sekolah. Menyelaraskan niat bahwa anak bukan piala gengsi sosial keluarga.
-2. **Fase 2: Pemulihan Jembatan Batin (*Bahasa Hati*) (Hari 4–7)**  
-   Ayah mengajak Rayhan keluar lingkungan asrama sejenak, makan bersama di tempat yang tenang, memeluknya erat, dan berkata: *"Maafkan Ayah ya Nak, Ayah lupa bertanya apakah Rayhan nyaman atau kaget dengan suasana baru ini."* Memberikan ruang aman bagi anak untuk menangis dan menumpahkan beban batinnya.
-3. **Fase 3: Identifikasi Gaya Belajar (*Bahasa Lisan*) (Pekan 2)**  
-   Melalui dialog santun terungkap bahwa Rayhan memiliki dominansi gaya belajar kinestetik-alamiah (*Al-Bashar* & *Al-Amal*). Duduk diam mendengarkan ceramah teori membuatnya frustrasi. Orang tua dan pembimbing menyepakati proyek belajar aplikatif: menghitung luas dan volume melalui pembuatan miniatur kandang kelinci.
-4. **Fase 4: Penegasan Amanah & Adab Menuntut Ilmu (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Rayhan berkomitmen kembali mengikuti jam pelajaran kelas setelah ritme gerak fisiknya terpenuhi. Dibuat jadwal belajar mandiri 30 menit sehari dengan pendampingan apresiatif tanpa bentakan.
-
----
 
 ## Tautan Rujukan Terkait
 
@@ -359,7 +338,7 @@ Berdasarkan instrumen baku **Lembar Observasi Pertumbuhan Karakter Santri (Akade
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -368,7 +347,7 @@ Berdasarkan instrumen baku **Lembar Observasi Pertumbuhan Karakter Santri (Akade
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -378,12 +357,11 @@ Berdasarkan instrumen baku **Lembar Observasi Pertumbuhan Karakter Santri (Akade
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

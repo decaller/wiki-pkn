@@ -14,6 +14,9 @@ tags:
 
 # Bekerja Keras
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -34,7 +37,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Bakat</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -53,24 +56,19 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Bekerja Keras** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Bekerja Keras** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
-
 
 
 ![Etos Kerja Keras dan Ketelitian (Itqan) Menuju Ihsan](/assets/banners/banner-16.webp)
@@ -244,12 +242,12 @@ Untuk memastikan apakah seorang anak memiliki benih unggul bakat **Bekerja Keras
 * Ajarkan adab *itqan*: periksa bersama apakah pekerjaan sudah bersih dan rapi sesuai standar.
 * Hindari memberi upah uang untuk tugas wajib keluarga; tumbuhkan kebanggaan beramal karena Allah.
 
-### C. Fase Murahaqah (10–15 Tahun: Menteri & Magang Proyek Nyata)
+### C. Fase Murahaqah (10 tahun sampai baligh: Menteri & Magang Proyek Nyata)
 * Berikan proyek teknis mandiri: merakit meja, merawat sepeda/motor, membangun instalasi hidroponik.
 * Kenalkan dengan sosok pengrajin atau teknisi Muslim yang memiliki etos *'izzah* dan ketelitian tinggi.
 * Jika anak lalai dari tanggung jawab yang disepakati, terapkan konsekuensi logis secara tegas tanpa merendahkan martabatnya.
 
-### D. Fase Syabab (15+ Tahun: Kemitraan & Profesionalisme Mandiri)
+### D. Fase Syabab (pasca-baligh: Kemitraan & Profesionalisme Mandiri)
 * Salurkan bakatnya ke dunia vokasi, industri teknik, rekayasa sipil, atau wirausaha mandiri.
 * Tegakkan pemahaman bahwa kerja kerasnya adalah sarana menafkahi keluarga secara halal (*iffah*) dan mendanai dakwah.
 
@@ -308,22 +306,6 @@ Berdasarkan kajian kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Daffa (15 tahun, fase Syabab) menghabiskan waktu 8–10 jam sehari bermain game online di kamarnya. Ketika diminta orang tuanya membantu mengangkat galon air atau membersihkan mobil, Daffa mengunci pintu dan membentak ibunya: *"Itu tugas pembantu, bukan tugasku!"*.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Penegasan Batas Tegas & Pemutusan Fasilitas (Hari 1–3)**  
-   Ayah mengambil alih komando (*Bahasa Tangan*). Wifi rumah dimatikan di jam kerja harian. Ayah berbicara empat mata dengan suara rendah tapi sangat tegas: *"Di rumah ini tidak ada tempat bagi pemalas yang tidak menghormati ibunya. Mulai hari ini fasilitas gawai disesuaikan dengan kontribusi amalmu."*
-2. **Fase 2: Pemulihan Jembatan Hormat (*Bahasa Hati*) (Hari 4–7)**  
-   Ayah mengajak Daffa lari pagi berdua. Setelah lelah berolahraga, ayah membelikan sarapan sederhana di pinggir jalan dan menceritakan bagaimana perjuangan kakek dahulu bekerja membanting tulang demi menyekolahkan ayah. Menumbuhkan rasa malu nurani pada jiwa Lawwamah Daffa.
-3. **Fase 3: Kontrak Tanggung Jawab Nyata (*Bahasa Lisan*) (Pekan 2)**  
-   Daffa diberikan pilihan 3 pos amanah harian di rumah: (a) membersihkan seluruh teras dan kendaraan, (b) mengurus kebun belakang, atau (c) belanja kebutuhan pasar bersama ayah tiap subuh. Daffa memilih pos belanja dan kendaraan.
-4. **Fase 4: Mentorship Kerja Lapangan (*Magang Peradaban*) (Bulan 1 dst)**  
-   Saat liburan sekolah, Daffa dimagangkan di bengkel motor milik kerabat selama 2 pekan. Merasakan sendiri beratnya mencari uang halal Rp 50.000 sehari. Sikap Daffa berubah drastis menjadi santun, hemat, dan ringan tangan membantu keluarga.
-
----
 
 > [!info] Refleksi Lapangan: Gejala Sindrom Anak Rapuh (*Strawberry Generation*)
 > **Kondisi Faktual:** Anak zaman sekarang mudah menyerah saat menghadapi kesulitan tugas sekolah, menangis ketika dikritik sedikit oleh guru, dan enggan melakukan pekerjaan fisik yang menguras keringat.  
@@ -401,7 +383,6 @@ Berdasarkan kajian kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -410,7 +391,7 @@ Berdasarkan kajian kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -419,7 +400,7 @@ Berdasarkan kajian kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -429,12 +410,11 @@ Berdasarkan kajian kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

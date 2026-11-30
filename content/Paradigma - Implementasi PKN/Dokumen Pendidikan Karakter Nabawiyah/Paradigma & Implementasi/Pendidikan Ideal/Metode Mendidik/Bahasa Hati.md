@@ -1,6 +1,6 @@
 ---
 aliases:
-  - "Koneksi Sebelum Koreksi"
+  - "Bahasa Hati"
 title: "Bahasa Hati"
 tags:
   - pkn
@@ -36,7 +36,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Metode Mendidik</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -55,24 +55,19 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/03 - Peran Pembelajaran & Model.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Bahasa Hati** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Bahasa Hati** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
-
 
 
 ![Bahasa Hati: Membangun Kelekatan Jiwa dan Kehangatan Cinta](/assets/banners/banner-21.webp)
@@ -101,7 +96,7 @@ Bahasa Hati menjadi **instrumen utama pada Fase Thufulah (0–7 Tahun)**, namun 
 
 ### Tiga Pilar Fondasi Bahasa Hati:
 1. **Penerimaan Tanpa Syarat (*Unconditional Acceptance*):** Anak diyakinkan bahwa dirinya dicintai bukan karena prestasinya, bukan karena ranking kelasnya, melainkan karena ia adalah amanah suci yang dianugerahkan Allah SWT kepada orang tuanya.
-2. **Keteladanan Nyata (*Qudwah Hasanah*):** Jiwa anak kecil belajar melalui pantulan cermin visual (*mirror neurons*). Sebelum anak mendengar perintah shalat, matanya harus terlebih dahulu terbiasa melihat punggung ayah dan bundanya bersujud khusyuk.
+2. **Keteladanan Nyata (*Qudwah Hasanah*):** Anak dapat belajar dengan mengamati kebiasaan orang tuanya. Sebelum anak mendengar perintah shalat, matanya harus terlebih dahulu terbiasa melihat punggung ayah dan bundanya bersujud khusyuk.
 3. **Pengisian Penuh Tangki Cinta (*The Emotional Tank*):** Jiwa anak yang lapar cinta bagaikan bejana bocor; ia akan mencari pemenuhan cinta dari luar rumah melalui validasi semu media sosial, pergaulan bebas, atau kecanduan digital.
 
 ---
@@ -220,7 +215,7 @@ Hentikan perdebatan lisan. Ambil anak, dekap erat dalam pelukan hangat selama mi
 3. Sudahkah getaran batin saya selaras dengan kata-kata doa yang saya panjatkan untuknya?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Peluk anak Anda selama 20 detik tanpa mengucapkan kata instruksi apa pun, lalu bisikkan: *"Ayah/Bunda bersyukur Allah menitipkanmu pada kami."*
+* Tawarkan pelukan jika anak menghendakinya. Kasih sayang juga dapat ditunjukkan dengan menemani atau mendengarkan anak.
 
 ---
 
@@ -242,30 +237,14 @@ Hentikan perdebatan lisan. Ambil anak, dekap erat dalam pelukan hangat selama mi
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Anak usia 7 tahun sering mengamuk dan memukul adiknya saat ibu sibuk bekerja di depan laptop, menolak ditenangkan dengan mainan baru.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Penghentian Celaan (Hari 1–3)**  
-   Orang tua/guru menghentikan semua hukuman dan bentakan verbal. Mengakui bahwa ketegangan yang terjadi adalah sinyal ausnya hubungan batin yang harus diperbaiki dari pihak dewasa terlebih dahulu.
-2. **Fase 2: Membuka Kembali Gerbang Jiwa (*Bahasa Hati*) (Hari 4–7)**  
-   Fokus memenuhi kebutuhan afeksi dasar anak: mendampingi tanpa menggurui, menyajikan makanan kegemaran, dan memeluk hangat di waktu-waktu mustajab (sebelum tidur dan selepas subuh).
-3. **Fase 3: Dialog Hikmah & Rekonstruksi Nalar (*Bahasa Lisan*) (Pekan 2)**  
-   Mengajak anak berdialog santai di luar rumah (*walking & talking*). Menggunakan kalimat terbuka: *"Apa yang bisa Ayah/Bunda bantu agar kamu merasa lebih nyaman dan bersemangat?"*
-4. **Fase 4: Penegasan Amanah & Adab Amal (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Merumuskan kesepakatan bersama yang adil dan realistis. Melatih tanggung jawab nyata dengan pendampingan penuh kasih sayang dan ketegasan tanpa kezaliman.
-
----
 
 > [!info] Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN
-> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Manhaj PKN |
+> | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Metode PKN |
 > | :--- | :--- |
-> | **Langsung mengoreksi dan mengkritik kesalahan anak saat emosi masih menyala** (*Koreksi Sebelum Koneksi*). | **Menegakkan kaidah emas "Koneksi Sebelum Koreksi"**; dekap fisik anak, tatap matanya dengan teduh, penuhi tangki cintanya, barulah sampaikan pesan perbaikan saat hatinya telah tenang. |
+> | **Langsung mengoreksi dan mengkritik kesalahan anak saat emosi masih menyala** (*Koreksi Sebelum Koneksi*). | **Menegakkan kaidah emas "Bahasa Hati"**; dekap fisik anak, tatap matanya dengan teduh, penuhi tangki cintanya, barulah sampaikan pesan perbaikan saat hatinya telah tenang. |
 > | **Mengira Bahasa Hati berarti membiarkan anak bebas berbuat semaunya tanpa batas** (*sikap serba membiarkan atau permisif/laissez-faire*). | **Menegaskan bahwa Bahasa Hati adalah pembuka kunci gerbang jiwa**, bukan pembiaran; kelembutan batiniah dipadukan kokoh dengan penjagaan batas syariat (*Al-Hima*) yang tegas. |
 > | **Menatap anak dengan mata melotot mengintimidasi atau muka masam** saat anak menumpahkan kekhilafan. | **Menghadirkan ekspresi wajah ceria dan berseri (*Basyaasyatul Wajhi*)**; tatapan mata penuh kasih yang menghadirkan rasa aman batin (*Al-Himayah*) sehingga anak tidak takut berkata jujur. |
-> | **Kikir memberikan sentuhan fisik dan pelukan kepada anak yang beranjak remaja** karena dianggap manja atau tabu. | **Menghidupkan sunnah memeluk, mengusap kepala, dan mencium kening anak setiap hari**; sentuhan berkah merontokkan hormon stres dan merekatkan kembali frekuensi batin keluarga. |
+> | **Kikir memberikan sentuhan fisik dan pelukan kepada anak yang beranjak remaja** karena dianggap manja atau tabu. | **Menghidupkan sunnah memeluk, mengusap kepala, dan mencium kening anak setiap hari**; tawarkan pelukan atau bentuk kasih sayang lain yang nyaman bagi anak. |
 > | **Mendengarkan anak sambil terus menatap layar ponsel**, merespons hanya dengan gumaman pendek tanpa kontak mata. | **Menerapkan modalitas *Al-Mushahabah* (Kebersamaan Penuh)**; meletakkan seluruh gawai, duduk berlutut sejajar mata anak, dan menyimak curahan rasanya dengan segenap jiwa (*active listening*). |
 
 > [!warning] Peringatan Risiko Pengasuhan: Jebakan Fatal dalam Bahasa Hati
@@ -340,7 +319,6 @@ Hentikan perdebatan lisan. Ambil anak, dekap erat dalam pelukan hangat selama mi
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -349,7 +327,7 @@ Hentikan perdebatan lisan. Ambil anak, dekap erat dalam pelukan hangat selama mi
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -358,7 +336,7 @@ Hentikan perdebatan lisan. Ambil anak, dekap erat dalam pelukan hangat selama mi
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -368,12 +346,11 @@ Hentikan perdebatan lisan. Ambil anak, dekap erat dalam pelukan hangat selama mi
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

@@ -14,6 +14,9 @@ tags:
 
 # Berperasaan
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -34,7 +37,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Bakat</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -53,24 +56,19 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Berperasaan** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Berperasaan** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
-
 
 
 ![Kepekaan Jiwa Berperasaan dan Adab Menjaga Lisan](/assets/banners/banner-20.webp)
@@ -228,12 +226,12 @@ Berdasarkan rumusan instrumen asesmen **Tafsir Bakat TB-40 (Manhaj SKIS Semarang
 * Ajarkan adab meminta izin (*isti'dzan*) saat memasuki kamar orang tua di tiga waktu aurat.
 * Tumbuhkan rasa bangga dengan busana muslimah yang menutup aurat sempurna secara sukarela.
 
-### C. Fase Murahaqah (10–15 Tahun: Menjaga Pandangan & Manajemen Syahwat)
+### C. Fase Murahaqah (10 tahun sampai baligh: Menjaga Pandangan & Manajemen Syahwat)
 * Berikan pendidikan *tazkiyatun nafs*: bahaya zina mata dan kerusakan pornografi terhadap qalb.
 * Arahkan sensitivitas perasaannya ke dunia seni bernilai adab tinggi: kaligrafi, sastra Islam, puisi dakwah, arsitektur masjid.
 * Fasilitasi pertemanan shalih yang saling menjaga kesucian adab pergaulan.
 
-### D. Fase Syabab (15+ Tahun: Benteng Kesucian & Integritas Lembaga)
+### D. Fase Syabab (pasca-baligh: Benteng Kesucian & Integritas Lembaga)
 * Jadikan pemuda pemegang amanah kebendaharaan, audit internal, atau pengelola dana sosial umat.
 * Dorong untuk segera menggenapkan separuh agama melalui pernikahan yang berkah bila telah memiliki kesiapan.
 
@@ -294,22 +292,6 @@ Berdasarkan kajian kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Fathimah (10 tahun) sangat perasa dan mudah menangis seharian hanya karena tatapan sinis temannya, membuatnya menolak masuk sekolah.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Pendinginan & Evaluasi Diri Pendidik (Hari 1–3)**  
-   Orang tua menahan diri dari amarah dan celaan verbal. Memperbanyak istighfar dan meluruskan niat dalam mendidik.
-2. **Fase 2: Pemulihan Jembatan Hati (*Bahasa Hati*) (Hari 4–7)**  
-   Mengalirkan nutrisi ke dalam [[Tangki Cinta]] anak melalui kehadiran fisik utuh, pelukan tulus, dan mendengarkan keluh kesah tanpa menghakimi.
-3. **Fase 3: Dialog Nalar & Penyadaran Fitrah (*Bahasa Lisan*) (Pekan 2)**  
-   Membuka diskusi hikmah dua arah (*qaulan sadida*) untuk membedah akar masalah dan menumbuhkan kesadaran tanggung jawab pribadi anak.
-4. **Fase 4: Penegasan Amanah & Pembiasaan Amal (*Bahasa Tangan*) (Pekan 3 dst)**  
-   Menyepakati aturan bersama dan mengawal pelaksanaannya secara konsisten dengan penuh kasih sayang dan ketegasan beradab.
-
----
 
 > [!info] Refleksi Lapangan: Tantangan Penerapan Rumpun Berperasaan di Era Modern
 > **Kondisi Faktual:** Dalam dinamika keseharian, banyak pendidik dan orang tua menghadapi kesulitan dalam mengimplementasikan nilai Rumpun Berperasaan karena benturan budaya serba instan dan tekanan lingkungan pergaulan bebas.  
@@ -317,7 +299,7 @@ Berdasarkan kajian kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 > **Langkah Penanganan Nabawiyah:**  
 > 1. Mulai dari pembenahan diri pendidik (*ibda' binafsik*) sebelum menuntut perubahan pada anak.  
 > 2. Bangun kelekatan jiwa melalui [[Bahasa Hati]] dan dialog beradab [[Bahasa Lisan]].  
-> 3. Terapkan prinsip penahapan (*tadarruj*) dan kemudahan (*taisir*) sesuai kapasitas fitrah usia anak.
+> 3. Terapkan prinsip penahapan (sesuai fase atau marhalah) dan kemudahan (*taisir*) sesuai kapasitas fitrah usia anak.
 
 > [!warning] Peringatan Risiko Pengasuhan: Distorsi Nilai Rumpun Berperasaan
 > * **Bentuk Kesalahan:** Mengabaikan pembiasaan bertahap atau memaksakan kepatuhan semu dengan ancaman kekerasan.
@@ -387,7 +369,6 @@ Berdasarkan kajian kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 <!-- END_OFFICE_PPTX_EMBED -->
 
 
-
 ---
 
 <!-- ========================================================================== -->
@@ -396,7 +377,7 @@ Berdasarkan kajian kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -405,7 +386,7 @@ Berdasarkan kajian kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -415,12 +396,11 @@ Berdasarkan kajian kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 

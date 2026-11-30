@@ -15,6 +15,9 @@ tags:
 
 # Panduan Asesmen dan Observasi TB-40
 
+Murahaqah berlangsung sejak usia 10 tahun sampai baligh. Usia baligh berbeda pada tiap anak. Pada usia 15 tahun anak dipastikan sudah baligh. Syabab dimulai setelah baligh.
+
+
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
@@ -35,7 +38,7 @@ tags:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🏛️ PKN</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Bakat</div>
     </div>
-    <div class="wiki-infobox-caption">Manhaj Pendidikan Karakter Nabawiyah</div>
+    <div class="wiki-infobox-caption">Metode Pendidikan Karakter Nabawiyah</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -54,24 +57,19 @@ tags:
       <th>Bagan Konsep</th>
       <td>[[canvas/Arsitektur PKN/02 - Metode & Pendekatan Fisik-Ruh.canvas]]</td>
     </tr>
-    <tr>
-      <th>Kaidah Asas</th>
-      <td>Koneksi Sebelum Koreksi</td>
-    </tr>
+
   </table>
 </div>
 
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Hakikat Konsep:** **Panduan Asesmen dan Observasi TB-40** adalah pilar fundamental dalam Manhaj Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
-> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Koneksi Sebelum Koreksi*) dan menghormati tahapan fitrah anak (*Tadarruj*).
+> **Hakikat Konsep:** **Panduan Asesmen dan Observasi TB-40** adalah pilar fundamental dalam Metode Pendidikan Karakter Nabawiyah yang mengarahkan proses tarbiyah dari penegakan tauhid batin menuju pembiasaan amal shalih lahiriah.
+> * **Prinsip Utama:** Mengutamakan pengisian tangki cinta (*Bahasa Hati*) dan menghormati tahapan fitrah anak (sesuai fase atau marhalah).
 > * **Orientasi Akhir:** Menghantarkan santri menjadi pribadi yang *Sholih* (selamat akidah & ibadahnya) dan *Muslih* (pelopor peradaban yang bermanfaat bagi ummah).
 
 > [!NOTE] Intisari & Kutipan Resmi Literatur
 > Halaman ini merupakan ringkasan intisari dan kutipan resmi dari buku rujukan induk **Pendidikan Karakter Nabawiyah** karya Ustadz Abdul Kholiq (Yayasan Bina Insan Taqwa). Naskah disajikan secara padat sebagai panduan praktis dan tidak menggantikan kedalaman naskah buku aslinya.
 > 📖 *Untuk telaah komprehensif, struktur bab, dan pemesanan buku fisik resmi, baca:* **[[Review Buku Pendidikan Karakter Nabawiyah|Ulasan Lengkap & Pemesanan Buku Pendidikan Karakter Nabawiyah ↗]]**.
-
-
 
 
 ![Pemetaan Sistematis dan Analisis Karakter Bakat TB-40](/assets/banners/banner-11.webp)
@@ -91,7 +89,7 @@ tags:
 > [!tip] 🌐 Platform Tes Online & Alat Visualisasi Eksternal
 > Untuk mempermudah pemetaan profil dan pelaksanaan evaluasi bakat santri/anak secara digital:  
 > * 🎯 **[Tes Online Tafsir Bakat Resmi (tafsirbakat.com)](https://tafsirbakat.com/)** — Ikuti asesmen mandiri online 40 pilar bakat dengan laporan hasil instan.
-> * 🛠️ **[Aplikasi Asesmen TB40 Insan Mustaqbal (tb40.insanmustaqbal.or.id)](https://tb40.insanmustaqbal.or.id/)** — Platform asesmen alternatif berbasis manhaj PKN *(Catatan: Masih dalam tahap pengembangan lanjutan)*.
+> * 🛠️ **[Aplikasi Asesmen TB40 Insan Mustaqbal (tb40.insanmustaqbal.or.id)](https://tb40.insanmustaqbal.or.id/)** — Platform asesmen alternatif berbasis Metode PKN *(Catatan: Masih dalam tahap pengembangan lanjutan)*.
 > * 🗺️ **[Peta Visual Bakat & Sifat Manusia (pub.insantaqwa.org/bakat)](https://pub.insantaqwa.org/bakat/)** — Visualisasi interaktif sifat dan hubungan antarpilar bakat insan.
 
 ## 1. Filosofi Asesmen Bakat Nabawiyah vs Asesmen Sekuler
@@ -218,7 +216,7 @@ Hasil asesmen TB-40 kemudian disinergikan dengan 3 komponen evaluasi lainnya dal
 2. **Dilarang Membandingkan Antar Saudara (*No Comparison*):**
    Kakak yang unggul di pilar *Berpikir* tidak lebih mulia dari adik yang unggul di pilar *Bekerja Keras*. Keduanya adalah tentara-tentara Allah yang memiliki pos peradaban berbeda.
 3. **Siapkan Ekosistem Pemagangan (*Apprenticeship*):**
-   Saat anak menginjak usia [[Murahaqah]] (10–14 tahun), hubungkan anak dengan maestro atau praktisi di bidang bakat puncaknya agar potensi teoritis bertransformasi menjadi keterampilan mutqin (*itqan*).
+   Saat anak menginjak usia [[Murahaqah]] (10 tahun sampai baligh), hubungkan anak dengan maestro atau praktisi di bidang bakat puncaknya agar potensi teoritis bertransformasi menjadi keterampilan mutqin (*itqan*).
 
 ---
 
@@ -232,22 +230,6 @@ Hasil asesmen TB-40 kemudian disinergikan dengan 3 komponen evaluasi lainnya dal
 
 ---
 
-## Studi Kasus Nyata & Solusi Kuratif Tadarruj
-
-### Skenario Permasalahan
-> **Kasus:** Penilai terlalu terburu-buru menyimpulkan bakat anak hanya dari satu peristiwa tanpa mengamati konsistensi Rukun 3A selama berbulan-bulan.
-
-### Tahapan Solusi Kuratif Langkah-demi-Langkah (Manhaj Tadarruj)
-1. **Fase 1: Rekalibrasi Visi & Niat (Hari 1–7)**  
-   Pimpinan dan pendidik duduk bersama dalam majelis muhasabah. Mengakui kekurangan diri dan meluruskan orientasi semata-mata mencari ridha Allah.
-2. **Fase 2: Dialog Terbuka & Pemetaan Kebutuhan (Pekan 2)**  
-   Mendengarkan aspirasi dan kendala nyata yang dihadapi pelaksana lapangan dengan empati tanpa penghakiman.
-3. **Fase 3: Penyederhanaan Sistem Berbasis Fitrah (Bulan 1)**  
-   Memangkas birokrasi yang membebani dan memfokuskan energi pada penguatan interaksi *Bahasa Hati* dan *Bahasa Lisan*.
-4. **Fase 4: Pembiasaan Budaya Mutu & Pendampingan Konsisten (Bulan 2 dst)**  
-   Menegakkan standar dengan teladan nyata, pendampingan beradab, dan apresiasi tulus atas setiap kemajuan karakter santri.
-
----
 
 ## Tautan Rujukan Terkait
 
@@ -255,10 +237,10 @@ Hasil asesmen TB-40 kemudian disinergikan dengan 3 komponen evaluasi lainnya dal
 * [[Bekerja Keras]] — Sub-Bakat Al-Hamasah (Himmah, Ihsaan, 'Izzah, Waqaar, 'Aziimah, Nasyaath).
 * [[Berpikir]] — Sub-Bakat At-Tafkiir (Firaasah, Nubl, Husnuzhan, Dzakaa', Hikmah).
 * [[Berperasaan]] — Sub-Bakat Asy-Syu'uur (Shidq, 'Iffah, Shamt, Hayaa', Qanaa'ah, Tawaadhu').
-* [[Memerintah]] — Sub-Bakat At-Ta'tsiir (Syajaa'ah, Ghairah, Munaafasah, Nashiihah, Fashaahah, 'Adaalah, Amaanah, Wafaa').
+* [[Memerintah|Memengaruhi]] — Sub-Bakat At-Ta'tsiir (Syajaa'ah, Ghairah, Munaafasah, Nashiihah, Fashaahah, 'Adaalah, Amaanah, Wafaa').
 * [[Bekerja Sama]] — Sub-Bakat At-Ta'amul (Ta'aawun, Ulfah, Basyaasyah, Muzaah, Rifq, Mahabbah, Anaah).
 * [[Melayani]] — Sub-Bakat Al-Khidmah (Juud, Itsaar, Hilm, Shabr, Rahmah, Satr, Kitmanus Sirr, Nushrah).
-* [[4 Elemen Implementasi]] — Arsitektur Evaluasi Rapor Karakter Santri SKIS Semarang.
+* [[4 Elemen Implementasi]] — Klausul standar dan peran dalam penerapan PKN.
 * [[Belajar]] — Tiga Gaya Belajar Fitrah Qur'ani (Al-Fu'ad, As-Sam'u, Al-Bashar).
 * [[Pembelajaran Alamiah]] — Matriks 25 Aktivitas Keseharian x 40 Pilar Karakter.
 
@@ -372,7 +354,7 @@ Hasil asesmen TB-40 kemudian disinergikan dengan 3 komponen evaluasi lainnya dal
 
 <div class="wiki-navbox">
   <div class="wiki-navbox-title">
-    <span>Hierarki Manhaj Pendidikan Karakter Nabawiyah</span>
+    <span>Hierarki Metode Pendidikan Karakter Nabawiyah</span>
     <span>[ [[Peta Navigasi Wiki PKN|Peta Navigasi]] ]</span>
   </div>
   <div class="wiki-navbox-group">
@@ -381,7 +363,7 @@ Hasil asesmen TB-40 kemudian disinergikan dengan 3 komponen evaluasi lainnya dal
       [[index|Beranda]] <span class="wiki-navbox-sep">•</span>
       [[00 - Master Arsitektur PKN|Master Arsitektur]] <span class="wiki-navbox-sep">•</span>
       [[Tujuan Hidup Manusia|Tujuan Hidup]] <span class="wiki-navbox-sep">•</span>
-      [[Bahasa Hati|Koneksi Sebelum Koreksi]] <span class="wiki-navbox-sep">•</span>
+      [[Bahasa Hati]] <span class="wiki-navbox-sep">•</span>
       [[Tangki Cinta]]
     </div>
   </div>
@@ -391,12 +373,11 @@ Hasil asesmen TB-40 kemudian disinergikan dengan 3 komponen evaluasi lainnya dal
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
 * [[00 - Master Arsitektur PKN]] — Peta makro arsitektur sistem tarbiyah nabawiyah.
-* [[Koneksi Sebelum Koreksi]] — Kaidah emas komunikasi hati pendidik.
+* [[Koneksi Sebelum Koreksi|Bahasa Hati]] — Menumbuhkan kesadaran dengan kasih sayang, teladan, dan persepsi positif terhadap kebaikan.
 * [[Tangki Cinta]] — Pemenuhan afeksi jiwa sebelum penegakan taklif syariat.
 * [[4 Fase Usia Nabawiyah]] — Pentahapan tarbiyah dari Thufulah hingga Syabab.
 
