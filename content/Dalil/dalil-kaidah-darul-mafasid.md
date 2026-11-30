@@ -36,7 +36,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Proteksi PKN: menyingkirkan racun gadget dan pergaulan bebas didahulukan sebelum mengejar prestasi lomba yang berisiko merusak adab santri.
 

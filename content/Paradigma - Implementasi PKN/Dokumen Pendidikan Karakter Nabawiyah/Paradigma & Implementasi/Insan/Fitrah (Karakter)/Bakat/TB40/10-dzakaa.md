@@ -379,7 +379,7 @@ Mintalah bantuan kepadanya jika Anda kesulitan menyimpulkan sesuatu yang tampak 
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

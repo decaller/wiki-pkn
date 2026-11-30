@@ -307,7 +307,7 @@ Orang tua wajib mengobservasi dan mengenali dialek cinta utama masing-masing ana
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

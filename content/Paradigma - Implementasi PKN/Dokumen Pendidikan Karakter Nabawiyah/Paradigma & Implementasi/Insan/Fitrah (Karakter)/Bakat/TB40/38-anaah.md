@@ -297,7 +297,7 @@ Mintalah saran dan pertimbangan kepadanya tentang suatu pekerjaan yang akan Anda
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

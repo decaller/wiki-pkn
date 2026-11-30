@@ -232,7 +232,7 @@ aliases:
 ## 3. Daftar Template Khusus yang Tersedia
 
 Silakan gunakan master template berikut sesuai jenis dokumen yang hendak ditulis:
-* **[[Template Tema]]:** Format baku untuk artikel tema pokok, filosofis, dan bab materi utama.
+* **Template Tema (draf internal repositori):** Format baku untuk artikel tema pokok, filosofis, dan bab materi utama.
 * **[[Template Elemen Karakteristik]]:** Format baku untuk merinci sifat, bakat, dan profil karakter anak (TB40).
 * **[[Template Elemen Refleksi, Implementas, Risiko, dan Tautan]]:** Format baku untuk blok callout studi kasus lapangan, analisis risiko pengasuhan, dan etika penempatan callout penutup.
 
@@ -247,7 +247,7 @@ Berdasarkan standarisasi desain dan kenyamanan pembaca di seluruh web Wiki PKN, 
 | **Frontmatter YAML** | Baris paling awal (baris 1) | Memuat metadata judul, deskripsi untuk SEO/Search, dan tag index Quartz. |
 | **Banner Ilustrasi** | Tepat di bawah frontmatter | Memberikan jangkar visual pertama yang elegan dan membangun kesan profesional (*wow factor*). |
 | **Catatan Metodologi** | Sebelum judul `# Judul` | Menjaga transparansi akademis bahwa artikel adalah hasil kurasi AI atas kajian otentik Ustadz Abdul Kholiq. |
-| **Dalil Syar'i Utama** | Tepat di bawah paragraf pembuka | Menegaskan bahwa manhaj PKN berpijak kokoh di atas wahyu Al-Qur'an dan Sunnah sebelum uraian teoritis. |
+| **Dalil Syar'i Utama** | Tepat di bawah paragraf pembuka | Menegaskan bahwa Metode PKN berpijak kokoh di atas wahyu Al-Qur'an dan Sunnah sebelum uraian teoritis. |
 | **Visualisasi Peta Konsep** | Di dalam isi tubuh (Bagian 3) | **Wajib Obsidian Canvas (`.canvas`)**, dilarang Mermaid untuk memastikan fluiditas tampilan dan mencegah crash parsing Quartz. |
 | **Trio Callout Refleksi** | **Akhir Konten Materi** | Menjadi rangkuman praktis penutup sebelum pembaca berpindah ke halaman lain atau melihat media. |
 | **Sitasi Rujukan Resmi** | Tepat setelah Trio Callout | Menyebutkan narasumber utama, dokumen acuan, dan korpus hadits pendukung. |
@@ -299,7 +299,7 @@ Sebelum mengajukan pull request atau mempublikasikan artikel di Wiki PKN, lakuka
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

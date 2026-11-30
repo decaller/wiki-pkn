@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Dalam PKN, pengajaran adab menggunakan kisah nyata dan perumpamaan konkrit (Storytelling Sirah) agar menembus logika keras anak tanpa memicu debat defensif.
 

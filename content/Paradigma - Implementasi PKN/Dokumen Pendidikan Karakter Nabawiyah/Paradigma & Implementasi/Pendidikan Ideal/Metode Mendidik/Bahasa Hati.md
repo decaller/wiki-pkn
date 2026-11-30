@@ -368,7 +368,7 @@ Hentikan perdebatan lisan. Ambil anak, dekap erat dalam pelukan hangat selama mi
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

@@ -36,7 +36,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Kewibawaan pendidik terbangun ketika anak mencintai gurunya secara mendalam. Kepatuhan sukarela lahir dari cinta yang memuliakan.
 

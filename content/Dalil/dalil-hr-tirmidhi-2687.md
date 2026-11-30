@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 PKN bersikap terbuka terhadap alat, teknologi, dan instrumen empiris modern selama selaras dengan fitrah tauhid dan manhaj nabawiyah.
 

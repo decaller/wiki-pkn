@@ -1,5 +1,6 @@
 ---
 title: Template Tema
+draft: true
 ---
 
 <!-- ========================================================================== -->
@@ -117,7 +118,7 @@ aliases:
 - **Fase Syabab (15+ Tahun):** Kemitraan dewasa, kemandirian finansial dan sosial, serta karya peradaban penegak ummah.
 
 ## 7. Studi Kasus Nyata & Solusi Kuratif
-- Paparan kasus nyata problematika anak kontemporer (misal: kecanduan gawai, mogok belajar, tantrum, krisis identitas).
+- Cantumkan sumber nyata yang dapat diperiksa untuk setiap kasus faktual. Beri label **Ilustrasi Hipotetis** pada setiap contoh rekaan.
 - Tahapan solusi kuratif langkah-demi-langkah berlandaskan kaidah PKN (*Tangki Cinta → Bahasa Hati → Bahasa Lisan → Bahasa Tangan*).
 
 ## 8. Tautan Relevan & Peta Konsep
@@ -203,7 +204,7 @@ Agar naskah yang dihasilkan mencapai standar emas (≥ 5.000 karakter), perhatik
 * Uraikan secara spesifik perbedaan pendekatan di fase Thufulah (0–7 th), Tamyiz (7–10 th), Murahaqah (10–15 th), dan Syabab (15+ th).
 
 ### Bagian 7: Studi Kasus Nyata & Solusi Kuratif
-* Sajikan satu skenario problematika nyata pengasuhan kontemporer dan susun langkah solusinya secara bertahap (*tadarruj*).
+* Sajikan kasus faktual dengan sumber nyata yang dapat diperiksa, atau beri label **Ilustrasi Hipotetis** bila skenarionya rekaan. Susun langkah solusinya secara bertahap (*tadarruj*).
 
 ### Bagian 8: Trio Refleksi Lapangan (Penutup Konten)
 * Letakkan 3 blok callout (`[!info]`, `[!warning]`, `[!tip]`) secara berurutan di ujung naskah konten sebelum daftar pustaka. Trio callout ini berfungsi sebagai jembatan kontemplatif bagi pembaca.
@@ -241,7 +242,7 @@ Agar naskah yang dihasilkan mencapai standar emas (≥ 5.000 karakter), perhatik
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

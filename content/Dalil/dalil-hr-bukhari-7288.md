@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Kaidah praktisi PKN: menerapkan prinsip pentahapan amal sesuai kesiapan anak, tidak menuntut beban di luar batas kemampuannya.
 

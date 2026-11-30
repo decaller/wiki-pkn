@@ -113,7 +113,7 @@ Pendidikan Karakter Nabawiyah memetakan fitrah anak ke dalam empat rumpun dimens
 
 ### C. [[Bakat|Fitrah Bakat dan Keunikan Diri (Fitratul Mauhibah)]]
 - Setiap insan diciptakan dengan kombinasi kekuatan unik yang disebut dalam Al-Qur'an sebagai *Syakilah* (*QS. Al-Isra': 84*).
-- Ada anak yang menonjol dalam keberanian memimpin (*Memerintah*), ketajaman logika (*Berpikir*), kelembutan empati (*Berperasaan*), stamina aksi (*Bekerja Keras*), keramahan sosial (*Bekerja Sama*), atau kesetiaan mengabdi (*Melayani*).
+- Ada anak yang menonjol dalam keberanian memimpin (*Memengaruhi*), ketajaman logika (*Berpikir*), kelembutan empati (*Berperasaan*), stamina aksi (*Bekerja Keras*), keramahan sosial (*Bekerja Sama*), atau kesetiaan mengabdi (*Melayani*).
 - Tugas pendidik: Mengobservasi 40 pilar bakat nabawiyah dan mengasahnya melalui proyek nyata berbasis **Rukun 3A: Suka, Bisa, dan Berguna**.
 
 ### D. [[Perkembangan|Fitrah Perkembangan dan Seksualitas (Fitratun Numuw)]]
@@ -347,7 +347,7 @@ Bentuk-bentuk distorsi fitrah yang kerap terjadi di era kontemporer:
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

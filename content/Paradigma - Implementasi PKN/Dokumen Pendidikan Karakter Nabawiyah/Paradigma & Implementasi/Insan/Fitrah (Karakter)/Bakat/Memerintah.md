@@ -266,9 +266,9 @@ Berdasarkan rumusan instrumen asesmen **Tafsir Bakat TB-40 (Manhaj SKIS Semarang
 
 ---
 
-## 🏛️ Keteladanan Ashabus Rasul: Uswah Sahabat Rumpun Memerintah & Pola Asuh Nabawi
+## 🏛️ Keteladanan Ashabus Rasul: Uswah Sahabat Rumpun Memengaruhi & Pola Asuh Nabawi
 
-Berdasarkan telaah kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 2) dan rujukan silang *Siyar A'lam An-Nubala* di OpenBayan, rumpun Memerintah menemukan manifestasi puncaknya pada figur-figur shahabat berikut:
+Berdasarkan telaah kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 2) dan rujukan silang *Siyar A'lam An-Nubala* di OpenBayan, rumpun Memengaruhi menemukan manifestasi puncaknya pada figur-figur shahabat berikut:
 
 ### 1. Khalid bin Walid radhiyallahu 'anhu: Karunia Komando Tempur (*Saifullah Al-Maslul*)
 * **Manifestasi Bakat:** Memiliki ketajaman insting taktis (*Syajaa'ah* dan *Qiyadah*) yang tidak terkalahkan di lebih dari seratus pertempuran. Beliau mampu membalikkan situasi kritis pada Perang Mu'tah dengan siasat penataan ulang formasi pasukan.
@@ -295,7 +295,7 @@ Berdasarkan telaah kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 
 ---
 
-## Diagnosis Penyimpangan: Tafrith vs Ifrath dalam Nilai Rumpun Memerintah
+## Diagnosis Penyimpangan: Tafrith vs Ifrath dalam Nilai Rumpun Memengaruhi
 
 | Dimensi Sikap | Gejala Lapangan yang Teramati | Dampak Psikospiritual pada Anak |
 | :--- | :--- | :--- |
@@ -426,7 +426,7 @@ Berdasarkan telaah kitab *Ashabur Rasul SAW* karya Syaikh Mahmud Al-Mishri (Juz 
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

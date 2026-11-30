@@ -127,7 +127,7 @@ Pendidikan Karakter Nabawiyah merumuskan **4 Kaidah Emas Operasional** yang waji
 * **Keterangan Imam Ibnu Qayyim Al-Jauziyyah:**
   Dalam *Madarijus Salikin*:
   > *"Pintu masuk menuju surga dan keridhaan Allah itu berbilang sesuai dengan ragam potensi manusia: ada yang dibukakan pintu melalui shalat sunnah dan puasa, ada yang melalui jihad dan keberanian, ada yang melalui sedekah dan harta, ada yang melalui ilmu dan tadabbur. Maka orang tua yang bijak mengamati pintu mana yang paling mudah bagi anaknya untuk masuk menuju Allah, lalu ia membimbingnya di jalan tersebut."*
-* **Aplikasi Praktis PKN:** Jika anak memiliki bakat kuat dalam komunikasi dan kepemimpinan (*Memerintah*), jangan paksa ia menjadi juara olimpiade sains murni. Fasilitasi kekuatannya agar menjadi juru bicara dakwah yang tangguh.
+* **Aplikasi Praktis PKN:** Jika anak memiliki bakat kuat dalam komunikasi dan kepemimpinan (*Memengaruhi*), jangan paksa ia menjadi juara olimpiade sains murni. Fasilitasi kekuatannya agar menjadi juru bicara dakwah yang tangguh.
 
 ---
 
@@ -314,7 +314,7 @@ Dalam kaidah fiqh tarbiyah Islam (*maraji': Tuhfatul Maudud karya Ibnul Qayyim*)
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

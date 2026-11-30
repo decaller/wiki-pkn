@@ -73,7 +73,7 @@ tags:
 
 ## 1. Filosofi Evaluasi Fitrah: Menghapus Reduksi Angka pada Jiwa
 
-Dalam tradisi evaluasi modern, sering kali sekolah memaksakan angka kuantitatif pada aspek spiritual dan moral santri, misalnya memberikan nilai "78" pada kejujuran atau "82" pada kekhusyu'an shalat. Praktik ini ditolak secara tegas dalam Manhaj PKN karena tiga alasan mendasar:
+Dalam tradisi evaluasi modern, sering kali sekolah memaksakan angka kuantitatif pada aspek spiritual dan moral santri, misalnya memberikan nilai "78" pada kejujuran atau "82" pada kekhusyu'an shalat. Praktik ini ditolak secara tegas dalam Metode PKN karena tiga alasan mendasar:
 
 1. **Manipulatif dan Melahirkan Kemunafikan:** Pemberian angka pada akhlaq mendorong santri berpura-pura shalih hanya demi mengejar nilai rapor yang tinggi (*Riya'*), bukan karena kerinduan batin kepada ridha Allah.
 2. **Merusak Esensi Tazkiyatun Nafs:** Karakter adalah buah kematangan *Malakah* (watak batin yang menetap), bukan akumulasi angka mekanis. Pertumbuhan jiwa bersifat dinamis, membutuhkan kesabaran proses (*Tadarruj*), dan pendampingan kasih sayang.

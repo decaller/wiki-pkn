@@ -75,7 +75,7 @@ tags:
 
 Dalam banyak institusi pendidikan, pelanggaran kedisiplinan diselesaikan dengan pendekatan represif: pemberian poin minus, skorsing, teriakan kemarahan, atau sanksi fisik yang mempermalukan. Pola ini tidak menyembuhkan penyakit hati anak, melainkan memicu sifat munafik: anak hanya taat bila ada guru dan menjadi semakin lihai bersembunyi saat berbuat dosa.
 
-Sebaliknya, Manhaj PKN menegakkan prinsip **Pemulihan Adab Berbasis Fitrah (*Restorative Ta'dib*)**:
+Sebaliknya, Metode PKN menegakkan prinsip **Pemulihan Adab Berbasis Fitrah (*Restorative Ta'dib*)**:
 
 | Parameter Perbandingan | Hukuman Emosional Konvensional | Pemulihan Adab Nabawiyah (*Restorative Ta'dib*) |
 |---|---|---|

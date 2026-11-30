@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Orientasi pendidik PKN bukan pada kuantitas hafalan semata, melainkan pada kebangkitan kesadaran batin anak didik.
 

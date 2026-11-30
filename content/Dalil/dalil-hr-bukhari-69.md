@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Pendidikan Karakter Nabawiyah menekankan pendekatan tausir (kemudahan) dan apresiasi positif agar anak mencintai agama.
 

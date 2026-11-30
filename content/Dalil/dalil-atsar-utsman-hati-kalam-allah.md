@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Membangun kecintaan anak kepada Al-Qur'an dimulai dengan membersihkan persepsi, menjaga konsumsi yang halal, dan menjauhkan dari racun fitrah.
 

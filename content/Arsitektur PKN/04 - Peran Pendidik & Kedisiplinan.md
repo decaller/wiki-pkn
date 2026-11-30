@@ -122,7 +122,7 @@ Kaidah emas penyeimbang antara kelembutan dan ketegasan dirumuskan oleh Imam Ibn
 
 ## 3. Piramida Spasial Empat Fase Usia & Tiga Bahasa
 
-Manhaj PKN membagi perjalanan pertumbuhan kedisiplinan ke dalam 4 tingkatan piramida yang harmonis:
+Metode PKN membagi perjalanan pertumbuhan kedisiplinan ke dalam 4 tingkatan piramida yang harmonis:
 
 ```
                   ▲
@@ -151,12 +151,12 @@ Manhaj PKN membagi perjalanan pertumbuhan kedisiplinan ke dalam 4 tingkatan pira
 * **Bahasa Dominan:** **Bahasa Lisan (50% Dominan)**, ditopang Bahasa Hati (40%) dan arahan gestur ringan (10%).
 * **Metode Inti:** Perintah shalat dilatih dengan sabar selama 3 tahun penuh (5.000+ kali shalat berjamaah). Jika anak lupa atau malas, diingatkan dengan nasihat lembut (*maw'izhah hasanah*) dan penjelasan hikmah, **bukan dengan pukulan atau kemarahan** (rujukan: [[Tamyiz]]).
 
-### 3. Tier 3: Murahaqah (10–15 Tahun) — Ketegasan Pagar Syariat (*Ta'dib*)
+### 3. Tier 3: Murahaqah (10 tahun hingga baligh) — Ketegasan Pagar Syariat (*Ta'dib*)
 * **Status Jiwa:** Fase pematangan hormon, transisi akhir menuju pintu gerbang hisab baligh, dan pemagangan tanggung jawab sosial nyata.
 * **Bahasa Dominan:** **Bahasa Tangan (50% Ketegasan)**, diimbangi Bahasa Lisan (30%) dan Bahasa Hati (20%).
 * **Metode Inti:** Penerapan konsekuensi tegas syar'i jika sengaja meninggalkan shalat, pemisahan tempat tidur (*tafriq fil madhaji'*), penjagaan hijab-aurat ketat, dan pemberian sanksi ta'dib edukatif yang tidak melukai wajah (rujukan: [[Murahaqah]]).
 
-### 4. Tier 4: Syabab (15 Tahun ke Atas / Baligh) — Puncak Kemitraan Mandiri
+### 4. Tier 4: Syabab (pascabaligh) — Puncak Kemitraan Mandiri
 * **Status Jiwa:** Mukallaf mandiri penuh di hadapan Allah SWT. Pena pencatat amal (*al-qalam*) telah aktif mencatat pahala dan dosa secara personal.
 * **Bahasa Dominan:** **Bahasa Kemitraan (Sahabat Setara)**. Pendidik bermutasi peran menjadi sahabat musyawarah (*syura*), mentor kehidupan, dan rekan perjuangan dakwah.
 * **Tingkat Toleransi:** **Nol Toleransi Syariat**. Anak menanggung resiko hukum dan hisab amalnya sendiri secara mandiri (rujukan: [[Syabab]]).

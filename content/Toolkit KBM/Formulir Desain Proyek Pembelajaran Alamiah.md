@@ -77,7 +77,7 @@ Ustadz Abdul Kholiq mendefinisikan pembelajaran alamiah secara lugas:
 
 $$\text{Pembelajaran Alamiah} = \text{Proses penumbuhan jiwa dan akal yang terlibat langsung dengan kegiatan dan peristiwa nyata di lingkungan santri.}$$
 
-Dalam metode konvensional, peserta didik sering dikurung di dalam bilik kelas. Mereka mendengarkan teori abstrak mengenai gotong royong dan kebersihan. Manhaj PKN menempuh pendekatan yang berbeda:
+Dalam metode konvensional, peserta didik sering dikurung di dalam bilik kelas. Mereka mendengarkan teori abstrak mengenai gotong royong dan kebersihan. Metode PKN menempuh pendekatan yang berbeda:
 1. **Dunia Nyata sebagai Laboratorium Karakter:** Santri belajar fiqh muamalah langsung di pasar. Mereka belajar tauhid saat mengamati benih yang berkecambah di tanah. Santri mempraktikkan ukhuwah saat membersihkan selokan asrama.
 2. **Keterlibatan Total Tiga Ranah:** Jiwa (*Qalb*) terikat dengan keagungan Allah Ta'ala. Akal (*'Aql*) memecahkan masalah kausalitas logis secara kritis. Fisik (*Jasad*) bergerak aktif menuntaskan amanah karya.
 3. **Penyaluran Fitrah Bakat:** Santri berbakat kepemimpinan dilatih memandu rekan sekelompoknya. Santri periset dilatih merancang formula kerja. Santri komunikator dilatih berhadapan dengan masyarakat luas.

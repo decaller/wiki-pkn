@@ -157,8 +157,8 @@ Sebagai mitra pengembang amanah orang tua (*Waratsatul Anbiya'*), pendidik forma
 
 | Kluster Pembahasan | Halaman Kunci yang Wajib Dibaca | Fokus Utama Kajian |
 | :--- | :--- | :--- |
-| **Pondasi Insan** | [[Insan]], [[Tujuan Hidup Manusia]], [[Bersatunya Ruh dan Jasad Membentuk Jiwa]] | Hakikat penciptaan manusia, pertemuan tanah dan tiupan ruh, serta taksonomi trilogi jiwa. |
-| **Trilogi Jiwa (Nafs)** | [[Pembagian Jiwa]], [[Ammarah]], [[Lawwamah]], [[Muthmainnah]] | Memahami pertarungan dorongan fisik (Ammarah), nalar kritis (Lawwamah), dan spiritualitas hati (Muthmainnah). |
+| **Pondasi Insan** | [[Insan]], [[Tujuan Hidup Manusia]], [[Bersatunya Ruh dan Jasad Membentuk Jiwa]] | Hakikat penciptaan manusia, pertemuan tanah dan tiupan ruh, serta taksonomi Tiga Kondisi Jiwa. |
+| **Tiga Kondisi Jiwa (Nafs)** | [[Pembagian Jiwa]], [[Ammarah]], [[Lawwamah]], [[Muthmainnah]] | Memahami pertarungan dorongan fisik (Ammarah), nalar kritis (Lawwamah), dan spiritualitas hati (Muthmainnah). |
 | **Fitrah & Belajar** | [[Fitrah (Karakter)]], [[Iman]], [[Tangki Cinta]], [[Belajar]], [[Pembelajaran Alamiah]] | Menjaga kesucian fitrah lahiriah, menumbuhkan cinta sebelum hukum, dan fitrah belajar alamiah anak. |
 | **Fase Usia Perkembangan** | [[Perkembangan]], [[Thufulah]], [[Tamyiz]], [[Murahaqah]], [[Syabab]] | Panduan mendidik bertahap dari usia 0–7 tahun (bermain), 7–10 tahun (adab shalat), 10–15 tahun (disiplin & karya), hingga 15+ tahun (akil-baligh mandiri). |
 | **Metodologi Pengasuhan** | [[Metode Mendidik]], [[Bahasa Hati]], [[Bahasa Lisan]], [[Bahasa Tangan]] | Hirarki tiga bahasa tarbiyah: kehangatan batin, 6 kaidah komunikasi Al-Qur'an, dan ta'dib ketegasan terukur. |
@@ -180,13 +180,13 @@ Wiki PKN terintegrasi penuh dengan khazanah rujukan otoritatif, basis data dalil
   - [[Review Buku Panduan Implementasi Standar PKN|📏 Buku Panduan Implementasi Standar]] — *Pedoman tata kelola kelembagaan Standar 11/2024 (Klausul 5–13).*
   - [[Review Buku Panduan Kurikulum PAUD-TK Karakter Islam|🧸 Buku Panduan Kurikulum PAUD/TK Karakter Islam (Rev)]] — *Kurikulum usia dini 0–7 tahun, tangki cinta, dan anti-calistung dini.*
   - [[Review Buku Bukanlah Sekejap|⏳ Buku Bukanlah Sekejap (Edisi Revisi)]] — *Prinsip kesabaran tarbiyah, pentahapan tadarruj, dan konsistensi adab harian.*
-* 📖 **[[Glosarium Istilah Karakter Nabawiyah|Glosarium Istilah Karakter Nabawiyah]]:** Kamus rujukan istilah resmi Manhaj PKN (A–Z), memuat definisi syar'i, terminologi pedagogis, serta panduan purifikasi diksi autentik sumber.
+* 📖 **[[Glosarium Istilah Karakter Nabawiyah|Glosarium Istilah Karakter Nabawiyah]]:** Kamus rujukan istilah resmi Metode PKN (A–Z), memuat definisi syar'i, terminologi pedagogis, serta panduan purifikasi diksi autentik sumber.
 * 📖 **[[Master Katalog Dalil Al-Quran|Master Katalog Dalil Al-Qur'an]]:** Memuat lebih dari 110 ayat Al-Qur'an berharakat lengkap, terjemahan resmi, takhrij surah/ayat, serta syarah klasik dari **Tafsir Ibnu Katsir** melalui korpus **OpenBayan**.
 * 📜 **[[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits & Sunnah]]:** Memuat hadits-hadits shahih dari Kutubus Sunnah (*Shahih Bukhari, Shahih Muslim, Riyadush Shalihin, dll.*) yang menjadi pijakan setiap topik.
 * 🎥 **[[Referensi Kajian Video]]:** Indeks komprehensif berisi 122 judul rekaman kajian dan 1.159 bab transkrip pembahasan video Ustadz Abdul Kholiq untuk pendalaman materi audio-visual.
 * 📊 **[[Bahan Tayang & Slide PPTX]]:** Katalog 39 modul presentasi resmi berformat PowerPoint (.pptx) dengan penampil interaktif Microsoft Office Web Viewer.
 * 🎯 **Platform Asesmen & Peta Bakat TB40:** [Tes Online Tafsir Bakat Resmi (tafsirbakat.com)](https://tafsirbakat.com/) • [Platform Alternatif TB40 Insan Mustaqbal (Tahap Dev)](https://tb40.insanmustaqbal.or.id/) • [Peta Visual Bakat & Sifat Manusia (pub.insantaqwa.org/bakat)](https://pub.insantaqwa.org/bakat/)
-* 💻 **[[Pengembangan Software dan Ekosistem Digital PKN]]:** Peta pengembangan aktif software, repositori GitHub, dan arsitektur edutech Manhaj PKN (TB40, OpenBayan, Rapor Karakter, Mading Digital, dan Quran Sekejap).
+* 💻 **[[Pengembangan Software dan Ekosistem Digital PKN]]:** Peta pengembangan aktif software, repositori GitHub, dan arsitektur edutech Metode PKN (TB40, OpenBayan, Rapor Karakter, Mading Digital, dan Quran Sekejap).
 * 🚀 **[[Catatan Rilis dan Pembaruan Sistem|Catatan Rilis Sistem (/changelog)]]:** Dokumentasi resmi riwayat evolusi platform dari Milestone 1 hingga Milestone 60 (v1.0.0 s/d v2.5.0), mencakup ekspansi basis data dalil bersanad, purifikasi kosakata manhaj, master blueprint arsitektur, dan standarisasi MediaWiki 4-Zone.
 * ❓ **[[FAQ Ringkas]]:** Jawaban otoritatif atas pertanyaan-pertanyaan praktis yang sering dihadapi para orang tua dan pendidik.
 

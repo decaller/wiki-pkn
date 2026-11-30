@@ -36,7 +36,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Implementasi PKN yang bertahap: jika sebuah keluarga/sekolah belum mampu menerapkan seluruh standar ideal, mulailah dari pembiasaan adab yang termudah.
 

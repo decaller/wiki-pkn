@@ -51,7 +51,7 @@ Halaman ini mendokumentasikan secara teknis dan metodologis **seluruh aspek pemb
 
 ### A. Materi Primer — Karya Resmi Ustadz Abdul Kholiq & Tim
 
-Seluruh konten ensiklopedia bersumber dari karya otoritatif **perumus manhaj PKN**, Ustadz Abdul Kholiq (Yayasan Bina Insan Mustaqbal / SOTAB HEBAT):
+Seluruh konten ensiklopedia bersumber dari karya otoritatif **perumus Metode PKN**, Ustadz Abdul Kholiq (Yayasan Bina Insan Mustaqbal / SOTAB HEBAT):
 
 | # | Sumber | Jenis | Cakupan |
 | :-: | :--- | :--- | :--- |

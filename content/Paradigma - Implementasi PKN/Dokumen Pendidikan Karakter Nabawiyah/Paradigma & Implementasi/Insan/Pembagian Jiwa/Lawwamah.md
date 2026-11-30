@@ -183,7 +183,7 @@ Ketika seorang pemuda meminta fatwa halal untuk berzina, Nabi ﷺ tidak menghard
 
 ## Tautan Rujukan Terkait
 
-* [[Pembagian Jiwa]] — Pemetaan trilogi jiwa dalam PKN.
+* [[Pembagian Jiwa]] — Pemetaan Tiga Kondisi Jiwa dalam PKN.
 * [[Ammarah]] — Mengelola impuls jasad sebelum mengaktifkan nalar.
 * [[Muthmainnah]] — Muara kesadaran moral menuju ketenangan tauhid.
 * [[Bahasa Lisan]] — Seni dialog, narasi hikmah, dan komunikasi efektif.
@@ -310,7 +310,7 @@ Ketika seorang pemuda meminta fatwa halal untuk berzina, Nabi ﷺ tidak menghard
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

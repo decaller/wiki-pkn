@@ -36,7 +36,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Pembinaan ketahanan mental dan tazkiyatun nafs bagi guru adalah prasyarat terselenggaranya KBM beradab; maka alokasi waktu pembinaan guru hukumnya wajib.
 

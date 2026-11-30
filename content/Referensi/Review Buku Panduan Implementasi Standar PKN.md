@@ -84,7 +84,7 @@ tags:
   </table>
 </div>
 
-Buku **Panduan Implementasi Standar Pendidikan Karakter Nabawiyah Pada Lembaga Pendidikan Islam (Standar 11/2024)** merupakan karya kolaboratif dua tokoh kunci manhaj PKN: **Ustadz Abdul Kholiq** (perumus konseptual) dan **Ir. Bayu Issetyadi** (pakar penjaminan mutu kelembagaan dari Ma'had Himmatul Ummah Depok). Naskah ini adalah buku manual mutu operasional resmi yang dirilis pada November 2024 sebagai respons atas kebutuhan ratusan sekolah karakter, kuttab, madrasah, dan ma'had tahfizh di seluruh Indonesia yang tengah bertransformasi menerapkan Manhaj PKN.
+Buku **Panduan Implementasi Standar Pendidikan Karakter Nabawiyah Pada Lembaga Pendidikan Islam (Standar 11/2024)** merupakan karya kolaboratif dua tokoh kunci Metode PKN: **Ustadz Abdul Kholiq** (perumus konseptual) dan **Ir. Bayu Issetyadi** (pakar penjaminan mutu kelembagaan dari Ma'had Himmatul Ummah Depok). Naskah ini adalah buku manual mutu operasional resmi yang dirilis pada November 2024 sebagai respons atas kebutuhan ratusan sekolah karakter, kuttab, madrasah, dan ma'had tahfizh di seluruh Indonesia yang tengah bertransformasi menerapkan Metode PKN.
 
 Selama ini, banyak lembaga pendidikan yang berniat baik menerapkan konsep fitrah namun terbentur pada ketiadaan standar operasional prosedur (SOP) yang terukur. Akibatnya, implementasi sering bergantung pada figuritas personal sang pendiri dan rentan bubar saat terjadi pergantian pengurus. Buku panduan standar ini mengisi kekosongan tersebut dengan merumuskan instrumen tata kelola kelembagaan yang terstruktur secara rigid—mulai dari kepemimpinan profetik, perencanaan strategis, ekosistem ramah anak, verifikasi pendewasaan aqil baligh, kualifikasi pendidik, hingga keterikatan pakta integritas wali santri.
 
@@ -160,7 +160,7 @@ Naskah dokumen standar resmi ini tersusun dalam **13 Bab/Klausul Utuh** yang mem
 - Standar operasional KBM harian: durasi belajar, batas waktu duduk di kelas, protokol adab makan bersama, penegakan shalat berjamaah, pengelolaan lingkungan hijau, serta larangan total kekerasan verbal dan fisik (*zero violence policy*).
 
 ### Bab 10: Standar Pendewasaan (Aqil Baligh)
-- Menjadi jantung pembeda Manhaj PKN dengan sistem pendidikan lainnya. Mengatur indikator verifikasi kematangan:
+- Menjadi jantung pembeda Metode PKN dengan sistem pendidikan lainnya. Mengatur indikator verifikasi kematangan:
   - Tuntas baligh secara biologis (ihtilam/haidh) dan memahami fiqih thaharah mandiri.
   - Tuntas aqil: mampu membedakan maslahat dan mafsadat, mandiri emosi, terbiasa bangun sebelum subuh tanpa disuruh, serta memiliki keahlian hidup (*life skills*) dasar.
 

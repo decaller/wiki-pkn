@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Doa orang tua adalah senjata utama tarbiyah PKN yang menembus batas ikhtiar teknis manusiawi dan menjemput pertolongan Allah Ta'ala.
 

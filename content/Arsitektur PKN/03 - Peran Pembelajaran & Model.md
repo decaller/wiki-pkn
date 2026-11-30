@@ -113,7 +113,7 @@ Imam Ibnul Qayyim Al-Jauziyyah dalam *Tuhfatul Maudud* menambahkan bahwa anak ke
 
 ## 3. Tiga Metodologi Cara Belajar Fitrah
 
-Manhaj PKN membagi perkembangan cara belajar santri ke dalam 3 fase metodologis:
+Metode PKN membagi perkembangan cara belajar santri ke dalam 3 fase metodologis:
 
 ```
 [1. TAQLID (التقليد) — Meniru] ➔ Usia 0–7 Th (Thufulah)
@@ -137,7 +137,7 @@ Manhaj PKN membagi perkembangan cara belajar santri ke dalam 3 fase metodologis:
 
 ## 4. Tiga Gaya Belajar Qur'ani (Sains Serapan QS. An-Nahl: 78)
 
-Manhaj PKN mengintegrasikan tiga modalitas sensori ilahiyyah ke dalam KBM harian:
+Metode PKN mengintegrasikan tiga modalitas sensori ilahiyyah ke dalam KBM harian:
 
 1. **Al-Fu'ad (الفُؤَاد — Gaya Belajar Kinestetik & Eksperiensial):**
    * Belajar paling cepat melalui gerakan tubuh, sentuhan indrawi, tantangan motorik kasar dan halus, kerja bengkel, bertani di kebun, dan aksi fisik langsung (terkait kluster [[Ammarah]]).
@@ -152,11 +152,11 @@ Manhaj PKN mengintegrasikan tiga modalitas sensori ilahiyyah ke dalam KBM harian
 
 ## 5. Matriks Bakat TB-40 vs Benteng Fitnah Zaman
 
-Setiap potensi fitrah manusia memiliki kecenderungan polarisasi kutub (Introvert vs Ekstrovert) dan memiliki titik rawan yang diincar oleh bisikan setan (*talbis iblis*). Manhaj PKN menyusun benteng penjagaan syariatnya:
+Setiap potensi fitrah manusia memiliki kecenderungan polarisasi kutub (Introvert vs Ekstrovert) dan memiliki titik rawan yang diincar oleh bisikan setan (*talbis iblis*). Metode PKN menyusun benteng penjagaan syariatnya:
 
 | Dimensi Jiwa | Kutub Introvert (*Sirr*) | Kutub Ekstrovert (*'Alan*) | Bahaya Fitnah Zaman | Benteng Penjagaan Syariat (*'Ilaj*) |
 |:---|:---|:---|:---|:---|
-| **Ammarah**<br/>*(Dimensi Jasad / Energi Fisik Tinggi)* | **Bekerja Keras**, Ulet, Mandiri, Tahan Banting | **Memerintah**, Memimpin, Mendominasi, Berani | **Syahwat Tahta & Kekuasaan**<br/>(Otoriter, menindas, zalim pada sesama) | Menanamkan sifat [[Tawaadhu']], adab melayani, dan merawat orang lemah |
+| **Ammarah**<br/>*(Dimensi Jasad / Energi Fisik Tinggi)* | **Bekerja Keras**, Ulet, Mandiri, Tahan Banting | **Memengaruhi**, Memimpin, Mendominasi, Berani | **Syahwat Tahta & Kekuasaan**<br/>(Otoriter, menindas, zalim pada sesama) | Menanamkan sifat [[Tawaadhu']], adab melayani, dan merawat orang lemah |
 | **Lawwamah**<br/>*(Dimensi Akal / Nalar Kritis Sedang)* | **Berpikir Analitis**, Teliti, Periset Mendalam | **Bekerja Sama**, Membangun Jaringan, Komunikator Ulung | **Syubhat Harta & Keserakahan**<br/>(Manipulasi, riba, mengejar laba bathil) | Memperdalam Fiqh Muamalah, sifat [[Lawwamah|Wara']], dan qana'ah terhadap rizki |
 | **Muthmainnah**<br/>*(Dimensi Qalb / Kepekaan Hati Halus)* | **Berperasaan Peka**, Empati Tinggi, Syahdu Merenung | **Melayani Sesama**, Dermawan, Pengasuh Penuh Cinta | **Syahwat Asmara & Kerapuhan Batin**<br/>(Bucin, cinta buta, histeria emosional) | Menegakkan adab [[13-iffah|Iffah]], *Ghadhdhul Bashar*, dan taqwa kepada batas mahram |
 
@@ -285,7 +285,7 @@ Pendidikan Karakter Nabawiyah memandang alam terbuka sebagai ruang kelas terbaik
 <!-- ========================================================================== -->
 
 ## Lihat Pula
-* [[Belajar]] — Tiga pilar filosofi pembelajaran fitrah menurut Manhaj PKN.
+* [[Belajar]] — Tiga pilar filosofi pembelajaran fitrah menurut Metode PKN.
 * [[Kuisioner Asesmen 40 Bakat Nabawiyah]] — Pangkalan data dan kuesioner pemetaan 40 karakter bakat.
 * [[Pembelajaran Alamiah]] — Pedoman pelaksanaan sekolah alamiah bebas sekat kelas.
 * [[Panduan RPP dan Observasi Lapangan]] — Template RPP berbasis fitrah dan lembar observasi proyek santri.
@@ -302,7 +302,7 @@ Pendidikan Karakter Nabawiyah memandang alam terbuka sebagai ruang kelas terbaik
 <summary><b>📜 Makna Af'idah (الأَفْئِدَةَ) dalam Khazanah Mu'jam Bahasa Arab</b></summary>
 
 * **Akar Kata:** Berasal dari kata *fa'ada* (فَأَدَ) yang berarti memanggang atau membakar sesuatu di atas bara api. Dinamakan *fu'ad* karena hati manusia senantiasa bergejolak dan peka terhadap getaran rasa emosional dan keyakinan batin.
-* **Korelasi Kinestetik:** Dalam Manhaj PKN, gerak raga dan keterlibatan fisik langsung adalah sarana menyalakan *fu'ad* (kepekaan nurani) agar anak tidak hanya sekadar cerdas dalam memori otak (*al-mukh*), melainkan kokoh dalam keyakinan batin.
+* **Korelasi Kinestetik:** Dalam Metode PKN, gerak raga dan keterlibatan fisik langsung adalah sarana menyalakan *fu'ad* (kepekaan nurani) agar anak tidak hanya sekadar cerdas dalam memori otak (*al-mukh*), melainkan kokoh dalam keyakinan batin.
 </details>
 
 ---

@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Pendidikan Karakter Nabawiyah memadukan ilmu syar'i (Kitab), objektivitas keadilan (Mizan), dan instrumen teknologi modern (Besi/Software) demi kemaslahatan dakwah.
 

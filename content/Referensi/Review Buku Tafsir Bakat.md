@@ -206,7 +206,7 @@ Buku *Tafsir Bakat* tersusun secara runut dan sistematis dalam **12 Bab Utama** 
 
 | Sasaran Pembaca | Tingkat Urgensi | Prasyarat Pengetahuan | Rekomendasi Cara Membaca |
 | :--- | :---: | :--- | :--- |
-| **Guru BK / Asesor Sekolah** | ⭐ **Wajib Mutlak** | Dasar konseling & pemahaman manhaj PKN. | Kuasai Bab III, IV, V, XI, dan jadikan Bab XII sebagai buku saku referensi harian. |
+| **Guru BK / Asesor Sekolah** | ⭐ **Wajib Mutlak** | Dasar konseling & pemahaman Metode PKN. | Kuasai Bab III, IV, V, XI, dan jadikan Bab XII sebagai buku saku referensi harian. |
 | **Orang Tua Santri Usia 10+ Th** | ⭐ **Wajib Mutlak** | Kesadaran menerima keunikan fitrah anak. | Baca Bab I–VI, lanjutkan ke Bab X untuk panduan memilih penjurusan SMA/Kuliah/Pondok. |
 | **Santri Remaja (Usia 13–18 Th)** | 🔍 **Sangat Dianjurkan** | Kemampuan membaca mandiri. | Ikuti tes online di [tafsirbakat.com](https://tafsirbakat.com/), lalu pelajari penjelasan profil bakatnya di Bab XII. |
 | **Pimpinan Perusahaan / HRD Muslim** | 💡 **Dianjurkan** | Manajemen sumber daya manusia. | Gunakan Bab V dan Bab X untuk *team building* dan penempatan staf sesuai fitrah (*the right man on the right job*). |

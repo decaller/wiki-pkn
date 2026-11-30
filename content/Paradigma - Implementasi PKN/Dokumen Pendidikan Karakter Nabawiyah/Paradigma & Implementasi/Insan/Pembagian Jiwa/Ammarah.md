@@ -99,7 +99,7 @@ Pada anak-anak, khususnya di bawah usia 10 tahun, dominasi nafsul ammarah tampak
 
 ## 2. Hak Jiwa Ammarah: Edukasi Gerak & Pembiasaan Fisik
 
-Dalam konsep Trilogi Jiwa PKN, jiwa ammarah memiliki hak perkembangan yang harus dipenuhi:
+Dalam konsep Tiga Kondisi Jiwa PKN, jiwa ammarah memiliki hak perkembangan yang harus dipenuhi:
 - **Hak untuk "Dibiasakan" (*Edukasi Gerak*):** Ammarah anak membutuhkan penyaluran gerak fisik yang intensif. Mengurung anak di dalam ruangan sempit berjam-jam sambil memaksanya duduk tenang mendengarkan ceramah adalah bentuk pelanggaran hak ammarah anak.
 - **Hak Mengasah Kehebatan Unik ([[Bakat]]):** Pada usia menjelang akil-baligh (10 tahun ke atas), energi ammarah harus disalurkan ke dalam 40 pilar bakat nabawiyah melalui Pembelajaran Berbasis Proyek (*Project-Based Learning*) atau magang kerja nyata yang memenuhi **Rukun 3A: Suka, Bisa, dan Berguna**.
 - **Bahasa Utama yang Digunakan: [[Bahasa Tangan]]**: Bahasa tangan bukan pemukulan yang mencederai, melainkan **ketegasan fisik, penetapan batas (*boundaries*), rutinitas yang konsisten, dan konsekuensi logis**.
@@ -193,7 +193,7 @@ Sifat primitif nafsu ammarah (*maraji': Ihya Ulumiddin karya Al-Ghazali & Majall
 
 ## Tautan Rujukan Terkait
 
-* [[Pembagian Jiwa]] — Konsep utuh trilogi jiwa dalam PKN.
+* [[Pembagian Jiwa]] — Konsep utuh Tiga Kondisi Jiwa dalam PKN.
 * [[Lawwamah]] — Tahap berikutnya: nalar kritis dan penyesalan moral.
 * [[Muthmainnah]] — Muara akhir: ketenangan batin dalam ridha Allah.
 * [[Bahasa Tangan]] — Instrumen ketegasan dan pembiasaan fisik tanpa kekerasan.
@@ -320,7 +320,7 @@ Sifat primitif nafsu ammarah (*maraji': Ihya Ulumiddin karya Al-Ghazali & Majall
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

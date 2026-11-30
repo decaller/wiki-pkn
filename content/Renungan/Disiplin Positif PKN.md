@@ -190,7 +190,7 @@ Mengapa Nabi ﷺ membiarkan anak kecil "mengganggu" rukun shalat yang paling agu
 
 Apakah ketika anak berbuat keliru, pilihan orang tua hanya ada dua: memarahi (kekerasan) atau membiarkannya bebas (permisif)? Tentu tidak.
 
-Dalam manhaj PKN, hadits masyhur mengenai tahapan mencegah kemungkaran direkonstruksi menjadi **Tiga Bahasa Pengasuhan** yang disesuaikan dengan kondisi jiwa anak:
+Dalam Metode PKN, hadits masyhur mengenai tahapan mencegah kemungkaran direkonstruksi menjadi **Tiga Bahasa Pengasuhan** yang disesuaikan dengan kondisi jiwa anak:
 
 > [!quote] Dalil & Rujukan Nabawiyah: Tingkatan Merubah Kemungkaran
 > **Teks Hadits:**  

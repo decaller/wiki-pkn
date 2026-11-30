@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Target utama pendidikan PKN adalah kesadaran dan pemahaman (tadzawwuq ad-din), bukan sekadar kepatuhan mekanis.
 

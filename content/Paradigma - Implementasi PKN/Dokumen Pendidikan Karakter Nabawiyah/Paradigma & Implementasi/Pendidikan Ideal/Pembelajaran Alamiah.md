@@ -106,7 +106,7 @@ Pendidik dapat memulai dari peristiwa yang sedang terjadi atau merancang kegiata
 
 ### C. Dialektika Ekosistem: Realitas Perkotaan (*Urban Learning*) vs Keutamaan Alam Alami (*Tarbiyah Badiyyah*)
 
-Pembelajaran alamiah tidak terbatas pada hutan, sawah, atau desa. Pembedaan berikut menjelaskan bagaimana lingkungan perkotaan menjadi ruang belajar nyata sekaligus mengapa pengalaman di alam alami tetap mendapat tempat dalam manhaj PKN:
+Pembelajaran alamiah tidak terbatas pada hutan, sawah, atau desa. Pembedaan berikut menjelaskan bagaimana lingkungan perkotaan menjadi ruang belajar nyata sekaligus mengapa pengalaman di alam alami tetap mendapat tempat dalam Metode PKN:
 
 ![[canvas/Pembelajaran Alamiah - Dialektika Ekosistem Belajar (Kota vs Alam Alami).canvas]]
 
@@ -554,7 +554,7 @@ Berdasarkan lembar instrumen kerja resmi narasumber (*Dokumen Observasi Pemetaan
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

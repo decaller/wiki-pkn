@@ -146,7 +146,7 @@ Di bawah klaster **Insan**, kurikulum PKN membagi proses pemahaman manusia ke da
 |---|---|---|---|---|
 | **Pilar 1: Ontologi & Misi** | **[[Tujuan Hidup Manusia]]** | • Dwi-Mandat: 'Abdullah & Khalifah fil Ardh<br/>• Batas Akil-Baligh Mukallaf<br/>• Pertanggungjawaban Akhirat | *"Untuk apa anak saya diciptakan dan dididik oleh Allah di muka bumi?"* | QS. Adz-Dzariyat: 56, QS. Al-Baqarah: 30 |
 | **Pilar 2: Kosmologi Diri** | **[[Bersatunya Ruh dan Jasad Membentuk Jiwa]]** | • Dinamika perjumpaan sari pati tanah & tiupan ruh<br/>• Anatomi An-Nafs sebagai medan amal<br/>• Penjagaan fitrah dari kontaminasi | *"Mengapa anak memiliki dorongan berbuat keliru sekaligus rindu pada kesucian?"* | QS. Shad: 71–72, QS. Al-A'raf: 172 |
-| **Pilar 3: Psiko-Spiritual** | **[[Pembagian Jiwa]]** | • Trilogi Jiwa: [[Ammarah]], [[Lawwamah]], [[Muthmainnah]]<br/>• Eskalasi kesadaran moral anak<br/>• Metode tazkiyatun nafs pengasuhan | *"Bagaimana mendiagnosa tingkat kesadaran jiwa anak dan menaikkan derajatnya?"* | QS. Yusuf: 53, Al-Qiyamah: 2, Al-Fajr: 27–28 |
+| **Pilar 3: Psiko-Spiritual** | **[[Pembagian Jiwa]]** | • Tiga Kondisi Jiwa: [[Ammarah]], [[Lawwamah]], [[Muthmainnah]]<br/>• Eskalasi kesadaran moral anak<br/>• Metode tazkiyatun nafs pengasuhan | *"Bagaimana mendiagnosa tingkat kesadaran jiwa anak dan menaikkan derajatnya?"* | QS. Yusuf: 53, Al-Qiyamah: 2, Al-Fajr: 27–28 |
 | **Pilar 4: Potensi & Karakter** | **[[Fitrah (Karakter)]]** | • Pintu Gerbang 4 Fitrah: [[Iman]], [[Belajar]], [[Bakat]], [[Perkembangan]]<br/>• 40 Pilar Bakat Nabawiyah (TB-40)<br/>• 4 Fase Pengasuhan Nabawi | *"Bagaimana mengenali sidik jari bakat bawaan anak tanpa memaksakan kehendak orang tua?"* | HR. Ahmad 3:184, At-Tirmidzi 3802, QS. Al-Isra': 84 |
 
 ---
@@ -368,7 +368,7 @@ Untuk melihat keterkaitan Paradigma Insan dengan pilar kurikulum lainnya di Wiki
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

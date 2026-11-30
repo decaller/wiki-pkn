@@ -72,14 +72,14 @@ tags:
 
 ## 1. Filosofi dan Prinsip Perancangan RPP Nabawiyah
 
-Pendidikan Karakter Nabawiyah menolak pemisahan antara mata pelajaran umum (sains, matematika, sosial) dengan nilai-nilai keislaman. Di hadapan seorang mukmin, seluruh ilmu pengetahuan bersumber dari Allah Yang Maha Mengetahui (*Al-'Alim*). Karena itu, RPP dalam manhaj PKN berfungsi sebagai kompas bagi guru untuk:
+Pendidikan Karakter Nabawiyah menolak pemisahan antara mata pelajaran umum (sains, matematika, sosial) dengan nilai-nilai keislaman. Di hadapan seorang mukmin, seluruh ilmu pengetahuan bersumber dari Allah Yang Maha Mengetahui (*Al-'Alim*). Karena itu, RPP dalam Metode PKN berfungsi sebagai kompas bagi guru untuk:
 
 1. **Menghadirkan Allah di Ruang Kelas:** Mengaitkan setiap fenomena materi dengan Asma', Shifat, dan Rububiyah Allah Ta'ala.
 2. **Menjaga Keseimbangan Tiga Ranah Jiwa:**
    * **Afeksi (*Nafsul Muthmainnah*):** Menumbuhkan keikhlasan niat, cinta kepada kebaikan, dan rasa takut dari perbuatan sia-sia.
    * **Kognisi (*Nafsul Lawwamah*):** Mengasah daya nalar kritis, kemampuan analisis, serta pemahaman dalil syar'i.
    * **Motorik (*Nafsul Ammarah terdidik*):** Menggerakkan tubuh untuk berkarya nyata, melayani sesama, dan beramal shalih.
-3. **Penyelarasan Tiga Bahasa Manhaj PKN:**
+3. **Penyelarasan Tiga Bahasa Metode PKN:**
    * **Bahasa Kauniyah:** Membaca keteraturan hukum alam ciptaan Allah (*Ayat Kauniyah*).
    * **Bahasa Syar'iyyah:** Menelaah panduan hukum halal-haram dan wahyu Al-Qur'an serta Sunnah (*Ayat Syar'iyyah*).
    * **Bahasa Amaliyah / Nafs:** Menundukkan hawa nafsu menuju perbaikan adab dan kontribusi nyata di masyarakat.

@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Prioritas Program PKN: menanamkan fitrah iman dan cinta kepada Allah mendahului penegakan kedisiplinan aturan teknis.
 

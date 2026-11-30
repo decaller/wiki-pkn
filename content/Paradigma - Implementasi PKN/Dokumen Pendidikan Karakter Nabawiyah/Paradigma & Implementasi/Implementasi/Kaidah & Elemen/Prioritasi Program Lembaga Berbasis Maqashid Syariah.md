@@ -330,7 +330,7 @@ Gunakan lembar kerja ini pada setiap sesi pembahasan program kerja tahunan:
 ## 8. Hubungan Silang & Dokumen Terkait
 
 * [[Kaidah Implementasi di Berbagai Lembaga]] — 5 Kaidah Emas strategi adopsi PKN di sekolah dan pesantren.
-* [[8 Standar Implementasi PKN]] — Standar audit mutu kelembagaan Standar 11/2024 Manhaj PKN.
+* [[8 Standar Implementasi PKN]] — Standar audit mutu kelembagaan Standar 11/2024 Metode PKN.
 * [[4 Kaidah Implementasi]] — Prinsip *At-Taisir*, *Al-Qudwah*, *Ar-Rahmah*, dan *At-Tadarruj*.
 * [[4 Elemen Implementasi]] — Rancang bangun *Al-Ghayah*, *Al-Manhaj*, *Al-Uslub*, dan *At-Taqyim*.
 * [[Program dan Kegiatan Pendidikan Karakter Nabawiyah]] — Katalog program kaderisasi dan standarisasi resmi PKN.

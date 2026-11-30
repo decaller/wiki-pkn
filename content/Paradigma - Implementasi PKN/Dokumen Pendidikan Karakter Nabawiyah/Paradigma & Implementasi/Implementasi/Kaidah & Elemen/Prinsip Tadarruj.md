@@ -118,7 +118,7 @@ Ummul Mukminin Aisyah radhiyallahu 'anha membongkar rahasia sukses tarbiyah gene
 
 ---
 
-## 2. Empat Dimensi Hierarkis Tadarruj dalam Manhaj PKN
+## 2. Empat Dimensi Hierarkis Tadarruj dalam Metode PKN
 
 Berdasarkan sintesis khazanah kurikulum dan modul standar implementasi PKN karya Ustadz Abdul Kholiq, *Tadarruj* diejawantahkan ke dalam **4 dimensi hierarkis**:
 
@@ -167,7 +167,7 @@ Dalam proses belajar, fitrah akal dan indra manusia bergerak menaiki tiga anak t
 ---
 
 ### Dimensi III: Tadarruj Ta'dib & Kedisiplinan Nabawiyah
-Manhaj PKN melarang keras pendidik melompati jenjang penanganan deviasi perilaku anak. Kedisiplinan ditegakkan melalui 5 tingkatan bertahap:
+Metode PKN melarang keras pendidik melompati jenjang penanganan deviasi perilaku anak. Kedisiplinan ditegakkan melalui 5 tingkatan bertahap:
 
 1. **Tingkat 1 — Muhasabah Diri & Doa Hening (*Ibda' Binafsik*):**
    Sebelum menegur anak, pendidik mengevaluasi diri: *"Apakah kesalahan anak ini cerminan dari dosa lisanku atau kekeringan tangki cintanya?"* Pendidik mendoakan anak di keheningan sepertiga malam terakhir.
@@ -270,11 +270,11 @@ Di ranah kelembagaan (sekolah, pesantren, madrasah), transformasi manhaj tidak d
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
-* [[4 Kaidah Implementasi]] — Empat kaidah emas operasional penegakan Manhaj PKN.
+* [[4 Kaidah Implementasi]] — Empat kaidah emas operasional penegakan Metode PKN.
 * [[04 - Peran Pendidik & Kedisiplinan]] — Arsitektur disiplin nabawiyah dan piramida pergeseran peran guru.
 * [[01 - Komponen & Kurikulum PKN]] — Struktur kurikulum berbasis fitrah dan pembelajaran alamiah.
 * [[Pembelajaran Alamiah]] — Model pembelajaran berbasis peristiwa dan proyek fitrah.

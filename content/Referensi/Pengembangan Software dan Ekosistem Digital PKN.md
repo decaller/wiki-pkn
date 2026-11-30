@@ -53,7 +53,7 @@ Banyak institusi pendidikan modern terjebak dalam dua kutub ekstrem terkait tekn
 1. **Teknofobia / Luddite Extreem:** Mengharamkan atau memusuhi teknologi sama sekali, sehingga anak-anak gagap peradaban saat berhadapan dengan dunia nyata.
 2. **Teknokrasi Sekuler / Screen Addiction:** Menyerahkan anak sepenuhnya kepada gawai (*gadget*), aplikasi komersial candu, dan algoritma media sosial yang merusak konsentrasi, merampas jam tidur, dan melukai fitrah interaksi fisik.
 
-Manhaj PKN mengambil jalan tengah kenabian (**Al-Wasathiyah**): **Menundukkan teknologi di bawah bimbingan wahyu dan kematangan akil baligh**. Ekosistem software PKN dirancang dengan kriteria etis yang ketat:
+Metode PKN mengambil jalan tengah kenabian (**Al-Wasathiyah**): **Menundukkan teknologi di bawah bimbingan wahyu dan kematangan akil baligh**. Ekosistem software PKN dirancang dengan kriteria etis yang ketat:
 * **Bebas Distraksi & Iklan Riba/Maksiat:** Tidak ada iklan pihak ketiga yang mengeksploitasi privasi santri.
 * **Open Source & Berdaulat:** Kode sumber transparan, dapat diaudit komunitas, dan mandiri tanpa ketergantungan pada vendor asing tertutup.
 * **Fungsional & Humanis:** Membantu mempermudah interaksi *Bahasa Hati* dan *Bahasa Lisan* antar-manusia, bukan menggantikan kehadiran figur pendidik.
@@ -145,7 +145,7 @@ Untuk mendukung implementasi **Tafsir Bakat 40 (TB-40)** di sekolah, pesantren, 
 
 ## 4. Kluster 3: Sistem Rapor Karakter, Observasi & Manajemen Lembaga
 
-Penilaian dalam Manhaj PKN menolak perankingan numerik yang menzholimi potensi unik anak. Oleh karena itu, dibangun perangkat lunak khusus untuk evaluasi naratif berbasis adab:
+Penilaian dalam Metode PKN menolak perankingan numerik yang menzholimi potensi unik anak. Oleh karena itu, dibangun perangkat lunak khusus untuk evaluasi naratif berbasis adab:
 
 ### A. Rapor Karakter (Builder & Runner Monorepo)
 * **Repositori:** [decaller/rapor-karakter](https://github.com/decaller/rapor-karakter)
@@ -225,11 +225,11 @@ Repositori tempat Anda membaca dokumentasi ini merupakan salah satu simpul penti
 
 ## 7. Matriks Komprehensif Ekosistem Software PKN
 
-Berikut adalah ikhtisar lengkap seluruh perangkat lunak yang dikembangkan dalam ekosistem Manhaj PKN:
+Berikut adalah ikhtisar lengkap seluruh perangkat lunak yang dikembangkan dalam ekosistem Metode PKN:
 
 | No | Nama Software / Proyek | Organisasi / Pengembang | Peran & Domain Utama | Stack Teknologi Kunci | Tautan Repositori |
 | :---: | :--- | :--- | :--- | :--- | :--- |
-| **1** | **Wiki PKN** | decaller / YBIM | Pusat Dokumentasi Ensiklopedia Manhaj PKN | Quartz v5, TS, Canvas, Python | [decaller/wiki-pkn](https://github.com/decaller/wiki-pkn) |
+| **1** | **Wiki PKN** | decaller / YBIM | Pusat Dokumentasi Ensiklopedia Metode PKN | Quartz v5, TS, Canvas, Python | [decaller/wiki-pkn](https://github.com/decaller/wiki-pkn) |
 | **2** | **OpenBayan Core** | Yayasan-Bina-Insan-Mustaqbal | The Islamic Knowledge Graph (Quran & Hadits) | Python, FastAPI, GraphDB, HTML | [YBIM/OpenBayan](https://github.com/Yayasan-Bina-Insan-Mustaqbal/OpenBayan) |
 | **3** | **OpenBayanNext** | decaller | Semantic Search Mesin Riset Bahasa Arab Klasik | Python, Vector IR, NLP, Embeddings | [decaller/OpenBayanNext](https://github.com/decaller/OpenBayanNext) |
 | **4** | **Hadith-Data-Sets** | decaller | Basis Data 62.169 Hadits 9 Kitab Shahih | Raw Dataset (Tashkil & Non-Tashkil) | [decaller/Hadith-Data-Sets](https://github.com/decaller/Hadith-Data-Sets) |

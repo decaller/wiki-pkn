@@ -157,7 +157,7 @@ Empat karakteristik "Guru Manusia" berpadu selaras dengan empat tingkatan pirami
 
 Penerapan kaidah ini menuntut pemahaman operasional pada setiap tingkatan. Pengelola sekolah dan pesantren perlu mengenali indikator mutu sekaligus mendeteksi risiko penyimpangan:
 
-| Tingkat | Dimensi Fokus | Indikator Operasional Sekolah & Pesantren | Risiko Patologi jika Diabaikan | Integrasi Manhaj PKN |
+| Tingkat | Dimensi Fokus | Indikator Operasional Sekolah & Pesantren | Risiko Patologi jika Diabaikan | Integrasi Metode PKN |
 | :--- | :--- | :--- | :--- | :--- |
 | **Tingkat 4: Rūhul Mudarris** | Spiritualitas & Keikhlasan Kalbu. | • Mengawali halaqah dengan doa tulus.<br>• Menyebut nama santri dalam munajat malam.<br>• Tidak menyimpan dendam atas kekhilafan santri.<br>• Mendidik semata demi mengharap ridha Allah. | **Pendidikan Transaksional Kering.** Guru bekerja semata demi upah jam mengajar. Keberkahan ilmu sirna. Santri tumbuh cerdas akal namun berhati keras dan miskin adab. | Penegakan *Tazkiyatun Nafs Asatidz*. Guru membasuh luka batin santri dengan mahabbah nabawiyah. |
 | **Tingkat 3: Al-Mudarris** | Integritas Moral & Keteladanan Diri. | • Menepati janji dan hadir tepat waktu.<br>• Berkata santun tanpa makian dan celaan.<br>• Meminta maaf secara ksatria bila bersalah.<br>• Selaras antara ucapan dan perilaku harian. | **Krisis Keteladanan (*Nifaq Tarbawi*).** Santri kehilangan figur panutan. Timbul sinisme moral. Kepatuhan hanya muncul saat ada pengawasan fisik. | Pengokohan figur pendidik sebagai *uswah hasanah*. Penataan wibawa nubuwah berbasis integritas adab pribadi. |
@@ -188,7 +188,7 @@ Pengamalan kaidah ini bergerak selaras dengan tahapan perkembangan biologis dan 
 
 Sikap adil dan seimbang (*wasathiyah*) mutlak diperlukan dalam menafsirkan kaidah pedagogis Zarkasyi. Hal ini mencegah pendidik tergelincir ke dalam dua kutub ekstrem:
 
-| Dimensi Sikap | Tafrith (Meremehkan / Melalaikan) | Ifrath (Berlebih-lebihan / Ekstrem) | Al-Wasathiyah (Sikap Adil Manhaj PKN) |
+| Dimensi Sikap | Tafrith (Meremehkan / Melalaikan) | Ifrath (Berlebih-lebihan / Ekstrem) | Al-Wasathiyah (Sikap Adil Metode PKN) |
 | :--- | :--- | :--- | :--- |
 | **Penilaian terhadap Materi (*Al-Māddah*)** | Mengabaikan kurikulum syar'i dengan dalih niat guru sudah ikhlas. Mutu keilmuan menjadi dangkal. | Mendewakan hafalan teks kognitif semata. Mengukur tarbiyah hanya dari lembar kerja tanpa adab. | Menguasai materi secara mendalam. Menempatkannya sebagai sarana ibadah pembentuk kepribadian santri. |
 | **Penilaian terhadap Metode (*Ath-Tharīqah*)** | Menolak belajar psikologi anak. Mengajar tanpa persiapan terstruktur atas nama spontanitas. | Memuja instrumen digital canggih. Menganggap teknologi dapat menggantikan sentuhan kalbu guru. | Memperbarui seni mengajar yang ramah fitrah. Menjadikannya ikhtiar adab guna memudahkan murid memahami ilmu. |

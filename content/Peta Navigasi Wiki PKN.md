@@ -187,7 +187,7 @@ Berikut adalah 6 Sektor Arsitektur Makro PKN yang berkorespondensi 1-to-1 dengan
     - [[Paradigma - Implementasi PKN/Template/index|Standar Template Wiki PKN]]
     - [[Paradigma - Implementasi PKN/Template/Template Elemen Karakteristik|Template Elemen Karakteristik]]
     - [[Paradigma - Implementasi PKN/Template/Template Elemen Refleksi, Implementas, Risiko, dan Tautan|Template Komponen Refleksi, Implementasi & Risiko]]
-    - [[Paradigma - Implementasi PKN/Template/Template Tema|Template Tema]]
+    - Template Tema (draf internal repositori)
   - [[Referensi/Tentang Aplikasi Wiki PKN|Tentang Aplikasi Wiki PKN]]
   - [[Referensi/Catatan Rilis dan Pembaruan Sistem|Catatan Rilis dan Pembaruan Sistem]]
 - [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/FAQ Ringkas|FAQ Ringkas]]
@@ -973,7 +973,7 @@ Indeks ini diperbarui dengan `python3 scripts/update_content_index.py` setelah p
   - [[Paradigma - Implementasi PKN/Template/Instrumen Evaluasi Kesiapan Transformasi|Instrumen Evaluasi Kesiapan Transformasi]]
   - [[Paradigma - Implementasi PKN/Template/Template Elemen Karakteristik|Template Elemen Karakteristik]]
   - [[Paradigma - Implementasi PKN/Template/Template Elemen Refleksi, Implementas, Risiko, dan Tautan|Template Komponen Refleksi, Implementasi & Risiko]]
-  - [[Paradigma - Implementasi PKN/Template/Template Tema|Template Tema]]
+  - Template Tema (draf internal repositori)
 
 ### Referensi
 

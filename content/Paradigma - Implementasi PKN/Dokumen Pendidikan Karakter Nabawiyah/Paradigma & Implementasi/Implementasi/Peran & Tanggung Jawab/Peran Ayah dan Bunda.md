@@ -124,7 +124,7 @@ Bunda adalah madrasah pertama (*Al-Ummu Madrasatun Ula*):
 
 ## 3. Dinamika Amarah: Keistimewaan Marah Ibu vs Bahaya Marah Ayah
 
-Dalam manhaj PKN, terdapat perbedaan mendalam antara dampak amarah seorang ibu dan dampak amarah seorang ayah terhadap struktur batiniah anak:
+Dalam Metode PKN, terdapat perbedaan mendalam antara dampak amarah seorang ibu dan dampak amarah seorang ayah terhadap struktur batiniah anak:
 
 ```mermaid
 flowchart TD
@@ -413,7 +413,7 @@ Ketika anak perempuan memasuki usia 10–15 tahun (Fase Murahaqah), peran ayah m
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

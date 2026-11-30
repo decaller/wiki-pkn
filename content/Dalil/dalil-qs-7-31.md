@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Pengelolaan program lembaga PKN: mengutamakan fungsi esensial daripada seremonial mewah yang membebani wali santri.
 

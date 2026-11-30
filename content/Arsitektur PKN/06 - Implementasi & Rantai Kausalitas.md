@@ -113,7 +113,7 @@ Imam Ibnul Qayyim Al-Jauziyyah rahimahullah dalam kitab *I'lamul Muwaqqi'in* men
 
 ## 3. Grand Theory: Rantai Kausalitas 5 Tingkat Kesadaran Beramal
 
-Manhaj PKN merumuskan bahwa kesadaran beramal dibangun melalui 5 tingkatan sebab-akibat yang tidak boleh dilompati:
+Metode PKN merumuskan bahwa kesadaran beramal dibangun melalui 5 tingkatan sebab-akibat yang tidak boleh dilompati:
 
 ```
 [ Tingkat 1 (Puncak): NIAT IKHLAS & AMAL SHALIH MANDIRI ]  ➔ Dimensi Amal (What?)
@@ -291,7 +291,7 @@ Untuk menjamin mutu penyelenggaraan sekolah dan pesantren jejaring PKN, dirumusk
 
 ## Lihat Pula
 * [[Prinsip Tadarruj]] — Sunnatullah pentahapan alami 4 dimensi dan larangan ketergesaan instan.
-* [[4 Kaidah Implementasi]] — Empat pilar kaidah emas operasional penerapan manhaj PKN.
+* [[4 Kaidah Implementasi]] — Empat pilar kaidah emas operasional penerapan Metode PKN.
 * [[4 Elemen Implementasi]] — Ekosistem iman, adab, nalar belajar, dan aktualisasi bakat.
 * [[8 Standar Implementasi PKN]] — Panduan implementasi standar lembaga dan instrumen asesmen sekolah.
 * [[Menumbuhkan Kesadaran Beramal]] — Risalah mendalam menumbuhkan kesadaran beramal lillahi ta'ala.

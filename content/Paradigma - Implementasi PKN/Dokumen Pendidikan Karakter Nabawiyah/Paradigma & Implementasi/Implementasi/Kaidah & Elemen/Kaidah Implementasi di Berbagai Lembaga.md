@@ -78,7 +78,7 @@ tags:
 
 Penerapan kurikulum Pendidikan Karakter Nabawiyah (PKN) pada institusi pendidikan formal maupun non-formal—seperti Sekolah Islam Terpadu (SIT), Madrasah, Pondok Pesantren/Ma'had, hingga Komunitas Homeschooling—memiliki dinamika tantangan yang berbeda dengan penerapan di ranah domestik keluarga. Lembaga pendidikan melibatkan banyak pemangku kepentingan (*stakeholders*): yayasan pemilik modal, dewan guru senior, kurikulum dinas pemerintah, ekspektasi orang tua wali santri, hingga budaya birokrasi yang telah mengakar puluhan tahun.
 
-Para perumus manhaj PKN (Ustadz Abdul Kholiq dan Bayu Issetyadi) dalam dokumen resmi *Panduan Implementasi Standar PKN pada Lembaga Pendidikan Islam* menegaskan bahwa peralihan menuju sistem nabawiyah tidak boleh dilakukan secara serampangan, emosional, atau revolusioner frontal. Pengelola lembaga wajib mengadopsi **5 Kaidah Emas Strategi Adopsi** yang berakar kuat pada kaidah ushul fiqih Islam, didukung oleh **4 Tingkatan Evolusi Kelembagaan**.
+Para perumus Metode PKN (Ustadz Abdul Kholiq dan Bayu Issetyadi) dalam dokumen resmi *Panduan Implementasi Standar PKN pada Lembaga Pendidikan Islam* menegaskan bahwa peralihan menuju sistem nabawiyah tidak boleh dilakukan secara serampangan, emosional, atau revolusioner frontal. Pengelola lembaga wajib mengadopsi **5 Kaidah Emas Strategi Adopsi** yang berakar kuat pada kaidah ushul fiqih Islam, didukung oleh **4 Tingkatan Evolusi Kelembagaan**.
 
 > [!quote] Dalil & Rujukan Nabawiyah: Menolak Kerusakan dan Memulai dari yang Mampu
 > **Kaidah Ushul Fiqih & Hadits Shahih:**  
@@ -361,7 +361,7 @@ Lembaga pendidikan Islam (PAUD/TK, SD/Madrasah Ibtidaiyah, SMP/Pesantren, hingga
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Prinsip Tadarruj dalam PKN: tidak membebani anak dengan target kurikulum yang melompati fase kematangan jiwanya.
 

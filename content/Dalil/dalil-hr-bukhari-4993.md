@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Kaidah implementasi PKN: tanamkan fitrah iman di masa kecil agar ketika dewasa aturan syariat dipatuhi dengan kerelaan sukarela.
 

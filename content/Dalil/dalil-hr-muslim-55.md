@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Pendidikan karakter nabawiyah berpijak pada ketulusan cinta pendidik yang menginginkan keselamatan dunia-akhirat bagi anak didiknya.
 

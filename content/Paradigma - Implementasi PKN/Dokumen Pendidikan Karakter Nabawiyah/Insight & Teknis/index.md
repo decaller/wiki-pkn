@@ -134,7 +134,7 @@ Bagi komunitas atau sekolah yang hendak menyelenggarakan program Sekolah Orang T
 | Sesi | Modul Kajian | Pokok Bahasan & Rujukan Hadits | Target Kompetensi Orang Tua |
 | :---: | :--- | :--- | :--- |
 | **01** | **Rekonstruksi Visi Pengasuhan** | HR. Bukhari No. 893 (*Kullukum Ra'in*). Mengembalikan mandat fardhu 'ain pendidikan ke rumah tangga. | Ayah dan bunda menyepakati visi akhirat keluarga dan pembagian peran qawwamah-rahimah. |
-| **02** | **Memahami Trilogi Jiwa Anak** | QS. Asy-Syams: 7–10 & Hadits Zaid bin Arqam. Membedah dinamika nafsu ammarah, lawwamah, dan muthmainnah. | Orang tua mampu mengenali kebutuhan jiwa anak tanpa reaktif memarahi gejala fisik. |
+| **02** | **Memahami Tiga Kondisi Jiwa Anak** | QS. Asy-Syams: 7–10 & Hadits Zaid bin Arqam. Membedah dinamika nafsu ammarah, lawwamah, dan muthmainnah. | Orang tua mampu mengenali kebutuhan jiwa anak tanpa reaktif memarahi gejala fisik. |
 | **03** | **Pengisian Tangki Cinta (Bahasa Hati)** | HR. Bukhari No. 5997 (Kisah Al-Aqra' bin Habis & ciuman kasih sayang Nabi ﷺ). | Praktik 5 bahasa cinta nabawiyah: pelukan, kata afirmasi, hadiah, kebersamaan, dan khidmah. |
 | **04** | **Seni Komunikasi Al-Qur'an (Bahasa Lisan)** | QS. Al-Ahzab: 70 & QS. Thaha: 44. Menguasai 6 kaidah qaulan (sadida, layyina, baligha, karima, maysura, husna). | Orang tua menghentikan kebiasaan membentak, melabeli negatif, dan membanding-bandingkan anak. |
 | **05** | **Kaidah Ketegasan Disiplin (Bahasa Tangan)** | HR. Abu Dawud No. 495 & HR. Bukhari No. 2559. Batasan syariat ta'dib dan larangan menyakiti wajah. | Merumuskan kesepakatan konsekuensi logis yang disepakati bersama anak sebelum dieksekusi. |
@@ -249,7 +249,7 @@ Bagi komunitas atau sekolah yang hendak menyelenggarakan program Sekolah Orang T
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

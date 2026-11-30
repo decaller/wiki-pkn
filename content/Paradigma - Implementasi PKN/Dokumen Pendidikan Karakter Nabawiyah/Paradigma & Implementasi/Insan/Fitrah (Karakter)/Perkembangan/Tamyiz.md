@@ -216,7 +216,7 @@ Berdasarkan naskah *Materi Temu Lembaga PKN: Mendidik Sesuai Fase Perkembangan A
 
 Slide kurikulum resmi *Mendidik Sesuai Fase Perkembangan Anak (Slide 128–129)* merumuskan **8 Penyimpangan Pendidikan Fatal** yang sering dilakukan di rumah maupun madrasah pada anak usia tamyiz:
 
-| No | Bentuk Penyimpangan Pembelajaran | Mengapa Menyimpang dari Manhaj PKN? | Solusi Nabawiyah yang Benar |
+| No | Bentuk Penyimpangan Pembelajaran | Mengapa Menyimpang dari Metode PKN? | Solusi Nabawiyah yang Benar |
 |:---:|:---|:---|:---|
 | **1** | **Tidak Memerintahkan Shalat Sejak Usia 7 Tahun** | Mengabaikan sabda Nabi ﷺ; menghilangkan masa latihan emas 5.000 waktu shalat sebelum akil baligh. | Perintahkan shalat dengan penuh kasih sayang, kelembutan, dan ajakan teladan sejak genap usia 7 tahun hijriyah. |
 | **2** | **Memberikan Pukulan/Hukuman Fisik di Usia 7–10 Tahun** | Melanggar batas syariat; pukulan edukatif (*dharbun ghairu mubarrih*) baru diizinkan saat anak berusia 10 tahun jika membangkang. | Tiga tahun pertama (7–10 tahun) murni penegakan adab lisan tanpa pukulan atau intimidasi fisik. |
@@ -348,7 +348,7 @@ Slide kurikulum resmi *Mendidik Sesuai Fase Perkembangan Anak (Slide 128–129)*
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

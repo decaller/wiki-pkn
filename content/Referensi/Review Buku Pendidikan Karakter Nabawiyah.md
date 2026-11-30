@@ -78,7 +78,7 @@ tags:
   </table>
 </div>
 
-Buku **Pendidikan Karakter Nabawiyah** (*Magnum Opus* Manhaj PKN) merupakan karya monumental yang meletakkan landasan filosofis, teologis, dan metodologis pendidikan Islam berbasis fitrah dan sunnah Nabi Muhammad ﷺ. Buku ini ditulis langsung oleh perumus manhaj, **Ustadz Abdul Kholiq**, setelah melakukan riset mendalam terhadap naskah-naskah kitab turats klasik, sirah nabawiyah, dan pengalaman empiris pembinaan lembaga pendidikan Islam selama puluhan tahun.
+Buku **Pendidikan Karakter Nabawiyah** (*Magnum Opus* Metode PKN) merupakan karya monumental yang meletakkan landasan filosofis, teologis, dan metodologis pendidikan Islam berbasis fitrah dan sunnah Nabi Muhammad ﷺ. Buku ini ditulis langsung oleh perumus manhaj, **Ustadz Abdul Kholiq**, setelah melakukan riset mendalam terhadap naskah-naskah kitab turats klasik, sirah nabawiyah, dan pengalaman empiris pembinaan lembaga pendidikan Islam selama puluhan tahun.
 
 Buku ini menjadi rujukan utama bagi siapa saja yang ingin memahami mengapa pendidikan modern sering kali melahirkan anomali: anak berprestasi akademik tinggi namun rapuh mentalnya, cerdas logika namun kering adabnya, atau patuh di hadapan guru namun memberontak di belakangnya. Buku ini menawarkan jawaban komprehensif melalui pembedahan hakikat penciptaan manusia, dinamika struktur jiwa, serta tahapan usia pendidikan yang bersanad.
 
@@ -198,7 +198,7 @@ Secara sistematika naskah, buku ini disusun dalam 8 pokok bahasan strategis (Bab
 | **Ayah dan Bunda (Orang Tua)** | ⭐ **Wajib Mutlak** | Keinginan tulus bertaubat dari pola asuh keliru masa lalu. | Baca berurutan Bab 0, 1, 4, dan 5 bersama pasangan, diskusikan 1 studi kasus setiap pekan. |
 | **Kepala Sekolah / Mudir Pesantren** | ⭐ **Wajib Mutlak** | Pemahaman dasar manajemen kelembagaan Islam. | Fokus pada Bab 1, 2, 3, dan 6 untuk merombak visi kurikulum dan SOP pendisiplinan santri. |
 | **Guru Kelas / Musyrif Asrama** | ⭐ **Wajib** | Pengalaman berinteraksi langsung dengan santri harian. | Pelajari mendalam Bab 4 (Tiga Bahasa) dan Bab 7 (Recovery Karakter) sebagai pedoman teknis di lapangan. |
-| **Konselor / Guru BK** | 🔍 **Sangat Dianjurkan** | Dasar-dasar psikologi perkembangan anak. | Bedah Bab 2 (Trilogi Jiwa) dan Bab 7 untuk membangun instrumen observasi klinis-spiritual. |
+| **Konselor / Guru BK** | 🔍 **Sangat Dianjurkan** | Dasar-dasar psikologi perkembangan anak. | Bedah Bab 2 (Tiga Kondisi Jiwa) dan Bab 7 untuk membangun instrumen observasi klinis-spiritual. |
 
 ---
 
@@ -300,7 +300,7 @@ Secara sistematika naskah, buku ini disusun dalam 8 pokok bahasan strategis (Bab
 </div>
 
 ## Penautan Silang Konsep Terkait
-- [[PKN Blueprint Arsitektur Sistem]] — Arsitektur besar integrasi sistem manhaj PKN.
+- [[PKN Blueprint Arsitektur Sistem]] — Arsitektur besar integrasi sistem Metode PKN.
 - [[Insan]] — Hakikat penciptaan manusia dan kedudukan spiritualnya di alam semesta.
 - [[Fitrah (Karakter)]] — Definisi komprehensif fitrah sebagai cetak biru karakter nabawiyah.
 - [[Bersatunya Ruh dan Jasad Membentuk Jiwa]] — Kajian mendalam mengenai pertemuan unsur ruh dan fisik.

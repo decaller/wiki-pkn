@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Pendidikan karakter memupuk rasa takzim terhadap ilmu sejak dini agar santri merasakan manisnya belajar di bawah naungan rahmat.
 

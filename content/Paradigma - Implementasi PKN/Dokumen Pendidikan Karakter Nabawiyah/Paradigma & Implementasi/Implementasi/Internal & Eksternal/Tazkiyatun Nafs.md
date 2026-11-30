@@ -368,7 +368,7 @@ Penyucian jiwa pendidik dan anak (*maraji': Ihya Ulumiddin karya Al-Ghazali & Ma
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula
@@ -388,8 +388,8 @@ Penyucian jiwa pendidik dan anak (*maraji': Ihya Ulumiddin karya Al-Ghazali & Ma
 * [[dalil-tazkiyah-tahalli-shalat-malam-dan-penyucian-diri]] — QS. Al-Muzzammil: 1–6 (Qiyamullail Pendidik Menghadapi Tugas Berat).
 * [[dalil-tazkiyah-tahalli-istiqamah-amalan-harian]] — Hadits Kontinuitas & Keistiqamahan Amalan Harian.
 * [[dalil-tazkiyah-tahalli-keselamatan-hati-qalbun-salim]] — QS. Asy-Syu'ara: 88–89 (Puncak Penyucian Hati Qalbun Salim).
-* [[Master Katalog Dalil Al-Quran]] — Direktori tematik dalil naqli Al-Qur'an manhaj PKN.
-* [[Master Katalog Dalil Hadits dan Sunnah]] — Direktori tematik dalil naqli hadits nabawi manhaj PKN.
+* [[Master Katalog Dalil Al-Quran]] — Direktori tematik dalil naqli Al-Qur'an Metode PKN.
+* [[Master Katalog Dalil Hadits dan Sunnah]] — Direktori tematik dalil naqli hadits nabawi Metode PKN.
 
 ---
 

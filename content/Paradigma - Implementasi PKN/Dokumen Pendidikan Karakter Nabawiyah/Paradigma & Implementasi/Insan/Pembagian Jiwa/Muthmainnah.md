@@ -193,7 +193,7 @@ Nasihat ini tidak diberikan dalam suasana kelas formal yang kaku, melainkan di a
 
 ## Tautan Rujukan Terkait
 
-* [[Pembagian Jiwa]] — Induk pembahasan trilogi jiwa PKN.
+* [[Pembagian Jiwa]] — Induk pembahasan Tiga Kondisi Jiwa PKN.
 * [[Ammarah]] — Pondasi jasad yang harus ditundukkan.
 * [[Lawwamah]] — Nalar kritis yang menghantarkan menuju thuma'ninah.
 * [[Tangki Cinta]] — Wadah emosional pengasuhan pemenuh jiwa muthmainnah.
@@ -306,7 +306,7 @@ Nasihat ini tidak diberikan dalam suasana kelas formal yang kaku, melainkan di a
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

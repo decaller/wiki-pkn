@@ -112,7 +112,7 @@ Sementara itu, Imam Al-Ghazali dalam *Ihya Ulumiddin* menegaskan bahwa ilmu terb
 
 ---
 
-## 3. Lima Sumber Otoritatif Manhaj PKN
+## 3. Lima Sumber Otoritatif Metode PKN
 
 Bangunan keilmuan PKN tidak bersandar pada opini populer yang rapuh, melainkan disaring melalui 5 sumber otoritas yang kokoh:
 

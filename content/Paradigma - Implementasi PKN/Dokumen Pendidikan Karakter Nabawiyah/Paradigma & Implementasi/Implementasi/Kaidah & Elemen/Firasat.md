@@ -147,11 +147,11 @@ Imam Ibnul Qayyim Al-Jauziyyah rahimahullah dalam *Madarijus Salikin* membagi fi
 3. **Firasat Khilqiyah / Fisiognomi (الفِرَاسَةُ الخِلْقِيَّةُ):**
    Pengetahuan empiris untuk menyimpulkan watak dan tabiat batin seseorang dari struktur fisik lahiriah, proporsi anggota tubuh, gestur gerak, bentuk mata, dan nada suara. Ilmu ini dipelajari oleh para tabib klasik serta didalami oleh Imam Asy-Syafi'i rahimahullah dalam rihlah ilmiahnya ke Yaman.
 
-Dalam Manhaj PKN, pendidik memadukan kemurnian **Firasat Imaniyah** (kebersihan niat dan doa) dengan kecermatan **Firasat Khilqiyah** (observasi perilaku nyata santri).
+Dalam Metode PKN, pendidik memadukan kemurnian **Firasat Imaniyah** (kebersihan niat dan doa) dengan kecermatan **Firasat Khilqiyah** (observasi perilaku nyata santri).
 
 ---
 
-## 3. Tiga Dimensi Firasat Manhaj PKN
+## 3. Tiga Dimensi Firasat Metode PKN
 
 Berdasarkan kajian ceramah dan panduan kurikulum Ustadz Abdul Kholiq, instrumen firasat dalam PKN beroperasi pada **tiga dimensi utama**:
 
@@ -188,7 +188,7 @@ Pendidik membaca komposisi energi pendorong perilaku anak melalui perpaduan ting
   1. *Ekstrovert (Al-'Alāniyyah):* Energi terarah ke luar; aktif berbicara, ekspresif, terstimulasi oleh keramaian dan aksi lapangan.
   2. *Introvert (As-Sirr):* Energi terpusat ke dalam; tenang, mengamati sebelum bertindak, sensitif terhadap suasana batin, terstimulasi oleh keheningan.
 - **Enam Rumpun Bakat Induk Hasil Sintesis:**
-  - *Ego Tinggi + Ekstrovert* $\to$ **Rumpun Memerintah** (Kepemimpinan, Komando, Qiyadah).
+  - *Ego Tinggi + Ekstrovert* $\to$ **Rumpun Memengaruhi** (Kepemimpinan, Komando, Qiyadah).
   - *Ego Tinggi + Introvert* $\to$ **Rumpun Bekerja Keras** (Eksekusi Mandiri, Ketahanan Fisik, Ketelitian).
   - *Ego Sedang + Ekstrovert* $\to$ **Rumpun Bekerja Sama** (Sinergi, Kolaborasi, Negosiasi Sosial).
   - *Ego Sedang + Introvert* $\to$ **Rumpun Berpikir** (Riset, Perumusan Strategi, Ijtihad Konseptual).
@@ -279,7 +279,7 @@ Sejarah peradaban Islam dipenuhi teladan firasat yang akurat dalam membaca manus
 
 ## 8. Batasan Syar'i & Perlindungan Hak Jiwa Santri
 
-Manhaj PKN menetapkan rambu-rambu hukum syariat agar penggunaan firasat tidak tergelincir menjadi kemaksiatan batin:
+Metode PKN menetapkan rambu-rambu hukum syariat agar penggunaan firasat tidak tergelincir menjadi kemaksiatan batin:
 
 1. **Terikat Kaidah Niat (*Al-Umūru bi Maqāshidihā*):**
    Firasat wajib diniatkan semata untuk bimbingan kasih sayang (*tarbiyah*), pendidikan adab (*ta'dīb*), dan penyembuhan luka jiwa (*'ilāj*). Diharamkan menggunakan firasat untuk menjatuhkan vonis (*idānah*), pamer kesalehan spiritual (*'ujub*), atau melabeli santri dengan cap permanen.
@@ -391,7 +391,7 @@ Penerapan firasat wajib beradaptasi dengan tingkat kematangan fitrah santri:
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

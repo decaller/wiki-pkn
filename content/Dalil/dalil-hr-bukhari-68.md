@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Pedagogi PKN: nasihat diberikan secara proporsional dan situasional, memanfaatkan momentum alami (KBM Berbasis Peristiwa).
 

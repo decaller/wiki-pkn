@@ -100,8 +100,8 @@ Saya adalah seorang guru yang akan mengajar di sekolah/madrasah Islam berbasis f
 Data Pembelajaran:
 - Mata Pelajaran: {{MATA_PELAJARAN}}
 - Topik / Materi: {{TOPIK_MATERI}}
-- Fase Usia / Kelas: {{FASE_USIA}} (Pilihan: Thufulah 0-7 th / Tamyiz 7-10 th / Murahaqah 10 th-Baligh / Syabab)
-- Target Karakter TB-40: {{PILAR_TB40}} (Misal: Shidq, Ihsaan, Khidmah, Himmah, dll.)
+- Fase Usia / Kelas: {{FASE_USIA}} (Pilihan: Thufulah 0-7 th / Tamyiz 7-10 th / Murahaqah 10 th-Baligh / Syabab (Pasca-baligh))
+- Target Karakter TB-40: {{PILAR_TB40}} (Misal: Shidq, Ihsaan, Rahmah, Himmah, dll.)
 </context>
 
 <rules>

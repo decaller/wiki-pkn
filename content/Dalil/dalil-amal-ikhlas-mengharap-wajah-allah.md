@@ -38,7 +38,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Dalam PKN, ruhul mudarris berakar pada ketulusan niat. Pendidik menunaikan pengajaran sebagai ibadah dan amanah peradaban, bukan semata transaksi upah administratif.
 

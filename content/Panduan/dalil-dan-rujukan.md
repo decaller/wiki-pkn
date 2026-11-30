@@ -19,7 +19,7 @@ tags:
 
 ---
 
-## 🏛️ Epistemologi Rujukan Manhaj PKN
+## 🏛️ Epistemologi Rujukan Metode PKN
 
 Hierarki penerimaan ilmu dan penetapan kaidah dalam PKN tersusun secara berurutan:
 

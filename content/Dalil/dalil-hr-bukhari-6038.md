@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Hak anak pada masa pertumbuhan adalah belajar dari kesalahan tanpa dihantui caci maki. Mengurangi celaan verbal menjaga ketulusan jiwa anak.
 

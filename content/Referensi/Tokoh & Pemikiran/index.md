@@ -11,7 +11,7 @@ tags:
   - rujukan-ilmiah
 ---
 
-# Tokoh & Pemikiran Rujukan Manhaj PKN
+# Tokoh & Pemikiran Rujukan Metode PKN
 
 <div class="wiki-action-bar">
   <span class="wiki-action-item active">📖 Baca</span>
@@ -67,9 +67,9 @@ Halaman direktori ini merangkum khazanah pemikiran tokoh pendidikan Islam yang k
 
 ---
 
-## Integrasi Pemikiran dengan Manhaj PKN
+## Integrasi Pemikiran dengan Metode PKN
 
-Pemikiran para tokoh pendidikan Islam diserap ke dalam manhaj PKN melalui penyelarasan dengan fitrah nabawiyah:
+Pemikiran para tokoh pendidikan Islam diserap ke dalam Metode PKN melalui penyelarasan dengan fitrah nabawiyah:
 
 1. **Prioritas Ruhaniyah:** Memastikan bahwa niat ikhlas pendidik senantiasa mendahului penguasaan teknis metode ajar.
 2. **Koneksi Sebelum Koreksi:** Mengutamakan jalinan kasih sayang dan keteladanan sebelum menuntut hasil belajar dari santri.

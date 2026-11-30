@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Pendidik dan orang tua tidak membangun benteng keangkuhan formalistik di hadapan anak. Wibawa sejati lahir dari keteladanan dan kedekatan, bukan dari jarak feodal.
 

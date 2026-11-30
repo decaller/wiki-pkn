@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Anak sebelum baligh berada dalam fase pembiasaan dan latihan (tamrin), bukan penjatuhan vonis dosa atau hukuman pidana. Pendidik bersikap membina, bukan menghakimi.
 

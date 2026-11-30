@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Kaidah emas PKN: Teladan mendahului arahan (ibda' binafsik). Orang tua memperbaiki diri terlebih dahulu sebelum menuntut kesalehan anak.
 

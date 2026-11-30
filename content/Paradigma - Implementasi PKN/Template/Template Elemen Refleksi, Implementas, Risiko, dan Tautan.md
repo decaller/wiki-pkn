@@ -113,7 +113,7 @@ Gunakan blok ini untuk mendokumentasikan temuan nyata, studi kasus empiris, atau
 
 ### 2.1. Blok Callout Kontras "Kebiasaan Umum vs. Pendekatan PKN"
 
-Setiap artikel materi pokok wajib dilengkapi dengan callout tabel kontras dua kolom yang membandingkan secara tajam antara kekeliruan reaksi spontan yang lazim dilakukan masyarakat (🔴) dengan pendekatan adab Manhaj PKN (✅):
+Setiap artikel materi pokok wajib dilengkapi dengan callout tabel kontras dua kolom yang membandingkan secara tajam antara kekeliruan reaksi spontan yang lazim dilakukan masyarakat (🔴) dengan pendekatan adab Metode PKN (✅):
 
 > [!info] Refleksi Harian: Kebiasaan Umum vs. Pendekatan PKN
 > | 🔴 Yang Biasa Dilakukan Kebanyakan Orang | ✅ Pendekatan Manhaj PKN |
@@ -264,7 +264,7 @@ Berikut adalah contoh lengkap bagaimana ketiga komponen callout di atas disatuka
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

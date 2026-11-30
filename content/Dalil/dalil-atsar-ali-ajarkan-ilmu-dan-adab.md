@@ -37,7 +37,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Pendidikan keluarga mengintegrasikan dua pilar utama: ta'lim (transfer pengetahuan syariat) dan ta'dib (internalisasi adab dan karakter).
 

@@ -112,7 +112,7 @@ Kerap kali pesan parenting yang dikirimkan ke grup WhatsApp wali murid diabaikan
 
 ---
 
-### Kartu 01: Hakikat Insan — Jasad, Ruh, Akal, dan Trilogi Jiwa
+### Kartu 01: Hakikat Insan — Jasad, Ruh, Akal, dan Tiga Kondisi Jiwa
 
 <div style="border: 2px solid rgb(16, 185, 129); border-radius: 10px; padding: 1.25rem; background: var(--card-bg, rgb(249, 250, 251)); margin-bottom: 1.5rem;">
   <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
@@ -295,7 +295,7 @@ _Salam hangat dari kami, Pendidik Karakter Nabawiyah._
     <span style="font-size: 1.2rem; font-weight: 700; color: rgb(180, 83, 9);">🧭 KARTU 05: 4 KAIDAH IMPLEMENTASI</span>
     <span style="background: rgb(254, 243, 199); color: rgb(146, 64, 14); padding: 0.2rem 0.6rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600;">Kaidah Amal</span>
   </div>
-  <p><b>Intisari Manhaj:</b> Mendidik anak adalah maraton seumur hidup, bukan lari cepat sesaat. Untuk menjaga langkah pengasuhan agar tidak tersesat atau kelelahan di tengah jalan, manhaj PKN merumuskan [[4 Kaidah Implementasi]]: (1) Mulai dari diri sendiri, (2) Bertahap sesuai fitrah usia (*At-Tadarruj*), (3) Berkelanjutan tanpa henti (*Al-Istimrar*), dan (4) Bersinergi antara rumah dan madrasah (*At-Ta'awun*).</p>
+  <p><b>Intisari Manhaj:</b> Mendidik anak adalah maraton seumur hidup, bukan lari cepat sesaat. Untuk menjaga langkah pengasuhan agar tidak tersesat atau kelelahan di tengah jalan, Metode PKN merumuskan [[4 Kaidah Implementasi]]: (1) Mulai dari diri sendiri, (2) Bertahap sesuai fitrah usia (*At-Tadarruj*), (3) Berkelanjutan tanpa henti (*Al-Istimrar*), dan (4) Bersinergi antara rumah dan madrasah (*At-Ta'awun*).</p>
   <ul style="margin-left: 1.25rem; line-height: 1.6;">
     <li><b>Ibdak bi-nafsik:</b> Keteladanan orang tua adalah kurikulum pertama yang dibaca mata anak.</li>
     <li><b>At-Tadarruj:</b> Jangan menuntut buah dewasa pada pohon yang baru bertunas.</li>
@@ -483,7 +483,7 @@ _Salam hangat dari kami, Pendidik Karakter Nabawiyah._
     <span style="font-size: 1.2rem; font-weight: 700; color: rgb(185, 28, 28);">🛡️ KARTU 09: BATAS TOLERANSI & TA'DIB</span>
     <span style="background: rgb(254, 226, 226); color: rgb(153, 27, 27); padding: 0.2rem 0.6rem; border-radius: 9999px; font-size: 0.8rem; font-weight: 600;">Disiplin Fitrah</span>
   </div>
-  <p><b>Intisari Manhaj:</b> Kasih sayang bukan berarti serba membolehkan tanpa aturan. Manhaj PKN menegakkan [[Batas Toleransi]] (*Al-Hima*). Pada ranah kekhilafan teknis anak (piring jatuh tidak sengaja, nilai ujian turun), orang tua meluaskan pemaafan dan bimbingan lembut. Namun ketika **Batas Syariat Allah dilanggar** (meninggalkan shalat wajib, berdusta, berbuat zalim, mengambil hak orang lain), orang tua wajib berdiri tegak menegakkan *Ta'dib*—bukan dengan kemarahan emosional yang melukai fisik dan jiwa, melainkan dengan tindakan disiplin terukur yang memulihkan kehormatan adab anak (*Restorative Ta'dib*).</p>
+  <p><b>Intisari Manhaj:</b> Kasih sayang bukan berarti serba membolehkan tanpa aturan. Metode PKN menegakkan [[Batas Toleransi]] (*Al-Hima*). Pada ranah kekhilafan teknis anak (piring jatuh tidak sengaja, nilai ujian turun), orang tua meluaskan pemaafan dan bimbingan lembut. Namun ketika **Batas Syariat Allah dilanggar** (meninggalkan shalat wajib, berdusta, berbuat zalim, mengambil hak orang lain), orang tua wajib berdiri tegak menegakkan *Ta'dib*—bukan dengan kemarahan emosional yang melukai fisik dan jiwa, melainkan dengan tindakan disiplin terukur yang memulihkan kehormatan adab anak (*Restorative Ta'dib*).</p>
   <ul style="margin-left: 1.25rem; line-height: 1.6;">
     <li><b>Toleransi pada Kesalahan Teknis:</b> Kesalahan adalah sarana belajar; jangan marahi tumpahnya air.</li>
     <li><b>Tegas pada Batas Syariat:</b> Jangan berkompromi pada shalat dan kejujuran lisan.</li>

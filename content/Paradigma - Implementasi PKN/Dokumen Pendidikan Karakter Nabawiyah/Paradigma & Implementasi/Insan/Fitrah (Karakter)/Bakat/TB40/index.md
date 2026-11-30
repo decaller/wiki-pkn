@@ -121,7 +121,7 @@ Peta visual interaktif yang menggambarkan peran pembelajaran, gaya belajar Qur'a
 * [[16-qanaaah|16. Qanaa'ah (القَنَاعَة) - Kecukupan Jiwa & Rasa Syukur]]
 * [[17-shabr|17. Shabr (الصَّبْر) - Daya Tahan Tangguh Menghadapi Ujian]]
 
-### 4. Rumpun Memerintah
+### 4. Rumpun Memengaruhi
 * [[18-syajaaah|18. Syajaa’ah (الشَّجَاعَة) - Keberanian Membela Kebenaran]]
 * [[19-ghairah|19. Ghairah (الغَيْرَة) - Kepekaan Perlindungan Kehormatan]]
 * [[20-munaafasah|20. Munaafasah (المُنَافَسَة) - Semangat Berkompetisi Prestasi]]

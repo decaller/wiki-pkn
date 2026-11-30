@@ -25,7 +25,7 @@ tags:
   <a href="https://github.com/decaller/wiki-pkn/discussions" class="wiki-action-item" target="_blank" rel="noopener">💬 Diskusi</a>
   <a href="https://github.com/decaller/wiki-pkn/edit/main/content/Glosarium%20Istilah%20Karakter%20Nabawiyah.md" class="wiki-action-item" target="_blank" rel="noopener">✏️ Sunting</a>
   <a href="https://github.com/decaller/wiki-pkn/commits/main/content/Glosarium%20Istilah%20Karakter%20Nabawiyah.md" class="wiki-action-item" target="_blank" rel="noopener">📜 Riwayat</a>
-  <span class="wiki-action-meta">Otoritas: Tier 1 (Active Truth) • Kamus Kanonikal Manhaj PKN</span>
+  <span class="wiki-action-meta">Otoritas: Tier 1 (Active Truth) • Kamus Kanonikal Metode PKN</span>
 </div>
 
 <!-- ========================================================================== -->
@@ -33,7 +33,7 @@ tags:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Glosarium Manhaj PKN</div>
+  <div class="wiki-infobox-header">Glosarium Metode PKN</div>
   <div class="wiki-infobox-image">
     <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(30, 58, 138), rgb(13, 148, 136)); color: white; text-align: center; border-radius: 6px;">
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📖 QAMUS</div>
@@ -104,7 +104,7 @@ tags:
 
 Untuk menjaga orisinalitas manhaj dan kejelasan transmisi keilmuan, seluruh artikel dan komunikasi dalam Wiki PKN menerapkan kaidah purifikasi kosakata berikut:
 
-| Istilah Non-Sumber / Usang | Diksi Resmi Manhaj PKN | Alasan & Landasan Purifikasi |
+| Istilah Non-Sumber / Usang | Diksi Resmi Metode PKN | Alasan & Landasan Purifikasi |
 | :--- | :--- | :--- |
 | *Etape* (istilah serapan Prancis/balap sepeda) | **Fase** atau **Tahapan** | Kosakata asli yang dipakai Ustadz Abdul Kholiq dalam seluruh buku dan modul adalah *Fase* (misal: [[4 Fase Usia Nabawiyah]], *Fase Thufulah*, *Fase Tamyiz*). Kata *etape* tidak pernah dijumpai dalam naskah sumber. |
 | *Archetype* (istilah psikologi Jungian) | **Uswah Sahabat** / **Figur Teladan** | Karakter dan bakat Nabawiyah merujuk pada keteladanan nyata para sahabat Nabi ﷺ (*Ashabus Rasul*) sebagai *qudwah hasanah*, bukan arketipe mitologis fiktif. |
@@ -157,8 +157,8 @@ Untuk menjaga orisinalitas manhaj dan kejelasan transmisi keilmuan, seluruh arti
 ---
 
 ### F
-* <a id="f"></a>**Fase Perkembangan (مَرَاحِلُ التَّطَوُّرِ):** Pembagian tahapan usia tumbuh kembang anak berbasis petunjuk Rasulullah ﷺ. Dalam Manhaj PKN, terdiri dari **4 Fase Usia Nabawiyah**: [[Thufulah]] (0–7 tahun), [[Tamyiz]] (7–10 tahun), [[Murahaqah]] (10–15 tahun), dan [[Syabab]] (15+ tahun). *Catatan: Menggantikan istilah fase.*
-* **Fashaahah (فَصَاحَة):** Pilar bakat TB-40 ke-22 (rumpun Memerintah). Keterampilan orasi, kefasihan artikulasi lisan, dan kemampuan menyusun pesan yang memikat serta menggerakkan audiens ([[22-fashaahah]]).
+* <a id="f"></a>**Fase Perkembangan (مَرَاحِلُ التَّطَوُّرِ):** Pembagian tahapan usia tumbuh kembang anak berbasis petunjuk Rasulullah ﷺ. Dalam Metode PKN, terdiri dari **4 Fase Usia Nabawiyah**: [[Thufulah]] (0–7 tahun), [[Tamyiz]] (7–10 tahun), [[Murahaqah]] (10–15 tahun), dan [[Syabab]] (15+ tahun). *Catatan: Menggantikan istilah fase.*
+* **Fashaahah (فَصَاحَة):** Pilar bakat TB-40 ke-22 (rumpun Memengaruhi). Keterampilan orasi, kefasihan artikulasi lisan, dan kemampuan menyusun pesan yang memikat serta menggerakkan audiens ([[22-fashaahah]]).
 * **Firaasah (فِرَاسَة):** Pilar bakat TB-40 ke-07 (rumpun Berpikir). Ketajaman intuisi batiniah, kemampuan membaca motif tersembunyi manusia, dan kepekaan mendeteksi arah peristiwa sebelum tampak jelas di permukaan ([[07-firaasah]]).
 * **Fitrah (الْفِطْرَةُ):** Rancangan asal yang suci, lurus, dan sempurna yang Allah tanamkan pada setiap manusia saat diciptakan, mencakup fitrah keimanan, fitrah belajar, fitrah bakat, dan fitrah seksualitas (QS. Ar-Rum: 30) ([[Fitrah (Karakter)]]).
 
@@ -196,7 +196,7 @@ Untuk menjaga orisinalitas manhaj dan kejelasan transmisi keilmuan, seluruh arti
 ---
 
 ### K
-* <a id="k"></a>**Kaidah Emas Pengasuhan:** Empat prinsip implementasi Manhaj PKN:
+* <a id="k"></a>**Kaidah Emas Pengasuhan:** Empat prinsip implementasi Metode PKN:
   1. *Perbaiki diri sebelum menuntut anak (Ibda' binafsik).*
   2. *Koneksi sebelum koreksi (Penuhi tangki cinta).*
   3. *Kuatkan kelebihan bakat, kelemahan akan terangkat secara alami.*
@@ -226,10 +226,10 @@ Untuk menjaga orisinalitas manhaj dan kejelasan transmisi keilmuan, seluruh arti
 ---
 
 ### N
-* <a id="n"></a>**Nashiihah (نَصِيحَة):** Pilar bakat TB-40 ke-21 (rumpun Memerintah). Ketulusan hati dalam menginginkan kebaikan bagi orang lain, keberanian menyampaikan kebenaran dengan bijak, dan kepedulian mengarahkan sesama ke jalan yang lurus ([[21-nashiihah]]).
+* <a id="n"></a>**Nashiihah (نَصِيحَة):** Pilar bakat TB-40 ke-21 (rumpun Memengaruhi). Ketulusan hati dalam menginginkan kebaikan bagi orang lain, keberanian menyampaikan kebenaran dengan bijak, dan kepedulian mengarahkan sesama ke jalan yang lurus ([[21-nashiihah]]).
 * **Nasyaath (نَشَاط):** Pilar bakat TB-40 ke-06 (rumpun Bekerja Keras). Vitalitas fisik, kegesitan gerak, energi aktif yang tak kenal lelah, dan kegairahan tinggi dalam menuntaskan aktivitas lapangan ([[06-nasyaath]]).
 * **Nubl (نُبْل):** Pilar bakat TB-40 ke-08 (rumpun Berperasaan). Keanggunan budi pekerti, kemuliaan perangai, kedermawanan moral, dan wibawa ksatria yang disegani ([[08-nubl]]).
-* **Nushrah (نُصْرَة):** Pilar bakat TB-40 ke-23 (rumpun Memerintah). Jiwa pembelaan, keberpihakan tegas untuk menolong kaum yang lemah, terzalimi, atau teraniaya ([[23-nushrah]]).
+* **Nushrah (نُصْرَة):** Pilar bakat TB-40 ke-23 (rumpun Memengaruhi). Jiwa pembelaan, keberpihakan tegas untuk menolong kaum yang lemah, terzalimi, atau teraniaya ([[23-nushrah]]).
 
 ---
 
@@ -273,7 +273,7 @@ Untuk menjaga orisinalitas manhaj dan kejelasan transmisi keilmuan, seluruh arti
 * **Ta'alluf (تَأَلُّف):** Tangga kedua kurikulum belajar alamiah PKN (usia 7–10 tahun). Pengikatan rasa cinta batin (*mahabbah*), ketakjuban tauhid kepada Allah, dan keteraturan nalar adab sebelum pembebanan karya formal ([[Prinsip Tadarruj]]).
 * **Ta'rif (تَعْرِيف):** Tangga pertama kurikulum belajar alamiah PKN (usia 0–7 tahun). Eksplorasi langsung dunia indrawi yang kaya sensomotorik di alam terbuka tanpa hafalan definisi abstrak atau drill lembar kerja ([[Prinsip Tadarruj]]).
 * **Tamkin (تَمْكِين):** Tangga ketiga kurikulum belajar alamiah PKN (usia 10–14 tahun ke atas). Pengokohan karya nyata berbasis 6 bakat terkuat santri (Rukun 3A), pemagangan sosial, dan kontribusi nyata bagi peradaban ([[Prinsip Tadarruj]]).
-* **Tadarruj (تَدَرُّج):** Sunnatullah pentahapan alami dalam Manhaj PKN yang menghormati ritme kematangan biologis dan fitrah anak melintasi 4 dimensi hierarkis: 4 fase usia, kurikulum 3T, disiplin ta'dib bertahap, dan transformasi kelembagaan ([[Prinsip Tadarruj]]).
+* **Tadarruj (تَدَرُّج):** Sunnatullah pentahapan alami dalam Metode PKN yang menghormati ritme kematangan biologis dan fitrah anak melintasi 4 dimensi hierarkis: 4 fase usia, kurikulum 3T, disiplin ta'dib bertahap, dan transformasi kelembagaan ([[Prinsip Tadarruj]]).
 * **Tafsir Bakat 40 (TB-40):** Taksonomi 40 potensi karakteristik kepribadian nabawiyah yang disarikan dari Al-Qur'an, Sunnah, dan biografi para sahabat Nabi ﷺ, dirancang untuk memetakan arah karya peradaban santri ([[Bakat]]).
 * **Tamyiz (تَمْيِيز):** Fase kedua usia nabawiyah (usia 7–10 tahun). Gerbang melek nalar dan pembiasaan shalat (*amr* ~5.000 kali pengulangan) melalui dialog persuasif [[Bahasa Lisan]] tanpa ancaman pukulan ([[Tamyiz]]).
 * **Tangki Cinta:** Metafora ruang kebutuhan emosional dasar anak akan rasa aman, penerimaan utuh, dan kasih sayang yang wajib diisi penuh oleh kedua orang tua terutama pada fase usia 0–7 tahun ([[Tangki Cinta]]).
@@ -353,7 +353,7 @@ Untuk menjaga orisinalitas manhaj dan kejelasan transmisi keilmuan, seluruh arti
 
 ## Takhrij & Referensi Literatur
 
-1. **Buku Rujukan Utama Manhaj PKN (Karya Ustadz Abdul Kholiq):**
+1. **Buku Rujukan Utama Metode PKN (Karya Ustadz Abdul Kholiq):**
    - *Pendidikan Karakter Nabawiyah:* Epistemologi Insan, Ruh, Jasad, Nafs, dan Kerangka Fitrah.
    - *Tafsir Bakat (Buku Utama):* Bab 12 (Taksonomi Lengkap 40 Pilar Bakat Nabawiyah TB-40).
    - *Menumbuhkan Kesadaran Beramal:* Hakikat Kepatuhan Nurani vs Kepatuhan Semu.

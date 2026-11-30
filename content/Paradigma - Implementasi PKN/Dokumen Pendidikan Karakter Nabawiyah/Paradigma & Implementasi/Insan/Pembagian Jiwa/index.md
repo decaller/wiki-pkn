@@ -76,7 +76,7 @@ tags:
 # Pembagian Jiwa dalam Pendidikan Karakter Nabawiyah
 
 
-Dalam konsepsi Pendidikan Karakter Nabawiyah (PKN), jiwa manusia (*an-nafs*) bukanlah entitas statis yang kaku, melainkan medan gerak dinamis yang senantiasa berfluktuasi antara tarikan luhur malaikat (*lammatul malak*) dan bisikan nista setan (*lammatus syaithan*). Al-Qur'an Al-Karim secara eksplisit memetakan dinamika psikologis manusia ke dalam **Trilogi Jiwa**: **Nafsul Ammarah**, **Nafsul Lawwamah**, dan **Nafsul Muthmainnah**.
+Dalam konsepsi Pendidikan Karakter Nabawiyah (PKN), jiwa manusia (*an-nafs*) bukanlah entitas statis yang kaku, melainkan medan gerak dinamis yang senantiasa berfluktuasi antara tarikan luhur malaikat (*lammatul malak*) dan bisikan nista setan (*lammatus syaithan*). Al-Qur'an Al-Karim secara eksplisit memetakan dinamika psikologis manusia ke dalam **Tiga Kondisi Jiwa**: **Nafsul Ammarah**, **Nafsul Lawwamah**, dan **Nafsul Muthmainnah**.
 
 Ketiga istilah ini bukanlah tiga jiwa yang terpisah di dalam satu tubuh, melainkan **tiga keadaan/fase kualitas (*ahwal*)** yang silih berganti menguasai satu jiwa yang sama. Sasaran agung dari tarbiyah nabawiyah adalah membimbing anak melalui proses penyucian bertahap (*tazkiyatun nafs*), mentransformasi dominasi dorongan liar jasad (*Ammarah*) menuju kesadaran nalar moral yang kritis (*Lawwamah*), hingga akhirnya mencapai ketenangan spiritual yang kokoh (*Muthmainnah*).
 
@@ -324,7 +324,7 @@ Sebagai panduan harian di rumah dan madrasah, berikut tabel observasi untuk meng
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

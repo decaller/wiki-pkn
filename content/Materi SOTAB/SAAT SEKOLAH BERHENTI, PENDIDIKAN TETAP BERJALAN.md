@@ -164,20 +164,6 @@ Join Whatsapp Grup
 
 ---
 
-## Panduan Solusi Kuratif Nabawiyah (Protokol EMISOL)
-
-1. **Empati (Al-Fahm bil Mahabbah):** Dengarkan perasaan anak tanpa tergesa-gesa memotong, menyalahkan, atau menasihati saat emosinya meluap.
-2. **Imajinasi Positif (Husnuzhan & Ru'yah Mustaqbal):** Bangun kembali gambaran diri mulia anak bahwa ia adalah benih unggul fitrah yang dicintai Allah.
-3. **Solusi Bersama (Asy-Syura wal 'Ilaj):** Rumuskan kesepakatan adab dan konsekuensi logis yang disepakati bersama tanpa paksaan tirani.
-
-### Pertanyaan Muhasabah untuk Ayah & Bunda
-* *Apakah hari ini saya mendidik anak dengan Bahasa Hati, atau sekadar melampiaskan kelelahan emosi saya?*
-* *Sudahkah saya menatap matanya dengan kasih sayang sebelum menuntut ia menuruti perintah saya?*
-
-### Aksi Cepat (*Quick Win*) Hari Ini
-* **Lakukan Sekarang:** Temui anak, peluk pundaknya dengan lembut, dan katakan: *"Ayah/Bunda menyayangimu karena Allah, Nak. Maafkan jika ada perkataan Ayah/Bunda yang sempat melukai hatimu."*
-
-
 ---
 
 <!-- ========================================================================== -->

@@ -177,7 +177,7 @@ Setelah mengisi ke-40 butir pernyataan di atas, rekapitulasi nilai skor Anda (sk
 | 5 | **‘Aziimah / العَزِيمَة (bertekad kuat)** | [[05-aziimah|05. ‘Aziimah]] | Butir 4 | ... |
 | 6 | **Nasyaath / النَّشَاط (bersemangat)** | [[06-nasyaath|06. Nasyaath]] | Butir 25 | ... |
 
-#### 2. Rumpun Memerintah / Mempengaruhi (Ekstrovert — Jasad/Sosial)
+#### 2. Rumpun Memengaruhi / Mempengaruhi (Ekstrovert — Jasad/Sosial)
 *Ciri utama: Memimpin, berani mengambil risiko, mengarahkan orang lain, vokal, membela kebenaran, dan dermawan berkorban.*
 
 | No | Nama Bakat (Arab & Latin) | Artikel Rujukan | No Butir Kuisioner | Skor Anda (1–5) |
@@ -444,7 +444,7 @@ Dalam kaidah PKN, **bakat rendah bukanlah aib atau kebodohan**, melainkan penunj
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

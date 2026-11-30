@@ -224,7 +224,7 @@ Anak usia 0–7 tahun tidak belajar melalui ceramah panjang, teks hafalan, atau 
 * **Apa yang Dirasakan:** Dekapan hangat, penerimaan tanpa syarat, sentuhan kasih, dan rasa aman di lingkungan keluarga.
 
 ### C. Tiga Tipe Kepribadian Anak Usia Dini
-Sejak belia, potensi fitrah anak telah memperlihatkan kecenderungan unik yang bersumber dari trilogi jiwa:
+Sejak belia, potensi fitrah anak telah memperlihatkan kecenderungan unik yang bersumber dari Tiga Kondisi Jiwa:
 * **Tipe Perasa (Rasa):** Dominan pada kepekaan batin, mudah tersentuh, membutuhkan limpahan afirmasi kasih sayang dan pelukan lembut.
 * **Tipe Pemikir (Cipta):** Gemar mengamati detail, banyak bertanya rasa ingin tahu tentang ciptaan Allah, senang membongkar-pasang benda.
 * **Tipe Bergerak (Karsa):** Penuh energi motorik, gesit berlari, tidak betah diam terlalu lama, menyerap ilmu paling efektif saat bergerak aktif di alam terbuka.
@@ -381,7 +381,7 @@ Slide kurikulum resmi *Mendidik Sesuai Fase Perkembangan Anak (Slide 115)* merum
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

@@ -50,7 +50,7 @@ Ke-40 pilar bakat nabawiyah dikelompokkan ke dalam 6 rumpun fungsional:
 | **Berperasaan** | Kelembutan empati, kepekaan batin, sensitivitas rasa keadilan dan keindahan. | Rifq (Kelembutan), Syaja'ah (Keberanian Batin) | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Bakat/Berperasaan\|Rumpun Berperasaan]] |
 | **Berpikir** | Nalar analitis, kedalaman riset, perancangan strategis, dan tadabbur hikmah. | Fithnah (Kecerdasan Tajam), Bashirah (Wawasan Batin) | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Bakat/Berpikir\|Rumpun Berpikir]] |
 | **Melayani** | Keramahan dalam memudahkan urusan orang lain, ketulusan khidmah sesama mukmin. | Khidmah (Pelayanan), Itsar (Mendahulukan Orang Lain) | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Bakat/Melayani\|Rumpun Melayani]] |
-| **Memerintah** | Kepemimpinan wibawa, ketegasan mengambil keputusan, kemampuan menggerakkan umat. | Qiyadah (Kepemimpinan), Hazm (Ketegasan Kebijakan) | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Bakat/Memerintah\|Rumpun Memerintah]] |
+| **Memengaruhi** | Kepemimpinan wibawa, ketegasan mengambil keputusan, kemampuan menggerakkan umat. | Qiyadah (Kepemimpinan), Hazm (Ketegasan Kebijakan) | [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Bakat/Memerintah\|Rumpun Memerintah]] |
 
 ---
 
@@ -76,7 +76,7 @@ Untuk mengenali bakat anak atau santri di lingkungan keluarga dan sekolah:
 
 * 🎓 **Tutorial:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Bakat/Panduan Asesmen dan Observasi TB40|Panduan Memulai Observasi Bakat Anak di Rumah]]
 * 🛠️ **How-To:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Bakat/Kuisioner Asesmen 40 Bakat Nabawiyah|Mengisi Lembar Kuisioner Asesmen 40 Bakat]]
-* 💡 **Explanation:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Bakat/Memerintah|Penjelasan Filosofis Rumpun Memerintah dan Kepemimpinan]]
+* 💡 **Explanation:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Bakat/Memerintah|Penjelasan Filosofis Rumpun Memengaruhi dan Kepemimpinan]]
 * 📖 **Reference:** [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Bakat/TB40/index|Daftar Takrif Resmi 40 Bakat Nabawiyah]]
 
 ---

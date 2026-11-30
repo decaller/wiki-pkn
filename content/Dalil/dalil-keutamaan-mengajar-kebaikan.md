@@ -38,7 +38,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Profesi pendidik karakter nabawiyah memiliki derajat kemuliaan peradaban tertinggi. Mengajar adab dan tauhid adalah warisan para nabi.
 

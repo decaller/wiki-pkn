@@ -119,7 +119,7 @@ Peta visual interaktif yang menggambarkan arsitektur implementasi, 4 kaidah emas
 
 Dalam paradigma Pendidikan Karakter Nabawiyah, kurikulum bukan semata berkas teks administratif yang disimpan di lemari kantor sekolah. Kurikulum sejati adalah **kehidupan itu sendiri (*manhaj al-hayah*)**, di mana keteladanan pendidik, kebiasaan harian warga sekolah, dan interaksi kasih sayang antar-insan menjadi instrumen utama tarbiyah.
 
-Untuk menjembatani jurang pemisah antara idealisme konsep fitrah nabawiyah dengan realitas empiris di ruang kelas dan asrama, Manhaj PKN merancang ekosistem program pembinaan yang berkesinambungan bagi seluruh komponen peradaban:
+Untuk menjembatani jurang pemisah antara idealisme konsep fitrah nabawiyah dengan realitas empiris di ruang kelas dan asrama, Metode PKN merancang ekosistem program pembinaan yang berkesinambungan bagi seluruh komponen peradaban:
 1. **Pendidik & Guru:** Dibina melalui **Akademi Guru (AKG)** agar terjadi mutasi paradigma dari sekadar pengajar materi akademis (*transfer of knowledge*) menjadi penumbuh fitrah dan teladan adab (*living curriculum*).
 2. **Pengelola & Pimpinan Sekolah:** Dikonsolidasikan melalui **Panduan Implementasi Standar (PIS)** dan **Temu Diskusi Lembaga (TDK)** agar tata kelola yayasan, kebijakan asrama, dan kultur kelembagaan tegak di atas prinsip keadilan dan fitrah.
 3. **Anak Didik & Pemuda:** Ditempa secara terprogram melalui **Talent Camp (TC)** dan **Pembelajaran Mandiri Aplikatif** guna menguji ketangguhan fisik, kematangan jiwa, kemandirian hidup, serta pemetaan 40 bakat fitrah nabawiyah.
@@ -199,7 +199,7 @@ Banyak sekolah mengalami kegagalan penerapan karakter nabawiyah bukan karena gur
 Untuk mengatasi paradoks kelembagaan ini, diselenggarakan lokakarya eksekutif **Panduan Implementasi Standar (PIS)**.
 
 ### A. 8 Pilar Standar Mutu Kelembagaan PKN
-Program PIS menuntun yayasan dan jajaran direksi sekolah untuk menyesuaikan seluruh instrumen kelembagaan dengan **Standar 11/2024 Manhaj PKN**:
+Program PIS menuntun yayasan dan jajaran direksi sekolah untuk menyesuaikan seluruh instrumen kelembagaan dengan **Standar 11/2024 Metode PKN**:
 1. **Standar Visi & Kepemimpinan:** Menggeser tolok ukur sukses sekolah dari jumlah piala/akademis semata menjadi kematangan adab, kemandirian akil baligh, dan kecintaan anak pada syariat.
 2. **Standar Pengelolaan Guru & SDM:** Rekrutmen yang menitikberatkan keshalihan kepribadian, kelapangan dada, dan komitmen keteladanan sebelum menguji kompetensi ijazah linier.
 3. **Standar Tata Kelola Asrama (Boarding Ecosystem):** Menghapuskan tradisi feodalisme senioritas dan perpeloncoan; menggantinya dengan sistem persaudaraan Anshar-Muhajirin.
@@ -277,7 +277,7 @@ Dalam sejarah Islam, Usamah bin Zaid memimpin pasukan perang di usia 17 tahun, M
 
 ## 6. Workshop Sekolah Tanpa OB: Revolusi Kemandirian & Tawadhu' Institusional
 
-Salah satu inovasi kultural paling fenomenal dalam jaringan sekolah berbasis Manhaj PKN (dipelopori oleh program **SOTAB - Sekolah Tanpa OB / Sekolah Karakter Bebas Sampah**) adalah penghapusan jabatan *Office Boy* (OB) konvensional untuk tugas kebersihan harian santri.
+Salah satu inovasi kultural paling fenomenal dalam jaringan sekolah berbasis Metode PKN (dipelopori oleh program **SOTAB - Sekolah Tanpa OB / Sekolah Karakter Bebas Sampah**) adalah penghapusan jabatan *Office Boy* (OB) konvensional untuk tugas kebersihan harian santri.
 
 ### A. Filosofi di Balik "Sekolah Tanpa OB"
 Di banyak institusi sekolah modern yang berbiaya mahal, anak-anak terbiasa membuang sampah sembarangan atau meninggalkan piring kotor di meja makan dengan asumsi: *"Saya sudah bayar SPP mahal, biarkan tukang kebun/OB yang membersihkan!"*
@@ -305,7 +305,7 @@ Rasulullah ﷺ adalah manusia termulia di muka bumi, namun beliau tidak pernah g
 
 ## 7. Inspirasi Pembelajaran Aplikatif & Coaching Khusus
 
-Selain kegiatan berkala di atas, Manhaj PKN menggerakkan ragam program pembelajaran kontekstual di berbagai cabang sekolah dan komunitas:
+Selain kegiatan berkala di atas, Metode PKN menggerakkan ragam program pembelajaran kontekstual di berbagai cabang sekolah dan komunitas:
 
 ### A. Laboratorium Agribisnis Santri (*Ihya'ul Mawat*)
 - Mengajak santri mengolah lahan tidur di sekitar pesantren menjadi kebun sayur organik, tambak lele, dan pembibitan pohon buah.
@@ -363,7 +363,7 @@ Berikut adalah ikhtisar komprehensif seluruh program resmi yang diselenggarakan 
 
 ## 10. Rujukan Resmi & Tautan Terkait
 
-- **Portal Resmi Manhaj PKN:** [karakternabawiyah.com](https://karakternabawiyah.com/)
+- **Portal Resmi Metode PKN:** [karakternabawiyah.com](https://karakternabawiyah.com/)
 - **Katalog Buku & Modul Acuan:**
   - [[Referensi Tambahan Buku Cetak|Katalog 8 Buku Rujukan Utama PKN & SOTAB]]
   - [Buku Panduan Implementasi Standar (PIS)](https://karakternabawiyah.com/panduan-implementasi-standar/)
@@ -433,7 +433,7 @@ Berikut adalah ikhtisar komprehensif seluruh program resmi yang diselenggarakan 
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

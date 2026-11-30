@@ -19,7 +19,7 @@ tags:
 ---
 
 ![[assets/banners/banner_katalog_quran.webp]]
-*Gambar: Khazanah Pustaka Rujukan Utama, Buku Resmi Manhaj PKN, dan Literatur Turats Klasik*
+*Gambar: Khazanah Pustaka Rujukan Utama, Buku Resmi Metode PKN, dan Literatur Turats Klasik*
 
 > [!info] Landasan Rujukan Utama Manhaj PKN & SOTAB
 > Seluruh rekonstruksi konseptual, panduan pedagogis, rubrik observasi bakat, dan instrumen kurikulum dalam Wiki PKN berakar secara kokoh pada **delapan buku rujukan utama** yang disusun oleh perumus manhaj, **Ustadz Abdul Kholiq**, bersama jejaring lembaga **Pendidikan Karakter Nabawiyah (PKN)** dan **SOTAB HEBAT (Sekolah Orang Tua Ayah Bunda Hebat)**.  
@@ -38,7 +38,7 @@ Untuk mendapatkan pemahaman yang utuh, mendalam, dan bersanad mengenai implement
 
 | No | Judul Buku & Tautan Ulasan Ensiklopedis | Penulis / Penerbit | Domain & Fokus Manhaj | Relevansi Artikel Wiki |
 | :---: | :--- | :--- | :--- | :--- |
-| **1** | [[Review Buku Pendidikan Karakter Nabawiyah|📖 Buku Pendidikan Karakter Nabawiyah]] | Ustadz Abdul Kholiq / PKN | Pondasi Epistemologi, Hakikat Insan, Trilogi Jiwa & Roadmap Fitrah | [[PKN Blueprint Arsitektur Sistem]], [[Insan]], [[Fitrah (Karakter)]] |
+| **1** | [[Review Buku Pendidikan Karakter Nabawiyah|📖 Buku Pendidikan Karakter Nabawiyah]] | Ustadz Abdul Kholiq / PKN | Pondasi Epistemologi, Hakikat Insan, Tiga Kondisi Jiwa & Roadmap Fitrah | [[PKN Blueprint Arsitektur Sistem]], [[Insan]], [[Fitrah (Karakter)]] |
 | **2** | [[Review Buku Tafsir Bakat|🎯 Buku Tafsir Bakat]] | Ustadz Abdul Kholiq / PKN | Taksonomi 40 Pilar Bakat Nabawiyah (TB40), Rukun 3A & Uswah Sahabat | [[Bakat]], [[Panduan Asesmen dan Observasi TB40]], [[Bekerja Keras]] |
 | **3** | [[Review Buku Recovery Berbasis Fitrah|🌱 Buku Recovery Berbasis Fitrah]] | Ustadz Abdul Kholiq / PKN | Terapi Batin, Pemulihan Luka & Hutang Pengasuhan, Metodologi Tadarruj | [[Recovery]], [[Luka dan Hutang Pengasuhan]], [[Bahasa Hati]] |
 | **4** | [[Review Buku Kurikulum Sekolah Karakter Islam|🏫 Buku Kurikulum Sekolah Karakter Islam]] | Ustadz Abdul Kholiq / PKN | Integrasi Kurikulum Berbasis Peristiwa, Desain RPP, Proyek Adab Sekolah | [[Kurikulum Kemandirian Berbasis Maqashid Syariah]], [[Panduan RPP dan Observasi Lapangan]] |
@@ -56,7 +56,7 @@ Untuk mendapatkan pemahaman yang utuh, mendalam, dan bersanad mengenai implement
 * **Penulis:** Ustadz Abdul Kholiq  
 * **Penerbit / Portal Resmi:** [karakternabawiyah.com/buku-pendidikan-karakter-nabawiyah](https://karakternabawiyah.com/buku-pendidikan-karakter-nabawiyah/)  
 * **Intisari & Ruang Lingkup:**  
-  Merupakan kitab rujukan induk (*magnum opus*) yang membedah cetak biru epistemologi Pendidikan Karakter Nabawiyah. Buku ini menjelaskan bagaimana ruh dan jasad bersatu membentuk jiwa (*nafs*), dinamika trilogi jiwa (*Ammarah*, *Lawwamah*, dan *Muthmainnah*), serta memetakan empat tahapan fitrah anak sejak dalam kandungan hingga mencapai gerbang aqil baligh mandiri (*Syabab*). Menjadi bacaan wajib bagi pendidik dan perumus kurikulum lembaga Islam.
+  Merupakan kitab rujukan induk (*magnum opus*) yang membedah cetak biru epistemologi Pendidikan Karakter Nabawiyah. Buku ini menjelaskan bagaimana ruh dan jasad bersatu membentuk jiwa (*nafs*), dinamika Tiga Kondisi Jiwa (*Ammarah*, *Lawwamah*, dan *Muthmainnah*), serta memetakan empat tahapan fitrah anak sejak dalam kandungan hingga mencapai gerbang aqil baligh mandiri (*Syabab*). Menjadi bacaan wajib bagi pendidik dan perumus kurikulum lembaga Islam.
 * **Topik Kunci Terkait di Wiki:** [[Bersatunya Ruh dan Jasad Membentuk Jiwa]], [[Pembagian Jiwa]], [[Fitrah (Karakter)]], [[Tujuan Hidup Manusia]].
 
 ---
@@ -98,7 +98,7 @@ Untuk mendapatkan pemahaman yang utuh, mendalam, dan bersanad mengenai implement
 * **Penulis:** Ustadz Abdul Kholiq  
 * **Penerbit / Portal Resmi:** [karakternabawiyah.com/buku-menumbuhkan-kesadaran-beramal](https://karakternabawiyah.com/buku-menumbuhkan-kesadaran-beramal/)  
 * **Intisari & Ruang Lingkup:**  
-  Menegaskan tujuan tertinggi manhaj PKN: **membangun kesadaran batin, bukan kepatuhan semu**. Buku ini membedah fenomena kemunafikan perilaku anak yang patuh hanya karena takut hukuman (*punishment*) atau mengejar imbalan (*reward*). Diuraikan rantai kausalitas lima tingkat beramal, kedudukan ibadah shalat sebagai barometer kedewasaan fitrah, serta teknik keteladanan orang tua (*qudwah hasanah*) yang menyalakan nurani anak secara sukarela.
+  Menegaskan tujuan tertinggi Metode PKN: **membangun kesadaran batin, bukan kepatuhan semu**. Buku ini membedah fenomena kemunafikan perilaku anak yang patuh hanya karena takut hukuman (*punishment*) atau mengejar imbalan (*reward*). Diuraikan rantai kausalitas lima tingkat beramal, kedudukan ibadah shalat sebagai barometer kedewasaan fitrah, serta teknik keteladanan orang tua (*qudwah hasanah*) yang menyalakan nurani anak secara sukarela.
 * **Topik Kunci Terkait di Wiki:** [[index|Ringkasan Eksekutif TL;DR]], [[Tamyiz]], [[Disiplin Positif PKN]], [[Hak dan Kewajiban]].
 
 ---
@@ -135,7 +135,7 @@ Untuk mendapatkan pemahaman yang utuh, mendalam, dan bersanad mengenai implement
 
 ## 🏛️ 3. Khazanah Kitab Turats Klasik Pendukung
 
-Selain 8 buku rujukan utama di atas, Manhaj PKN berakar pada kitab-kitab induk ulama salafush shalih yang membedah fiqih pengasuhan, penyucian jiwa, dan adab thalabul ilmi:
+Selain 8 buku rujukan utama di atas, Metode PKN berakar pada kitab-kitab induk ulama salafush shalih yang membedah fiqih pengasuhan, penyucian jiwa, dan adab thalabul ilmi:
 
 1. **Tuhfatul Maudud bi Ahkamil Maulud** — *Al-Imam Ibnul Qayyim Al-Jauziyyah*  
    *Fokus:* Fiqih hadhanah komprehensif, aqiqah, penamaan mulia, perlindungan fitrah dari godaan setan, serta adab menyusui dan pertumbuhan fisik-ruhani.

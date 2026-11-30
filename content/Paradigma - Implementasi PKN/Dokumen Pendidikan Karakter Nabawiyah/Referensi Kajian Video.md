@@ -78,7 +78,7 @@ Orang tua dan pendidik dapat langsung mengklik tautan bab untuk menyaksikan penj
 
 ---
 
-## 1. Fondasi Fitrah, Insan, & Trilogi Jiwa
+## 1. Fondasi Fitrah, Insan, & Tiga Kondisi Jiwa
 
 ### Konsep Dasar Fitrah & Egosentris Anak
 
@@ -104,7 +104,7 @@ Penjelasan mengenai struktur fitrah, penuntasan egosentris di usia dini (0–7 t
   - *Ringkasan:* Laporan anak kurang beradab bisa karena egosentris belum tuntas atau keunikan anak belum diapresiasi guru.
   - *Video Sumber:* Ceramah Parenting (ygqOV6pPFW8)
 
-### Trilogi Jiwa & Hakikat Insan
+### Tiga Kondisi Jiwa & Hakikat Insan
 
 Pembagian jiwa (Ammarah, Lawwamah, Muthmainnah) serta interaksi jasad dan ruh.
 
@@ -476,7 +476,7 @@ Menegakkan keadilan dan mendamaikan anak-anak di rumah.
 ---
 
 <!-- ========================================================================== -->
-<!-- ZONA 4: FOOTNOTES, CATATAN TAKHRIJ & EDITORIAL METADATA                     -->
+<!-- ZONA 4: FOOTNOTES, CATATAN SUMBER & EDITORIAL METADATA                     -->
 <!-- ========================================================================== -->
 
 ## Lihat Pula

@@ -344,7 +344,7 @@ Transkrip belum tersedia.
 <!-- ========================================================================== -->
 
 ## Lihat Pula
-* [[Kajian Video]] — Direktori lengkap video ceramah parenting dan manhaj PKN.
+* [[Kajian Video]] — Direktori lengkap video ceramah parenting dan Metode PKN.
 * [[Materi SOTAB]] — Rangkuman artikel tematik buletin SOTAB HEBAT.
 * [[Pendidikan Karakter Nabawiyah]] — Landasan filosofis dan manhaj tarbiyah fitrah.
 

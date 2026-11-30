@@ -855,7 +855,7 @@ Katalog ini memetakan nas menurut tema Wiki PKN; isinya mencakup ayat, hadits, d
 
 ## Indeks Lengkap Ensiklopedia Dalil Nabawiyah
 
-Daftar lengkap seluruh 84 artikel dalil naqli syar'i dan takhrij manhaj PKN:
+Daftar lengkap seluruh 84 artikel dalil naqli syar'i dan takhrij Metode PKN:
 
 - [[dalil-adab-makan-sammi-wa-kul-biyaminik]]
 - [[dalil-amal-jariyah-anak-shalih-mendoakan]]

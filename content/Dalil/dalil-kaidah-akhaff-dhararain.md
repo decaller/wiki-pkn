@@ -36,7 +36,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Aplikasi PKN: dalam situasi dilematis sekolah/keluarga, utamakan keselamatan aqidah dan jiwa anak di atas kerugian administratif duniawi.
 

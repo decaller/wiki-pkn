@@ -133,7 +133,7 @@ Setiap artikel materi wajib mengikuti urutan baku penempatan elemen demi penyera
 <!-- START_OFFICE_PPTX_EMBED -->` s/d `<!-- END_OFFICE_PPTX_EMBED -->`). Pemutar iframe tidak boleh disisipkan di tengah atau atas agar pembacaan teks nyaman tanpa layout shift.
 
 > 📚 **Template Baku Siap Pakai:**  
-> Untuk format kode salin-tempel lengkap, buka direktori template resmi: [[Template/index|Standar Template Wiki PKN]], [[Template Tema]], dan [[Template Elemen Karakteristik]].
+> Untuk format kode salin-tempel lengkap, buka direktori template resmi: [[Template/index|Standar Template Wiki PKN]], Template Tema (draf internal repositori), dan [[Template Elemen Karakteristik]].
 
 ---
 

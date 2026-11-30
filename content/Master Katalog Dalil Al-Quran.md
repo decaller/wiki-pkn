@@ -36,8 +36,8 @@ Katalog ini memetakan ayat menurut tema Wiki PKN. Setiap callout memuat nas, ter
 - [**Bersatunya Ruh dan Jasad Membentuk Jiwa.md**](#-page-bersatunya-ruh-dan-jasad-membentuk-jiwamd): *Antropologi Insan: Pertemuan Ruh Suci dan Jasad Tanah Melahirkan Nafs* (3 Ayat)
 - [**Insan.md**](#-page-insanmd): *Hakikat Keinsanan: Martabat Tertinggi, Akal Budi, dan Beban Amanah* (3 Ayat)
 
-### 2. Trilogi Jiwa (Nafs)
-- [**Pembagian Jiwa.md**](#-page-pembagian-jiwamd): *Trilogi Jiwa dalam Al-Qur'an: Ammarah, Lawwamah, dan Muthmainnah* (4 Ayat)
+### 2. Tiga Kondisi Jiwa (Nafs)
+- [**Pembagian Jiwa.md**](#-page-pembagian-jiwamd): *Tiga Kondisi Jiwa dalam Al-Qur'an: Ammarah, Lawwamah, dan Muthmainnah* (4 Ayat)
 - [**Ammarah.md**](#-page-ammarahmd): *Nafsu Ammarah: Dorongan Jasad, Hawa Nafsu, dan Penjinakannya Melalui Disiplin Fisik* (3 Ayat)
 - [**Lawwamah.md**](#-page-lawwamahmd): *Nafsu Lawwamah: Daya Nalar, Akal Evaluatif, Introspeksi (Muhasabah), dan Penyesalan Konstruktif* (3 Ayat)
 - [**Muthmainnah.md**](#-page-muthmainnahmd): *Nafsu Muthmainnah: Ketenangan Spiritual, Kemurnian Tauhid, Sakinah, dan Keridhaan Batin* (3 Ayat)
@@ -53,7 +53,7 @@ Katalog ini memetakan ayat menurut tema Wiki PKN. Setiap callout memuat nas, ter
 - [**Bekerja Keras.md**](#-page-bekerja-kerasmd): *Sub-Bakat Bekerja Keras: Daya Tahan, Ketekunan Beramal (Itqan), dan Pantang Menyerah* (3 Ayat)
 - [**Berpikir.md**](#-page-berpikirmd): *Sub-Bakat Berpikir: Hikmah, Logika Ilmiah, Firasat Tajam, dan Tadabbur Mendalam* (3 Ayat)
 - [**Berperasaan.md**](#-page-berperasaanmd): *Sub-Bakat Berperasaan: Kepekaan Nurani, Empati Mendalam, Menjaga Kehormatan Batin (Qalbun Salim)* (3 Ayat)
-- [**Memerintah.md**](#-page-memerintahmd): *Sub-Bakat Memerintah: Kepemimpinan Adil, Keberanian Moral (Syaja'ah), Integritas, dan Tanggung Jawab* (3 Ayat)
+- [**Memerintah.md**](#-page-memerintahmd): *Sub-Bakat Memengaruhi: Kepemimpinan Adil, Keberanian Moral (Syaja'ah), Integritas, dan Tanggung Jawab* (3 Ayat)
 - [**Bekerja Sama.md**](#-page-bekerja-samamd): *Sub-Bakat Bekerja Sama: Sinergi Amal, Solidaritas Jama'ah, Tolong Menolong dalam Kebaikan* (3 Ayat)
 - [**Melayani.md**](#-page-melayanimd): *Sub-Bakat Melayani: Karakter Khidmah, Itsar (Mendahulukan Orang Lain), Kedermawanan, dan Keikhlasan* (3 Ayat)
 - [**Panduan Asesmen dan Observasi TB40.md**](#-page-panduan-asesmen-dan-observasi-tb40md): *Metodologi Asesmen Bakat Nabawiyah: Menemukan Syakilah Insan, Menghargai Keragaman Potensi, dan Alokasi Peran Kekhalifahan* (2 Ayat)
@@ -63,7 +63,7 @@ Katalog ini memetakan ayat menurut tema Wiki PKN. Setiap callout memuat nas, ter
 - [**Thufulah.md**](#-page-thufulahmd): *Fase Thufulah (0–7 Tahun): Fitrah Bermain, Kepolosan Anak, Pemenuhan Kasih Sayang Tanpa Tekanan* (3 Ayat)
 - [**Tamyiz.md**](#-page-tamyizmd): *Fase Tamyiz (7–10 Tahun): Gerbang Nalar, Pengajaran Adab Privasi, dan Pembiasaan Shalat* (2 Ayat)
 - [**Murahaqah.md**](#-page-murahaqahmd): *Fase Murahaqah (10 Tahun–Baligh): Pendisiplinan Tegas, Ujian Rusyd (Kemandirian), dan Pemagangan Karya* (2 Ayat)
-- [**Syabab.md**](#-page-syababmd): *Fase Syabab (15+ Tahun / Pasca Baligh): Kedewasaan Penuh (Akil-Baligh), Kemandirian Sosial, dan Karya Peradaban* (3 Ayat)
+- [**Syabab.md**](#-page-syababmd): *Fase Syabab (pascabaligh): Kedewasaan Penuh (Akil-Baligh), Kemandirian Sosial, dan Karya Peradaban* (3 Ayat)
 
 ### 6. Metodologi, Tiga Bahasa & Pendidikan Ideal
 - [**Metode Mendidik.md**](#-page-metode-mendidikmd): *Metodologi Tarbiyah Nabawiyah: Hikmah, Mau'izhah Hasanah, dan Hirarki Tiga Bahasa* (2 Ayat)
@@ -221,11 +221,11 @@ Katalog ini memetakan ayat menurut tema Wiki PKN. Setiap callout memuat nas, ter
 
 ---
 
-## 2. Trilogi Jiwa (Nafs)
+## 2. Tiga Kondisi Jiwa (Nafs)
 
 <a id='page-pembagian-jiwamd'></a>
 ### 4. 📄 `Pembagian Jiwa.md`
-**Tema Pokok Bahasan:** Trilogi Jiwa dalam Al-Qur'an: Ammarah, Lawwamah, dan Muthmainnah
+**Tema Pokok Bahasan:** Tiga Kondisi Jiwa dalam Al-Qur'an: Ammarah, Lawwamah, dan Muthmainnah
 
 > [!quote] Dalil Al-Qur'an 1: QS. Asy-Syams: 7–10
 > **Naskah Ayat:**  
@@ -673,7 +673,7 @@ Katalog ini memetakan ayat menurut tema Wiki PKN. Setiap callout memuat nas, ter
 
 <a id='page-memerintahmd'></a>
 ### 16. 📄 `Memerintah.md`
-**Tema Pokok Bahasan:** Sub-Bakat Memerintah: Kepemimpinan Adil, Keberanian Moral (Syaja'ah), Integritas, dan Tanggung Jawab
+**Tema Pokok Bahasan:** Sub-Bakat Memengaruhi: Kepemimpinan Adil, Keberanian Moral (Syaja'ah), Integritas, dan Tanggung Jawab
 
 > [!quote] Dalil Al-Qur'an 1: QS. Shad: 26
 > **Naskah Ayat:**  
@@ -931,7 +931,7 @@ Katalog ini memetakan ayat menurut tema Wiki PKN. Setiap callout memuat nas, ter
 
 <a id='page-syababmd'></a>
 ### 24. 📄 `Syabab.md`
-**Tema Pokok Bahasan:** Fase Syabab (15+ Tahun / Pasca Baligh): Kedewasaan Penuh (Akil-Baligh), Kemandirian Sosial, dan Karya Peradaban
+**Tema Pokok Bahasan:** Fase Syabab (pascabaligh): Kedewasaan Penuh (Akil-Baligh), Kemandirian Sosial, dan Karya Peradaban
 
 > [!quote] Dalil Al-Qur'an 1: QS. Al-Kahfi: 13
 > **Naskah Ayat:**  

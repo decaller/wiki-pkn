@@ -111,7 +111,7 @@ Imam Ibnul Qayyim Al-Jauziyyah rahimahullah dalam kitabnya *Ighatsatul Lahfan mi
 
 ## 3. Hierarki 4 Dimensi Hakikat Insan
 
-Manhaj PKN memetakan manusia ke dalam 4 dimensi hierarkis yang saling bertingkat:
+Metode PKN memetakan manusia ke dalam 4 dimensi hierarkis yang saling bertingkat:
 
 ```
     [ RUH ]   ➔ Dimensi Ilahiyyah (Fitrah Tauhid Asali)

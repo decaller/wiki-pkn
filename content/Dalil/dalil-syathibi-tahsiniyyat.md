@@ -36,7 +36,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Program seremonial (tahsiniyyat) seperti wisuda mewah atau panggung megah yang menekan ekonomi orang tua miskin tertolak secara syar'i.
 

@@ -38,7 +38,7 @@ sources:
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Manhaj PKN
+## 3. Integrasi Pedagogis & Relevansi Metode PKN
 
 Metode pengajaran Nabi mengutamakan koneksi hati dan dialog hikmah daripada amarah. Kesalahan santri dihadapi sebagai kesempatan belajar (teachable moment).
 
