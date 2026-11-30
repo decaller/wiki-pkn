@@ -7,8 +7,7 @@ tags:
   - MetodeMendidik
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Shahih al-Bukhari, Kitab al-Adab, no. 6038; Shahih Muslim, no. 2309"
-  - reference: "Ibnu Hajar Al-Asqalani, Fathul Bari, 10/457"
+  - reference: "[[Rujukan Kitab/Syarah Riyadhus Shalihin Ibnu Utsaimin#Cuplikan 56549]], jilid 3, hlm. 561"
 ---
 
 # Hadits Pelayanan Anas bin Malik: 10 Tahun Membimbing Tanpa Celaan
@@ -20,24 +19,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « خَدَمْتُ رَسُولَ اللَّهِ ﷺ عَشْرَ سِنِينَ، فَمَا قَالَ لِي أُفٍّ قَطُّ، وَمَا قَالَ لِشَيْءٍ صَنَعْتُهُ: لِمَ صَنَعْتَهُ؟ وَلَا لِشَيْءٍ تَرَكْتُهُ: لِمَ تَرَكْتَهُ؟ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Sungguh aku telah melayani Rasulullah ﷺ selama sepuluh tahun, dan beliau tidak pernah sekalipun berkata kepadaku 'Ah', tidak pernah mencela apa yang aku perbuat: 'Mengapa engkau melakukannya?', dan tidak pernah menyalahkan apa yang aku tinggalkan: 'Mengapa engkau tidak melakukannya?'."*
-> 
-> 📚 **Takhrij Sumber:** HR. Bukhari No. 6038 dan Muslim No. 2309.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> عشر سنوات وهذا الرجل يخدمه، ومع ذلك ما قال له أفّ قط
+>
+> **Terjemahan Indonesia:** Sepuluh tahun orang ini melayani beliau, dan selama itu beliau tidak pernah berkata ‘ah’ kepadanya.
+>
+> **Sumber:** [[Rujukan Kitab/Syarah Riyadhus Shalihin Ibnu Utsaimin#Cuplikan 56549]], jilid 3, hlm. 561, chunk `56549`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Al-Hafizh Ibnu Hajar menjelaskan bahwa kesabaran Nabi ﷺ terhadap anak/pembantu mencerminkan kesempurnaan akhlak dan pemahaman akan takdir serta pentahapan kedewasaan.
+Ibnu Utsaimin membaca pengalaman Anas sebagai contoh keluhuran akhlak Nabi terhadap orang yang melayaninya. Pendidik dapat menimbang nada tegurannya melalui teladan itu.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Hak anak pada masa pertumbuhan adalah belajar dari kesalahan tanpa dihantui caci maki. Mengurangi celaan verbal menjaga ketulusan jiwa anak.
 
@@ -50,3 +47,7 @@ Hak anak pada masa pertumbuhan adalah belajar dari kesalahan tanpa dihantui caci
 - [[Disiplin Positif PKN]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.

@@ -1,6 +1,6 @@
 ---
 title: "Dalil: Piagam Madinah sebagai dokumen historis"
-description: "Nas, batas takhrij, dan pembacaan dua kitab untuk apersepsi sirah."
+description: "Sumber riwayat dan batas penerapan pendidikan untuk tema dalil: piagam madinah sebagai dokumen historis."
 tags:
   - dalil
   - sirah

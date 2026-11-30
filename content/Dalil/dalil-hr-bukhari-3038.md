@@ -1,14 +1,13 @@
 ---
 title: "Hadits Nilai Petunjuk: Lebih Berharga dari Unta Merah"
-description: "Nas dan syarah keutamaan membimbing satu jiwa menuju hidayah dari HR. Bukhari no. 3038."
+description: "Nas dan syarah keutamaan membimbing satu jiwa menuju hidayah."
 tags:
   - DalilSyar'i
   - HaditsNabawi
   - Pendidik
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Shahih al-Bukhari, Kitab al-Jihad, no. 3038; Shahih Muslim, no. 2406"
-  - reference: "An-Nawawi, Syarah Shahih Muslim, 15/178"
+  - reference: "[[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 15731]], jilid 3, hlm. 1096"
 ---
 
 # Hadits Nilai Petunjuk: Lebih Berharga dari Unta Merah
@@ -20,24 +19,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « فَوَاللَّهِ لَأَنْ يَهْدِيَ اللَّهُ بِكَ رَجُلًا وَاحِدًا، خَيْرٌ لَكَ مِنْ أَنْ يَكُونَ لَكَ حُمْرُ النَّعَمِ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Demi Allah, sungguh jika Allah memberi petunjuk kepada satu orang saja melalui perantaramu, itu jauh lebih baik bagimu daripada engkau memiliki unta merah (harta paling berharga bangsa Arab)."*
-> 
-> 📚 **Takhrij Sumber:** HR. Bukhari No. 3038 dan Muslim No. 2406.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> فَوَاللَّهِ لَأَنْ يَهْدِيَ اللَّهُ بِكَ رَجُلًا، خَيْرٌ لَكَ مِنْ أَنْ يَكُونَ لَكَ حُمْرُ النَّعَمِ
+>
+> **Terjemahan Indonesia:** Demi Allah, bila Allah memberi petunjuk kepada seseorang melalui engkau, itu lebih baik bagimu daripada memiliki unta merah.
+>
+> **Sumber:** [[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 15731]], jilid 3, hlm. 1096, chunk `15731`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Imam An-Nawawi menjelaskan bahwa unta merah adalah metafora kemewahan duniawi tertinggi. Menyelamatkan satu jiwa manusia dari kegelapan menuju cahaya hidayah melampaui seluruh nilai materi.
+Riwayat Sahl bin Sa‘d dalam edisi al-Bugha bernomor 2847. Pada edisi ‘Atha’at al-‘Ilm, no. 3038 (chunk 6548) berisi pengutusan Mu‘adz dan Abu Musa. Perbandingan dengan unta merah menekankan nilai petunjuk bagi seseorang.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Orientasi pendidik PKN bukan pada kuantitas hafalan semata, melainkan pada kebangkitan kesadaran batin anak didik.
 
@@ -49,3 +46,8 @@ Orientasi pendidik PKN bukan pada kuantitas hafalan semata, melainkan pada keban
 - [[Menumbuhkan Kesadaran Beramal]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-003** Cocokkan edisi Bukhari dan Muslim, matan serta jalur Sahl bin Sa’d sebelum menetapkan nomor.

@@ -3,7 +3,6 @@ title: "Ayat Peringatan Syariat Terhadap Bahaya Generasi Lemah"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -133,7 +132,7 @@ Konteks tafsir terlacak adalah wasiat yang merugikan ahli waris serta perlindung
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Qawwamah dan Rahimah]]**, yaitu:
 - **Visi Ketahanan Generasi PKN:** Menolak lahirnya generasi strawberry yang rapuh mental, cengeng, hedonis, dan bergantung pada belas kasihan orang lain.
 - **Pendidikan Holistik 4 Dimensi:** Menguatkan ruhani (tauhid), akal (hikmah), fisik (ksatria), dan finansial (mandiri rusyd).
-- **Koneksi Sebelum Koreksi:** Ketakwaan batin orang tua adalah jaminan pemeliharaan ilahi bagi keturunannya setelah ia wafat.
+- **Tanggung jawab orang tua:** QS. An-Nisa 9 mengajak orang yang mengkhawatirkan keturunan lemah untuk bertakwa dan berkata benar. Orang tua dapat mempersiapkan kebutuhan dan pendidikan anak sejak dini.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
 1. **Bagi Orang Tua:** Bangun warisan integritas karakter dan ilmu bermanfaat bagi anak, bukan sekadar menimbun tumpukan warisan harta materi.
@@ -143,6 +142,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Qawwamah dan Rahimah]]**, yai
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -212,3 +213,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Qawwamah dan Rahimah]]**, yai
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-043** Cocokkan klaim jaminan dengan tafsir ayat dan rumuskan ulang aplikasi sebagai anjuran yang sesuai konteks.

@@ -8,8 +8,7 @@ tags:
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Sunan An-Nasa'i, Kitab al-Jihad, no. 3140"
-  - reference: "Ibnul Qayyim, Madarijus Salikin, 2/68"
+  - reference: "[[Rujukan Kitab/Isyruna Haditsan min Shahih al-Bukhari#Cuplikan 11605]], hlm. 155"
 ---
 
 # Hadits Syarat Diterimanya Amal: Keikhlasan Niat
@@ -21,24 +20,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « إِنَّ اللَّهَ لاَ يَقْبَلُ مِنَ الْعَمَلِ إِلاَّ مَا كَانَ لَهُ خَالِصًا وَابْتُغِيَ بِهِ وَجْهُهُ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Sesungguhnya Allah tidak akan menerima suatu amal perbuatan kecuali amalan yang murni (ikhlas) semata-mata untuk-Nya dan dicari dengannya wajah-Nya."*
-> 
-> 📚 **Takhrij Sumber:** HR. An-Nasa'i No. 3140, Kitab al-Jihad, hadits hasan shahih.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> إن الله لا يقبل من العمل إلا ما كان له خالصا وابتغى به وجهه
+>
+> **Terjemahan Indonesia:** Allah hanya menerima amal yang murni untuk-Nya dan dengannya diharapkan wajah-Nya.
+>
+> **Sumber:** [[Rujukan Kitab/Isyruna Haditsan min Shahih al-Bukhari#Cuplikan 11605]], hlm. 155, chunk `11605`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Ibnul Qayyim Al-Jauziyyah dalam Madarijus Salikin (2/68) menegaskan bahwa amal tanpa keikhlasan laksana musafir yang mengisi kantong bekalnya dengan pasir; memberatkan perjalanan namun tidak memberi manfaat. Bagi pendidik, ketiadaan ikhlas menjadikan transfer ilmu hampa nur keimanan.
+Kitab ini menukil riwayat Abu Umamah dalam pembahasan orang yang menginginkan pahala sekaligus reputasi. Penerapan bagi pendidik adalah memeriksa tujuan suatu amal.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Dalam PKN, ruhul mudarris berakar pada ketulusan niat. Pendidik menunaikan pengajaran sebagai ibadah dan amanah peradaban, bukan semata transaksi upah administratif.
 
@@ -51,3 +48,8 @@ Dalam PKN, ruhul mudarris berakar pada ketulusan niat. Pendidik menunaikan penga
 - [[index]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-024** Cocokkan nomor pada edisi Sunan An-Nasa’i dan beri sumber eksplisit untuk penilaian derajat.

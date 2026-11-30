@@ -7,8 +7,7 @@ tags:
   - Tafsir
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "QS. Al-Kahfi [18]: 54"
-  - reference: "Tafsir Ibnu Katsir, 5/168"
+  - reference: "[[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 13258]], jilid 1, hlm. 379"
 ---
 
 # QS. Al-Kahfi: 54 — Beragam Perumpamaan dan Karakter Membantah
@@ -18,7 +17,7 @@ sources:
 
 ---
 
-## 1. Nas dan Takhrij
+## 1. Teks dan Rujukan
 
 > [!quote] Nas Dalil Rujukan
 > « وَلَقَدْ صَرَّفْنَا فِي هَذَا الْقُرْآنِ لِلنَّاسِ مِن كُلِّ مَثَلٍ ۚ وَكَانَ الْإِنسَانُ أَكْثَرَ شَيْءٍ جَدَلًا »
@@ -30,14 +29,19 @@ sources:
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Ibnu Katsir menjelaskan bahwa Allah menyajikan berbagai analogi, kisah, dan permisalan agar manusia memahami kebenaran dengan mudah dan terhindar dari perdebatan kosong.
+> وَكَانَ الْإِنْسَانُ أَكْثَرَ شَيْءٍ جَدَلًا
+>
+> **Terjemahan Indonesia:** Manusia adalah makhluk yang paling banyak membantah.
+>
+> **Sumber:** [[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 13258]], jilid 1, hlm. 379, chunk `13258`.
+
+Bukhari menyertakan bagian akhir ayat dalam riwayat ajakan shalat malam. Ayat memberi bahan muhasabah tentang kecenderungan membantah ketika dinasihati.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Dalam PKN, pengajaran adab menggunakan kisah nyata dan perumpamaan konkrit (Storytelling Sirah) agar menembus logika keras anak tanpa memicu debat defensif.
 
@@ -49,3 +53,7 @@ Dalam PKN, pengajaran adab menggunakan kisah nyata dan perumpamaan konkrit (Stor
 - [[Bank Cerita Sirah dan Apersepsi KBM]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.

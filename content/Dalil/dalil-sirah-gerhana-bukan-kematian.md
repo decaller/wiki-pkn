@@ -1,6 +1,6 @@
 ---
 title: "Dalil: Gerhana bukan karena kematian manusia"
-description: "Nas, batas takhrij, dan pembacaan dua kitab untuk apersepsi sirah."
+description: "Sumber riwayat dan batas penerapan pendidikan untuk tema dalil: gerhana bukan karena kematian manusia."
 tags:
   - dalil
   - sirah

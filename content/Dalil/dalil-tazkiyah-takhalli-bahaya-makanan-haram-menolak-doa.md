@@ -3,7 +3,6 @@ title: "Hadits Harta Haram Menghambat Terkabulnya Doa Orang Tua"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -115,7 +114,6 @@ Hadits ini mengingatkan pendidik untuk memperhatikan kehalalan nafkah dan adab d
 > والأكل من الحلال سبب لتقبّل الدعاء والعبادة، كما أن الأكل من الحرام يمنع قبول الدعاء والعبادة.
 >
 > **Sumber:** *تفسير ابن كثير - ط ابن الجوزي*, ابن كثير; ج 2 ص 35 (OpenBayan SQLite, chunk `61651`).
-> [[dalil-tazkiyah-takhalli-bahaya-makanan-haram-menolak-doa|Rujukan syarah pada halaman ini]]
 
 > [!QUOTE] Kutipan ulama — bukan hadits
 >
@@ -123,14 +121,13 @@ Hadits ini mengingatkan pendidik untuk memperhatikan kehalalan nafkah dan adab d
 > وفيه: إشارة إلى آداب الدعاء، وإلى الأسباب التي تقتضي إجابته.
 >
 > **Sumber:** *تطريز رياض الصالحين*, فيصل آل مبارك; ص 1050 (OpenBayan SQLite, chunk `58683`).
-> [[dalil-tazkiyah-takhalli-bahaya-makanan-haram-menolak-doa|Rujukan syarah pada halaman ini]]
 
 **Batas sumber:** Kutipan diambil dari hasil `raw_text` korpus lokal; bukan verifikasi seluruh nomor riwayat atau edisi. QAF live tidak tersedia karena autentikasi kedaluwarsa/pembatasan guest 429.
 
 ### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah — Analisis kontributor
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 - **Pilar Takhalli Rezeki:** Pembersihan makanan adalah syarat mutlak efektivitas doa pengasuhan; doa orang tua adalah senjata utama tarbiyah nabawiyah.
-- **Koneksi Sebelum Koreksi:** Mengoreksi rezeki di dapur sendiri sebelum menuntut anak berakhlak shalih.
+- **[[Bahasa Hati]]:** Mengoreksi rezeki di dapur sendiri sebelum menuntut anak berakhlak shalih.
 - **Pencegahan Kekeruhan Batin:** Suapan haram memadamkan cahaya nurani santri dan memicu resistensi terhadap nasihat agama.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah — Analisis kontributor
@@ -141,6 +138,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -210,3 +209,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-002** Tautan ke artikel sendiri telah dicabut. Periksa lokasi kitab untuk kutipan syarah yang masih tercantum.

@@ -7,8 +7,7 @@ tags:
   - Karakter
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Sunan Abu Dawud, no. 4698; Sunan An-Nasa'i, no. 5036"
-  - reference: "Al-Mubarakfuri, Tuhfatul Ahwadzi, 9/74"
+  - reference: "Lihat catatan verifikasi Asatidzah di halaman ini"
 ---
 
 # Hadits Kerendahan Hati: Nabi Duduk Berbaur Bersama Sahabat
@@ -20,24 +19,18 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « كَانَ رَسُولُ اللَّهِ ﷺ يَجْلِسُ بَيْنَ ظَهْرَانَيْ أَصْحَابِهِ، فَيَجِيءُ الْغَرِيبُ فَلَا يَدْرِي أَيُّهُمْ هُوَ حَتَّى يَسْأَلَ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Rasulullah ﷺ senantiasa duduk berbaur di tengah-tengah para sahabatnya, sampai-sampai apabila datang orang asing yang belum mengenal beliau, orang itu tidak tahu mana beliau hingga bertanya..."*
-> 
-> 📚 **Takhrij Sumber:** HR. Abu Dawud No. 4698 dan An-Nasa'i No. 5036, shahih.
+> [!WARNING] Menunggu Verifikasi Asatidzah
+> Teks dan atribusi sumber memerlukan pemeriksaan sebelum dikutip.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Para ulama menjelaskan bahwa riwayat ini menunjukkan puncak ketawadhu'an pemimpin agung. Beliau tidak membuat singgasana terpisah, melainkan menyatu dalam denyut kehidupan umatnya.
+Pendidik dapat menyediakan ruang duduk dan bertanya yang mudah diakses murid.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Pendidik dan orang tua tidak membangun benteng keangkuhan formalistik di hadapan anak. Wibawa sejati lahir dari keteladanan dan kedekatan, bukan dari jarak feodal.
 
@@ -50,3 +43,8 @@ Pendidik dan orang tua tidak membangun benteng keangkuhan formalistik di hadapan
 - [[Peran Guru dan Lembaga Pendidikan]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-016** Minta Asatidzah mencocokkan lafaz, edisi dan locus sumber serta menetapkan atribusi atau derajat pada tiap jalur yang relevan.

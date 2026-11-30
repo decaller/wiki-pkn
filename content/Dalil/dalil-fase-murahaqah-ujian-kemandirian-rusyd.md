@@ -3,7 +3,6 @@ title: "Ayat Ujian Kemandirian Finansial dan Kelayakan Akal (Rusyd)"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -164,8 +163,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Murahaqah]]**, yaitu:
     <div class="wiki-navbox-links">
       [[dalil-kasih-sayang-mencium-anak|Kasih Sayang Fisik]] <span class="wiki-navbox-sep">•</span>
       [[dalil-perintah-shalat-usia-7-dan-10|Perintah Shalat 7 & 10 Thn]] <span class="wiki-navbox-sep">•</span>
-      [[dalil-fase-tamyiz-adab-privasi|Adab Privasi Tamyiz]] <span class="wiki-navbox-sep">•</span>
-      [[dalil-fase-murahaqah-ujian-kemandirian-rusyd|Ujian Rusyd Murahaqah]]
+      [[dalil-fase-tamyiz-adab-privasi|Adab Privasi Tamyiz]]
     </div>
   </div>
   <div class="wiki-navbox-group">

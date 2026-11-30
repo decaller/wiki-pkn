@@ -3,7 +3,6 @@ title: "Ayat Perintah Bertutur Kata Lemah Lembut Penggugah Kesadaran (Qaulan Lay
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -131,7 +130,7 @@ Perintah kepada Musa dan Harun untuk berbicara lembut kepada Fir'aun menjadi pel
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bahasa Lisan]]**, yaitu:
 - **Meruntuhkan Alasan Kekerasan Verbal:** Tidak ada pembenaran syar'i bagi pendidik untuk berkata kasar, mencaci, atau memaki anak asuh.
 - **Kaidah Sentuhan Hati:** Kata-kata yang lemah lembut membuka kunci ketakutan dan membangkitkan rasa malu (*khasyah*) kepada Allah secara sukarela.
-- **Koneksi Sebelum Koreksi:** Mengubah nada bicara keras menjadi nada bicara teduh yang meredakan ketegangan batin anak.
+- **[[Bahasa Hati]]:** Mengubah nada bicara keras menjadi nada bicara teduh yang meredakan ketegangan batin anak.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
 1. **Bagi Orang Tua:** Tatap mata anak dan turunkan volume suara saat menasihatinya; kelembutan suara justru memperkuat wibawa pesan.

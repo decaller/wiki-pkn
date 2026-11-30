@@ -7,8 +7,7 @@ tags:
   - UshulFiqih
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Shahih Muslim, Kitab al-Iman, no. 55"
-  - reference: "Imam An-Nawawi, Syarah Shahih Muslim, 2/37"
+  - reference: "[[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 11895]], jilid 1, hlm. 30"
 ---
 
 # Hadits Agama adalah Nasihat (Ad-Dinu An-Nashihah)
@@ -20,24 +19,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « الدِّينُ النَّصِيحَةُ » قُلْنَا: لِمَنْ؟ قَالَ: « لِلَّهِ وَلِكِتَابِهِ وَلِرَسُولِهِ وَلِأَئِمَّةِ الْمُسْلِمِينَ وَعَامَّتِهِمْ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Agama itu adalah nasihat (ketulusan). Kami bertanya: Untuk siapa? Beliau menjawab: Untuk Allah, Kitab-Nya, Rasul-Nya, para pemimpin kaum muslimin, dan orang-orang mukmin pada umumnya."*
-> 
-> 📚 **Takhrij Sumber:** HR. Muslim No. 55, Kitab al-Iman.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> الدِّينُ النَّصِيحَةُ
+>
+> **Terjemahan Indonesia:** Agama adalah nasihat yang tulus.
+>
+> **Sumber:** [[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 11895]], jilid 1, hlm. 30, chunk `11895`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Imam An-Nawawi menegaskan bahwa nashihah adalah menginginkan kebaikan secara tulus bagi pihak yang dinasihati tanpa motif dengki atau manipulasi.
+Al-Bukhari memakai ungkapan ini pada judul bab iman. Judul tersebut juga menunjukkan bahwa nasihat berkaitan dengan beberapa pihak, termasuk masyarakat Muslim secara umum.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Pendidikan karakter nabawiyah berpijak pada ketulusan cinta pendidik yang menginginkan keselamatan dunia-akhirat bagi anak didiknya.
 
@@ -50,3 +47,7 @@ Pendidikan karakter nabawiyah berpijak pada ketulusan cinta pendidik yang mengin
 - [[Master Katalog Dalil Hadits dan Sunnah]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.

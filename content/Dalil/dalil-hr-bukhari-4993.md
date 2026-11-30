@@ -4,11 +4,9 @@ description: "Nas, takhrij, dan syarah hikmah turunnya surat Al-Mufashshal sebel
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Tadarruj
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Shahih al-Bukhari, Kitab Fadha'ilil Qur'an, no. 4993"
-  - reference: "Ibnu Hajar Al-Asqalani, Fathul Bari, 9/40"
+  - reference: "[[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 63594]], jilid 1, hlm. 47"
 ---
 
 # Hadits Aisyah: Pentahapan Turunnya Al-Qur'an dan Tarbiyah Keimanan
@@ -20,24 +18,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « إِنَّمَا نَزَلَ أَوَّلَ مَا نَزَلَ مِنْهُ سُورَةٌ مِنَ المُفَصَّلِ، فِيهَا ذِكْرُ الجَنَّةِ وَالنَّارِ، حَتَّى إِذَا ثَابَ النَّاسُ إِلَى الإِسْلاَمِ نَزَلَ الحَلاَلُ وَالحَرَامُ... »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Sesungguhnya yang mula-mula turun dari Al-Qur'an adalah surat-surat Al-Mufashshal yang di dalamnya menceritakan surga dan neraka. Hingga ketika manusia telah condong kepada Islam, barulah turun ayat tentang halal dan haram..."*
-> 
-> 📚 **Takhrij Sumber:** HR. Bukhari No. 4993.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> حتى إذا ثاب الناس إلى الإسلام، نزل الحلال والحرام
+>
+> **Terjemahan Indonesia:** Setelah orang-orang menerima Islam, turunlah ketentuan halal dan haram.
+>
+> **Sumber:** [[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 63594]], jilid 1, hlm. 47, chunk `63594`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Al-Hafizh Ibnu Hajar membedah kaidah tadarruj: pembangunan akidah dan penumbuhan rasa cinta serta takut kepada Allah harus mendahului penegakan hukum larangan.
+Ibnu Katsir menampilkan ucapan Aisyah dalam pembahasan urutan surah. Pengajaran bertahap merupakan penerapan editorial atas keterangan historis tentang turunnya wahyu.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Kaidah implementasi PKN: tanamkan fitrah iman di masa kecil agar ketika dewasa aturan syariat dipatuhi dengan kerelaan sukarela.
 
@@ -46,6 +42,11 @@ Kaidah implementasi PKN: tanamkan fitrah iman di masa kecil agar ketika dewasa a
 ## 4. Tautan Terkait
 
 - [[4 Kaidah Implementasi]]
-- [[Prinsip Tadarruj]]
+- pembelajaran bertahap
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-025** Cocokkan petikan lengkap dan minta Asatidzah menetapkan terjemahan konteks.

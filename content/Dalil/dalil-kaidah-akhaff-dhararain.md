@@ -7,7 +7,7 @@ tags:
   - MaqashidSyariah
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "As-Suyuthi, Al-Asybah wan Nazha'ir, hlm. 87; Ibnu Nujaim, Al-Asybah wan Nazha'ir, hlm. 89"
+  - reference: "Lihat catatan verifikasi Asatidzah di halaman ini"
 ---
 
 # Kaidah Fiqhiyyah: Mengambil Risiko Paling Ringan (Akhaffudh-Dhararain)
@@ -17,26 +17,20 @@ sources:
 
 ---
 
-## 1. Nas dan Takhrij
+## 1. Teks dan Rujukan
 
-> [!quote] Nas Dalil Rujukan
-> « إِذَا تَعَارَضَتْ مَفْسَدَتَانِ رُوعِيَ أَعْظَمُهُمَا ضَرَرًا بِارْتِكَابِ أَخَفِّهِمَا »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Apabila berbenturan dua mafsadat (kerusakan), maka hindarilah mafsadat yang lebih besar dengan memilih mafsadat yang lebih ringan."*
-> 
-> 📚 **Takhrij Sumber:** Kaidah Fiqhiyyah Kubra yang disepakati seluruh madzhab Islam.
+> [!WARNING] Menunggu Verifikasi Asatidzah
+> Teks dan atribusi sumber memerlukan pemeriksaan sebelum dikutip.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Para ulama ushul menetapkan kaidah ini untuk menavigasi dilema nyata ketika tidak mungkin selamat dari kedua mudharat secara bersamaan.
+Jika setiap pilihan mengandung risiko, catat akibat masing-masing dan periksa kembali apakah ada pilihan yang menghindari kedua mudarat.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Aplikasi PKN: dalam situasi dilematis sekolah/keluarga, utamakan keselamatan aqidah dan jiwa anak di atas kerugian administratif duniawi.
 
@@ -48,3 +42,7 @@ Aplikasi PKN: dalam situasi dilematis sekolah/keluarga, utamakan keselamatan aqi
 - [[dalil-kaidah-darul-mafasid]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.

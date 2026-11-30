@@ -1,6 +1,6 @@
 ---
 title: "Dalil: Bulan qamariyah 29 atau 30 hari"
-description: "Nas, batas takhrij, dan pembacaan dua kitab untuk apersepsi sirah."
+description: "Sumber riwayat dan batas penerapan pendidikan untuk tema dalil: bulan qamariyah 29 atau 30 hari."
 tags:
   - dalil
   - sirah

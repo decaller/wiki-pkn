@@ -3,7 +3,6 @@ title: "Hadits Perumpamaan Teman Duduk Shalih dan Teman Buruk"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -132,7 +131,7 @@ Perumpamaan pergaulan mengarahkan pemilihan lingkungan baik. Penerapannya pada p
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Imunitas]]**, yaitu:
 - **Pilar Imunitas Sosial PKN:** Membentengi anak bukan hanya dengan nasihat di dalam rumah, melainkan dengan menempatkannya di ekosistem pergaulan shalih (*biah shalihah*).
 - **Filtrasi Circle Pertemanan:** Mengajarkan anak cara memilih sahabat sejati yang mengingatkan pada Allah dan menjauhi teman yang mengajak maksiat.
-- **Koneksi Sebelum Koreksi:** Mengisi tangki cinta keluarga agar anak tidak terpaksa mencari penerimaan palsu pada pergaulan jalanan yang toksik.
+- **[[Bahasa Hati]]:** Mengisi tangki cinta keluarga agar anak tidak terpaksa mencari penerimaan palsu pada pergaulan jalanan yang toksik.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional — Analisis kontributor
 1. **Bagi Orang Tua:** Kenali siapa sahabat-sahabat dekat anak kita; undang mereka ke rumah dan sediakan hidangan hangat untuk mereka.
@@ -142,6 +141,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Imunitas]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

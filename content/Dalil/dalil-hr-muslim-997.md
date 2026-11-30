@@ -7,8 +7,7 @@ tags:
   - Tazkiyah
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Shahih Muslim, Kitab az-Zakah, no. 997"
-  - reference: "An-Nawawi, Syarah Shahih Muslim, 7/83"
+  - reference: "[[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 64126]], jilid 1, hlm. 580"
 ---
 
 # Hadits Ibda' Binafsik: Memulai Teladan dari Diri Sendiri
@@ -20,24 +19,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « ابْدَأْ بِنَفْسِكَ ثُمَّ بِمَنْ تَعُولُ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Mulailah dari dirimu sendiri, kemudian kepada orang-orang yang menjadi tanggunganmu."*
-> 
-> 📚 **Takhrij Sumber:** HR. Muslim No. 997 dari Jabir bin Abdillah radhiyallahu 'anhu.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> ابدأ بنفسك فتصدّق عليها
+>
+> **Terjemahan Indonesia:** Mulailah dari dirimu sendiri dengan bersedekah untuk dirimu.
+>
+> **Sumber:** [[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 64126]], jilid 1, hlm. 580, chunk `64126`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Imam An-Nawawi menjelaskan urutan tanggung jawab nafkah dan perbaikan: diri sendiri mendahului orang lain agar memiliki kekuatan menopang sesama.
+Ibnu Katsir menukil riwayat Jabir dalam pembahasan siapa yang diprioritaskan dalam pemberian. Konteksnya adalah pembelanjaan harta.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Kaidah emas PKN: Teladan mendahului arahan (ibda' binafsik). Orang tua memperbaiki diri terlebih dahulu sebelum menuntut kesalehan anak.
 
@@ -49,3 +46,8 @@ Kaidah emas PKN: Teladan mendahului arahan (ibda' binafsik). Orang tua memperbai
 - [[Peran Ayah dan Bunda]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-014** Minta Asatidzah mencocokkan lafaz, edisi dan locus sumber serta menetapkan atribusi atau derajat pada tiap jalur yang relevan.

@@ -3,7 +3,6 @@ title: "Hadits Setiap Insan Dimudahkan Menuju Takdir Penciptaannya"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -110,7 +109,7 @@ Al-Hafizh Ibnu Hajar dalam *Fathul Bari* (Juz 8 Hal. 598) dan Imam Ibnul Qayyim 
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bakat]]**, yaitu:
 - **Pondasi Teori Bakat PKN (TB-40):** Menolak penyeragaman kurikulum (*mass schooling*); setiap anak memiliki kluster bakat unik yang harus diobservasi dan difasilitasi.
 - **Satu Anak Satu Jalur:** Menghilangkan persaingan ranking akademik semu; keberhasilan pendidikan adalah tatkala anak menemukan jalur perannya (*muyassarun*) untuk berkhidmat bagi Islam.
-- **Koneksi Sebelum Koreksi:** Mengapresiasi keunikan bakat anak daripada memaksanya menjadi fotokopi orang tuanya.
+- **[[Bahasa Hati]]:** Mengapresiasi keunikan bakat anak daripada memaksanya menjadi fotokopi orang tuanya.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah
 1. **Bagi Orang Tua:** Amati aktivitas apa yang membuat anak lupa waktu dan berbinar matanya; di sanalah jejak kemudahan takdirnya tersembunyi.
@@ -120,6 +119,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bakat]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

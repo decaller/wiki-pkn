@@ -3,7 +3,6 @@ title: "Hadits Wasiat Agung kepada Ibnu Abbas (Ihfazhillah Yahfazhk)"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -115,14 +114,12 @@ Menjaga Allah berarti menjaga agama dan syariat-Nya. Dalam pengasuhan, wasiat in
 > احفظ الله، وذلك بحفظ شرعه ودينه، بان تمتثل لأوامره وتجتب نواهيه
 >
 > **Sumber:** *شرح رياض الصالحين لابن عثيمين*, ابن عثيمين; ج 1 ص 488 (OpenBayan SQLite, chunk `55275`).
-> [[dalil-wasiat-jagalah-allah-ihfazh-illah|Rujukan syarah pada halaman ini]]
 
 > [!QUOTE] Kutipan ulama — bukan hadits
 >
 > هذا الحديث أصل عظيم في مراقبة الله، ومراعاة حقوقه، والتفويض لأمره، والتوكل عليه، وشهود توحيده وتفرُّده، وعجز الخلائق كلَّهم وافتقارهم إليه.
 >
 > **Sumber:** *تطريز رياض الصالحين*, فيصل آل مبارك; ص 61 (OpenBayan SQLite, chunk `57675`).
-> [[dalil-wasiat-jagalah-allah-ihfazh-illah|Rujukan syarah pada halaman ini]]
 
 **Batas sumber:** Kutipan diambil dari hasil `raw_text` korpus lokal; bukan verifikasi seluruh nomor riwayat atau edisi. QAF live tidak tersedia karena autentikasi kedaluwarsa/pembatasan guest 429.
 
@@ -140,6 +137,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Iman]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -209,3 +208,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Iman]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-002** Tautan ke artikel sendiri telah dicabut. Periksa lokasi kitab untuk kutipan syarah yang masih tercantum.

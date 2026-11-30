@@ -7,7 +7,7 @@ tags:
   - SirahNabawiyah
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Shahih Muslim, Kitab al-Iman, no. 121"
+  - reference: "[[Rujukan Kitab/Riyadhus Shalihin#Cuplikan 19236]], hlm. 229"
 ---
 
 # Riwayat Amr bin Al-Ash: Wibawa dan Cinta kepada Rasulullah ﷺ
@@ -19,24 +19,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « وَمَا كَانَ أَحَدٌ أَحَبَّ إِلَيَّ مِنْ رَسُولِ اللهِ ﷺ، وَلاَ أَجَلَّ فِي عَيْنِي مِنْهُ، وَمَا كُنْتُ أُطِيقُ أَنْ أَمْلَأَ عَيْنَيَّ مِنْهُ إِجْلاَلاً لَهُ، وَلَوْ سُئِلْتُ أَنْ أَصِفَهُ مَا أَطَقْتُ، لِأَنِّي لَمْ أَكُنْ أَمْلَأُ عَيْنَيَّ مِنْهُ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Tidak ada seorang pun yang lebih aku cintai selain Rasulullah ﷺ, dan tidak ada yang lebih agung di mataku selain beliau. Namun aku tidak sanggup memandang beliau lama-lama karena memuliakannya..."*
-> 
-> 📚 **Takhrij Sumber:** HR. Muslim No. 121, Kitab al-Iman.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> إجلالًا لَهُ
+>
+> **Terjemahan Indonesia:** Karena menghormatinya.
+>
+> **Sumber:** [[Rujukan Kitab/Riyadhus Shalihin#Cuplikan 19236]], hlm. 229, chunk `19236`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Imam An-Nawawi menjelaskan bahwa penghormatan para sahabat kepada Nabi ﷺ bersumber dari kewibawaan Ilahi dan cinta batin, bukan rasa takut akan siksa atau paksaan lahiriah.
+An-Nawawi menukil kesaksian pribadi ‘Amr bin al-‘Ash tentang penghormatannya kepada Nabi. Kesaksian pribadi ini memberi bahan pembicaraan tentang hubungan antara rasa hormat dan cara murid memperhatikan pendidik.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Kewibawaan pendidik terbangun ketika anak mencintai gurunya secara mendalam. Kepatuhan sukarela lahir dari cinta yang memuliakan.
 
@@ -49,3 +47,8 @@ Kewibawaan pendidik terbangun ketika anak mencintai gurunya secara mendalam. Kep
 - [[Tangki Cinta]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-019** Minta Asatidzah mencocokkan lafaz, edisi dan locus sumber serta menetapkan atribusi atau derajat pada tiap jalur yang relevan.

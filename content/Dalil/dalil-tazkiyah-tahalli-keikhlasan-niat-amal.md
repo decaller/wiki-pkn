@@ -3,7 +3,6 @@ title: "Hadits Kemurnian Niat Ikhlas Pangkal Seluruh Amal"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -110,7 +109,7 @@ Imam An-Nawawi dalam *Syarah Shahih Muslim* (Juz 13 Hal. 53) dan Al-Hafizh Ibnu 
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 - **Rukun Tahalli Pendidik (Menghias Diri dengan Ikhlas):** Membebaskan diri dari pamrih ucapan terima kasih anak; mendidik karena cinta dan taat pada perintah Allah.
 - **Pondasi Ruhani Kurikulum:** Menyelaraskan seluruh aktivitas belajar-mengajar dengan niat lillahi ta'ala.
-- **Koneksi Sebelum Koreksi:** Keikhlasan batin guru memancarkan wibawa spiritual yang melunakkan kekerasan hati murid yang paling keras.
+- **[[Bahasa Hati]]:** Keikhlasan batin guru memancarkan wibawa spiritual yang melunakkan kekerasan hati murid yang paling keras.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah
 1. **Bagi Orang Tua:** Luruskan niat sebelum menyuapi, memandikan, dan menasihati anak: 'Ya Allah, ini ketaatanku atas amanah-Mu.'
@@ -120,6 +119,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -173,8 +174,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
     <div class="wiki-navbox-links">
       [[dalil-tazkiyah-poros-keberuntungan-dan-kerugian|Keberuntungan Tazkiyah]] <span class="wiki-navbox-sep">•</span>
       [[dalil-tazkiyah-doa-permohonan-takwa-jiwa|Doa Taqwa Jiwa]] <span class="wiki-navbox-sep">•</span>
-      [[dalil-tazkiyah-takhalli-larangan-marah-ego|La Taghdhab]] <span class="wiki-navbox-sep">•</span>
-      [[dalil-tazkiyah-tahalli-keikhlasan-niat-amal|Niat Ikhlas]]
+      [[dalil-tazkiyah-takhalli-larangan-marah-ego|La Taghdhab]]
     </div>
   </div>
 </div>

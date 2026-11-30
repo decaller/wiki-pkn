@@ -3,11 +3,10 @@ title: "Hadits Firasat Mukmin Memandang dengan Cahaya Allah"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "HR. At-Tirmidzi No. 3127"
+  - reference: "nukilan dalam [[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 64251]]"
     authority: 1.0
     verification: "Rujukan awal; lihat kutipan sumber terlacak di bawah"
 ---
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -46,7 +45,7 @@ sources:
     </tr>
     <tr>
       <th>Rujukan Nas</th>
-      <td><b>HR. At-Tirmidzi No. 3127</b>.</td>
+      <td><b>nukilan dalam [[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 64251]]</b>.</td>
     </tr>
     <tr>
       <th>Derajat Sanad</th>
@@ -76,7 +75,7 @@ sources:
 </div>
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Nas / Rujukan:** HR. At-Tirmidzi No. 3127.  
+> **Nas / Rujukan:** nukilan dalam [[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 64251]].
 > **Fokus Karakter:** [[Firasat|Firasat Nabawiyah]] • [[Bahasa Hati]].  
 > **Intisari Manhaj:** Firasat mukmin bukanlah tebakan spekulatif atau ramalan mistik. Firasat adalah pancaran cahaya taufiq ilahi (*nurullah*) bagi hamba yang bertakwa. Batin yang bersih memancarkan ketajaman penglihatan kalbu. Dalam pendidikan Islam, firasat menjadi instrumen utama pendidik untuk membaca fitrah dan luka santri.
 
@@ -98,7 +97,7 @@ sources:
 > **Terjemahan kerja:**  
 > *"Takutilah firasat seorang mukmin, karena sesungguhnya dia memandang dengan cahaya Allah."*  
 > 
-> *(Rujukan: HR. At-Tirmidzi No. 3127, Kitab Tafsir Al-Qur'an, Bab Surah Al-Hijr)*
+> *(Rujukan: [[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 64251]], tafsir QS. Al-Baqarah 273)*
 
 > 🔍 **Telusuri di OpenBayan:** [🔍 Telusuri di OpenBayan ↗](https://openbayan.insanmustaqbal.or.id/search?q=%D8%A7%D8%AA%D9%82%D9%88%D8%A7%20%D9%81%D8%B1%D8%A7%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%A4%D9%85%D9%86%20%D9%81%D8%A5%D9%86%D9%87%20%D9%8A%D9%86%D8%B8%D8%B1%20%D8%A8%D9%86%D9%88%D8%B1%20%D8%A7%D9%84%D9%84%D9%87&lang=id)
 
@@ -146,6 +145,8 @@ Dalam kerangka Manhaj PKN, hadits ini adalah poros metodologis bagi **[[Firasat|
 
 ## Matriks Panduan Amaliah & Evaluasi
 
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
+
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
 | **0–7 Tahun (Thufulah)**. | Bahasa Hati. | Mengamati kecenderungan alami melalui sentuhan fisik, tatapan mata, dan aktivitas bermain bebas (*Ta'rif*). | Menghakimi balita pemalu atau aktif berlebihan dengan tes tertulis kaku. |
@@ -187,7 +188,6 @@ Dalam kerangka Manhaj PKN, hadits ini adalah poros metodologis bagi **[[Firasat|
   <div class="wiki-navbox-group">
     <div class="wiki-navbox-label">Metode Pembacaan Fitrah</div>
     <div class="wiki-navbox-links">
-      [[dalil-firasat-mukmin-cahaya-allah|Firasat Cahaya Allah]] <span class="wiki-navbox-sep">•</span>
       [[dalil-al-mutawassimin-tanda-kebesaran-allah|Ayat Al-Mutawassimin]] <span class="wiki-navbox-sep">•</span>
       [[dalil-bakat-muyassarun-lima-khuliqa-lah|Muyassarun Lima Khuliqa Lah]] <span class="wiki-navbox-sep">•</span>
       [[dalil-bahasa-hati-kelembutan-ar-rifq|Kelembutan Ar-Rifq]]
@@ -208,10 +208,24 @@ Dalam kerangka Manhaj PKN, hadits ini adalah poros metodologis bagi **[[Firasat|
 
 ## Referensi dan Catatan Kaki
 
-[^1]: Rujukan awal matan: Sunan At-Tirmidzi, Kitab Tafsir Al-Qur'an, Surah Al-Hijr, No. 3127. Nomor dan penilaian sanad pada metadata merupakan rujukan awal; penelusuran lokal di halaman ini tidak menetapkan kembali derajat hadis.
+[^1]: Lihat catatan verifikasi Asatidzah untuk nomor, sanad, dan derajat riwayat.
 [^2]: **Ibnu Katsir**, *تفسير ابن كثير - ط أولاد الشيخ*, ج 2 ص 478, chunk `63145`; **Ibnu Utsaimin**, *شرح رياض الصالحين لابن عثيمين*, ج 1 ص 135, chunk `54922`. Kutipan Arabic terlacak dicantumkan pada bagian analisis kontributor.
 [^3]: Kutipan sumber diambil dari SQLite lokal OpenBayan `shamela_corpus.db`, chunk 63145, 54922. Tidak mengklaim verifikasi Qdrant atau QAF.
 
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+## Cuplikan OpenBayan
+
+> اتقوا فراسة المؤمن، فإنه ينظر بنور الله
+>
+> **Terjemahan Indonesia:** Waspadalah terhadap firasat seorang mukmin, sebab ia melihat dengan cahaya Allah.
+>
+> **Sumber:** [[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 64251]], jilid 1, hlm. 705, chunk `64251`.
+
+Ibnu Katsir menukil lafaz ini dalam tafsir QS. Al-Baqarah 273 dan menyebut QS. Al-Hijr 75. Penukilan itu memverifikasi keberadaan lafaz dalam tafsir. Nomor sumber primer dan derajat riwayat masih perlu diperiksa.
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-035** Periksa riwayat yang memuat اتقوا فراسة المؤمن dan cantumkan perbedaan penilaian derajat yang relevan.

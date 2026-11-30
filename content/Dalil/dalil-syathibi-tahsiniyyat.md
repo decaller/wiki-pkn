@@ -7,7 +7,7 @@ tags:
   - KaidahFiqih
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Imam Asy-Syathibi, Al-Muwafaqat fi Ushulisy Syari'ah, 2/20"
+  - reference: "Lihat catatan verifikasi Asatidzah di halaman ini"
 ---
 
 # Kaidah Asy-Syathibi: Batasan Tahsiniyyat yang Membatalkan Asal
@@ -17,26 +17,20 @@ sources:
 
 ---
 
-## 1. Nas dan Takhrij
+## 1. Teks dan Rujukan
 
-> [!quote] Nas Dalil Rujukan
-> « كُلُّ تَحْسِينِيٍّ يَعُودُ عَلَى أَصْلِهِ بِالْإِبْطَالِ فَلَا يَصِحُّ اعْتِبَارُهُ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Setiap perkara pelengkap/penyempurna (tahsiniyyat) yang berakibat pada pembatalan hukum pokoknya (dharuriyyat), maka gugurlah keabsahannya."*
-> 
-> 📚 **Takhrij Sumber:** Kaidah Maqashid Syariah karya Imam Abu Ishaq Asy-Syathibi.
+> [!WARNING] Menunggu Verifikasi Asatidzah
+> Teks dan atribusi sumber memerlukan pemeriksaan sebelum dikutip.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Asy-Syathibi memaparkan bahwa unsur pelengkap bertujuan memperindah dan menyempurnakan hal pokok. Manakala perhiasan tersebut merusak intinya, ia harus disingkirkan.
+Dalam praktik pendidikan, pertahankan tujuan pokok ketika memilih kegiatan pelengkap. Periksa locus sebelum menisbatkan rumusan ini kepada Asy-Syathibi.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Program seremonial (tahsiniyyat) seperti wisuda mewah atau panggung megah yang menekan ekonomi orang tua miskin tertolak secara syar'i.
 
@@ -48,3 +42,7 @@ Program seremonial (tahsiniyyat) seperti wisuda mewah atau panggung megah yang m
 - [[dalil-kaidah-darul-mafasid]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.

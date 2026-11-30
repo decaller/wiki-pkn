@@ -4,10 +4,9 @@ description: "Prinsip ushul fiqih kemudahan dan realistis: pencapaian sebagian m
 tags:
   - DalilSyar'i
   - KaidahFiqih
-  - Tadarruj
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "As-Suyuthi, Al-Asybah wan Nazha'ir, hlm. 159"
+  - reference: "[[Rujukan Kitab/Al-Madkhal ila Shahih al-Bukhari#Cuplikan 59773]], hlm. 14"
 ---
 
 # Kaidah Fiqhiyyah: Apa yang Tidak Tercapai Seluruhnya Jangan Ditinggal Seluruhnya
@@ -17,26 +16,24 @@ sources:
 
 ---
 
-## 1. Nas dan Takhrij
+## 1. Teks dan Rujukan
 
-> [!quote] Nas Dalil Rujukan
-> « مَا لَا يُدْرَكُ كُلُّهُ لَا يُتْرَكُ جُلُّهُ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Apa yang tidak dapat dicapai seluruhnya, janganlah ditinggalkan sebagian besarnya (yang masih mampu dilakukan)."*
-> 
-> 📚 **Takhrij Sumber:** Kaidah Fiqhiyyah Furuiyyah yang masyhur di kalangan fuqaha.
-
----
-
-## 2. Syarah Ulama Salaf & Faedah Fiqih
-
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Kaidah ini melarang keputusasaan perfeksinis. Keterbatasan kemampuan tidak boleh menjadi alasan untuk menghentikan amal kebaikan yang sanggup dikerjakan.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> وما لا يُدرَك كُلُّه لا يُترَكُ قُلُّه
+>
+> **Terjemahan Indonesia:** Apa yang tak dapat diraih seluruhnya, jangan ditinggalkan bagian kecilnya.
+>
+> **Sumber:** [[Rujukan Kitab/Al-Madkhal ila Shahih al-Bukhari#Cuplikan 59773]], hlm. 14, chunk `59773`.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 2. Pembacaan sumber dan penerapan
+
+Pengarang memakai ungkapan ini untuk menjelaskan pilihannya membatasi cakupan buku. Dalam pendidikan, batas waktu juga dapat membuat pendidik mendahulukan bagian yang sanggup dikerjakan.
+
+---
+
+## 3. Penerapan Metode PKN
 
 Implementasi PKN yang bertahap: jika sebuah keluarga/sekolah belum mampu menerapkan seluruh standar ideal, mulailah dari pembiasaan adab yang termudah.
 
@@ -44,7 +41,11 @@ Implementasi PKN yang bertahap: jika sebuah keluarga/sekolah belum mampu menerap
 
 ## 4. Tautan Terkait
 
-- [[Prinsip Tadarruj]]
+- pembelajaran bertahap
 - [[Kaidah Implementasi di Berbagai Lembaga]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.

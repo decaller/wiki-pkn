@@ -7,8 +7,7 @@ tags:
   - ThalabulIlmi
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Sunan Abu Dawud, no. 3641; Jami' At-Tirmidzi, no. 2682"
-  - reference: "Ibnu Rajab Al-Hanbali, Jami'ul 'Ulum wal Hikam, 2/297"
+  - reference: "Lihat catatan verifikasi Asatidzah di halaman ini"
 ---
 
 # Hadits Keutamaan Penuntut Ilmu: Naungan Sayap Malaikat
@@ -20,24 +19,18 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « مَنْ سَلَكَ طَرِيقًا يَطْلُبُ فِيهِ عِلْمًا سَلَكَ اللَّهُ بِهِ طَرِيقًا مِنْ طُرُقِ الْجَنَّةِ، وَإِنَّ الْمَلَائِكَةَ لَتَضَعُ أَجْنِحَتَهَا رِضًا لِطَالِبِ الْعِلْمِ... »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Barang siapa menempuh jalan untuk menuntut ilmu, Allah akan mudahkan baginya jalan menuju surga. Dan sesungguhnya para malaikat membentangkan sayapnya karena ridha kepada penuntut ilmu..."*
-> 
-> 📚 **Takhrij Sumber:** HR. Abu Dawud No. 3641, shahih.
+> [!WARNING] Menunggu Verifikasi Asatidzah
+> Teks dan atribusi sumber memerlukan pemeriksaan sebelum dikutip.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Ibnu Rajab menjelaskan bahwa bentangan sayap malaikat adalah bentuk pemuliaan dan perlindungan ilahi kepada para penuntut ilmu yang ikhlas.
+Dalam pendidikan, pencarian ilmu dapat dibiasakan dengan memberi ruang bertanya dan memeriksa jawaban.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Pendidikan karakter memupuk rasa takzim terhadap ilmu sejak dini agar santri merasakan manisnya belajar di bawah naungan rahmat.
 
@@ -49,3 +42,8 @@ Pendidikan karakter memupuk rasa takzim terhadap ilmu sejak dini agar santri mer
 - [[Belajar]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-013** Minta Asatidzah mencocokkan lafaz, edisi dan locus sumber serta menetapkan atribusi atau derajat pada tiap jalur yang relevan.

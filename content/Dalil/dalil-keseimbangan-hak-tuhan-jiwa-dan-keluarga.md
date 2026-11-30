@@ -3,7 +3,6 @@ title: "Hadits Keseimbangan Hak Allah, Hak Jiwa, dan Hak Keluarga"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -133,7 +132,7 @@ Kisah Salman dan Abu Darda menunjukkan perlunya menunaikan hak tanpa berlebihan 
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Internal & Eksternal]]**, yaitu:
 - **Pencegahan Ifrath dan Tafrith:** Menolak kesalehan individual ekstrem yang mengorbankan waktu bermain bersama anak; menolak pula kesibukan kerja duniawi yang menelantarkan shalat.
 - **Keseimbangan Internal dan Eksternal:** Menjaga kesehatan fisik, kejernihan batin, dan keharmonisan relasi keluarga secara terpadu.
-- **Koneksi Sebelum Koreksi:** Memberikan hak perhatian dan waktu berkualitas (*quality time*) kepada keluarga adalah ibadah agung.
+- **[[Bahasa Hati]]:** Memberikan hak perhatian dan waktu berkualitas (*quality time*) kepada keluarga adalah ibadah agung.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
 1. **Bagi Ayah:** Jangan habiskan seluruh waktu untuk lembur kerja atau kegiatan organisasi di luar hingga anak kehilangan figur ayah di rumah.
@@ -143,6 +142,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Internal & Eksternal]]**, yai
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

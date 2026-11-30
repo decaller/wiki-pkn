@@ -3,7 +3,6 @@ title: "Hadits Mempelajari Iman Sebelum Belajar Al-Qur'an"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -131,7 +130,7 @@ Urutan belajar iman dan Al-Qur’an mengarah pada pemahaman serta amal, bukan la
 ### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah — Analisis kontributor
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Iman]]**, yaitu:
 - **Urutan Manhaj PKN:** Adab & Iman mendahului hafalan kognitif Al-Qur'an; menanamkan cinta kepada Allah sebelum membebani anak dengan hafalan mekanis.
-- **Koneksi Sebelum Koreksi:** Mengisi tangki cinta Ilahi agar hafalan Al-Qur'an santri menjadi kenikmatan batin, bukan beban yang memicu kebosanan (*burnout*).
+- **[[Bahasa Hati]]:** Mengisi tangki cinta Ilahi agar hafalan Al-Qur'an santri menjadi kenikmatan batin, bukan beban yang memicu kebosanan (*burnout*).
 - **Pemberantasan Formalisme Kering:** Menolak pendidikan tahfizh yang melupakan tarbiyah akhlak dan adab keseharian.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional — Analisis kontributor
@@ -142,6 +141,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Iman]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -211,3 +212,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Iman]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-036** Verifikasi redaksi Jundub dan locator riwayat Ath-Thabarani. Tampilkan kutipan niat belajar sebagai konteks pendukung.

@@ -7,8 +7,7 @@ tags:
   - PendidikanAnak
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Sunan Abu Dawud, no. 1109; Jami' At-Tirmidzi, no. 3774"
-  - reference: "Al-Khaththabi, Ma'alimus Sunan, 1/263"
+  - reference: "[[Rujukan Kitab/Syarah Shahih al-Bukhari Ibnu Baththal#Cuplikan 29910]], jilid 4, hlm. 13"
 ---
 
 # Hadits Nabi Menjeda Khutbah Demi Cucu
@@ -20,24 +19,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « كَانَ رَسُولُ اللَّهِ ﷺ يَخْطُبُنَا إِذْ جَاءَ الْحَسَنُ وَالْحُسَيْنُ عَلَيْهِمَا قَمِيصَانِ أَحْمَرَانِ يَمْشِيَانِ وَيَعْثُرَانِ، فَنَزَلَ رَسُولُ اللَّهِ ﷺ مِنَ الْمِنْبَرِ، فَحَمَلَهُمَا وَوَضَعَهُمَا بَيْنَ يَدَيْهِ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Rasulullah ﷺ sedang berkhutbah di hadapan kami di atas mimbar, tiba-tiba datanglah Hasan dan Husain mengenakan baju merah sambil berjalan tertatih-tatih dan terjatuh. Maka beliau langsung turun dari mimbar, lalu menggendong keduanya dan mendudukkan mereka di hadapan beliau..."*
-> 
-> 📚 **Takhrij Sumber:** HR. Abu Dawud No. 1109, At-Tirmidzi No. 3774 (shahih), An-Nasa'i No. 1413.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> فجاء الحسن والحسين عليهما قميصان أحمران يعثران ويقومان
+>
+> **Terjemahan Indonesia:** Hasan dan Husain datang memakai dua baju merah, tersandung lalu bangkit.
+>
+> **Sumber:** [[Rujukan Kitab/Syarah Shahih al-Bukhari Ibnu Baththal#Cuplikan 29910]], jilid 4, hlm. 13, chunk `29910`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Al-Khaththabi menjelaskan bahwa tindakan Nabi ﷺ menunjukkan kelembutan kasih sayang melampaui protokoler formal demi menjaga keselamatan emosional anak usia dini.
+Ibnu Baththal menukil peristiwa tersebut dalam pembahasan ujian seseorang dalam keluarganya. Tanggapan langsung terhadap kebutuhan anak dapat dibahas dari tindakan Nabi dalam peristiwa itu.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Pada fase usia dini (0–7 tahun), pelukan dan rasa aman anak didahulukan di atas formalitas majelis. Anak merasakan masjid sebagai tempat penuh kehangatan.
 
@@ -50,3 +47,8 @@ Pada fase usia dini (0–7 tahun), pelukan dan rasa aman anak didahulukan di ata
 - [[Tangki Cinta]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-012** Minta Asatidzah mencocokkan lafaz, edisi dan locus sumber serta menetapkan atribusi atau derajat pada tiap jalur yang relevan.

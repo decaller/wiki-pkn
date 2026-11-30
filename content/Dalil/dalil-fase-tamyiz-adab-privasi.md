@@ -3,7 +3,6 @@ title: "Ayat Pengajaran Adab Meminta Izin di Tiga Waktu Aurat"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -121,6 +120,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tamyiz]]**, yaitu:
 
 ## Matriks Panduan Amaliah & Evaluasi
 
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
+
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
 | **0–7 Tahun (Thufulah)** | Bahasa Hati | Membiasakan menutup pintu kamar mandi saat mandi dan mengajarkan nama anggota tubuh secara sopan. | Berganti pakaian di hadapan anak balita tanpa penutup tirai. |
@@ -164,7 +165,6 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tamyiz]]**, yaitu:
     <div class="wiki-navbox-links">
       [[dalil-kasih-sayang-mencium-anak|Kasih Sayang Fisik]] <span class="wiki-navbox-sep">•</span>
       [[dalil-perintah-shalat-usia-7-dan-10|Perintah Shalat 7 & 10 Thn]] <span class="wiki-navbox-sep">•</span>
-      [[dalil-fase-tamyiz-adab-privasi|Adab Privasi Tamyiz]] <span class="wiki-navbox-sep">•</span>
       [[dalil-fase-murahaqah-ujian-kemandirian-rusyd|Ujian Rusyd Murahaqah]]
     </div>
   </div>

@@ -3,7 +3,6 @@ title: "Hadits Bahaya Riya' sebagai Syirik Kecil Perusak Amal"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -115,21 +114,19 @@ Riya perlu dibedakan dari sekadar terlihat oleh orang lain; yang diperhatikan ad
 > وجاء فى الحديث أن الرياء الشرك الأصغر. وكذلك المن والأذى يبطلان الصدقة، لأن المنان بها لم يتق الله فيها، ولا أخلصها لوجهه تعالى، ولا ينفع عمل بغير نية
 >
 > **Sumber:** *شرح صحيح البخاري - ابن بطال*, ابن بطال; ج 3 ص 410 (OpenBayan SQLite, chunk `29741`).
-> [[dalil-tazkiyah-takhalli-mengikis-riya-syirik-ashghar|Rujukan syarah pada halaman ini]]
 
 > [!QUOTE] Kutipan ulama — bukan hadits
 >
 > الرياء والحلف بغير الله من الشرك الأصغر الذي لا يخرج عن الإسلام.
 >
 > **Sumber:** *تطريز رياض الصالحين*, فيصل آل مبارك; ص 963 (OpenBayan SQLite, chunk `58607`).
-> [[dalil-tazkiyah-takhalli-mengikis-riya-syirik-ashghar|Rujukan syarah pada halaman ini]]
 
 **Batas sumber:** Kutipan diambil dari hasil `raw_text` korpus lokal; bukan verifikasi seluruh nomor riwayat atau edisi. QAF live tidak tersedia karena autentikasi kedaluwarsa/pembatasan guest 429.
 
 ### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah — Analisis kontributor
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 - **Takhalli Gengsi Pengasuhan:** Mendidik anak demi mencari ridha Allah, bukan demi validasi pujian netizen atau gengsi keluarga.
-- **Koneksi Sebelum Koreksi:** Hubungan tulus tanpa pamrih pencitraan membuat anak merasa dicintai apa adanya, bukan sebagai piala pajangan orang tua.
+- **[[Bahasa Hati]]:** Hubungan tulus tanpa pamrih pencitraan membuat anak merasa dicintai apa adanya, bukan sebagai piala pajangan orang tua.
 - **Amalan Sirr (Rahasia):** Membiasakan ibadah dan sedekah tersembunyi bersama keluarga untuk melatih keikhlasan batin.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah — Analisis kontributor
@@ -140,6 +137,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -209,3 +208,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-002** Tautan ke artikel sendiri telah dicabut. Periksa lokasi kitab untuk kutipan syarah yang masih tercantum.

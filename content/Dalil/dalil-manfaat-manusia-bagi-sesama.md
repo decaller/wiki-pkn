@@ -79,3 +79,7 @@ Provenance: `sources/audit_dalil_parenting/architecture_benefit_ethics_web.json`
 
 - [[05 - Jejak Pendidik & Target]]
 - [[dalil-perbaikan-masyarakat-hud-117|Tafsir Hud 117: penduduk yang memperbaiki]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-023** Minta Asatidzah mencocokkan lafaz, edisi dan locus sumber serta menetapkan atribusi atau derajat pada tiap jalur yang relevan.

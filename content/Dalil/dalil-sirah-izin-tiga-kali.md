@@ -1,6 +1,6 @@
 ---
 title: "Dalil: Meminta izin tiga kali"
-description: "Nas, batas takhrij, dan pembacaan dua kitab untuk apersepsi sirah."
+description: "Sumber riwayat dan batas penerapan pendidikan untuk tema dalil: meminta izin tiga kali."
 tags:
   - dalil
   - sirah

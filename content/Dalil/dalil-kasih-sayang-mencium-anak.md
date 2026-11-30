@@ -3,7 +3,6 @@ title: "Hadits Kasih Sayang Fisik dan Mencium Anak"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -131,7 +130,7 @@ Mencium anak merupakan ekspresi rahmat. Pedoman pengasuhan di bawah adalah penge
 ### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah — Analisis kontributor
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tangki Cinta]]**, yaitu:
 - **Pilar Tangki Cinta & Bahasa Tubuh Nabawiyah:** Afeksi fisik (pelukan, ciuman di kening, usapan kepala) adalah nutrisi pokok fase Thufulah (0–7 tahun).
-- **Koneksi Sebelum Koreksi:** Koreksi adab tidak akan efektif jika tangki cinta anak dalam kondisi kosong melompong (*empty emotional tank*).
+- **[[Bahasa Hati]]:** Koreksi adab tidak akan efektif jika tangki cinta anak dalam kondisi kosong melompong (*empty emotional tank*).
 - **Meruntuhkan Maskulinitas Toksik:** Ayah sejati dalam teladan Nabawi adalah ayah yang berani mengekspresikan pelukan hangat dan ciuman kasih kepada putra-putrinya di depan khalayak.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional — Analisis kontributor
@@ -142,6 +141,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tangki Cinta]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -184,7 +185,6 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tangki Cinta]]**, yaitu:
   <div class="wiki-navbox-group">
     <div class="wiki-navbox-label">Fase Usia & Disiplin</div>
     <div class="wiki-navbox-links">
-      [[dalil-kasih-sayang-mencium-anak|Kasih Sayang Fisik]] <span class="wiki-navbox-sep">•</span>
       [[dalil-perintah-shalat-usia-7-dan-10|Perintah Shalat 7 & 10 Thn]] <span class="wiki-navbox-sep">•</span>
       [[dalil-fase-tamyiz-adab-privasi|Adab Privasi Tamyiz]] <span class="wiki-navbox-sep">•</span>
       [[dalil-fase-murahaqah-ujian-kemandirian-rusyd|Ujian Rusyd Murahaqah]]

@@ -3,7 +3,6 @@ title: "Ayat Qiyamullail sebagai Sarana Mengokohkan Beban Dakwah"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -116,7 +115,6 @@ Qiyamullail dan bacaan tartil dapat dijadikan latihan ibadah pendidik; penerapan
 > ﴿وَأَقْوَمُ قِيلًا﴾ (¬٩) أَيْ: أَثْبَتُ لِلْقِرَاءَةِ.
 >
 > **Sumber:** *شرح صحيح البخاري - الأصبهاني*, إسماعيل التيمي الأصبهاني; ج 3 ص 151 (OpenBayan SQLite, chunk `23291`).
-> [[dalil-tazkiyah-tahalli-shalat-malam-dan-penyucian-diri|Rujukan syarah pada halaman ini]]
 
 > [!QUOTE] Kutipan ulama — bukan hadits
 >
@@ -124,7 +122,6 @@ Qiyamullail dan bacaan tartil dapat dijadikan latihan ibadah pendidik; penerapan
 > منها: أنه وقت السكون، والخشوع، والخضوع، مع ما فيه من البعد عن الرياء.
 >
 > **Sumber:** *تطريز رياض الصالحين*, فيصل آل مبارك; ص 663 (OpenBayan SQLite, chunk `58359`).
-> [[dalil-tazkiyah-tahalli-shalat-malam-dan-penyucian-diri|Rujukan syarah pada halaman ini]]
 
 **Batas sumber:** Kutipan diambil dari hasil `raw_text` korpus lokal; bukan verifikasi seluruh nomor riwayat atau edisi. QAF live tidak tersedia karena autentikasi kedaluwarsa/pembatasan guest 429.
 
@@ -142,6 +139,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -211,3 +210,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-002** Tautan ke artikel sendiri telah dicabut. Periksa lokasi kitab untuk kutipan syarah yang masih tercantum.

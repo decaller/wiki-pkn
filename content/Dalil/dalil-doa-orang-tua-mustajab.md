@@ -7,8 +7,7 @@ tags:
   - Doa
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Sunan Abu Dawud, no. 1536; Jami' At-Tirmidzi, no. 1905"
-  - reference: "Ibnul Qayyim, Zadul Ma'ad, 4/170"
+  - reference: "[[Rujukan Kitab/Riyadhus Shalihin#Cuplikan 19532]], hlm. 293"
 ---
 
 # Hadits Doa Orang Tua: Senjata Mustajab Pengasuhan
@@ -20,24 +19,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « ثَلَاثُ دَعَوَاتٍ مُسْتَجَابَاتٍ لَا شَكَّ فِيهِنَّ: دَعْوَةُ الْمَظْلُومِ، وَدَعْوَةُ الْمُسَافِرِ، وَدَعْوَةُ الْوَالِدِ لِوَلَدِهِ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Tiga doa yang mustajab, tiada keraguan di dalamnya: doanya orang yang terzalimi, doanya musafir, dan doanya orang tua untuk anaknya."*
-> 
-> 📚 **Takhrij Sumber:** HR. Abu Dawud No. 1536, At-Tirmidzi No. 1905, hasan shahih.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> وَدَعْوَةُ الوَالِدِ عَلَى وَلَدِهِ
+>
+> **Terjemahan Indonesia:** Doa orang tua terhadap anaknya.
+>
+> **Sumber:** [[Rujukan Kitab/Riyadhus Shalihin#Cuplikan 19532]], hlm. 293, chunk `19532`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Ibnul Qayyim dalam Zadul Ma'ad menjelaskan bahwa doa orang tua mustajab karena bersumber dari lubuk hati yang paling ikhlas dan dipenuhi rasa belas kasih mendalam.
+Riwayat yang dikutip An-Nawawi memakai عَلَى وَلَدِهِ, sehingga terjemahan “doa kebaikan bagi anaknya” tidak sesuai dengan redaksi ini. An-Nawawi mencatat perbedaan lafaz pada riwayat Abu Dawud.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Doa orang tua adalah senjata utama tarbiyah PKN yang menembus batas ikhtiar teknis manusiawi dan menjemput pertolongan Allah Ta'ala.
 
@@ -49,3 +46,8 @@ Doa orang tua adalah senjata utama tarbiyah PKN yang menembus batas ikhtiar tekn
 - [[Peran Ayah dan Bunda]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-004** Periksa lafaz, jalur dan penilaian masing-masing riwayat serta dampaknya pada terjemahan doa.

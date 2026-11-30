@@ -7,8 +7,7 @@ tags:
   - TafsirQuran
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Tafsir Ath-Thabari, 23/491; Al-Hakim, Al-Mustadrak, 2/494"
-  - reference: "Ibnu Katsir, Tafsir Al-Qur'an Al-'Azhim, 8/188"
+  - reference: "Lihat catatan verifikasi Asatidzah di halaman ini"
 ---
 
 # Atsar Ali bin Abi Thalib: Ajarkan Ilmu dan Adab kepada Keluarga
@@ -18,26 +17,20 @@ sources:
 
 ---
 
-## 1. Nas dan Takhrij
+## 1. Teks dan Rujukan
 
-> [!quote] Nas Dalil Rujukan
-> « عَلِّمُوهُمْ وَأَدِّبُوهُمْ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Ajarkanlah ilmu kepada mereka dan bimbinglah adab mereka."*
-> 
-> 📚 **Takhrij Sumber:** Diriwayatkan oleh Al-Hakim dalam Al-Mustadrak (2/494) dan dishahihkannya, serta dinukil oleh Ath-Thabari dalam penafsiran QS. At-Tahrim: 6.
+> [!WARNING] Menunggu Verifikasi Asatidzah
+> Teks dan atribusi sumber memerlukan pemeriksaan sebelum dikutip.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Ali bin Abi Thalib menjelaskan bahwa makna menjaga diri dan keluarga dari api neraka adalah dengan memberikan pendidikan ilmu agama yang benar dan pembiasaan adab mulia.
+QS. At-Tahrim 6 mengarahkan tanggung jawab kepada diri dan keluarga. Pengajaran adab dapat dibahas sebagai penerapan pendidikan.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Pendidikan keluarga mengintegrasikan dua pilar utama: ta'lim (transfer pengetahuan syariat) dan ta'dib (internalisasi adab dan karakter).
 
@@ -50,3 +43,8 @@ Pendidikan keluarga mengintegrasikan dua pilar utama: ta'lim (transfer pengetahu
 - [[dalil-talim-dan-tadib-keluarga]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-007** Verifikasi lafaz dan kualitas masing-masing jalur Ath-Thabari dan Al-Hakim menurut edisi.

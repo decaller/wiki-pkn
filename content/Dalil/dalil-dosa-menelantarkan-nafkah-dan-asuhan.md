@@ -3,7 +3,6 @@ title: "Hadits Ancaman Dosa Besar bagi Penelantar Tanggungan Asuhan"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -110,7 +109,7 @@ Al-Khatthabi dalam *Ma'alimus Sunan* dan Imam Al-Munawi dalam *Faidhul Qadir* (J
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Internal & Eksternal]]**, yaitu:
 - **Kritik Pengasuhan Kapitalistik:** Menyediakan fasilitas materi tanpa kehadiran jiwa ayah/ibu adalah bentuk penelantaran terselubung (*emotional neglect*).
 - **Mandat Perlindungan Komprehensif:** Perlindungan internal (batin, iman, adab) harus berpadu seimbang dengan perlindungan eksternal (nafkah halal, fisik, lingkungan).
-- **Koneksi Sebelum Koreksi:** Anak yang ditelantarkan secara emosional akan tumbuh dengan luka batin (*father hunger / mother wound*) yang memicu kenakalan remaja.
+- **Perhatian dalam pengasuhan:** Penuhi nafkah orang yang menjadi tanggungan. Menyediakan waktu untuk mendengarkan anak merupakan saran pengasuhan.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah
 1. **Bagi Ayah:** Hadirlah secara utuh dalam kehidupan anak; jangan merasa telah selesai menunaikan kewajiban hanya dengan mentransfer uang bulanan.
@@ -120,6 +119,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Internal & Eksternal]]**, yai
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -189,3 +190,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Internal & Eksternal]]**, yai
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-028** Tetapkan nomor dan redaksi per edisi, lalu lengkapi locator sumber. Pisahkan redaksi antarsumber jika berbeda.

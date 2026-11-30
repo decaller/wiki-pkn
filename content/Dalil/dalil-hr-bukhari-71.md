@@ -7,8 +7,7 @@ tags:
   - Tafaqquh
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Shahih al-Bukhari, Kitab al-'Ilm, no. 71; Shahih Muslim, no. 1037"
-  - reference: "Ibnu Hajar Al-Asqalani, Fathul Bari, 1/164"
+  - reference: "[[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 11840]], jilid 1, hlm. 39"
 ---
 
 # Hadits Pemahaman Agama: Tanda Kebaikan Hamba
@@ -20,24 +19,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Barang siapa yang Allah kehendaki kebaikan baginya, niscaya Allah akan memahamkannya dalam urusan agama."*
-> 
-> 📚 **Takhrij Sumber:** HR. Bukhari No. 71 dan Muslim No. 1037.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ
+>
+> **Terjemahan Indonesia:** Siapa yang Allah kehendaki kebaikan baginya, Allah memberinya pemahaman agama.
+>
+> **Sumber:** [[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 11840]], jilid 1, hlm. 39, chunk `11840`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Para ulama menjelaskan bahwa fiqh di sini bukan sekadar hafalan hukum fiqih lahiriah, melainkan bashirah (pemahaman mendalam tentang hakikat syariat dan keimanan).
+Pemahaman agama disebut sebagai kebaikan. Dalam pengajaran, murid dapat diminta menjelaskan makna dan penerapan materi yang dihafalnya.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Target utama pendidikan PKN adalah kesadaran dan pemahaman (tadzawwuq ad-din), bukan sekadar kepatuhan mekanis.
 
@@ -49,3 +46,7 @@ Target utama pendidikan PKN adalah kesadaran dan pemahaman (tadzawwuq ad-din), b
 - [[Menumbuhkan Kesadaran Beramal]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.

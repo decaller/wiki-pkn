@@ -3,7 +3,6 @@ title: "Hadits Canda Hangat Nabi Bersama Abu Umair dan Burung Pipit"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -109,7 +108,7 @@ Al-Hafizh Ibnu Hajar dalam *Fathul Bari* (Juz 10 Hal. 584) menguraikan lebih dar
 ### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Thufulah]]**, yaitu:
 - **Karakteristik Fase Thufulah (0–7 Tahun):** Dunia anak adalah dunia bermain, eksplorasi kepolosan, dan pemenuhan afeksi batin; bahasa komunikasi utamanya adalah Bahasa Hati.
-- **Koneksi Sebelum Koreksi:** Pendidik wajib mampu 'mengecilkan dirinya' dan menyelami alam pikiran anak agar tercipta jembatan hati yang erat.
+- **[[Bahasa Hati]]:** Pendidik wajib mampu 'mengecilkan dirinya' dan menyelami alam pikiran anak agar tercipta jembatan hati yang erat.
 - **Empati Emosi Anak:** Mengakui dan menghargai perasaan sedih anak kecil tanpa menyepelekannya.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah
@@ -120,6 +119,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Thufulah]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -189,3 +190,17 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Thufulah]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+## Cuplikan OpenBayan
+
+> يا أبا عمير ما فعل النغير
+>
+> **Terjemahan Indonesia:** Wahai Abu Umair, apa yang terjadi pada burung kecil itu?
+>
+> **Sumber:** [[Rujukan Kitab/Manar al-Qari#Cuplikan 27093]], jilid 2, hlm. 382, chunk `27093`.
+
+Syarah menukil sapaan Nabi kepada Abu Umair. Sapaan ini menunjukkan perhatian pada hal yang akrab bagi anak.
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-029** Tetapkan nomor dan redaksi per edisi, lalu lengkapi locator sumber. Periksa apakah 6040 dan 6129 paralel dengan redaksi berbeda.

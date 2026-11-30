@@ -3,7 +3,6 @@ title: "Hadits Tahnik Kurma dan Doa Keberkahan bagi Bayi"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -121,6 +120,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Fitrah (Karakter)]]**, yaitu:
 
 ## Matriks Panduan Amaliah & Evaluasi
 
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
+
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
 | **0–7 Tahun (Thufulah)** | Bahasa Hati | Melaksanakan sunnah tahnik saat bayi lahir dan rutin memeluk serta mendoakan barakah setiap hari. | Menyerahkan pengasuhan bayi awal sepenuhnya kepada orang asing tanpa ikatan emosional. |
@@ -189,3 +190,17 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Fitrah (Karakter)]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+## Cuplikan OpenBayan
+
+> وَدَعَا لَهُ بِالْبَرَكَةِ
+>
+> **Terjemahan Indonesia:** Beliau mendoakan keberkahan baginya.
+>
+> **Sumber:** [[Rujukan Kitab/Manar al-Qari#Cuplikan 28060]], jilid 5, hlm. 159, chunk `28060`.
+
+Manar al-Qari membahas doa Nabi bagi putra Abu Musa dalam rangkaian riwayat pemberian nama dan tahnik.
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-031** Tetapkan nomor dan redaksi per edisi, lalu lengkapi locator sumber. Pisahkan redaksi antarsumber jika berbeda.

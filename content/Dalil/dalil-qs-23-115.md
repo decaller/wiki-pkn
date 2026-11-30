@@ -1,6 +1,6 @@
 ---
 title: "QS. Al-Mu'minun: 115 — Tafsir dan Relevansi Pendidikan"
-description: "Nas, terjemahan kerja, dua sumber tafsir, dan batas penerapan pendidikan QS. Al-Mu'minun: 115."
+description: "Nas, terjemahan kerja, cuplikan OpenBayan, dan batas penerapan pendidikan QS. Al-Mu'minun: 115."
 tags:
   - DalilSyar'i
   - AyatQuran
@@ -13,8 +13,6 @@ sources:
 
 # QS. Al-Mu'minun: 115 — Tafsir dan Relevansi Pendidikan
 
-Halaman ini memisahkan nas Al-Qur’an, kutipan kitab tafsir, dan analisis penerapan pendidikan. Kutipan tafsir berasal dari dua karya berbeda, bukan dua cetakan karya yang sama.
-
 ## Nas dan terjemahan
 
 > [!quote] Al-Qur’an — QS. Al-Mu'minun: 115
@@ -24,27 +22,11 @@ Halaman ini memisahkan nas Al-Qur’an, kutipan kitab tafsir, dan analisis pener
 >
 > **Rujukan:** [Al-Qur’an, surah 23, ayat 115](https://quran.com/23/115). Nas mengikuti potongan yang dipetakan dalam [[Master Katalog Dalil Al-Quran]]; tanda elipsis menandai bagian yang tidak dikutip. Terjemahan ini tidak dinisbatkan sebagai terjemahan resmi Kemenag.
 
-## Penjelasan dua kitab tafsir
-
-> [!quote] Tafsir 1 — تيسير الكريم الرحمن في تفسير كلام المنان
-> لا نأمركم ولا ننهاكم ولا نثيبكم ونعاقبكم
->
-> **Terjemahan kerja Indonesia:** [Bukan berarti] Kami tidak memerintah, melarang, memberi pahala, dan menghukum kalian.
->
-> **Kitab:** تيسير الكريم الرحمن في تفسير كلام المنان. **Penulis/penyusun:** عبد الرحمن بن ناصر السعدي. **Bagian:** tafsir QS. Al-Mu'minun: 115, pada [teks per ayat](https://tafsir.app/saadi/23/115). **Jilid/halaman:** tidak dicantumkan penyedia teks web; lokasi memakai surah dan ayat. **Chunk ID OpenBayan:** tidak tersedia untuk kutipan web ini; tidak direkayasa. Kutipan merupakan penggalan literal penjelasan sumber, bukan jawaban sintetis layanan.
-
-> [!quote] Tafsir 2 — التفسير الميسر
-> خلقناكم مهملين، لا أمر ولا نهي ولا ثواب ولا عقاب،
->
-> **Terjemahan kerja Indonesia:** [Apakah kalian mengira] Kami menciptakan kalian dibiarkan tanpa perintah, larangan, pahala, dan hukuman?
->
-> **Kitab:** التفسير الميسر. **Penulis/penyusun:** نخبة من العلماء، مجمع الملك فهد لطباعة المصحف الشريف. **Bagian:** tafsir QS. Al-Mu'minun: 115, pada [teks per ayat](https://tafsir.app/muyassar/23/115). **Jilid/halaman:** tidak dicantumkan penyedia teks web; lokasi memakai surah dan ayat. **Chunk ID OpenBayan:** tidak tersedia untuk kutipan web ini; tidak direkayasa. Kutipan merupakan penggalan literal penjelasan sumber, bukan jawaban sintetis layanan.
-
 ## Relevansi pendidikan — analisis kontributor
 
 **Pokok tema dalam katalog:** Elemen Tujuan (Al-Ghayah): pendidikan memiliki sasaran jelas pertanggungjawaban akhirat, bukan sekadar kelulusan ijazah.
 
-Penerapan tema tersebut dalam PKN merupakan analisis kontributor, bukan kutipan atau kesimpulan pedagogis yang secara langsung ditetapkan kedua kitab di atas. Orang tua dan pendidik dapat mengambil arah nilai dari makna ayat sambil membedakan hukum agama, pilihan metode, dan klaim tentang perkembangan anak.
+Penerapan tema tersebut dalam PKN merupakan analisis kontributor, bukan kutipan atau kesimpulan pedagogis yang secara langsung ditetapkan oleh syarah. Orang tua dan pendidik dapat mengambil arah nilai dari makna ayat sambil membedakan hukum agama, pilihan metode, dan klaim tentang perkembangan anak.
 
 **Batas penarikan kesimpulan:** Ayat dan tafsir memberikan dasar nilai, bukan jaminan hasil pengasuhan atau rincian metode untuk semua usia. Pilihan praktik harus mempertimbangkan hak, kemampuan, dan keselamatan anak; jangan menisbatkan rincian baru sebagai ucapan mufasir.
 
@@ -59,3 +41,17 @@ Penerapan tema tersebut dalam PKN merupakan analisis kontributor, bukan kutipan 
 ## Rujukan terkait
 
 - [[Master Katalog Dalil Al-Quran]]
+
+## Cuplikan OpenBayan
+
+> بدون بعث، بدون رجوع
+>
+> **Terjemahan Indonesia:** Tanpa kebangkitan, tanpa kembali.
+>
+> **Sumber:** [[Rujukan Kitab/Syarah Riyadhus Shalihin Ibnu Utsaimin#Cuplikan 56441]], jilid 3, hlm. 453, chunk `56441`.
+
+Ibnu Utsaimin menjelaskan pertanyaan dalam ayat sebagai teguran atas dugaan bahwa kematian akan menjadi akhir tanpa kebangkitan.
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-010** Periksa kalimat sebelum dan sesudah nukilan dalam tafsir terkait serta terjemahan kerja.

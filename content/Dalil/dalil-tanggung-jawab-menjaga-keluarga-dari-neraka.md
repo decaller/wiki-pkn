@@ -3,7 +3,6 @@ title: "Ayat Mandat Mutlak Menjaga Diri dan Keluarga dari Api Neraka"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -110,7 +109,7 @@ Al-Hafizh Ibnu Katsir dalam *Tafsir Al-Qur'an Al-'Azhim* (Juz 8 Hal. 167) meriwa
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Qawwamah dan Rahimah]]**, yaitu:
 - **Mandat Fardhu 'Ain Ayah:** Tanggung jawab pendidikan anak berada di pundak kepala keluarga; sekolah hanya mitra pembantu, bukan tempat cuci tangan pelepasan tanggung jawab.
 - **Visi Proteksi Eskatologis:** Tolak ukur keberhasilan keluarga bukan pencapaian materi duniawi, melainkan keselamatan dari siksa api neraka.
-- **Koneksi Sebelum Koreksi:** Membentengi diri sendiri terlebih dahulu (*anfusakum*) sebelum mampu membentengi keluarga (*ahlikum*).
+- **[[Bahasa Hati]]:** Membentengi diri sendiri terlebih dahulu (*anfusakum*) sebelum mampu membentengi keluarga (*ahlikum*).
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah
 1. **Bagi Ayah:** Pimpin halaqah keluarga berkala di rumah; ajarkan adab dan tauhid secara langsung kepada istri dan anak-anak.
@@ -120,6 +119,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Qawwamah dan Rahimah]]**, yai
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

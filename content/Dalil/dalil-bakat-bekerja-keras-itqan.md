@@ -3,11 +3,10 @@ title: "Hadits Allah Mencintai Hamba yang Beramal secara Itqan"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "HR. Al-Baihaqi dalam Syu'abul Iman No. 4930 & Abu Ya'la No. 4386"
+  - reference: "Atribusi dan sanad dalam antrean Asatidzah"
     authority: 1.0
     verification: "Rujukan awal; lihat kutipan sumber terlacak di bawah"
 ---
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -46,7 +45,7 @@ sources:
     </tr>
     <tr>
       <th>Rujukan Nas</th>
-      <td><b>HR. Al-Baihaqi dalam Syu'abul Iman No. 4930 & Abu Ya'la No. 4386</b></td>
+      <td><b>Atribusi dan sanad dalam antrean Asatidzah</b></td>
     </tr>
     <tr>
       <th>Derajat Sanad</th>
@@ -76,7 +75,7 @@ sources:
 </div>
 
 > [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Nas / Rujukan:** HR. Al-Baihaqi dalam Syu'abul Iman No. 4930 & Abu Ya'la No. 4386  
+> **Nas / Rujukan:** Atribusi dan sanad dalam antrean Asatidzah
 > **Fokus Karakter:** [[Bekerja Keras]]  
 > **Intisari Manhaj:** Sesungguhnya Allah SWT mencintai seorang hamba yang apabila mengerjakan suatu pekerjaan, ia melakukannya secara itqan (tuntas, rapi, profesional, dan berkualitas tinggi). Sub-bakat bekerja keras berpijak pada nilai itqan ini.
 
@@ -99,7 +98,7 @@ sources:
 > **Terjemahan kerja:**  
 > *"Sesungguhnya Allah Ta'ala mencintai apabila salah seorang di antara kalian mengerjakan suatu amal (pekerjaan), ia melakukannya secara itqan (profesional, rapi, dan tuntas)."*  
 > 
-> *(Rujukan: HR. Al-Baihaqi dalam Syu'abul Iman No. 4930 & Abu Ya'la No. 4386)*
+> *(Rujukan: Atribusi dan sanad dalam antrean Asatidzah)*
 
 > 🔍 **Telusuri di OpenBayan:** [🔍 Telusuri di OpenBayan ↗](https://openbayan.insanmustaqbal.or.id/search?q=%D8%A7%D9%84%D9%84%D9%87%20%D8%AA%D8%B9%D8%A7%D9%84%D9%89%20%D9%8A%D8%AD%D8%A8%20%D8%A5%D8%B0%D8%A7%20%D8%B9%D9%85%D9%84&lang=id)
 
@@ -143,6 +142,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bekerja Keras]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -212,3 +213,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bekerja Keras]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-034** Periksa dua riwayat itqan, redaksi dan derajatnya. Sajikan ihsan sebagai dasar terpisah bila riwayat itqan belum dapat ditetapkan.

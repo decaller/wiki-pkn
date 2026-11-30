@@ -3,7 +3,6 @@ title: "Ayat Orientasi Mutlak Penciptaan Manusia Adalah Beribadah"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -115,14 +114,12 @@ Orientasi ibadah memberi arah bagi belajar dan bekerja. Penerapan kurikulum meru
 > أي يوحدون، مع أن العبادة أعم، نعم يذكر التوحيد في هذا الباب باعتبار أنه رأس العبادات
 >
 > **Sumber:** *شرح صحيح البخاري - عبد الكريم الخضير*, عبد الكريم الخضير; ج 10 ص 15 (OpenBayan SQLite, chunk `45805`).
-> [[dalil-tujuan-penciptaan-ibadah|Rujukan syarah pada halaman ini]]
 
 > [!QUOTE] Kutipan ulama — bukan hadits
 >
 > أي: لا بد أن يكون لخلق السماوات والأرض غاية محمودة، يحمد الرب عليها ﷿
 >
 > **Sumber:** *شرح رياض الصالحين لابن عثيمين*, ابن عثيمين; ج 1 ص 584 (OpenBayan SQLite, chunk `55371`).
-> [[dalil-tujuan-penciptaan-ibadah|Rujukan syarah pada halaman ini]]
 
 **Batas sumber:** Kutipan diambil dari hasil `raw_text` korpus lokal; bukan verifikasi seluruh nomor riwayat atau edisi. QAF live tidak tersedia karena autentikasi kedaluwarsa/pembatasan guest 429.
 
@@ -140,6 +137,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tujuan Hidup Manusia]]**, yai
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -174,7 +173,6 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tujuan Hidup Manusia]]**, yai
     <div class="wiki-navbox-label">Pondasi Insan & Jiwa</div>
     <div class="wiki-navbox-links">
       [[dalil-fitrah-kesucian-anak|Fitrah Kesucian]] <span class="wiki-navbox-sep">•</span>
-      [[dalil-tujuan-penciptaan-ibadah|Tujuan Ibadah]] <span class="wiki-navbox-sep">•</span>
       [[dalil-penciptaan-ruh-dan-jasad|Penciptaan Ruh & Jasad]] <span class="wiki-navbox-sep">•</span>
       [[dalil-kemuliaan-insan-ahsan-taqwim|Ahsan Taqwim]]
     </div>
@@ -209,3 +207,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tujuan Hidup Manusia]]**, yai
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-002** Tautan ke artikel sendiri telah dicabut. Periksa lokasi kitab untuk kutipan syarah yang masih tercantum.

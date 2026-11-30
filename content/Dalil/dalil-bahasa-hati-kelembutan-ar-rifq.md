@@ -3,7 +3,6 @@ title: "Hadits Keutamaan Kelembutan (Ar-Rifq) dalam Segala Urusan"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -130,7 +129,7 @@ Kelembutan dianjurkan dalam hubungan keluarga dan masyarakat. Keterkaitannya den
 ### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah (Analisis kontributor)
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bahasa Hati]]**, yaitu:
 - **Pondasi Bahasa Hati:** Kelembutan adalah getaran frekuensi tertinggi dalam komunikasi tarbiyah; ia menembus pertahanan ego anak.
-- **Koneksi Sebelum Koreksi:** Mengoreksi kesalahan dengan kelembutan membuat anak fokus pada introspeksi dosanya, sedangkan bentakan kasar membuat anak sibuk membela diri dari kemarahan orang tua.
+- **[[Bahasa Hati]]:** Mengoreksi kesalahan dengan kelembutan membuat anak fokus pada introspeksi dosanya, sedangkan bentakan kasar membuat anak sibuk membela diri dari kemarahan orang tua.
 - **Standar Pendidik Nabawi:** Guru atau orang tua yang cepat naik pitam menunjukkan ketidakmatangan tazkiyatun nafs pribadinya.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
@@ -141,6 +140,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bahasa Hati]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

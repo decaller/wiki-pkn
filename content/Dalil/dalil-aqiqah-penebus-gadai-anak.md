@@ -3,7 +3,6 @@ title: "Hadits Aqiqah sebagai Penebus Gadai Setiap Anak"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -130,7 +129,7 @@ Aqiqah adalah ibadah yang dibahas fuqaha dengan perbedaan hukum. Dua sumber beri
 ### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah (Analisis kontributor)
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Fitrah (Karakter)]]**, yaitu:
 - **Inisiasi Spiritual Awal:** Aqiqah adalah tonggak proklamasi tauhid keluarga bahwa anak ditebus untuk menjadi hamba Allah, bukan aset komersial orang tua.
-- **Koneksi Sebelum Koreksi:** Hubungan batin dimulai dengan pengorbanan harta dan doa syukur atas anugerah keturunan.
+- **[[Bahasa Hati]]:** Hubungan batin dimulai dengan pengorbanan harta dan doa syukur atas anugerah keturunan.
 - **Kebersihan Lahir Batin:** Mencukur rambut pada hari ketujuh melambangkan pembersihan kotoran biologis dan simbol kerendahan hati bersedekah perak seberat timbangan rambutnya.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
@@ -141,6 +140,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Fitrah (Karakter)]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

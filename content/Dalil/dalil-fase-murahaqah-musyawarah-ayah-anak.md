@@ -3,7 +3,6 @@ title: "Ayat Dialog Musyawarah Pengorbanan Ibrahim dan Ismail"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -109,7 +108,7 @@ Al-Hafizh Ibnu Katsir dalam *Tafsir Al-Qur'an Al-'Azhim* (Juz 7 Hal. 28) meneran
 ### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Murahaqah]]**, yaitu:
 - **Pilar Kemitraan Dialogis Fase Murahaqah (10–14 Tahun):** Ayah mengubah pendekatan instruksi searah menjadi dialog kemitraan (*partnership*); mendengarkan pandangan anak sebelum mengambil keputusan.
-- **Koneksi Sebelum Koreksi:** Kepatuhan anak lahir dari keteladanan cinta ayah yang tulus, bukan dari ketakutan ancaman fisik.
+- **[[Bahasa Hati]]:** Kepatuhan anak lahir dari keteladanan cinta ayah yang tulus, bukan dari ketakutan ancaman fisik.
 - **Pendidikan Pengorbanan Jiwa:** Menyiapkan anak remaja memikul beban perjuangan dakwah dengan kerelaan iman.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah
@@ -120,6 +119,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Murahaqah]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

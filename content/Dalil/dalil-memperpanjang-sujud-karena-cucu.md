@@ -3,7 +3,6 @@ title: "Hadits Memperpanjang Sujud demi Kegembiraan Anak Cucu"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -132,7 +131,7 @@ Peristiwa cucu menaiki punggung Nabi menjadi contoh kelembutan kepada anak. Syar
 ### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah (Analisis kontributor)
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tangki Cinta]]**, yaitu:
 - **Penghormatan Dunia Bermain Thufulah:** Dunia anak usia 0–7 tahun adalah dunia bermain; pendidik dilarang memotong kebutuhan bermain anak dengan kekerasan.
-- **Koneksi Sebelum Koreksi:** Pendidik bersedia 'merendahkan punggungnya' demi memberi tumpangan afeksi bagi pertumbuhan jiwa anak.
+- **[[Bahasa Hati]]:** Pendidik bersedia 'merendahkan punggungnya' demi memberi tumpangan afeksi bagi pertumbuhan jiwa anak.
 - **Empati Tingkat Tinggi:** Memahami bahasa tubuh anak tanpa tergesa-gesa menuntut kepatuhan kaku orang dewasa.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
@@ -143,6 +142,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tangki Cinta]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -212,3 +213,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tangki Cinta]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-039** Cocokkan perawi dan redaksi sujud panjang pada Nasa’i dan Ahmad. Beri label konteks umum pada syarah kedua.

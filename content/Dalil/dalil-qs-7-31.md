@@ -7,8 +7,7 @@ tags:
   - Tafsir
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "QS. Al-A'raf [7]: 31"
-  - reference: "Tafsir Ibnu Katsir, 3/405"
+  - reference: "[[Rujukan Kitab/Syarah Riyadhus Shalihin Ibnu Utsaimin#Cuplikan 57565]], jilid 5, hlm. 235"
 ---
 
 # QS. Al-A'raf: 31 — Keseimbangan Berhias dan Larangan Berlebih-lebihan
@@ -18,7 +17,7 @@ sources:
 
 ---
 
-## 1. Nas dan Takhrij
+## 1. Teks dan Rujukan
 
 > [!quote] Nas Dalil Rujukan
 > « يَا بَنِي آدَمَ خُذُوا زِينَتَكُمْ عِندَ كُلِّ مَسْجِدٍ وَكُلُوا وَاشْرَبُوا وَلَا تُسْرِفُوا ۚ إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ »
@@ -30,14 +29,19 @@ sources:
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Ibnu Katsir menjelaskan bahwa ayat ini menetapkan etika berpakaian rapi dan adab makan-minum yang proporsional tanpa terjerumus pada sifat boros dan sombong.
+> ولا تسرفوا إنه لا يحب المسرفين
+>
+> **Terjemahan Indonesia:** Jangan berlebih-lebihan. Sesungguhnya Dia tidak menyukai orang-orang yang berlebih-lebihan.
+>
+> **Sumber:** [[Rujukan Kitab/Syarah Riyadhus Shalihin Ibnu Utsaimin#Cuplikan 57565]], jilid 5, hlm. 235, chunk `57565`.
+
+Ibnu Utsaimin memberi contoh penggunaan air saat bersuci. Di rumah, larangan berlebih-lebihan dapat dibahas melalui perilaku harian yang dapat diamati.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Pengelolaan program lembaga PKN: mengutamakan fungsi esensial daripada seremonial mewah yang membebani wali santri.
 
@@ -49,3 +53,7 @@ Pengelolaan program lembaga PKN: mengutamakan fungsi esensial daripada seremonia
 - [[Master Katalog Dalil Al-Quran]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.

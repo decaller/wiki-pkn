@@ -1,6 +1,6 @@
 ---
 title: "Dalil: Hilf al-Fudul dan batas riwayat aliansi"
-description: "Nas, batas takhrij, dan pembacaan dua kitab untuk apersepsi sirah."
+description: "Sumber riwayat dan batas penerapan pendidikan untuk tema dalil: hilf al-fudul dan batas riwayat aliansi."
 tags:
   - dalil
   - sirah
@@ -59,3 +59,7 @@ Pengaitan dengan pelajaran umum adalah refleksi pedagogis, bukan tambahan sabda 
 ## Konteks pendidikan
 
 [[Toolkit KBM/Bank Cerita Sirah dan Apersepsi KBM|Bank Cerita Sirah dan Apersepsi KBM]].
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-020** Minta Asatidzah mencocokkan lafaz, edisi dan locus sumber serta menetapkan atribusi atau derajat pada tiap jalur yang relevan.

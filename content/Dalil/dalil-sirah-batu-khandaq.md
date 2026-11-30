@@ -1,6 +1,6 @@
 ---
 title: "Dalil: Batu keras dalam penggalian Khandaq"
-description: "Nas, batas takhrij, dan pembacaan dua kitab untuk apersepsi sirah."
+description: "Sumber riwayat dan batas penerapan pendidikan untuk tema dalil: batu keras dalam penggalian khandaq."
 tags:
   - dalil
   - sirah

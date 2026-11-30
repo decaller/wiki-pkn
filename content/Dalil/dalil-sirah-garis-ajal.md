@@ -1,6 +1,6 @@
 ---
 title: "Dalil: Gambar garis ajal dan angan-angan"
-description: "Nas, batas takhrij, dan pembacaan dua kitab untuk apersepsi sirah."
+description: "Sumber riwayat dan batas penerapan pendidikan untuk tema dalil: gambar garis ajal dan angan-angan."
 tags:
   - dalil
   - sirah
