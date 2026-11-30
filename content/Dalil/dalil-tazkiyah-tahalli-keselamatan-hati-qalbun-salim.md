@@ -3,7 +3,6 @@ title: "Ayat Keselamatan Akhirat Hanya Milik Pemilik Qalbun Salim"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -115,14 +114,12 @@ Ayat ini mengarahkan pendidikan pada keselamatan hati di akhirat. Dua kutipan sy
 > فالإنسان مدار صلاحه وفساده على القلب. ولهذا ينبغي لك أيها المسلم أن تعتني بصلاح قلبك
 >
 > **Sumber:** *شرح رياض الصالحين لابن عثيمين*, ابن عثيمين; ج 3 ص 496 (OpenBayan SQLite, chunk `56484`).
-> [[dalil-tazkiyah-tahalli-keselamatan-hati-qalbun-salim|Rujukan syarah pada halaman ini]]
 
 > [!QUOTE] Kutipan ulama — bukan hadits
 >
 > وفيه تنبيه عَلى تعظيم قدر القلب، والحث عَلى صلاحه، والإشارة إلَى أن لطيب الكسب أثرًا فيه، والمراد المتعلق به من فهم الَّذِي ركبه الله فيه.
 >
 > **Sumber:** *النكت على صحيح البخاري*, ابن حجر العسقلاني; ج 2 ص 35 (OpenBayan SQLite, chunk `50750`).
-> [[dalil-tazkiyah-tahalli-keselamatan-hati-qalbun-salim|Rujukan syarah pada halaman ini]]
 
 **Batas sumber:** Kutipan diambil dari hasil `raw_text` korpus lokal; bukan verifikasi seluruh nomor riwayat atau edisi. QAF live tidak tersedia karena autentikasi kedaluwarsa/pembatasan guest 429.
 
@@ -130,7 +127,7 @@ Ayat ini mengarahkan pendidikan pada keselamatan hati di akhirat. Dua kutipan sy
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 - **Tujuan Akhir Tarbiyah Qalb:** Seluruh kurikulum PKN bertujuan menghantarkan santri memiliki qalbun salim saat menghadap Rabb semesta alam.
 - **Pemberantasan Kedengkian Edukasi:** Menghilangkan budaya persaingan saling menjatuhkan di sekolah; mendidik santri agar gembira melihat kesuksesan temannya.
-- **Koneksi Sebelum Koreksi:** Pendidik wajib membersihkan hatinya dari kebencian pribadi sebelum menegur murid.
+- **[[Bahasa Hati]]:** Pendidik wajib membersihkan hatinya dari kebencian pribadi sebelum menegur murid.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah — Analisis kontributor
 1. **Bagi Orang Tua:** Tanyakan pada diri sendiri: 'Apakah hatiku malam ini bersih dari rasa dendam kepada pasangan dan anak-anakku?'
@@ -140,6 +137,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -209,3 +208,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-002** Tautan ke artikel sendiri telah dicabut. Periksa lokasi kitab untuk kutipan syarah yang masih tercantum.

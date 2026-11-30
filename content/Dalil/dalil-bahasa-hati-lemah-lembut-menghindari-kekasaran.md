@@ -3,7 +3,6 @@ title: "Ayat Rahmat Allah Menjauhkan Sikap Kasar dan Keras Hati"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -131,7 +130,7 @@ Ayat menggambarkan rahmat Allah pada kelembutan Nabi kepada pengikutnya. Penerap
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bahasa Hati]]**, yaitu:
 - **Penanganan Kesalahan Fatal Anak:** Tatkala anak melakukan kekeliruan besar, respon pertama pendidik nabawiyah adalah membasuh dengan pemaafan batin (*fa'fu 'anhum*) dan doa istighfar (*wastaghfir lahum*).
 - **Musyawarah Menumbuhkan Rusyd:** Melibatkan anak dalam dialog pemecahan masalah (*syawirhum fil amr*) membangkitkan kedewasaan akalnya.
-- **Koneksi Sebelum Koreksi:** Sikap kasar adalah penyebab utama anak kabur dari rumah atau mencari pelampiasan di pergaulan menyimpang.
+- **[[Bahasa Hati]]:** Saat mengoreksi, orang tua dapat menenangkan diri dan menjelaskan kesalahan dengan suara lembut.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
 1. **Bagi Orang Tua:** Saat anak mengaku bersalah, peluk dia terlebih dahulu; katakan: 'Ayah/Ibu memaafkanmu, mari kita perbaiki bersama.'
@@ -141,6 +140,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bahasa Hati]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

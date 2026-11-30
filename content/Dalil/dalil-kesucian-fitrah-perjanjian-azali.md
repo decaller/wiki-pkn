@@ -3,7 +3,6 @@ title: "Ayat Kesaksian Tauhid Azali Seluruh Anak Adam"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -132,7 +131,7 @@ Fitrah dan perjanjian perlu dibaca bersama perbedaan penafsiran dan status riway
 ### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah (Analisis kontributor)
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Fitrah (Karakter)]]**, yaitu:
 - **Hakikat Mendidik:** Mendidik bukanlah menanamkan sesuatu yang asing dari luar, melainkan membangkitkan kembali benih tauhid yang sudah bersumpah setia di alam ruh.
-- **Koneksi Sebelum Koreksi:** Mengingatkan anak pada fitrah ketuhanannya jauh lebih berdaya sentuh daripada doktrinasi kaku.
+- **[[Bahasa Hati]]:** Mengingatkan anak pada fitrah ketuhanannya jauh lebih berdaya sentuh daripada doktrinasi kaku.
 - **Optimisme Pengasuhan:** Tidak ada anak yang bakat dasarnya jahat; setiap anak membawa fitrah kesaksian suci.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
@@ -143,6 +142,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Fitrah (Karakter)]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

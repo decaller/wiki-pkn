@@ -8,8 +8,7 @@ tags:
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Sunan At-Tirmidzi, Kitab al-'Ilm, no. 2685"
-  - reference: "Imam Al-Ghazali, Ihya' 'Ulumiddin, Kitab al-'Ilm, Bab 1"
+  - reference: "[[Rujukan Kitab/Riyadhus Shalihin#Cuplikan 19955]], hlm. 383"
 ---
 
 # Hadits Keutamaan Mengajarkan Kebaikan kepada Manusia
@@ -21,24 +20,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « فَضْلُ الْعَالِمِ عَلَى الْعَابِدِ كَفَضْلِي عَلَى أَدْنَاكُمْ... إِنَّ اللَّهَ وَمَلَائِكَتَهُ وَأَهْلَ السَّمَوَاتِ وَالأَرَضِينَ حَتَّى النَّمْلَةَ فِي جُحْرِهَا وَحَتَّى الْحُوتَ لَيُصَلُّونَ عَلَى مُعَلِّمِ النَّاسِ الْخَيْرَ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Keutamaan orang yang berilmu atas ahli ibadah laksana keutamaanku atas orang yang paling rendah di antara kalian... Sesungguhnya Allah, para malaikat-Nya, dan seluruh penghuni langit dan bumi hingga semut di sarangnya dan ikan di lautan senantiasa mendoakan kebaikan bagi orang yang mengajarkan kebaikan kepada manusia."*
-> 
-> 📚 **Takhrij Sumber:** HR. At-Tirmidzi No. 2685, hadits hasan shahih.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> حَتَّى النَّمْلَةَ في جُحْرِهَا وَحَتَّى الحُوتَ لَيُصَلُّونَ عَلَى مُعَلِّمِي النَّاسِ الخَيْرَ
+>
+> **Terjemahan Indonesia:** Hingga semut di liangnya dan ikan pun mendoakan orang-orang yang mengajarkan kebaikan kepada manusia.
+>
+> **Sumber:** [[Rujukan Kitab/Riyadhus Shalihin#Cuplikan 19955]], hlm. 383, chunk `19955`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Imam Al-Ghazali dalam Ihya' 'Ulumiddin menjelaskan bahwa semesta mendoakan guru kebaikan karena ilmu yang diajarkannya memelihara keharmonisan sunnatullah di bumi dan mencegah kerusakan fitrah.
+An-Nawawi menukil dua sabda dengan pemisah dan mencatat penilaian hasan dari At-Tirmidzi. Cuplikan kedua mengarahkan perhatian pada kebaikan yang diajarkan.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Profesi pendidik karakter nabawiyah memiliki derajat kemuliaan peradaban tertinggi. Mengajar adab dan tauhid adalah warisan para nabi.
 
@@ -50,3 +47,8 @@ Profesi pendidik karakter nabawiyah memiliki derajat kemuliaan peradaban terting
 - [[Peran Guru dan Lembaga Pendidikan]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-015** Minta Asatidzah mencocokkan lafaz, edisi dan locus sumber serta menetapkan atribusi atau derajat pada tiap jalur yang relevan.

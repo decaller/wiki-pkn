@@ -3,7 +3,6 @@ title: "Hadits Rasa Malu (Al-Haya') Adalah Cabang dari Keimanan"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -131,7 +130,7 @@ Haya' membatasi perilaku tercela dan mendorong akhlak luhur. Penerapannya pada k
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Berperasaan]]**, yaitu:
 - **Sub-Bakat Berperasaan (TB-40):** Kepekaan nurani, empati mendalam, rasa sungkan berbuat tercela, dan penjagaan kehormatan diri (*muru'ah*).
 - **Benteng di Era Narsisme Digital:** Melindungi fitrah rasa malu anak dari budaya pamer aurat dan 'flexing' di media sosial modern.
-- **Koneksi Sebelum Koreksi:** Mengasah rasa malu anak kepada Allah jauh lebih efektif daripada ancaman pengawasan fisik kamera CCTV.
+- **[[Bahasa Hati]]:** Mengasah rasa malu anak kepada Allah jauh lebih efektif daripada ancaman pengawasan fisik kamera CCTV.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
 1. **Bagi Orang Tua:** Tanamkan adab berpakaian sopan dan menutup pintu saat berganti pakaian sejak usia dini untuk memupuk benih rasa malu.
@@ -141,6 +140,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Berperasaan]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

@@ -7,7 +7,7 @@ tags:
   - UshulFiqih
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Al-Ghazali, Al-Mustashfa, hlm. 68; Al-Amidi, Al-Ihkam fi Ushulil Ahkam, 1/158"
+  - reference: "Lihat catatan verifikasi Asatidzah di halaman ini"
 ---
 
 # Kaidah Fiqhiyyah: Sarana Penyempurna Kewajiban Menjadi Wajib
@@ -17,26 +17,20 @@ sources:
 
 ---
 
-## 1. Nas dan Takhrij
+## 1. Teks dan Rujukan
 
-> [!quote] Nas Dalil Rujukan
-> « مَا لَا يَتِمُّ الْوَاجِبُ إِلَّا بِهِ فَهُوَ وَاجِبٌ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Sesuatu yang tanpanya suatu kewajiban tidak dapat terlaksana sempurna, maka sesuatu itu hukumnya menjadi wajib."*
-> 
-> 📚 **Takhrij Sumber:** Kaidah Ushul Fiqih fundamental mu'tabar.
+> [!WARNING] Menunggu Verifikasi Asatidzah
+> Teks dan atribusi sumber memerlukan pemeriksaan sebelum dikutip.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Imam Al-Ghazali menjelaskan bahwa kewajiban mencakup seluruh wasilah (sarana) yang menjadi syarat tercapainya tujuan syariat tersebut.
+Dalam penerapan, bedakan sarana yang benar-benar diperlukan untuk memenuhi kewajiban dari sarana yang sekadar membantu.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Pembinaan ketahanan mental dan tazkiyatun nafs bagi guru adalah prasyarat terselenggaranya KBM beradab; maka alokasi waktu pembinaan guru hukumnya wajib.
 
@@ -48,3 +42,7 @@ Pembinaan ketahanan mental dan tazkiyatun nafs bagi guru adalah prasyarat tersel
 - [[Peran Guru dan Lembaga Pendidikan]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.

@@ -3,7 +3,6 @@ title: "Ayat Ketegasan Simbolik Ikatan Rumput Nabi Ayyub"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -121,33 +120,9 @@ QS. Shad: 44 memuat kisah Ayyub, sumpah, dan pujian atas kesabarannya; bukan ins
 
 **Batas penelusuran:** Pencarian ضغثا, ضغثًا, بيدك ضغثا dan ولا تحنث tidak menemukan tafsir langsung kisah sumpah QS. Shad: 44; hanya satu syarah relevan pada pujian kesabaran Ayyub.
 
-### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah (Analisis kontributor)
-Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bahasa Tangan]]**, yaitu:
-- **Falsafah Bahasa Tangan PKN:** Tindakan fisik dalam pendidikan Islam bersifat simbolik dan edukatif (*ta'dib*), bukan balas dendam emosional (*intiqam*).
-- **Larangan Menyakiti Fisik:** Sanksi Bahasa Tangan bertujuan menegakkan batasan syariat di dalam benak santri tanpa meninggalkan luka trauma.
-- **Koneksi Sebelum Koreksi:** Menjaga keutuhan ikatan batin cinta suami-istri dan orang tua-anak di tengah penegakan hukum.
+### Penerapan Metode PKN
 
-### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
-1. **Bagi Orang Tua:** Jangan pernah menjatuhkan sanksi saat amarah sedang mendidih; tunda sanksi hingga emosi tenang dan pilih sanksi yang mendidik.
-2. **Bagi Guru:** Gunakan sanksi produktif (seperti membaca satu juz Al-Qur'an atau membersihkan perpustakaan) daripada sanksi fisik yang sia-sia.
-3. **Bagi Evaluasi Santri:** Pantau apakah santri memahami hikmah di balik sanksi yang diterimanya.
-
----
-
-## Matriks Panduan Amaliah & Evaluasi
-
-| Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
-|:---|:---|:---|:---|
-| **0–7 Tahun (Thufulah)** | Bahasa Hati | Mengutamakan Bahasa Hati; tidak ada sanksi fisik simbolik apapun pada usia balita. | Menghukum anak balita dengan memukul benda atau merusak mainan di depannya. |
-| **7–10 Tahun (Tamyiz)** | Bahasa Lisan | Menerapkan konsekuensi waktu jeda (*time-out*) tenang di sudut ruangan saat anak melanggar aturan. | Menggunakan tongkat atau sabuk untuk menakut-nakuti anak di rumah. |
-| **10–14 Tahun (Murahaqah)** | Bahasa Tangan | Ketegasan disiplin terukur: membatasi uang saku atau menugaskan kerja bakti mandiri. | Memukul dengan niat melukai atau melampiaskan kekesalan ego pribadi. |
-| **15+ Tahun (Syabab)** | Kemitraan Hikmah | Menegakkan perjanjian kontrak belajar tertulis yang disepakati bersama pemuda. | Membatalkan kesepakatan secara sepihak tanpa musyawarah adil. |
-
----
-
-<!-- ========================================================================== -->
-<!-- ZONA 4: CROSS-LINKS, HORIZONTAL NAVBOX & FOOTNOTES                         -->
-<!-- ========================================================================== -->
+Kisah Ayyub dapat membuka percakapan tentang kesabaran ketika menghadapi kesulitan. Dalam pendidikan, tetapkan aturan yang jelas, jelaskan alasannya, dan tinjau kembali kegiatan yang membuat anak sulit mematuhinya.
 
 ## Penautan Konsep Terkait (Cross-Links)
 
@@ -204,3 +179,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bahasa Tangan]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-033** Telusuri tafsir langsung ayat dan mintakan penilaian atas perluasan konteks sumpah ke pengasuhan.

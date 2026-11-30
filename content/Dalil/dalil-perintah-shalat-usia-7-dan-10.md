@@ -3,7 +3,6 @@ title: "Hadits Perintah Shalat Bertahap Usia 7 dan 10 Tahun"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -103,36 +102,9 @@ sources:
 
 ## Analisis Pedagogis & Syarah Ulama Mu'tabar
 
-### 1. Syarah Ulama Mu'tabar
-Para ulama tarbiyah menjelaskan hikmah pedagogis agung di balik penahapan (*tadarruj*) ini: rentang usia 7 hingga 10 tahun mencakup waktu 3 tahun penuh (sekitar 1.095 hari atau lebih dari 5.400 kali shalat fardhu). Anak diajak, ditemani, dan dibiasakan dengan Bahasa Hati dan Bahasa Lisan yang penuh kelembutan tanpa sanksi fisik sama sekali selama 3 tahun tersebut. Perintah pukulan di usia 10 tahun adalah disiplin simbolik tanpa melukai (*dharba ghairi mubarrih*), tidak mengenai wajah, dan semata-mata untuk menunjukkan ketegasan batas syariat ketika anak menyepelekan shalat setelah melewati masa pembiasaan ribuan kali. Pemisahan tempat tidur di usia 10 tahun adalah tonggak pendidikan seksualitas dan perlindungan batas aurat menjelang baligh.
+### Pembiasaan shalat dalam Metode PKN
 
-### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah
-Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tamyiz]]**, yaitu:
-- **Pilar Tadarruj (Pentahapan):** Melarang keras hukuman fisik sebelum melewati masa pembiasaan 3 tahun penuh di usia 7–10 tahun.
-- **Koneksi Sebelum Koreksi:** Mengisi tangki cinta anak pada fase 0–7 tahun menjadi prasyarat agar perintah shalat di usia 7 tahun diterima dengan sukacita, bukan kebencian.
-- **Pemisahan Ranjang Tidur:** Menegakkan adab privasi dan perlindungan psikoseksual anak pra-baligh.
-
-### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah
-1. **Bagi Orang Tua:** Bangun suasana shalat berjamaah yang menyenangkan di rumah sejak anak berusia 7 tahun; berikan apresiasi atas konsistensinya.
-2. **Bagi Guru:** Selaraskan mutaba'ah shalat dengan pendekatan motivasi dan pengajaran adab wudhu yang benar.
-3. **Bagi Evaluasi Santri:** Pantau inisiatif santri bergegas mengambil wudhu tatkala adzan berkumandang tanpa harus dihardik.
-
----
-
-## Matriks Panduan Amaliah & Evaluasi
-
-| Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
-|:---|:---|:---|:---|
-| **0–7 Tahun (Thufulah)** | Bahasa Hati | Mengajak anak berdiri di samping orang tua saat shalat untuk meniru gerakan ruku' dan sujud tanpa paksaan. | Menghukum atau memarahi anak balita yang berlari-lari di depan sajadah saat shalat. |
-| **7–10 Tahun (Tamyiz)** | Bahasa Lisan | Memerintahkan shalat dengan ajakan lembut, mengajarkan bacaan shalat, dan shalat berjamaah di masjid. | Memukul atau memberi sanksi fisik kepada anak usia di bawah 10 tahun. |
-| **10–14 Tahun (Murahaqah)** | Bahasa Tangan | Menerapkan disiplin tegas terukur jika anak lalai shalat, serta wajib memisahkan tempat tidur putra dan putri. | Memukul wajah, memaki dengan kata kotor, atau membiarkan anak tidur satu selimut campur baur. |
-| **15+ Tahun (Syabab)** | Kemitraan Hikmah | Memastikan pemuda menjaga shalat lima waktu berjamaah di masjid dan qiyamullail sebagai penjaga akhlak mandirinya. | Membiarkan pemuda meninggalkan shalat shubuh karena begadang tanpa teguran keras. |
-
----
-
-<!-- ========================================================================== -->
-<!-- ZONA 4: CROSS-LINKS, HORIZONTAL NAVBOX & FOOTNOTES                         -->
-<!-- ========================================================================== -->
+Mulai dengan ajakan, contoh, dan pendampingan shalat. Tanyakan kesulitan anak dan pilih satu kebiasaan yang bisa dilatih secara konsisten. Rincian penafsiran redaksi disiplin dan pemisahan tempat tidur masih dalam antrean Asatidzah.
 
 ## Penautan Konsep Terkait (Cross-Links)
 
@@ -163,7 +135,6 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tamyiz]]**, yaitu:
     <div class="wiki-navbox-label">Fase Usia & Disiplin</div>
     <div class="wiki-navbox-links">
       [[dalil-kasih-sayang-mencium-anak|Kasih Sayang Fisik]] <span class="wiki-navbox-sep">•</span>
-      [[dalil-perintah-shalat-usia-7-dan-10|Perintah Shalat 7 & 10 Thn]] <span class="wiki-navbox-sep">•</span>
       [[dalil-fase-tamyiz-adab-privasi|Adab Privasi Tamyiz]] <span class="wiki-navbox-sep">•</span>
       [[dalil-fase-murahaqah-ujian-kemandirian-rusyd|Ujian Rusyd Murahaqah]]
     </div>
@@ -189,3 +160,17 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tamyiz]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+## Cuplikan OpenBayan
+
+> مُرُوا أَوْلادَكُمْ بِالصَّلاةِ وَهُمْ أبْنَاءُ سَبْعِ سِنينَ
+>
+> **Terjemahan Indonesia:** Perintahkanlah anak-anak kalian shalat ketika mereka berusia tujuh tahun.
+>
+> **Sumber:** [[Rujukan Kitab/Riyadhus Shalihin#Cuplikan 18785]], hlm. 116, chunk `18785`.
+
+An-Nawawi menukil riwayat ini dari Abu Dawud dan mencatat penilaian hasan. Dalam penerapan PKN, orang tua dapat mengajak anak shalat dan mendampingi pembiasaan rutinnya.
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-044** Verifikasi redaksi dan syarah fikih, cantumkan sumber setiap batas, dan tahan panduan disiplin fisik sampai disetujui Asatidzah.

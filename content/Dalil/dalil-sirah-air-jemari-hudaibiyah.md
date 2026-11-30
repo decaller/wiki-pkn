@@ -1,6 +1,6 @@
 ---
 title: "Dalil: Air dari jemari Nabi di Hudaibiyah"
-description: "Nas, batas takhrij, dan pembacaan dua kitab untuk apersepsi sirah."
+description: "Sumber riwayat dan batas penerapan pendidikan untuk tema dalil: air dari jemari nabi di hudaibiyah."
 tags:
   - dalil
   - sirah

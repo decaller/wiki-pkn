@@ -64,3 +64,7 @@ Untuk dasar teladan, baca [[dalil-fase-thufulah-bermain-bebas]], [[dalil-kasih-s
 [^khaththabi]: Al-Khaththabi, *A'lam Al-Hadits (Syarh Shahih Al-Bukhari)*, 3/2200, bab *Al-Inbisath ila An-Nas*, OpenBayan chunk 36943. Nomor hadits pada petikan ialah 6129; nomor dapat berbeda dari penunjuk pada halaman Abu Umair yang sudah ada. Petikan tersimpan dalam `sources/audit_dalil_parenting/atsar_openbayan_retrieval.json`.
 
 **Provenance:** akses QAF guest pada 6 Oktober 2026 terhalang HTTP 429; tidak ada sumber QAF live yang digunakan. Rincian penelusuran dan batas pencocokan tersimpan dalam `sources/audit_dalil_parenting/parenting_atsar_provenance.json`.
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-022** Minta Asatidzah mencocokkan lafaz, edisi dan locus sumber serta menetapkan atribusi atau derajat pada tiap jalur yang relevan.

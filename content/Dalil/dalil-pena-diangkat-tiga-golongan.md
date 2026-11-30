@@ -7,8 +7,7 @@ tags:
   - UshulFiqih
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Sunan Abu Dawud, no. 4403; Jami' At-Tirmidzi, no. 1423"
-  - reference: "Al-Khaththabi, Ma'alimus Sunan, 3/298"
+  - reference: "[[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 64494]], jilid 2, hlm. 215"
 ---
 
 # Hadits Diangkatnya Pena Taklif dari Tiga Golongan
@@ -20,24 +19,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « رُفِعَ الْقَلَمُ عَنْ ثَلَاثَةٍ: عَنِ النَّائِمِ حَتَّى يَسْتَيْقِظَ، وَعَنِ الصَّبِيِّ حَتَّى يَحْتَلِمَ، وَعَنِ الْمَجْنُونِ حَتَّى يَعْقِلَ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Diangkat pena (pencatat amal) dari tiga orang: dari orang yang tidur sampai ia bangun, dari anak kecil sampai ia bermimpi basah (baligh), dan dari orang gila sampai ia berakal."*
-> 
-> 📚 **Takhrij Sumber:** HR. Abu Dawud No. 4403, At-Tirmidzi No. 1423, Ibnu Majah No. 2041, shahih.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> رُفِعَ القَلَمُ عن ثلاثة
+>
+> **Terjemahan Indonesia:** Pena diangkat dari tiga golongan.
+>
+> **Sumber:** [[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 64494]], jilid 2, hlm. 215, chunk `64494`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Para fuqaha menjelaskan bahwa anak kecil belum dikenakan taklif hukum pertanggungjawaban dosa secara mutlak sampai ia mencapai kematangan akil baligh.
+Ibnu Katsir mengutip riwayat ini saat membahas tanda balig. Pembiasaan pendidikan dapat dimulai sebelum anak memikul pertanggungjawaban hukum orang dewasa.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Anak sebelum baligh berada dalam fase pembiasaan dan latihan (tamrin), bukan penjatuhan vonis dosa atau hukuman pidana. Pendidik bersikap membina, bukan menghakimi.
 
@@ -50,3 +47,8 @@ Anak sebelum baligh berada dalam fase pembiasaan dan latihan (tamrin), bukan pen
 - [[Murahaqah]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-017** Minta Asatidzah mencocokkan lafaz, edisi dan locus sumber serta menetapkan atribusi atau derajat pada tiap jalur yang relevan.

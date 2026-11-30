@@ -3,7 +3,6 @@ title: "Ayat Wasiat Tauhid Luqman dan Bahaya Kezaliman Syirik"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -115,14 +114,12 @@ Nasihat Luqman menempatkan tauhid sebagai dasar pendidikan. Pembahasan syarah be
 > وذلك أن أصل الظلم وضع الشيء في غير موضعه، ومن أشرك بالله وجعل الربوبية مستحقة لغيره، أو عدل به شيئا، واتخذ معه ندا فقد أتى بأعظم الظلم، ووضع الشيء في غير موضعه
 >
 > **Sumber:** *أعلام الحديث (شرح صحيح البخاري)*, الخطابي; ج 1 ص 163 (OpenBayan SQLite, chunk `35392`).
-> [[dalil-wasiat-tauhid-luqman-larangan-syirik|Rujukan syarah pada halaman ini]]
 
 > [!QUOTE] Kutipan ulama — bukan hadits
 >
 > التنوين في بظلم للتعظيم فكأنه قال لم يلبسوا إيمانهم بظلم عظيم فلما تبين أن الشرك ظلم عظيم علم أن المراد لم يلبسوا إيمانهم بشرك.
 >
 > **Sumber:** *الكواكب الدراري في شرح صحيح البخاري*, الكرماني، شمس الدين; ج 1 ص 146 (OpenBayan SQLite, chunk `30609`).
-> [[dalil-wasiat-tauhid-luqman-larangan-syirik|Rujukan syarah pada halaman ini]]
 
 **Batas sumber:** Kutipan diambil dari hasil `raw_text` korpus lokal; bukan verifikasi seluruh nomor riwayat atau edisi. QAF live tidak tersedia karena autentikasi kedaluwarsa/pembatasan guest 429.
 
@@ -140,6 +137,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Iman]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -209,3 +208,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Iman]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-002** Tautan ke artikel sendiri telah dicabut. Periksa lokasi kitab untuk kutipan syarah yang masih tercantum.

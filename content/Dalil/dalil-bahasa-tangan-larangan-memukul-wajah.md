@@ -3,7 +3,6 @@ title: "Hadits Larangan Keras Memukul Bagian Wajah"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -131,7 +130,7 @@ Larangan mengenai wajah menjadi batas yang tidak boleh diabaikan dalam pengasuha
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bahasa Tangan]]**, yaitu:
 - **Batasan Disiplin Bahasa Tangan PKN:** Bahasa Tangan tidak pernah bermakna kekerasan fisik brutal; menampar wajah anak adalah kejahatan pedagogis dan dosa besar.
 - **Penjagaan Martabat Fitrah Anak:** Menghukum anak tidak boleh melukai fisik dan tidak boleh meremukkan harga dirinya di depan manusia.
-- **Koneksi Sebelum Koreksi:** Mengendalikan amarah orang tua; hukuman fisik yang lahir dari luapan amarah adalah haram.
+- **[[Bahasa Hati]]:** Mengendalikan amarah orang tua; hukuman fisik yang lahir dari luapan amarah adalah haram.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
 1. **Bagi Orang Tua:** Buat sumpah tegas dalam rumah tangga: tidak ada tamparan, jeweran telinga kasar, atau pukulan di bagian kepala ananda.
@@ -141,6 +140,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Bahasa Tangan]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

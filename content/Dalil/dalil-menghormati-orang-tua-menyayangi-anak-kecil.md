@@ -3,7 +3,6 @@ title: "Hadits Menyayangi yang Lebih Muda dan Memuliakan yang Tua"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -133,7 +132,7 @@ Ancaman dalam hadis ini menuntut kasih kepada anak kecil dan penghormatan kepada
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Adab]]**, yaitu:
 - **Harmonisasi Hierarki Sosial:** Hubungan antar-santri lintas usia (kakak kelas dan adik kelas) harus ditegakkan di atas pilar kasih sayang dan keteladanan, bukan tradisi perpeloncoan (*seniority bullying*).
 - **Pilar Adab Sebelum Ilmu:** Adab kepada orang tua dan guru adalah kunci terbukanya berkah pemahaman ilmu syar'i.
-- **Koneksi Sebelum Koreksi:** Senior mengayomi yunior dengan Bahasa Hati sebelum menegakkan tata tertib.
+- **[[Bahasa Hati]]:** Senior mengayomi yunior dengan Bahasa Hati sebelum menegakkan tata tertib.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
 1. **Bagi Orang Tua:** Tanamkan rasa hormat kepada kakek-nenek dan ajarkan anak sulung untuk menyayangi adik-adiknya.
@@ -143,6 +142,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Adab]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -212,3 +213,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Adab]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-040** Cocokkan nomor kitab dan jalur periwayatan dengan matan kasih sayang. Nyatakan varian antara Al-Adab Al-Mufrad dan Tirmidzi.

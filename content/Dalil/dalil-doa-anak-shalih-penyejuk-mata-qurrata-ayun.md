@@ -3,7 +3,6 @@ title: "Ayat Doa Memohon Pasangan dan Keturunan Penyejuk Pandangan"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -110,7 +109,7 @@ Al-Hafizh Ibnu Katsir dalam *Tafsir Al-Qur'an Al-'Azhim* (Juz 6 Hal. 130) membaw
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tawakkal dan Doa]]**, yaitu:
 - **Visi Tertinggi Pengasuhan PKN:** Mencetak anak yang menyejukkan hati orang tua karena ketakwaannya dan mampu memimpin barisan orang bertakwa.
 - **Doa sebagai Nafas Tarbiyah:** Orang tua 'Ibadurrahman tidak pernah berhenti memanjatkan doa ini dalam sujud dan tahajjudnya.
-- **Koneksi Sebelum Koreksi:** Menyadari bahwa kebahagiaan sejati orang tua bersumber dari kesalehan batin anak, bukan prestasi akademik sekuler semata.
+- **[[Bahasa Hati]]:** Menyadari bahwa kebahagiaan sejati orang tua bersumber dari kesalehan batin anak, bukan prestasi akademik sekuler semata.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah
 1. **Bagi Orang Tua:** Dawamkan doa ini setiap selesai shalat fardhu dan bayangkan wajah ananda dengan penuh harap keridhaan Allah.
@@ -120,6 +119,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tawakkal dan Doa]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

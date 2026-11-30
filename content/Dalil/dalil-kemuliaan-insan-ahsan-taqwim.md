@@ -3,7 +3,6 @@ title: "Ayat Penciptaan Manusia dalam Bentuk Terbaik"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -144,6 +143,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Insan]]**, yaitu:
 
 ## Matriks Panduan Amaliah & Evaluasi
 
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
+
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
 | **0–7 Tahun (Thufulah)** | Bahasa Hati | Mengajarkan doa bercermin dan menanamkan rasa syukur atas seluruh anggota badan ciptaan Allah. | Memberi julukan fisik yang mempermalukan anak meskipun dengan nada bercanda. |
@@ -178,8 +179,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Insan]]**, yaitu:
     <div class="wiki-navbox-links">
       [[dalil-fitrah-kesucian-anak|Fitrah Kesucian]] <span class="wiki-navbox-sep">•</span>
       [[dalil-tujuan-penciptaan-ibadah|Tujuan Ibadah]] <span class="wiki-navbox-sep">•</span>
-      [[dalil-penciptaan-ruh-dan-jasad|Penciptaan Ruh & Jasad]] <span class="wiki-navbox-sep">•</span>
-      [[dalil-kemuliaan-insan-ahsan-taqwim|Ahsan Taqwim]]
+      [[dalil-penciptaan-ruh-dan-jasad|Penciptaan Ruh & Jasad]]
     </div>
   </div>
   <div class="wiki-navbox-group">
@@ -212,3 +212,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Insan]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-037** Periksa tafsir langsung QS. At-Tin 4 dan beri label terpisah pada penjelasan etik serta aplikasi PKN.

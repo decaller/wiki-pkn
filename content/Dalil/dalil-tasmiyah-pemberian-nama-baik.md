@@ -3,7 +3,6 @@ title: "Hadits Hak Anak Memperoleh Nama yang Baik (Tasmiyah)"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -110,7 +109,7 @@ Imam Ibnul Qayyim dalam *Tuhfatul Maudud* (Hal. 115) memaparkan rahasia mendalam
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Fitrah (Karakter)]]**, yaitu:
 - **Jangkar Identitas Karakter:** Nama anak adalah visi hidup yang dihembuskan orang tua ke telinganya setiap hari; memanggil dengan nama mulia mengukuhkan citra diri positif.
 - **Larangan Gelar Buruk:** Al-Qur'an dan Sunnah melarang memanggil anak dengan julukan celaan (*al-alqab adz-dzamimah*) yang melukai harga diri fitrahnya.
-- **Koneksi Sebelum Koreksi:** Panggilan penuh kemuliaan membangun kedekatan Bahasa Hati.
+- **[[Bahasa Hati]]:** Panggilan penuh kemuliaan membangun kedekatan Bahasa Hati.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah
 1. **Bagi Orang Tua:** Pilih nama yang sarat makna tauhid dan kepahlawanan Islam; jangan mengekor tren nama asing tanpa makna syar'i.
@@ -120,6 +119,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Fitrah (Karakter)]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -189,3 +190,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Fitrah (Karakter)]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-032** Tetapkan nomor dan redaksi per edisi, lalu lengkapi locator sumber. Cocokkan Tuhfatul Maudud hlm. 115 dan tandai parafrasa jika diperlukan.

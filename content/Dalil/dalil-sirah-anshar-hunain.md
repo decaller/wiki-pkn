@@ -1,6 +1,6 @@
 ---
 title: "Dalil: Anshar dan pembagian Hunain"
-description: "Nas, batas takhrij, dan pembacaan dua kitab untuk apersepsi sirah."
+description: "Sumber riwayat dan batas penerapan pendidikan untuk tema dalil: anshar dan pembagian hunain."
 tags:
   - dalil
   - sirah

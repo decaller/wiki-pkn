@@ -1,6 +1,6 @@
 ---
 title: "Dalil: Anas menjaga rahasia Nabi"
-description: "Nas, batas takhrij, dan pembacaan dua kitab untuk apersepsi sirah."
+description: "Sumber riwayat dan batas penerapan pendidikan untuk tema dalil: anas menjaga rahasia nabi."
 tags:
   - dalil
   - sirah

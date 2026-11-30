@@ -80,3 +80,17 @@ Tautan pendamping: [[Peran Ayah dan Bunda]], [[dalil-kepemimpinan-setiap-kalian-
 [^khaththabi]: Al-Khaththabi, *A'lam al-Hadits (Syarh Shahih al-Bukhari)*, 3/1515, entri 718/3280, OpenBayan chunk 36361, berkas repositori `sources/audit_dalil_parenting/hadith_selected_openbayan.json`.
 [^minhah]: Zakariya al-Anshari, *Minhat al-Bari bi Syarh Shahih al-Bukhari*, 8/663–664, bab 22 Taghthiyat al-Ina', no. 5623. Diambil melalui QAF guest 6 Oktober 2026, objek sumber `Minhat al-Bari bi Sharh Sahih al-Bukhari` pada berkas repositori `sources/audit_dalil_parenting/hadith_senja_qaf.json`. Kutipan berasal dari `sources.text`, bukan `answer`. Rentang halaman mengikuti objek sumber; metadata edisi tidak lengkap.
 [^manar]: Hamzah Muhammad Qasim, *Manar al-Qari Syarh Mukhtashar Shahih al-Bukhari*, 4/173–174, penjelasan no. 913, OpenBayan chunks 27687–27688, berkas repositori `sources/audit_dalil_parenting/hadith_senja_openbayan.json`. Kutipan mengenai pengambilan sebab dan dzikir berada pada chunk halaman 174.
+
+## Cuplikan OpenBayan
+
+> يأمرنا أمر إرشاد وتوجيه أن نمنع أطفالنا عن الخروج من البيوت عند أول غروب الشمس
+>
+> **Terjemahan Indonesia:** Beliau memberi tuntunan dan arahan agar kita menahan anak-anak kita untuk tidak keluar rumah pada awal matahari terbenam.
+>
+> **Sumber:** [[Rujukan Kitab/Manar al-Qari#Cuplikan 27687]], jilid 4, hlm. 173, chunk `27687`.
+
+Angka 913 di sini adalah nomor internal Manar al-Qari. Syarah membahas masa awal datangnya malam.
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-011** Cocokkan penomoran internal syarah, locator 27687–27688 dan hubungannya dengan Bukhari 3280/5623.

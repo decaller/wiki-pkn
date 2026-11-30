@@ -3,7 +3,6 @@ title: "Ayat Penerimaan Mendahului Pertumbuhan (Kisah Maryam)"
 tags:
   - DalilSyar'i
   - AyatQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Al-Qur'anul Karim</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -133,7 +132,7 @@ Kisah Maryam menunjukkan penerimaan Allah, pertumbuhan, dan lingkungan orang sal
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Koneksi Sebelum Koreksi]]**, yaitu:
 - **Kaidah Emas PKN (Penerimaan Mendahului Pertumbuhan):** Orang tua dan guru tidak akan pernah mampu menumbuhkan anak (*nabatan hasanan*) sebelum selesai menerima kondisi orisinal anak tanpa syarat (*qabulan hasanan*).
 - **Penghapusan Tuntutan Ambisi:** Menerima jenis kelamin, kelemahan fisik, dan ritme belajar anak tanpa memaksakan obsesi ego orang tua.
-- **Koneksi Sebelum Koreksi:** Hubungan penerimaan batin adalah tanah subur tempat mekarnya bunga fitrah.
+- **[[Bahasa Hati]]:** Hubungan penerimaan batin adalah tanah subur tempat mekarnya bunga fitrah.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
 1. **Bagi Orang Tua:** Peluk anak saat ia pulang ke rumah; tunjukkan bahwa cinta orang tua tidak bersyarat pada ranking kelasnya.

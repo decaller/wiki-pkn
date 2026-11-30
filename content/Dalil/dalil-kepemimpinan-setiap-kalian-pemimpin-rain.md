@@ -3,7 +3,6 @@ title: "Hadits Tanggung Jawab Kepemimpinan Setiap Individu (Ra'in)"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -133,7 +132,7 @@ Kepemimpinan dibaca sebagai amanah terhadap orang dan pekerjaan yang berada dala
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Memerintah]]**, yaitu:
 - **Kemandirian Mukallaf Fase Syabab:** Melatih pemuda memandang dirinya sebagai subjek penanggung jawab amanah, bukan penonton pasif sejarah.
 - **Etika Akuntabilitas Publik:** Melahirkan pemimpin yang takut berbuat zalim dan korupsi karena meyakini hisab kubur yang mengerikan.
-- **Koneksi Sebelum Koreksi:** Mengayomi mereka yang dipimpin dengan welas asih penggembala sebelum menegakkan aturan.
+- **[[Bahasa Hati]]:** Mengayomi mereka yang dipimpin dengan welas asih penggembala sebelum menegakkan aturan.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah (Analisis kontributor)
 1. **Bagi Orang Tua:** Terapkan pembagian tugas yang jelas di rumah; latih setiap anak merasa bertanggung jawab atas sektor tugasnya.
@@ -143,6 +142,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Memerintah]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|

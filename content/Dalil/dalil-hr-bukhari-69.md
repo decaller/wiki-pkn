@@ -7,8 +7,7 @@ tags:
   - Pedagogi
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Shahih al-Bukhari, Kitab al-'Ilm, no. 69; Shahih Muslim, no. 1734"
-  - reference: "Ibnu Hajar Al-Asqalani, Fathul Bari, 1/163"
+  - reference: "[[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 11837]], jilid 1, hlm. 38"
 ---
 
 # Hadits Kaidah Kemudahan: Yassiru wa La Tu'assiru
@@ -20,24 +19,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « يَسِّرُوا وَلاَ تُعَسِّرُوا، وَبَشِّرُوا وَلاَ تُنَفِّرُوا »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Permudahlah dan jangan mempersulit, berikanlah kabar gembira dan jangan membuat orang lari (menjauh)."*
-> 
-> 📚 **Takhrij Sumber:** HR. Bukhari No. 69 dan Muslim No. 1734.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> يَسِّرُوا وَلَا تُعَسِّرُوا وَبَشِّرُوا وَلَا تُنَفِّرُوا
+>
+> **Terjemahan Indonesia:** Mudahkanlah dan jangan mempersulit. Sampaikan kabar gembira dan jangan membuat orang menjauh.
+>
+> **Sumber:** [[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 11837]], jilid 1, hlm. 38, chunk `11837`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Ibnu Hajar menjelaskan bahwa prinsip mempermudah berlaku dalam pengajaran dan ibadah, menjauhkan manusia dari beban yang memberatkan jiwa.
+Riwayat Anas bernomor 69 dalam edisi al-Bugha. Dalam mengajar, pendidik dapat meninjau apakah cara menyampaikan nasihat membuat anak sanggup menerima dan menjalankannya.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Pendidikan Karakter Nabawiyah menekankan pendekatan tausir (kemudahan) dan apresiasi positif agar anak mencintai agama.
 
@@ -49,3 +46,8 @@ Pendidikan Karakter Nabawiyah menekankan pendekatan tausir (kemudahan) dan apres
 - [[dalil-mengajar-badui-dengan-kemudahan]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-005** Cocokkan lafaz dan penomoran kedua kitab pada edisi yang dirujuk.

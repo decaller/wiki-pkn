@@ -3,7 +3,6 @@ title: "Hadits Pemetaan Bakat dan Keunggulan Spesifik Para Sahabat"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -144,6 +143,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Panduan Asesmen dan Observasi
 
 ## Matriks Panduan Amaliah & Evaluasi
 
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
+
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
 | **0–7 Tahun (Thufulah)** | Bahasa Hati | Mengamati keunikan respon spontan anak saat menghadapi berbagai macam situasi sosial. | Menuntut semua anak balita memiliki respon sosial dan motorik yang seragam. |
@@ -212,3 +213,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Panduan Asesmen dan Observasi
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-042** Cocokkan nomor dengan jilid dan halaman, lalu bandingkan daftar sifat per versi matan.

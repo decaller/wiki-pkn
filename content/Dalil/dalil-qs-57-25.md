@@ -7,8 +7,7 @@ tags:
   - Tafsir
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "QS. Al-Hadid [57]: 25"
-  - reference: "Tafsir Ibnu Katsir, 8/27"
+  - reference: "[[Rujukan Kitab/Syarah Riyadhus Shalihin Ibnu Utsaimin#Cuplikan 55233]], jilid 1, hlm. 446"
 ---
 
 # QS. Al-Hadid: 25 — Kitab, Mizan, dan Kekuatan Besi
@@ -18,7 +17,7 @@ sources:
 
 ---
 
-## 1. Nas dan Takhrij
+## 1. Teks dan Rujukan
 
 > [!quote] Nas Dalil Rujukan
 > « لَقَدْ أَرْسَلْنَا رُسُلَنَا بِالْبَيِّنَاتِ وَأَنزَلْنَا مَعَهُمُ الْكِتَابَ وَالْمِيزَانَ لِيَقُومَ النَّاسُ بِالْقِسْطِ ۖ وَأَنزَلْنَا الْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَافِعُ لِلنَّاسِ »
@@ -30,14 +29,19 @@ sources:
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Syaikhul Islam Ibnu Taimiyyah menegaskan bahwa tegaknya agama bersumber dari Kitab yang memberi petunjuk dan Besi yang membela keadilan.
+> لِيَقُومَ النَّاسُ بِالْقِسْطِ
+>
+> **Terjemahan Indonesia:** Agar manusia menegakkan keadilan.
+>
+> **Sumber:** [[Rujukan Kitab/Syarah Riyadhus Shalihin Ibnu Utsaimin#Cuplikan 55233]], jilid 1, hlm. 446, chunk `55233`.
+
+Ibnu Utsaimin mengutip bagian ayat ini dalam pembahasan iman kepada kitab-kitab Allah. Tujuan keadilan dinyatakan dalam ayat, sementara atribusi uraian tentang Kitab dan Besi memerlukan sumber tersendiri.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Pendidikan Karakter Nabawiyah memadukan ilmu syar'i (Kitab), objektivitas keadilan (Mizan), dan instrumen teknologi modern (Besi/Software) demi kemaslahatan dakwah.
 
@@ -49,3 +53,8 @@ Pendidikan Karakter Nabawiyah memadukan ilmu syar'i (Kitab), objektivitas keadil
 - [[Bakat/Bekerja Keras]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-009** Temukan teks dan locus Ibnu Taimiyyah sebelum mengatribusikan penjelasan.

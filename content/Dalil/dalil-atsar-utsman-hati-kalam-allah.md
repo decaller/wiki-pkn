@@ -7,8 +7,7 @@ tags:
   - TazkiyatunNafs
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Ibnu Abi Syaibah, Al-Mushannaf, 7/151; Al-Baihaqi, Syu'abul Iman, 3/399"
-  - reference: "Ibnul Qayyim, Al-Jawab Al-Kafi, hlm. 95"
+  - reference: "Lihat catatan verifikasi Asatidzah di halaman ini"
 ---
 
 # Atsar Utsman bin Affan: Kesucian Hati dan Kalamullah
@@ -18,26 +17,20 @@ sources:
 
 ---
 
-## 1. Nas dan Takhrij
+## 1. Teks dan Rujukan
 
-> [!quote] Nas Dalil Rujukan
-> « لَوْ أَنَّ قُلُوبَنَا طَهُرَتْ مَا شَبِعْنَا مِنْ كَلَامِ رَبِّنَا »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Seandainya hati kita suci dan bersih, niscaya kita tidak akan pernah merasa kenyang (bosan) dari Kalam (Al-Qur'an) Rabb kita."*
-> 
-> 📚 **Takhrij Sumber:** Diriwayatkan oleh Ibnu Abi Syaibah dalam Al-Mushannaf (no. 35741) dan dinukil oleh Ibnul Qayyim dalam Al-Jawab Al-Kafi.
+> [!WARNING] Menunggu Verifikasi Asatidzah
+> Teks dan atribusi sumber memerlukan pemeriksaan sebelum dikutip.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Ibnul Qayyim menjelaskan bahwa kebosanan terhadap Al-Qur'an bersumber dari kotoran syahwat dan noda dosa yang menutupi cermin hati. Ketika hati dibersihkan, Kalamullah menjadi penyejuk jiwa yang tiada tara.
+Dalam Metode PKN, kebiasaan membaca Al-Qur’an dapat dibina melalui waktu membaca bersama dan dialog tentang maknanya.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Membangun kecintaan anak kepada Al-Qur'an dimulai dengan membersihkan persepsi, menjaga konsumsi yang halal, dan menjauhkan dari racun fitrah.
 
@@ -50,3 +43,8 @@ Membangun kecintaan anak kepada Al-Qur'an dimulai dengan membersihkan persepsi, 
 - [[Tangki Cinta]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
+> - **SLOP-018** Minta Asatidzah mencocokkan lafaz, edisi dan locus sumber serta menetapkan atribusi atau derajat pada tiap jalur yang relevan.

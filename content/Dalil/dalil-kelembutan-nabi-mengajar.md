@@ -8,8 +8,7 @@ tags:
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Shahih Muslim, Kitab al-Masajid, no. 537"
-  - reference: "Imam An-Nawawi, Syarah Shahih Muslim, 5/20"
+  - reference: "[[Rujukan Kitab/Riyadhus Shalihin#Cuplikan 19225]], hlm. 224"
 ---
 
 # Hadits Keteladanan Pendidik: Kelembutan Nabi Mengajar
@@ -21,24 +20,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « فَبِأَبِي هُوَ وَأُمِّي، مَا رَأَيْتُ مُعَلِّمًا قَبْلَهُ وَلاَ بَعْدَهُ أَحْسَنَ تَعْلِيمًا مِنْهُ، فَوَاللَّهِ مَا كَهَرَنِي وَلاَ ضَرَبَنِي وَلاَ شَتَمَنِي، قَالَ: إِنَّ هَذِهِ الصَّلاَةَ لاَ يَصْلُحُ فِيهَا شَيْءٌ مِنْ كَلاَمِ النَّاسِ... »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Demi ayah dan ibuku sebagai tebusannya, aku belum pernah melihat seorang pendidik pun sebelum maupun sesudahnya yang lebih baik pengajarannya daripada beliau. Demi Allah, beliau tidak membentakku, tidak memukulku, dan tidak mencelaku..."*
-> 
-> 📚 **Takhrij Sumber:** HR. Muslim No. 537, Kitab al-Masajid wa Mawadhi' ash-Shalah.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> مَا كَهَرَني، وَلَا ضَرَبَنِي، وَلَا شَتَمَنِي
+>
+> **Terjemahan Indonesia:** Beliau tidak menghardikku, tidak memukulku, dan tidak mencaciku.
+>
+> **Sumber:** [[Rujukan Kitab/Riyadhus Shalihin#Cuplikan 19225]], hlm. 224, chunk `19225`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Imam An-Nawawi dalam Syarah Shahih Muslim (5/20) menegaskan keindahan pedagogi Rasulullah ﷺ yang tidak mempermalukan orang yang belum tahu, melainkan membimbing dengan hikmah dan kelembutan.
+Mu‘awiyah bin al-Hakam berbicara ketika sedang shalat. Setelah shalat, Nabi menjelaskan aturan yang belum ia ketahui. Peristiwa ini memberi contoh koreksi yang menerangkan tindakan pengganti.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Metode pengajaran Nabi mengutamakan koneksi hati dan dialog hikmah daripada amarah. Kesalahan santri dihadapi sebagai kesempatan belajar (teachable moment).
 
@@ -51,3 +48,7 @@ Metode pengajaran Nabi mengutamakan koneksi hati dan dialog hikmah daripada amar
 - [[Bahasa Lisan]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.

@@ -3,7 +3,6 @@ title: "Ringkasan Konsep Trilogi Jiwa Manusia"
 tags:
   - DalilSyar'i
   - AnalisisKontributor
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Ringkasan konsep — bukan atsar</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -115,14 +114,12 @@ Tiga istilah jiwa digunakan sebagai peta refleksi akhlak, bukan tiga zat jiwa at
 > وَلَمْ يَقَعْ فِي الْقُرْآنِ تَسْمِيَةُ رُوحِ بَنِي آدَمَ رُوحًا، بَلْ سَمَّاهَا نَفْسًا فِي قَوْلِهِ: ﴿النَّفْسُ الْمُطْمَئِنَّةُ﴾ [الفجر: ٢٧] وَالنَّفْسُ الْأَمَارَةُ بِالسُّوءِ، وَالنَّفْسُ اللَّوَّامَةُ، وَأَخْرِجُوا أَنْفُسَكُمْ، وَنَفْسٍ وَمَا سَوَّاهَا، كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ.
 >
 > **Sumber:** *شرح كتاب التوحيد من صحيح البخاري - ابن باز*, ابن باز; ص 216 (OpenBayan SQLite, chunk `50002`).
-> [[dalil-trilogi-jiwa-ammarah-lawwamah-muthmainnah|Rujukan syarah pada halaman ini]]
 
 > [!QUOTE] Kutipan ulama — bukan hadits
 >
 > والمراد بالْمحَبَّةِ هْنَا: حب الاختيار لا حب الطبع، قاله الخَطَّابي، وَقالَ النووي: فيه تلميِح إلَى قضية النفس الأَمارة والمطْمئنة، فإن من رجح جانب المطمئنة كَانَ حبه للنبي ﷺ راجحًا، ومن رجح جانب الأمارة كَانَ حكمه بالعكس.
 >
 > **Sumber:** *النكت على صحيح البخاري*, ابن حجر العسقلاني; ج 1 ص 250 (OpenBayan SQLite, chunk `50617`).
-> [[dalil-trilogi-jiwa-ammarah-lawwamah-muthmainnah|Rujukan syarah pada halaman ini]]
 
 **Batas sumber:** Kutipan diambil dari hasil `raw_text` korpus lokal; bukan verifikasi seluruh nomor riwayat atau edisi. QAF live tidak tersedia karena autentikasi kedaluwarsa/pembatasan guest 429.
 
@@ -140,6 +137,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Pembagian Jiwa]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -209,3 +208,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Pembagian Jiwa]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-002** Tautan ke artikel sendiri telah dicabut. Periksa lokasi kitab untuk kutipan syarah yang masih tercantum.
+> - **SLOP-046** Pertahankan tiga rujukan terpisah dan perbaiki pengindeksan. Verifikasi asal kutipan dan tandai trilogi sebagai sintesis kontributor.

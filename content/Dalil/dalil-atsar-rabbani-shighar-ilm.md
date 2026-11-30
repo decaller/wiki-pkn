@@ -4,11 +4,9 @@ description: "Atsar Ibnu Abbas mengenai pendidik rabbani yang mendidik dari ilmu
 tags:
   - DalilSyar'i
   - AtsarSahabat
-  - Tadarruj
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Shahih al-Bukhari, Kitab al-'Ilm, Bab al-'Ilm Qabla al-Qaul wa al-'Amal"
-  - reference: "Ibnu Hajar Al-Asqalani, Fathul Bari, 1/161"
+  - reference: "[[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 11930]], jilid 1, hlm. 38"
 ---
 
 # Atsar Ibnu Abbas: Pendidik Rabbani dan Pentahapan Ilmu
@@ -18,26 +16,24 @@ sources:
 
 ---
 
-## 1. Nas dan Takhrij
+## 1. Teks dan Rujukan
 
-> [!quote] Nas Dalil Rujukan
-> « الرَّبَّانِيُّ: الَّذِي يُرَبِّي النَّاسَ بِصِغَارِ العِلْمِ قَبْلَ كِبَارِهِ »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Pendidik yang Rabbani adalah orang yang mendidik manusia dengan ilmu-ilmu dasar (sederhana) sebelum ilmu-ilmu yang besar (rumit)."*
-> 
-> 📚 **Takhrij Sumber:** Atsar Ibnu Abbas diriwayatkan secara mu'allaq oleh Al-Bukhari dalam Shahih-nya, Kitab al-'Ilm.
-
----
-
-## 2. Syarah Ulama Salaf & Faedah Fiqih
-
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Al-Hafizh Ibnu Hajar menjelaskan bahwa tarbiyah rabbaniyah mensyaratkan pentahapan (tadarruj), memulai dari hal yang mudah dan pokok sebelum hal-hal yang rumit dan berat.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> يُرَبِّي النَّاسَ بِصِغَارِ الْعِلْمِ قَبْلَ كِبَارِهِ
+>
+> **Terjemahan Indonesia:** Ia mendidik manusia dengan dasar-dasar ilmu sebelum bagian-bagiannya yang besar.
+>
+> **Sumber:** [[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 11930]], jilid 1, hlm. 38, chunk `11930`.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 2. Pembacaan sumber dan penerapan
+
+Al-Bukhari mencatat rumusan ini dalam judul pembahasan ilmu sebelum ucapan dan amal. Ukuran praktisnya ialah mendahulukan dasar yang dibutuhkan untuk memahami pembahasan lanjutan.
+
+---
+
+## 3. Penerapan Metode PKN
 
 Prinsip Tadarruj dalam PKN: tidak membebani anak dengan target kurikulum yang melompati fase kematangan jiwanya.
 
@@ -45,7 +41,11 @@ Prinsip Tadarruj dalam PKN: tidak membebani anak dengan target kurikulum yang me
 
 ## 4. Tautan Terkait
 
-- [[Prinsip Tadarruj]]
+- pembelajaran bertahap
 - [[Kaidah Implementasi di Berbagai Lembaga]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.

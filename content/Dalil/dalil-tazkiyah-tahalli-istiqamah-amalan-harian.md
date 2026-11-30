@@ -3,7 +3,6 @@ title: "Hadits Keutamaan Istiqamah Amalan Berkelanjutan Walau Sedikit"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -110,7 +109,7 @@ Al-Hafizh Ibnu Hajar dalam *Fathul Bari* (Juz 11 Hal. 294) dan Imam An-Nawawi me
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 - **Metodologi Pembiasaan PKN:** Membangun rutinitas amalan batin harian (istighfar 100x, tilawah 1 juz, sedekah subuh, shalat dhuha).
 - **Pemberantasan Mental Angot-angotan:** Menolak gaya tarbiyah 'santri dadakan' yang bersemangat di awal program lalu layu tanpa bekas.
-- **Kaidah Tadarruj:** Mulailah dari target amal yang realistis dan terjangkau, lalu jaga keistiqamahannya seumur hidup.
+- **Penyesuaian tahap pembelajaran:** Mulailah dari target amal yang realistis dan terjangkau, lalu jaga keistiqamahannya seumur hidup.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah
 1. **Bagi Orang Tua:** Terapkan satu kebiasaan baik harian di rumah (misal: tilawah bersama setelah Maghrib) dan jaga konsistensinya tanpa libur.
@@ -120,6 +119,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -189,3 +190,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Tazkiyatun Nafs]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-045** Cocokkan matan per kitab dan pisahkan data bibliografis Bukhari, Muslim, serta syarah masing-masing.

@@ -4,7 +4,6 @@ description: "Nas, takhrij, syarah salaf, dan penerapan tiga bahasa pengasuhan P
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -77,3 +76,17 @@ Dalam paradigma **Pendidikan Karakter Nabawiyah (PKN)**, hadits ini dipahami buk
 - [[Bahasa Tangan|Bahasa Tangan: Ketegasan dan Otoritas Protektif]]
 - [[Renungan/Disiplin Positif PKN|Disiplin Positif PKN]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
+
+## Cuplikan OpenBayan
+
+> مَنْ رَأَى مِنْكُمْ مُنْكَرًا فَلْيُغَيِّرْهُ بِيَدِهِ
+>
+> **Terjemahan Indonesia:** Siapa di antara kalian melihat kemungkaran, hendaklah ia mengubahnya dengan tangannya.
+>
+> **Sumber:** [[Rujukan Kitab/Riyadhus Shalihin#Cuplikan 18650]], hlm. 82, chunk `18650`.
+
+An-Nawawi menisbatkan riwayat Abu Sa‘id al-Khudri kepada Muslim. Kelanjutan matan di halaman yang sama menyebut kemampuan dan tingkatan lisan serta hati. Rincian kewenangan memerlukan sumber syarah.
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-041** Verifikasi enam nomor paralel per edisi, termasuk 4340 dan 4013. Cek kutipan Ibnu ‘Allan dan atribusi pembagian kewenangan, lalu gunakan judul “Syarah Ulama”.

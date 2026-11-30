@@ -3,7 +3,6 @@ title: "Hadits Pintu Taubat dan Pemulihan Fitrah yang Pernah Salah"
 tags:
   - DalilSyar'i
   - HaditsNabawi
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -37,7 +36,7 @@ sources:
       <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">📜 DALIL SYAR'I</div>
       <div style="font-weight: 600; font-size: 0.9rem;">Hadits Nabawi</div>
     </div>
-    <div class="wiki-infobox-caption">Rujukan Otentik Manhaj PKN</div>
+    <div class="wiki-infobox-caption">Rujukan dalil</div>
   </div>
   <table class="wiki-infobox-table">
     <tr>
@@ -109,8 +108,8 @@ Imam Al-Mubarakfuri dalam *Tuhfatul Ahwadzi* (Juz 7 Hal. 175) dan Al-Munawi dala
 ### 2. Integrasi Manhaj Pendidikan Karakter Nabawiyah
 Dalam kerangka PKN, dalil ini menegaskan pilar **[[Recovery]]**, yaitu:
 - **Pilar Pemulihan (Recovery) PKN:** Tidak ada anak yang divonis 'rusak permanen'; pintu taubat dan restorasi fitrah senantiasa terbuka lebar bagi setiap anak yang terluka pengasuhannya.
-- **Koneksi Sebelum Koreksi:** Menyambut anak yang bersalah dengan pelukan cinta penerimaan, bukan dengan cemoohan yang mendorongnya putus asa dari rahmat Allah.
-- **Membayar Hutang Pengasuhan:** Orang tua yang pernah berbuat salah dalam mengasuh anak wajib bertaubat dan menempuh tahapan tadarruj kuratif untuk memulihkan luka batin ananda.
+- **[[Bahasa Hati]]:** Menyambut anak yang bersalah dengan pelukan cinta penerimaan, bukan dengan cemoohan yang mendorongnya putus asa dari rahmat Allah.
+- **Membayar Hutang Pengasuhan:** Orang tua yang pernah berbuat salah dalam mengasuh anak wajib bertaubat dan memperbaiki hubungan melalui permintaan maaf dan perubahan kebiasaan pengasuhan.
 
 ### 3. Fawa'id Tarbawiyyah & Panduan Operasional di Sekolah dan Rumah
 1. **Bagi Orang Tua:** Jika kita pernah membentak atau menzalimi anak di masa lalu, jangan gengsi untuk meminta maaf dan memeluknya seraya bertaubat kepada Allah.
@@ -120,6 +119,8 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Recovery]]**, yaitu:
 ---
 
 ## Matriks Panduan Amaliah & Evaluasi
+
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
 
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
@@ -189,3 +190,7 @@ Dalam kerangka PKN, dalil ini menegaskan pilar **[[Recovery]]**, yaitu:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Kutubus Sunnah]] • [[Kategori:Tafsir Klasik]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-030** Tetapkan nomor dan redaksi per edisi, lalu lengkapi locator sumber. Pisahkan redaksi antarsumber jika berbeda.

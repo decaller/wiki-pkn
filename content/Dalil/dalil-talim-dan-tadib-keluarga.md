@@ -1,5 +1,5 @@
 ---
-title: "Ta'lim dan Ta'dib Keluarga: Tafsir At-Tahrim Ayat 6"
+title: "Pendidikan Adab dalam Keluarga: Tafsir At-Tahrim Ayat 6"
 tags:
   - DalilSyar'i
   - AtsarSalaf
@@ -11,7 +11,7 @@ sources:
   - reference: "An-Nawawi, Al-Majmu' 1/26; Ibnu Utsaimin, Syarh Riyadh Ash-Shalihin 3/167 (OpenBayan)"
 ---
 
-# Ta'lim dan Ta'dib Keluarga: Tafsir At-Tahrim Ayat 6
+# Pendidikan Adab dalam Keluarga: Tafsir At-Tahrim Ayat 6
 
 > [!SUMMARY] Pisahkan ayat dan atsar
 > Menjaga keluarga dari neraka mencakup pengajaran dan pembimbingan amal. Tafsir yang dinisbatkan kepada Ali bin Abi Thalib adalah **atsar tafsir sahabat**, bukan sabda Nabi. Keberadaan atsar dalam kitab tafsir tidak dengan sendirinya menetapkan kesahihan sanadnya.
@@ -75,3 +75,7 @@ Prinsip “adab sebelum ilmu” tidak boleh dibaca sebagai larangan mengajar pen
 [^utsaimin]: Ibnu Utsaimin, *Syarh Riyadh Ash-Shalihin*, 3/167, bab 38, OpenBayan chunk 56155. Petikan lengkap disimpan dalam `sources/audit_dalil_parenting/atsar_openbayan_exact.json`.
 
 **Provenance:** QAF guest live terhalang HTTP 429 pada 6 Oktober 2026; cache QAF lokal tidak menghasilkan petikan relevan pada kata kunci yang diperiksa. Tidak ada jawaban QAF yang dipakai sebagai nas atau penetapan derajat. Rincian ada dalam `sources/audit_dalil_parenting/parenting_atsar_provenance.json`.
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-008** Konfirmasi kitab, nomor dan jalur rujukan gap. Pertahankan batas verifikasi yang sudah tertulis.

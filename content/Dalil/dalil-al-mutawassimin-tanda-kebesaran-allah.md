@@ -3,7 +3,6 @@ title: "Ayat Al-Mutawassimin: Tanda Kekuasaan Allah bagi yang Berfirasat"
 tags:
   - DalilSyar'i
   - AyatAlQuran
-  - Takhrij
   - SyarahSalaf
   - PendidikanKarakterNabawiyah
 sources:
@@ -142,6 +141,8 @@ Dalam arsitektur Manhaj PKN, ayat ini menjadi pilar observasi fitrah:
 
 ## Matriks Panduan Amaliah & Evaluasi
 
+Rentang usia dalam tabel adalah panduan penerapan [[4 Fase Usia Nabawiyah]] dalam Piramida Pendidikan [[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Metode Mendidik/index|Metode Mendidik]]. Usia 10 muncul dalam dua fase sebagai masa peralihan. Perhatikan kesiapan anak ketika memilih kegiatan. Angka yang disebut langsung dalam nas dijelaskan pada bagian sumber.
+
 | Fase Usia | Pendekatan Bahasa | Respon Nabawiyah yang Dianjurkan | Tindakan yang Dilarang (Patologi) |
 |:---|:---|:---|:---|
 | **0–7 Tahun (Thufulah)**. | Bahasa Hati. | Mengamati respon indrawi dan kelekatan emosi anak; membaca tanda kenyamanan atau ketakutan balita lewat pelukan hangat. | Menuntut balita menjelaskan secara logis apa yang ia rasakan ketika ia sedang menangis cemas. |
@@ -157,7 +158,7 @@ Dalam arsitektur Manhaj PKN, ayat ini menjadi pilar observasi fitrah:
 
 ## Penautan Konsep Terkait (Cross-Links)
 
-- **Kluster Manhaj:** [[00 - Master Arsitektur PKN]] • [[Firasat|Firasat Nabawiyah]] • [[Pembelajaran Alamiah]] • [[Prinsip Tadarruj]]
+- **Kluster Manhaj:** [[00 - Master Arsitektur PKN]] • [[Firasat|Firasat Nabawiyah]] • [[Pembelajaran Alamiah]] • pembelajaran bertahap
 - **4 Fase Usia:** [[4 Fase Usia Nabawiyah]] ([[Thufulah]], [[Tamyiz]], [[Murahaqah]], [[Syabab]])
 - **Tiga Bahasa:** [[Bahasa Hati]], [[Bahasa Lisan]], [[Bahasa Tangan]]
 - **Rukun 3A:** [[Adab]], [[Al-Qur'an]], [[Aktivitas Nyata]]
@@ -184,7 +185,6 @@ Dalam arsitektur Manhaj PKN, ayat ini menjadi pilar observasi fitrah:
     <div class="wiki-navbox-label">Metode Pembacaan Fitrah</div>
     <div class="wiki-navbox-links">
       [[dalil-firasat-mukmin-cahaya-allah|Firasat Cahaya Allah]] <span class="wiki-navbox-sep">•</span>
-      [[dalil-al-mutawassimin-tanda-kebesaran-allah|Ayat Al-Mutawassimin]] <span class="wiki-navbox-sep">•</span>
       [[dalil-bakat-muyassarun-lima-khuliqa-lah|Muyassarun Lima Khuliqa Lah]] <span class="wiki-navbox-sep">•</span>
       [[dalil-bahasa-hati-kelembutan-ar-rifq|Kelembutan Ar-Rifq]]
     </div>
@@ -211,3 +211,17 @@ Dalam arsitektur Manhaj PKN, ayat ini menjadi pilar observasi fitrah:
 ---
 
 **Kategori Direktori:** [[Kategori:Dalil Syar'i]] • [[Kategori:Ayat Al-Qur'an]] • [[Kategori:Tafsir Klasik]]
+
+## Cuplikan OpenBayan
+
+> بما يظهر لذوي الألباب من صفاتهم
+>
+> **Terjemahan Indonesia:** Melalui ciri mereka yang tampak bagi orang-orang yang berakal.
+>
+> **Sumber:** [[Rujukan Kitab/Tafsir Ibnu Katsir#Cuplikan 64251]], jilid 1, hlm. 705, chunk `64251`.
+
+Ibnu Katsir menjelaskan tanda-tanda orang yang membutuhkan bantuan dalam QS. Al-Baqarah 273. Untuk pendidik, pengamatan berangkat dari tanda yang dapat diperiksa.
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-026** Tetapkan nomor dan redaksi per edisi, lalu lengkapi locator sumber. Pisahkan tafsir dua ayat dan analisis PKN.

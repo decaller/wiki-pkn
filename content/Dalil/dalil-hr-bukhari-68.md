@@ -7,8 +7,7 @@ tags:
   - Pedagogi
   - PendidikanKarakterNabawiyah
 sources:
-  - reference: "Shahih al-Bukhari, Kitab al-'Ilm, no. 68; Shahih Muslim, no. 2821"
-  - reference: "Ibnu Hajar Al-Asqalani, Fathul Bari, 1/162"
+  - reference: "[[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 11836]], jilid 1, hlm. 38"
 ---
 
 # Hadits Memilih Waktu Nasihat: Menjaga Kejenuhan Jiwa
@@ -20,24 +19,22 @@ sources:
 
 ## 1. Nas dan Takhrij
 
-> [!quote] Nas Dalil Rujukan
-> « كَانَ النَّبِيُّ ﷺ يَتَخَوَّلُنَا بِالْمَوْعِظَةِ فِي الأَيَّامِ، كَرَاهَةَ السَّآمَةِ عَلَيْنَا »
-> 
-> **Terjemahan kerja Indonesia:**
-> *"Nabi ﷺ senantiasa memilih-milih waktu yang tepat untuk menasihati kami dalam beberapa hari, karena khawatir menimbulkan kejenuhan pada kami."*
-> 
-> 📚 **Takhrij Sumber:** HR. Bukhari No. 68 dan Muslim No. 2821.
+> [!quote] Cuplikan yang terlacak di OpenBayan
+> يَتَخَوَّلُنَا بِالْمَوْعِظَةِ فِي الْأَيَّامِ كَرَاهَةَ السَّآمَةِ عَلَيْنَا
+>
+> **Terjemahan Indonesia:** Beliau memilih waktu-waktu tertentu untuk menasihati kami karena khawatir kami jemu.
+>
+> **Sumber:** [[Rujukan Kitab/Shahih al-Bukhari#Cuplikan 11836]], jilid 1, hlm. 38, chunk `11836`.
 
 ---
 
-## 2. Syarah Ulama Salaf & Faedah Fiqih
+## 2. Pembacaan sumber dan penerapan
 
-> [!quote] Kutipan Penjelasan Ulama Mu'tabar
-> Ibnu Hajar menjelaskan pentingnya menjaga kesiapan mental anak didik. Nasihat yang dihujankan tanpa henti dapat menimbulkan antipati dan resistensi.
+Ibnu Mas‘ud menyebut kejenuhan sebagai alasan pemilihan waktu. Ini memberi dasar untuk memperhatikan kesiapan murid ketika memilih waktu nasihat.
 
 ---
 
-## 3. Integrasi Pedagogis & Relevansi Metode PKN
+## 3. Penerapan Metode PKN
 
 Pedagogi PKN: nasihat diberikan secara proporsional dan situasional, memanfaatkan momentum alami (KBM Berbasis Peristiwa).
 
@@ -49,3 +46,7 @@ Pedagogi PKN: nasihat diberikan secara proporsional dan situasional, memanfaatka
 - [[Bahasa Lisan]]
 - [[Master Katalog Dalil Hadits dan Sunnah|Master Katalog Dalil Hadits dan Sunnah]]
 - [[index|Beranda Utama Wiki PKN]]
+
+> [!WARNING] Menunggu Verifikasi Asatidzah
+>
+> - **SLOP-001** Locus dan redaksi syarah lama belum terkonfirmasi untuk seluruh atribusi. Periksa pula jalur dan nomor paralel sebelum digunakan.
