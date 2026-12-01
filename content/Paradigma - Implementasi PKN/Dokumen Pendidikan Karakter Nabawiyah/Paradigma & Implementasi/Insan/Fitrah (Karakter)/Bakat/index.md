@@ -337,10 +337,6 @@ Dalam ekosistem sekolah dan keluarga PKN, pembacaan Sirah Sahabat (*Qashashush S
 > * **Dampak Terhadap Jiwa:** Menghasilkan generasi profesional yang depresi, tidak mencintai pekerjaannya, mudah korupsi/melakukan malpraktik, dan hampa makna spiritual.
 > * **Pencegahan Nabawiyah:** Setiap insan dipermudah Allah menuju takdir penciptaannya (*Kullun muyassarun lima khuliqa lahu*). Hormati cetak biru ilahi pada diri anak.
 
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Catat 3 aktivitas yang dikerjakan anak Anda hari ini dengan penuh kebahagiaan (*mata berbinar-binar*) dan tanpa disuruh oleh siapa pun.
-> * **Tujuan:** Mengumpulkan data empiris rukun *Al-Hirsh* (Suka) sebagai pijakan memetakan bakat dominan anak.
-
 ---
 
 > [!quote] Dokumen & Slide Presentasi Rujukan Resmi PKN
@@ -464,6 +460,9 @@ Dalam ekosistem sekolah dan keluarga PKN, pembacaan Sirah Sahabat (*Qashashush S
 ## Instrumen Observasi & Evaluasi Diri
 
 ### A. Rubrik Observasi 3-Level (Non-Angka)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Perilaku Fitrah | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Menunjukkan kesadaran batin tanpa paksaan lahiriah | [ ] | [ ] | [ ] |
@@ -476,7 +475,7 @@ Dalam ekosistem sekolah dan keluarga PKN, pembacaan Sirah Sahabat (*Qashashush S
 3. *Adakah perkataan saya yang melukai harga diri anak dan membutuhkan taubat serta permohonan maaf?*
 
 ### C. Aksi Cepat (*Quick Win*) Hari Ini
-* **Lakukan Sekarang:** Peluk anak dengan tulus, tatap matanya dengan Bahasa Hati, dan doakan keberkahan fitrahnya sebelum ia terlelap malam ini.
+* Catat tiga kegiatan yang dipilih anak sendiri dan ia kerjakan dengan gembira. Pakai catatan itu untuk melihat kegiatan mana yang ia sukai.
 
 
 ---

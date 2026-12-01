@@ -269,8 +269,6 @@ Orang yang berbakat ini memiliki sifat-sifat antara lain: utusan, duta besar, da
 
 ## 6. Diagnosis Patologi: Jurang Tafrith vs Ifrath
 
-Setiap pilar bakat fitrah jika tidak dipandu oleh wahyu dan tazkiyatun nafs berisiko mengalami deviasi moral:
-
 | Dimensi | Bentuk Penyimpangan | Manifestasi Perilaku | Terapi Penyeimbang (*'Ilaj*) |
 |:---|:---|:---|:---|
 | **Tafrith (Meremehkan)** | Dzull (الذُّلّ) (lemah) | Sikap malas, mengabaikan potensi kebaikan, dan enggan memikul tanggung jawab. | Kuatkan pilar ‘izzah serta pilar pendukung kemauan. |

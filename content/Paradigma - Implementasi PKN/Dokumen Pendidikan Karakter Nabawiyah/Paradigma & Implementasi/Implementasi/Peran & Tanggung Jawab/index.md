@@ -158,10 +158,6 @@ Seringkali terjadi benturan ekspektasi antara pihak sekolah dan orang tua. Berik
 > * **Dampak Terhadap Jiwa:** Hilangnya keberkahan majelis ilmu, kejenuhan pendidik, dan kegagalan mencetak generasi mukallaf yang kokoh.
 > * **Pencegahan Nabawiyah:** Jaga kemurnian niat lillahi ta'ala dan jadikan setiap tahapan implementasi sebagai amal jariyah penegak peradaban Islam.
 
-> [!tip] Tips Praktis Hari Ini
-> * **Aksi Sederhana:** Evaluasi satu prosedur pembelajaran atau kebiasaan rumah tangga hari ini: apakah ia mempermudah mekarnya fitrah anak ataukah justru membebani jiwa tanpa dalil yang jelas?
-> * **Tujuan:** Memastikan seluruh instrumen berjalan di atas kaidah *at-taisir* (kemudahan) dan *ar-rifq* (kelembutan).
-
 ---
 
 ## Peta Sinergi Peran & Tanggung Jawab Lintas Fase Usia
@@ -178,6 +174,9 @@ Sinergi tripartit (Ayah, Bunda, Guru) bergerak dinamis mengikuti kurva kematanga
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Keselarasan Tripartit (Ayah, Bunda, Guru)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Dimensi Koordinasi Pengasuhan | Retak / Kontradiktif | Kadang Selaras | Terpadu Sempurna |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Kesepakatan batasan penggunaan gawai di rumah dan sekolah | [ ] | [ ] | [ ] |

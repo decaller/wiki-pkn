@@ -226,6 +226,8 @@ Untuk menjamin mutu penyelenggaraan sekolah dan pesantren jejaring PKN, dirumusk
 
 ### A. Rubrik Audit Kesiapan Lembaga PKN (3-Level)
 
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Parameter Standar Lembaga | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Guru menyambut kedatangan santri di pagi hari dengan senyuman tulus, kontak mata hangat, dan salam. | [ ] | [ ] | [ ] |

@@ -189,6 +189,8 @@ Setiap kelemahan dalam ekosistem pendidikan dapat dilacak pada ketidakseimbangan
 
 ### A. Rubrik Kematangan Ekosistem Lembaga (3-Level)
 
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Dimensi Arsitektur Lembaga | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | **Keselarasan Manhaj:** Seluruh guru dan orang tua memahami rantai nilai *Iman $\to$ Ilmu $\to$ Amal*. | [ ] | [ ] | [ ] |

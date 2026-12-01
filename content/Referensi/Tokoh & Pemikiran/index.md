@@ -80,6 +80,9 @@ Pemikiran para tokoh pendidikan Islam diserap ke dalam Metode PKN melalui penyel
 ## Instrumen Observasi & Muhasabah Pendidik
 
 ### Rubrik Observasi Ketercapaian Sikap (Non-Angka)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Keteladanan Pendidik | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Mengutamakan keikhlasan niat sebelum memasuki ruang belajar | [ ] | [ ] | [ ] |

@@ -167,6 +167,9 @@ Doa orang tua adalah senjata utama tarbiyah (*maraji': Al-Adzkar karya Imam An-N
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Keseimbangan Ikhtiar dan Tawakkal Pengasuhan
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Dimensi Kepasrahan Hati Pendidik | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Memulai setiap rencana mendidik dengan basmalah dan istikharah | [ ] | [ ] | [ ] |
@@ -180,7 +183,7 @@ Doa orang tua adalah senjata utama tarbiyah (*maraji': Al-Adzkar karya Imam An-N
 3. Sudahkah air mata taubat saya menetes membasahi sajadah demi keselamatan iman anak saya?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Bangun 15 menit sebelum adzan Subuh, dirikan dua rakaat shalat malam dan sebutkan nama anak Anda satu per satu dalam doa qunut atau sujud terakhir.
+* Sebut nama anak dalam doa Anda, misalnya saat salat malam. Saat menemani anak mengamati langit, ajak ia bersyukur atas ciptaan Allah.
 
 ---
 
@@ -206,10 +209,6 @@ Doa orang tua adalah senjata utama tarbiyah (*maraji': Al-Adzkar karya Imam An-N
 > * **Bentuk Kesalahan:** Mengabaikan doa, meremehkan tazkiyatun nafs, atau membebani jiwa anak dengan ekspektasi duniawi yang melampaui batas fitrah.
 > * **Dampak Terhadap Jiwa:** Lahirnya penyakit hati (hasad, riya', ujub, putus asa), kehampaan makna hidup, dan kerapuhan mental saat menghadapi ujian takdir.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ senantiasa berdoa: *"Ya Allah, karuniakanlah ketakwaan pada jiwaku dan sucikanlah ia, Engkaulah sebaik-baik yang mensucikannya"* (HR. Muslim).
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Duduklah bersama anak di waktu fajar atau senja, tataplah pergantian warna langit bersama-sama, dan ajak bertafakkur: *"Siapakah yang menggerakkan matahari dan melukis awan seindah ini setiap hari tanpa lelah?"*
-> * **Tujuan:** Menghidupkan kesadaran tauhid rububiyah dan menyejukkan kalbu anak dengan keagungan Allah SWT.
 
 ---
 

@@ -236,6 +236,8 @@ Menjelaskan proporsi penerapan Bahasa Hati, Bahasa Lisan, dan Bahasa Tangan:
 
 ### A. Rubrik Observasi Keseimbangan Fisik-Ruh (3-Level)
 
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Perilaku Teramati | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Santri tampak ceria, tenang, dan memiliki kontak mata hangat dengan guru/orang tua. | [ ] | [ ] | [ ] |

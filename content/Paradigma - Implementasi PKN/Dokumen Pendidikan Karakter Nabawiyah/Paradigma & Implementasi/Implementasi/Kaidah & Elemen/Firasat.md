@@ -337,6 +337,8 @@ Penerapan firasat wajib beradaptasi dengan tingkat kematangan fitrah santri:
 
 ### 1. Rubrik Observasi Ketercapaian Kemampuan Firasat Pendidik
 
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Kepatuhan Firasat Nabawiyah | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | **Kejernihan Niat:** Pendidik mengawali proses pembacaan jiwa anak dengan doa, istighfar, dan pembersihan hati dari prasangka. | [ ] | [ ] | [ ] |

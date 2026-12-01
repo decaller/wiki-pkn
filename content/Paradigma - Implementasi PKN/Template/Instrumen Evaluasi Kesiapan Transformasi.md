@@ -72,6 +72,8 @@ tags:
 
 Gunakan tabel di bawah ini untuk memetakan fase kesiapan ekosistem Anda:
 
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Transformasi Budaya Pengasuhan | Belum Dimulai | Tahap Adaptasi | Membudaya Istiqamah | Catatan Refleksi & Langkah Perbaikan |
 | :-: | :--- | :---: | :---: | :---: | :--- |
 | **1** | **Visi Akhirat Bersama:** Keluarga/Lembaga memiliki visi peradaban akhirat yang jelas, tertulis, dan dipahami bersama. | [ ] | [ ] | [ ] | Diselaraskan dengan [[Tujuan Hidup Manusia]]. |

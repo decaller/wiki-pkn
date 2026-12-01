@@ -221,6 +221,8 @@ Pendidikan Karakter Nabawiyah memandang alam terbuka sebagai ruang kelas terbaik
 
 ### A. Rubrik Observasi Pembelajaran Fitrah (3-Level)
 
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Pembelajaran Teramati | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Santri antusias mengajukan pertanyaan kritis dan mencari tahu jawaban fenomena alam. | [ ] | [ ] | [ ] |

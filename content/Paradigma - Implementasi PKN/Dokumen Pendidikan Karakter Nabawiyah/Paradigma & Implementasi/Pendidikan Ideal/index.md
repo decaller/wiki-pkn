@@ -158,6 +158,9 @@ Pendidikan ideal adalah pendidikan yang tunduk pada tahapan fitrah penciptaan, b
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Standar Emas Lingkungan Pendidikan Ideal
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Sekolah / Rumah Mempesona | Jauh dari Standar | Mendekati Standar | Memenuhi Standar Emas |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Rasa aman fisik dan psikologis bagi seluruh anak | [ ] | [ ] | [ ] |
@@ -171,7 +174,7 @@ Pendidikan ideal adalah pendidikan yang tunduk pada tahapan fitrah penciptaan, b
 3. Apa kontribusi nyata yang dapat saya berikan untuk mewujudkan iklim pendidikan ideal di sekitar saya?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Bersihkan dan tata ulang satu sudut ruang belajar anak di rumah agar lebih nyaman, lapang, dan mengundang inspirasi.
+* Ajak anak menata satu sudut belajar di rumah. Dengarkan apa yang membuatnya nyaman dan sepakati satu perubahan kecil yang bisa dilakukan bersama.
 
 ---
 
@@ -210,10 +213,6 @@ Pendidikan ideal adalah pendidikan yang tunduk pada tahapan fitrah penciptaan, b
 > * **Bentuk Kesalahan:** Menggunakan ancaman, amarah tanpa kendali, atau menuntut perubahan instan dalam waktu semalam.
 > * **Dampak Terhadap Jiwa:** Memadamkan gairah fitrah, menimbulkan kebencian tersembunyi, dan melahirkan generasi hipokrit yang hanya patuh saat diawasi.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ menegaskan: *"Sesungguhnya kelembutan tidaklah berada pada sesuatu melainkan ia akan menghiasinya, dan tidaklah kelembutan dicabut dari sesuatu melainkan ia akan memperburuknya"* (HR. Muslim).
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Tahan diri Anda dari memberikan teguran atau nasihat apapun selama 24 jam ke depan; gantikan seluruh interaksi dengan senyuman, pelukan hangat, dan pelayanan tulus.
-> * **Tujuan:** Merestorasi saluran penerimaan batin anak sehingga nasihat berikutnya akan masuk laksana air sejuk di tanah yang subur.
 
 ---
 

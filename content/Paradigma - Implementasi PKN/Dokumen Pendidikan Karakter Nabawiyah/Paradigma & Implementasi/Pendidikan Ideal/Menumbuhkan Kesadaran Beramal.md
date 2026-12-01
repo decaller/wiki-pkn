@@ -326,6 +326,9 @@ Pendidik PKN mengiringi setiap detik interaksi muridnya dengan doa di sepertiga 
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Pengukuran Motivasi Beramal Anak (Internal vs Eksternal)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Parameter Kesadaran Beramal | Level 1: Imbalan/Hukuman | Level 2: Pujian Sosial | Level 3: Kesadaran Lillahi Ta'ala |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Menunaikan shalat lima waktu | Menunggu diancam/diberi hadiah | Karena malu dilihat orang | Bersegera saat adzan berkumandang |
@@ -338,7 +341,7 @@ Pendidik PKN mengiringi setiap detik interaksi muridnya dengan doa di sepertiga 
 3. Apakah saya sendiri sudah menikmati manisnya beramal shalih tanpa mengharap balasan manusia?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Ajak anak memasukkan sedekah ke kotak amal secara diam-diam tanpa ada orang lain yang melihat, lalu rasakan kebahagiaannya bersama.
+* Ajak anak memasukkan sedekah ke kotak amal tanpa mengumumkannya kepada orang lain. Setelah itu, dengarkan apa yang anak rasakan.
 
 ---
 
@@ -370,10 +373,6 @@ Pendidik PKN mengiringi setiap detik interaksi muridnya dengan doa di sepertiga 
 > * **Bentuk Kesalahan:** Menggunakan ancaman, amarah tanpa kendali, atau menuntut perubahan instan dalam waktu semalam.
 > * **Dampak Terhadap Jiwa:** Memadamkan gairah fitrah, menimbulkan kebencian tersembunyi, dan melahirkan generasi hipokrit yang hanya patuh saat diawasi.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ menegaskan: *"Sesungguhnya kelembutan tidaklah berada pada sesuatu melainkan ia akan menghiasinya, dan tidaklah kelembutan dicabut dari sesuatu melainkan ia akan memperburuknya"* (HR. Muslim).
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Tahan diri Anda dari memberikan teguran atau nasihat apapun selama 24 jam ke depan; gantikan seluruh interaksi dengan senyuman, pelukan hangat, dan pelayanan tulus.
-> * **Tujuan:** Merestorasi saluran penerimaan batin anak sehingga nasihat berikutnya akan masuk laksana air sejuk di tanah yang subur.
 
 ---
 

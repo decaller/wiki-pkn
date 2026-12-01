@@ -141,10 +141,13 @@ Dalam kitab monumentalnya *Tuhfatul Maudud bi Ahkamil Maulud* (Hal. 229), beliau
 > *"Betapa banyak orang yang mencelakakan anaknya—belahan jantungnya sendiri—di dunia dan akhirat karena kelalaiannya, tidak mendidiknya (*tarku ta'dibihi*), serta menuruti hawa nafsunya. Ia menyangka sedang memuliakan anaknya padahal ia sedang menghinakannya; ia mengira sedang menyayanginya padahal ia sedang menzaliminya!... Dan apabila engkau perhatikan kerusakan pada anak-anak, niscaya engkau akan mendapati mayoritasnya bersumber dari kelalaian para ayah!"*
 
 ### 2. Imam Al-Ghazali (Wafat 505 H)
-Dalam kitab *Ihya' 'Ulumiddin* (Juz 3 Hal. 72), beliau menguraikan fitrah anak yang plastis dan pentingnya keteladanan visual:
-> [!quote] Kutipan ulama — bukan ayat atau hadits
+Cuplikan berikut dinisbatkan kepada Al-Ghazali dalam *Ihya' 'Ulumiddin* (jilid 3, hlm. 72). Salah satu cuplikan sekunder membuka bagian ini dengan bentuk jamak, sementara salinan di bawah memakai bentuk tunggal. Teks kitab, edisi, dan halaman masih menunggu telaah asatidzah.
+
+> [!quote] Cuplikan yang dinisbatkan kepada Al-Ghazali
 > « الصَّبِيُّ أَمَانَةٌ عِنْدَ وَالِدَيْهِ، وَقَلْبُهُ الطَّاهِرُ جَوْهَرَةٌ نَفِيسَةٌ سَاذَجَةٌ خَالِيَةٌ عَنْ كُلِّ نَقْشٍ وَصُورَةٍ، وَهُوَ قَابِلٌ لِكُلِّ مَا نُقِشَ، وَمَائِلٌ إِلَى كُلِّ مَا يُمَالُ بِهِ إِلَيْهِ، فَإِنْ عُوِّدَ الْخَيْرَ وَعُلِّمَهُ نَشَأَ عَلَيْهِ وَسَعِدَ فِي الدُّنْيَا وَالْآخِرَةِ »  
 > *"Anak kecil adalah amanah di sisi kedua orang tuanya. Hatinya yang suci laksana permata berharga yang masih polos, bersih dari segala ukiran dan gambar. Ia siap menerima setiap ukiran yang digoreskan dan cenderung kepada arah ke mana saja ia dipalingkan. Jika ia dibiasakan dengan kebaikan dan diajarkan kebajikan, niscaya ia akan tumbuh di atas kebaikan itu dan bahagia di dunia dan akhirat."*
+
+**Penerapan redaksi.** Pendidik dapat memberi teladan yang bisa dilihat anak dan membiasakan kebaikan melalui kegiatan sehari-hari.
 
 ### 3. Al-Qadhi Abu Bakar Ibn Al-Arabi Al-Maliki (Wafat 543 H)
 Beliau mengingatkan agar tidak membebani nalar anak secara terburu-buru:
@@ -206,10 +209,6 @@ Bila orang tua menyadari telah terjadi salah asuh (menggunakan bahasa tangan seb
 > * **Bentuk Kesalahan:** Menggunakan ancaman, amarah tanpa kendali, atau menuntut perubahan instan dalam waktu semalam.
 > * **Dampak Terhadap Jiwa:** Memadamkan gairah fitrah, menimbulkan kebencian tersembunyi, dan melahirkan generasi hipokrit yang hanya patuh saat diawasi.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ menegaskan: *"Sesungguhnya kelembutan tidaklah berada pada sesuatu melainkan ia akan menghiasinya, dan tidaklah kelembutan dicabut dari sesuatu melainkan ia akan memperburuknya"* (HR. Muslim).
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Tahan diri Anda dari memberikan teguran atau nasihat apapun selama 24 jam ke depan; gantikan seluruh interaksi dengan senyuman, pelukan hangat, dan pelayanan tulus.
-> * **Tujuan:** Merestorasi saluran penerimaan batin anak sehingga nasihat berikutnya akan masuk laksana air sejuk di tanah yang subur.
 
 ---
 
@@ -292,6 +291,9 @@ Bila orang tua menyadari telah terjadi salah asuh (menggunakan bahasa tangan seb
 ## Instrumen Observasi & Evaluasi Diri
 
 ### A. Rubrik Observasi 3-Level (Non-Angka)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Perilaku Fitrah | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Menunjukkan kesadaran batin tanpa paksaan lahiriah | [ ] | [ ] | [ ] |
@@ -304,7 +306,7 @@ Bila orang tua menyadari telah terjadi salah asuh (menggunakan bahasa tangan seb
 3. *Adakah perkataan saya yang melukai harga diri anak dan membutuhkan taubat serta permohonan maaf?*
 
 ### C. Aksi Cepat (*Quick Win*) Hari Ini
-* **Lakukan Sekarang:** Peluk anak dengan tulus, tatap matanya dengan Bahasa Hati, dan doakan keberkahan fitrahnya sebelum ia terlelap malam ini.
+* Sebelum mengingatkan satu aturan, dengarkan dulu kesulitan anak. Setelah suasana tenang, jelaskan aturannya dan beri contoh cara menjalankannya.
 
 
 ---
