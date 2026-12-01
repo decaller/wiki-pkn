@@ -32,58 +32,37 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (OJhA20R7aDA)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (OJhA20R7aDA)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/6</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (OJhA20R7aDA)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Pembahasan tiga cara mendidik ini menyoroti pilihan respons menurut kondisi anak, termasuk saat kebutuhan akan Bahasa Hati terlewat.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/https://www.youtube.com/live/OJhA20R7aDA" title="Ceramah Parenting (OJhA20R7aDA)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
 | [14:33](https://www.youtube.com/live/OJhA20R7aDA&t=873s) | **Pembukaan dan Tata Tertib Webinar** | Moderator membuka webinar Temu HCE 2025 dengan salam, menjelaskan tata tertib, dan memperkenalkan diri sambil menunggu ustadz. |
 | [30:57](https://www.youtube.com/live/OJhA20R7aDA&t=1857s) | **Pengenalan Program HCE Indonesia** | Moderator menjelaskan tentang Home of Character Education (HCE), program bimbingan pendidikan rumah berbasis karakter Nabawiyah untuk anak usia 4-10 tahun. |
-| [41:37](https://www.youtube.com/live/OJhA20R7aDA&t=2497s) | **Tiga Karakter Dasar Manusia** | Ustadz Abdul Kholiq menjelaskan tiga karakter dasar manusia: nafsul mutmainah (hati/perasaan), nafsul lawamah (akal/pikiran), dan nafsul amarah (fisik/gerakan). |
+| [41:37](https://www.youtube.com/live/OJhA20R7aDA&t=2497s) | **Tiga Karakter Dasar Manusia** | Ustadz Abdul Kholiq menjelaskan tiga karakter dasar manusia: nafsul Muthmainnah (hati/perasaan), nafsul Lawwamah (akal/pikiran), dan nafsul amarah (fisik/gerakan). |
 | [46:39](https://www.youtube.com/live/OJhA20R7aDA&t=2799s) | **Berpikir Atas Sadar dalam Islam** | Penjelasan tentang tiga sistem berpikir: bawah sadar (refleks), sadar (logika), dan atas sadar (berpikir dengan hati/cinta). Contoh kisah Isra Mikraj dan kepercayaan Abu Bakar. |
 | [51:41](https://www.youtube.com/live/OJhA20R7aDA&t=3101s) | **Pentingnya Mahabbah dalam Pendidikan** | Mahabbah (cinta) kepada guru memudahkan anak menerima pelajaran tauhid yang gaib. Tanpa cinta, anak hanya pintar ilmu keimanan tapi iman belum terpatri di hati. |
 | [56:43](https://www.youtube.com/live/OJhA20R7aDA&t=3403s) | **Tiga Metode Mendidik: Hati, Lisan, Tangan** | Mendidik kesadaran dengan bahasa hati (disenangkan), pengetahuan dengan bahasa lisan (diajarkan), dan keterampilan dengan bahasa tangan (dibiasakan). Masing-masing punya tekanan berbeda. |
@@ -97,169 +76,82 @@ sources:
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [14:33](https://www.youtube.com/live/OJhA20R7aDA&t=873s) - Pembukaan dan Tata Tertib Webinar
 
 > [!info] Ringkasan Bab
 > Moderator membuka webinar Temu HCE 2025 dengan salam, menjelaskan tata tertib, dan memperkenalkan diri sambil menunggu ustadz.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [30:57](https://www.youtube.com/live/OJhA20R7aDA&t=1857s) - Pengenalan Program HCE Indonesia
 
 > [!info] Ringkasan Bab
 > Moderator menjelaskan tentang Home of Character Education (HCE), program bimbingan pendidikan rumah berbasis karakter Nabawiyah untuk anak usia 4-10 tahun.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [41:37](https://www.youtube.com/live/OJhA20R7aDA&t=2497s) - Tiga Karakter Dasar Manusia
 
 > [!info] Ringkasan Bab
-> Ustadz Abdul Kholiq menjelaskan tiga karakter dasar manusia: nafsul mutmainah (hati/perasaan), nafsul lawamah (akal/pikiran), dan nafsul amarah (fisik/gerakan).
+> Ustadz Abdul Kholiq menjelaskan tiga karakter dasar manusia: nafsul Muthmainnah (hati/perasaan), nafsul Lawwamah (akal/pikiran), dan nafsul amarah (fisik/gerakan).
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
+**Catatan saduran editorial.** Ejaan istilah mengikuti glosarium.
 
 ### ⏱️ [46:39](https://www.youtube.com/live/OJhA20R7aDA&t=2799s) - Berpikir Atas Sadar dalam Islam
 
 > [!info] Ringkasan Bab
 > Penjelasan tentang tiga sistem berpikir: bawah sadar (refleks), sadar (logika), dan atas sadar (berpikir dengan hati/cinta). Contoh kisah Isra Mikraj dan kepercayaan Abu Bakar.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [51:41](https://www.youtube.com/live/OJhA20R7aDA&t=3101s) - Pentingnya Mahabbah dalam Pendidikan
 
 > [!info] Ringkasan Bab
 > Mahabbah (cinta) kepada guru memudahkan anak menerima pelajaran tauhid yang gaib. Tanpa cinta, anak hanya pintar ilmu keimanan tapi iman belum terpatri di hati.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [56:43](https://www.youtube.com/live/OJhA20R7aDA&t=3403s) - Tiga Metode Mendidik: Hati, Lisan, Tangan
 
 > [!info] Ringkasan Bab
 > Mendidik kesadaran dengan bahasa hati (disenangkan), pengetahuan dengan bahasa lisan (diajarkan), dan keterampilan dengan bahasa tangan (dibiasakan). Masing-masing punya tekanan berbeda.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [61:44](https://www.youtube.com/live/OJhA20R7aDA&t=3704s) - Ilustrasi Tiga Bahasa Mendidik
 
 > [!info] Ringkasan Bab
 > Contoh konkret perbedaan bahasa tangan (bertekanan/marah), bahasa lisan (bersyarat/logika), dan bahasa hati (tanpa syarat/penuh kasih) saat anak naik kursi atau memberi hadiah.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [66:46](https://www.youtube.com/live/OJhA20R7aDA&t=4006s) - Memilih Metode Sesuai Kondisi Anak
 
 > [!info] Ringkasan Bab
 > Pilih metode berdasarkan kondisi anak: jika iman bermasalah gunakan bahasa hati, jika ilmu bermasalah gunakan bahasa lisan, jika amal bermasalah gunakan bahasa tangan.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [71:48](https://www.youtube.com/live/OJhA20R7aDA&t=4308s) - Hutang Pengasuhan Bahasa Hati
 
 > [!info] Ringkasan Bab
 > Anak yang dari kecil hanya dididik dengan lisan dan tangan akan mengalami hutang pengasuhan bahasa hati, menagih hak kasih sayang yang belum diberikan hingga dewasa.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [76:48](https://www.youtube.com/live/OJhA20R7aDA&t=4608s) - Hutang Pengasuhan Bahasa Tangan
 
 > [!info] Ringkasan Bab
 > Anak yang dimanja terus tanpa ketegasan akan mengalami hutang pengasuhan bahasa tangan. Mereka justru menginginkan ketegasan dan kemandirian dari orang tua.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [81:49](https://www.youtube.com/live/OJhA20R7aDA&t=4909s) - Cara Recovery: Naik Turun Gas
 
 > [!info] Ringkasan Bab
 > Metode recovery dimulai dengan bahasa lisan. Jika anak menolak, turunkan ke bahasa hati sampai nyaman, lalu naikkan bertahap. Jangan langsung naikkan ke bahasa tangan saat menolak.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [86:51](https://www.youtube.com/live/OJhA20R7aDA&t=5211s) - Menyikapi Anak Bermasalah Berdasarkan Ego
 
 > [!info] Ringkasan Bab
 > Anak ego tinggi butuh pelayanan, ego rendah butuh perlindungan, ego sedang butuh teman diskusi. Fokus pada potensi anak, bukan masalahnya, agar karakter tumbuh.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [91:51](https://www.youtube.com/live/OJhA20R7aDA&t=5511s) - Kesimpulan dan Penutup
 
 > [!info] Ringkasan Bab
 > Ustadz merangkum: luka pengasuhan muncul karena salah metode atau tidak lengkap di fase emas. Membasuhnya sesuai kondisi anak dengan tiga cara: melayani, melindungi, atau membersamai.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 

@@ -32,52 +32,31 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (3ZfLUqEwPaU)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (3ZfLUqEwPaU)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=3ZfLUqEwPaU" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/26</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (3ZfLUqEwPaU)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Sesi ini membahas euforia setelah penerapan Bahasa Hati, dengan contoh anak SMA yang enggan salat dan masalah penggunaan gawai.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/3ZfLUqEwPaU" title="Ceramah Parenting (3ZfLUqEwPaU)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
@@ -89,73 +68,40 @@ sources:
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [01:30](https://www.youtube.com/watch?v=3ZfLUqEwPaU&t=90s) - Euforia dalam Mendidik dengan Bahasa Hati
 
 > [!info] Ringkasan Bab
 > Menggunakan bahasa hati akan menghadapi fase euforia (healing crisis) yang terasa berat. Ini adalah proses penyembuhan normal, seperti hati teriris-iris, namun setelah melewatinya akan ada ketenangan dalam menghadapi anak.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [03:15](https://www.youtube.com/watch?v=3ZfLUqEwPaU&t=195s) - Tiga Metode Mendidik: Hati, Akal, Amalan
 
 > [!info] Ringkasan Bab
 > Sakit hati obatnya bahasa hati, sakit akal obatnya bahasa lisan, sakit amalan obatnya bahasa tangan. Salah metode bisa malpraktik dan melukai jiwa anak.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [05:01](https://www.youtube.com/watch?v=3ZfLUqEwPaU&t=301s) - Kasus Anak SMA Susah Salat
 
 > [!info] Ringkasan Bab
 > Contoh menghadapi anak SMA yang susah salat. Nasihat lisan yang lembut sekalipun bisa melukai hati karena overdosis nasihat, apalagi bahasa tangan yang bisa mematahkan hati.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [08:00](https://www.youtube.com/watch?v=3ZfLUqEwPaU&t=480s) - Teknologi vs Pendidikan Hati
 
 > [!info] Ringkasan Bab
 > Teknologi hanya bisa menggantikan logika dan gerakan, tapi tidak bisa menggantikan pendidikan hati. Bahasa hati memerlukan sentuhan manusia langsung: jabat tangan, tatap mata, bercanda.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [09:30](https://www.youtube.com/watch?v=3ZfLUqEwPaU&t=570s) - Mengatasi Kecanduan Gadget
 
 > [!info] Ringkasan Bab
 > Anak kecanduan gadget bukan diatasi dengan merebut gadgetnya, tapi dengan merebut hatinya. Sterilisasi HP tidak efektif, yang efektif adalah membuat anak merasa dicintai oleh kita, bukan oleh gadget.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 

@@ -32,52 +32,31 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (2_mNZq3UD6I)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (2_mNZq3UD6I)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=2_mNZq3UD6I" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/51</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (2_mNZq3UD6I)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Kajian mengaitkan rasa kagum dengan pendidikan hati, lalu membahas pengasuhan ketika ibu harus bekerja dan cara memulihkan hubungan dengan anak.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/2_mNZq3UD6I" title="Ceramah Parenting (2_mNZq3UD6I)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
@@ -87,49 +66,30 @@ sources:
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [01:10](https://www.youtube.com/watch?v=2_mNZq3UD6I&t=70s) - Kunci Pendidikan Hati: Membuat Anak Kagum
 
 > [!info] Ringkasan Bab
 > Pendidikan hati yang utama adalah membuat anak merasa kagum terhadap orangtua, sekolah, guru, dan terutama agama Islam agar tercipta pengalaman positif.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [03:15](https://www.youtube.com/watch?v=2_mNZq3UD6I&t=195s) - Solusi untuk Ibu yang Harus Bekerja
 
 > [!info] Ringkasan Bab
 > Jika ibu harus bekerja untuk menopang ekonomi keluarga dan masih menjaga tuntunan syariat, maka tidak mengapa. Yang penting tingkatkan kualitas pertemuan dengan anak.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [05:00](https://www.youtube.com/watch?v=2_mNZq3UD6I&t=300s) - Kesimpulan: Menyembuhkan Luka dengan Sentuhan Hati
 
 > [!info] Ringkasan Bab
 > Dengan meningkatkan kualitas pertemuan dan menyentuh hati anak menggunakan bahasa hati, luka masa lalu karena anak merasa ditinggal orangtua akan sembuh.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 

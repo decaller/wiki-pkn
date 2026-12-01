@@ -32,52 +32,31 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (Nx9zFYmpT-E)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (Nx9zFYmpT-E)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=Nx9zFYmpT-E" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/20</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (Nx9zFYmpT-E)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Penerapan fitrah perkembangan di kelas dibahas lewat rencana pembelajaran, rapor, dan peran ketulusan guru dalam urutan kurikulum.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/Nx9zFYmpT-E" title="Ceramah Parenting (Nx9zFYmpT-E)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
@@ -91,97 +70,50 @@ sources:
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [01:35](https://www.youtube.com/watch?v=Nx9zFYmpT-E&t=95s) - Fitrah Perkembangan Anak
 
 > [!info] Ringkasan Bab
 > Penjelasan masa perkembangan anak: 0-7 tahun adalah masa emas untuk menguatkan perasaan, 7-10 tahun untuk cara berpikir, dan 10 tahun sampai baligh untuk gerakan fisik.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [04:00](https://www.youtube.com/watch?v=Nx9zFYmpT-E&t=240s) - Penerapan di Kelas dan RPP
 
 > [!info] Ringkasan Bab
 > Penjelasan tentang format Rencana Pembelajaran Karakter (RPP), pembelajaran alamiah yang mengubah masalah menjadi maslahah, dan lembar observasi yang mudah diterapkan.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [05:30](https://www.youtube.com/watch?v=Nx9zFYmpT-E&t=330s) - Raport dan Peta Jiwa Anak
 
 > [!info] Ringkasan Bab
 > Pembahasan tentang raport berbentuk peta jiwa anak yang bisa dibaca untuk memahami karakter anak, serta platform tafsirbakat.com untuk asesmen lebih lanjut.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [06:30](https://www.youtube.com/watch?v=Nx9zFYmpT-E&t=390s) - Empat Tertib Kurikulum
 
 > [!info] Ringkasan Bab
 > Penjelasan tentang empat elemen kurikulum: materi pembelajaran, metode, guru yang terampil, dan jiwa guru (ketulusan dan akhlak).
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [07:45](https://www.youtube.com/watch?v=Nx9zFYmpT-E&t=465s) - Pentingnya Jiwa Guru
 
 > [!info] Ringkasan Bab
 > Analogi bangunan untuk menjelaskan bahwa jiwa guru (ketulusan dan akhlak) adalah fondasi terpenting, lebih utama dari materi, metode, atau keterampilan teknis.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [10:01](https://www.youtube.com/watch?v=Nx9zFYmpT-E&t=601s) - Perbandingan Guru Tulus vs Guru Menguasai Materi
 
 > [!info] Ringkasan Bab
 > Diskusi tentang pilihan antara guru yang tulus tapi kurang menguasai materi versus guru yang menguasai materi tapi tidak tulus, dengan kesimpulan bahwa ketulusan lebih afdal.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [11:15](https://www.youtube.com/watch?v=Nx9zFYmpT-E&t=675s) - Urutan Prioritas: Materi, Metode, Guru, dan Jiwa Guru
 
 > [!info] Ringkasan Bab
 > Kutipan penting yang menyatakan bahwa materi penting, metode lebih penting, guru lebih penting lagi, tapi jiwa guru (ketulusan dan akhlak) adalah yang paling utama.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 

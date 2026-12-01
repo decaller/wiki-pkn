@@ -32,52 +32,31 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (B-dnDt1czLI)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (B-dnDt1czLI)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=B-dnDt1czLI" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/61</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (B-dnDt1czLI)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Teladan Nabi saat anak berada di masjid menjadi pengantar untuk membahas egosentris, kemarahan orang tua, dan cara menasihati ayah.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/B-dnDt1czLI" title="Ceramah Parenting (B-dnDt1czLI)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
@@ -89,73 +68,40 @@ sources:
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [01:05](https://www.youtube.com/watch?v=B-dnDt1czLI&t=65s) - Teladan Nabi Mendampingi Anak di Masjid
 
 > [!info] Ringkasan Bab
 > Nabi SAW selalu mendampingi anak kecil di masjid dengan menggendong atau membiarkan mereka bermain di punggungnya. Orang tua harus selalu mendampingi anak yang dibawa ke masjid.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [02:20](https://www.youtube.com/watch?v=B-dnDt1czLI&t=140s) - Bahaya Memarahi Anak di Usia Dini
 
 > [!info] Ringkasan Bab
 > Memarahi anak kecil di masjid dapat melukai fitrah keimanan mereka dan membuat mereka membenci shalat. Usia dini adalah masa pembentukan pikiran bawah sadar yang sangat sensitif.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [03:35](https://www.youtube.com/watch?v=B-dnDt1czLI&t=215s) - Fase Egosentris Anak dan Solusinya
 
 > [!info] Ringkasan Bab
 > Anak di bawah 7 tahun berada di fase egosentris yang harus dituntaskan, seperti yang dicontohkan Nabi saat cucunya bermain di punggungnya hingga puas. Jika dimarahi, ego anak tidak tertuntaskan dan bisa tertahan hingga dewasa.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [04:45](https://www.youtube.com/watch?v=B-dnDt1czLI&t=285s) - Langkah Praktis Orang Tua
 
 > [!info] Ringkasan Bab
 > Jika anak ramai di masjid, jangan dimarahi. Orang tua harus mengoreksi diri: jika belum bisa menjaga anak, jangan ajak ke masjid dulu. Masalahnya sering terjadi karena anak dibawa ke masjid tanpa pengawasan orang tua.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [06:35](https://www.youtube.com/watch?v=B-dnDt1czLI&t=395s) - Menasihati Ayah dengan Teladan Nabi
 
 > [!info] Ringkasan Bab
 > Sampaikan kepada ayah dengan bahasa dewasa bahwa Nabi SAW mencontohkan cara yang lembut dalam mendampingi anak di masjid.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 

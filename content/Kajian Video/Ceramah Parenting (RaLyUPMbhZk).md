@@ -32,52 +32,31 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (RaLyUPMbhZk)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (RaLyUPMbhZk)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=RaLyUPMbhZk" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/23</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (RaLyUPMbhZk)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Contoh anak yang naik ke kursi dipakai untuk membandingkan tiga cara merespons. Rekaman juga membahas perbedaan hadiah bersyarat dan pemberian tanpa syarat.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/RaLyUPMbhZk" title="Ceramah Parenting (RaLyUPMbhZk)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
@@ -88,61 +67,35 @@ sources:
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [01:43](https://www.youtube.com/watch?v=RaLyUPMbhZk&t=103s) - Tiga Metode Mendidik: Tangan, Lisan, Hati
 
 > [!info] Ringkasan Bab
 > Metode mendidik ada tiga: bahasa tangan (bertekanan), bahasa lisan (bersyarat), dan bahasa hati (tanpa syarat/tulus). Nabi SAW mengajarkan untuk menggunakan tangan dulu, lalu lisan, lalu hati sesuai kondisi.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [03:08](https://www.youtube.com/watch?v=RaLyUPMbhZk&t=188s) - Ilustrasi Anak Naik Kursi: Perbandingan Metode
 
 > [!info] Ringkasan Bab
 > Contoh konkret perbedaan tiga metode saat anak naik kursi berbahaya: bertekanan (bentak), bersyarat (beri syarat agar turun), dan tanpa syarat (puji lalu ajak turun dengan cara menyenangkan).
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [06:16](https://www.youtube.com/watch?v=RaLyUPMbhZk&t=376s) - Hadiah Tanpa Syarat vs Hadiah Bersyarat
 
 > [!info] Ringkasan Bab
 > Hadiah yang efektif menumbuhkan kesadaran adalah hadiah tanpa syarat, bukan hadiah dengan imbalan ("kalau rajin salat dapat sepeda"). Hadiah bersyarat hanya menumbuhkan harapan materi, bukan kesadaran sejati.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [09:01](https://www.youtube.com/watch?v=RaLyUPMbhZk&t=541s) - Kekuatan Cinta Tanpa Syarat pada Anak
 
 > [!info] Ringkasan Bab
 > Ketika anak merasa disayangi tanpa syarat, ia akan mencintai orang tuanya dan secara otomatis mencontoh bahkan hal yang tidak diperintahkan. Inilah puncak keteladanan melalui mahabbah (cinta).
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 
