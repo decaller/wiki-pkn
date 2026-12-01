@@ -32,52 +32,31 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (x7WiZmCW3NY)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (x7WiZmCW3NY)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=x7WiZmCW3NY" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/24</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (x7WiZmCW3NY)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Kisah Muadz bin Jabal dan Muawiyah bin Al-Hakam dipakai sebagai contoh Bahasa Lisan. Bagian tentang Hunain beralih ke Bahasa Hati.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/x7WiZmCW3NY" title="Ceramah Parenting (x7WiZmCW3NY)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
@@ -89,73 +68,40 @@ sources:
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [03:24](https://www.youtube.com/watch?v=x7WiZmCW3NY&t=204s) - Contoh Bahasa Lisan: Kasus Muadz bin Jabal
 
 > [!info] Ringkasan Bab
 > Muadz bin Jabal yang sudah beriman dan berilmu ditegur Rasulullah karena membaca surah panjang dalam salat dan membuat jemaah kesulitan. Amalannya tidak bijaksana.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [05:34](https://www.youtube.com/watch?v=x7WiZmCW3NY&t=334s) - Penerapan pada Pendidikan Santri
 
 > [!info] Ringkasan Bab
 > Santri yang sudah baik tapi berbuat salah seharusnya ditangani dengan bahasa tangan (ketegasan), bukan diberi kelonggaran. Sebaliknya, yang belum ada kesadaran butuh bahasa hati.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [06:38](https://www.youtube.com/watch?v=x7WiZmCW3NY&t=398s) - Contoh Bahasa Lisan: Muawiyah bin Alhakam
 
 > [!info] Ringkasan Bab
 > Muawiyah yang baru masuk Islam berbicara saat salat karena belum tahu. Rasulullah mengajarkan dengan lembut tanpa hardikan atau pukulan.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [08:36](https://www.youtube.com/watch?v=x7WiZmCW3NY&t=516s) - Contoh Bahasa Lisan: Laki-laki yang Kencing di Masjid
 
 > [!info] Ringkasan Bab
 > Orang yang kencing di masjid karena belum tahu diajar dengan lembut oleh Rasulullah, bukan dipukuli seperti kebiasaan zaman jahiliah.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [10:06](https://www.youtube.com/watch?v=x7WiZmCW3NY&t=606s) - Bahasa Hati: Pembagian Ghanimah Perang Hunain
 
 > [!info] Ringkasan Bab
 > Rasulullah membagi ghanimah dengan cara yang tidak logis: yang lari dari perang dapat banyak, yang berjuang sungguh-sungguh tidak kebagian. Ini untuk menumbuhkan iman orang yang baru masuk Islam.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 

@@ -32,52 +32,31 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (aR-TM80Kzrw)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (aR-TM80Kzrw)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=aR-TM80Kzrw" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/102</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (aR-TM80Kzrw)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Kajian membedakan jalur bakat keagamaan dan keterampilan. Pembahasan berlanjut ke pertumbuhan akhlak dan pilihan cara mendampingi anak menurut kondisinya.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/aR-TM80Kzrw" title="Ceramah Parenting (aR-TM80Kzrw)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
@@ -90,85 +69,45 @@ sources:
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [01:45](https://www.youtube.com/watch?v=aR-TM80Kzrw&t=105s) - Menggali Potensi dan Bakat Anak
 
 > [!info] Ringkasan Bab
 > Pentingnya mengenali bakat anak apakah ekstrovert atau introvert sejak dini. Orang tua perlu menggali potensi anak tanpa memaksakan kehendak, sambil menuntaskan fase egosentris dengan cara yang tidak membahayakan.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [03:30](https://www.youtube.com/watch?v=aR-TM80Kzrw&t=210s) - Penjurusan Bakat: Diniyah vs Maharoh
 
 > [!info] Ringkasan Bab
 > Pada usia 10 tahun, anak mulai dijuruskan sesuai bakat: bidang diniyah (agama) seperti Ibnu Abbas, atau maharoh (keterampilan) seperti Abdurrahman bin Auf yang menjadi pedagang. Biarkan anak menjadi diri mereka sendiri sesuai potensi.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [05:00](https://www.youtube.com/watch?v=aR-TM80Kzrw&t=300s) - Era Disrupsi dan Karir Masa Depan
 
 > [!info] Ringkasan Bab
 > Di era internet, banyak profesi yang berubah atau hilang digantikan teknologi. Orang tua tidak perlu tergesa-gesa menentukan karir anak, tapi mendukung potensi mereka berkembang sesuai zamannya.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [06:15](https://www.youtube.com/watch?v=aR-TM80Kzrw&t=375s) - Akhlak Harus Tumbuh Sebelum Bakat
 
 > [!info] Ringkasan Bab
 > Akhlak harus ditumbuhkan lebih dulu sebelum mengembangkan bakat. Bakat tanpa akhlak seperti kapak tajam di tangan orang jahat, bisa disalahgunakan seperti Firaun dan Qarun. Urutan: akhlak, belajar, baru bakat.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [07:45](https://www.youtube.com/watch?v=aR-TM80Kzrw&t=465s) - Kapan Boleh Memukul Anak (Hukum Shalat)
 
 > [!info] Ringkasan Bab
 > Anak boleh dipukul jika sudah 10 tahun, sudah beriman, sudah belajar, tapi masih lalai shalat. Jika iman belum tumbuh, jangan dipukul tapi tumbuhkan kecintaannya dulu dari awal.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [09:30](https://www.youtube.com/watch?v=aR-TM80Kzrw&t=570s) - Metode Nabi Mendidik Sesuai Kondisi
 
 > [!info] Ringkasan Bab
 > Nabi keras kepada yang sudah beriman dan berilmu tapi lalai (seperti Ka'ab bin Malik). Namun lembut dan menumbuhkan empati kepada yang belum beriman atau masih belajar, seperti pemuda yang minta izin zina dan Tsumamah bin Utsal.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 

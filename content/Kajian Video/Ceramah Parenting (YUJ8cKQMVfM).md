@@ -32,52 +32,31 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (YUJ8cKQMVfM)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (YUJ8cKQMVfM)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=YUJ8cKQMVfM" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/122</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (YUJ8cKQMVfM)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Kajian membahas fitrah dan tahapan pembinaan anak, dengan penekanan pada kebahagiaan anak TK dan penumbuhan iman sebelum hafalan.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/YUJ8cKQMVfM" title="Ceramah Parenting (YUJ8cKQMVfM)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
@@ -92,161 +71,81 @@ sources:
 | [45:22](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=2722s) | **Hadits Nabi: Menuntaskan Egosentris Anak** | Kisah Nabi menggendong cucu saat shalat dan menunggu cucunya selesai bermain di punggungnya saat sujud. Ini mengajarkan pentingnya menuntaskan egosentris anak agar tumbuh percaya diri. |
 | [50:23](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=3023s) | **Usia 0-7 Tahun: Menumbuhkan Imajinasi Positif** | Masa ini bukan untuk menjejalkan ilmu, tapi menumbuhkan cinta terhadap Islam, Allah, Rasul, dan ibadah melalui imajinasi positif. Ajarkan rukun iman lewat cerita dan pengalaman menyenangkan. |
 | [55:27](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=3327s) | **Urutan: Iman Dulu, Baru Quran** | Hadits Ibnu Umar: sahabat diajarkan iman dulu, baru Quran, sehingga iman mereka bertambah. Hari ini banyak anak langsung diajarkan Quran tanpa pondasi iman, sehingga malas belajar. |
-| [60:28](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=3628s) | **Esensi Pendidikan TK: Bahagiakan Anak** | Guru TK paling penting karena membangun pondasi. Usia 0-7 tahun adalah masa membangun mahabbah (cinta), tazkiyatul qalb, dan sikap—bukan target baca tulis. Bahagiakan anak dan orangtuanya. |
+| [60:28](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=3628s) | **Esensi Pendidikan TK: Bahagiakan Anak** | Guru TK paling penting karena membangun pondasi. Usia 0-7 tahun adalah masa membangun mahabbah (cinta), penyucian kalbu, dan sikap—bukan target baca tulis. Bahagiakan anak dan orangtuanya. |
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [05:05](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=305s) - Tujuan Pendidikan Anak
 
 > [!info] Ringkasan Bab
 > Generasi yang bermanfaat bagi umat dengan akhlak mulia. Pendidikan harus menumbuhkan karakter keimanan pada semua anak, dan karakter bakat sesuai potensi masing-masing.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [10:09](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=609s) - Hakikat Anak: Fitrah vs Teori Barat
 
 > [!info] Ringkasan Bab
 > Kritik terhadap teori tabularasa (anak kertas kosong) dan nativisme. Dalam Islam, anak lahir dalam keadaan fitrah—sudah condong kepada kebaikan dan Islam, bukan kosong.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [15:11](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=911s) - Anak Bukan Kertas Kosong
 
 > [!info] Ringkasan Bab
 > Pendidikan adalah menumbuhkan potensi, bukan menjejalkan. Anak lahir dengan benih unggul yang perlu ditumbuhkan dengan sabar, seperti menanam pohon.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [20:15](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=1215s) - Berpikir Positif tentang Perilaku Anak
 
 > [!info] Ringkasan Bab
 > Setiap perilaku anak adalah potensi yang belum tampak buahnya. Anak yang banyak bicara bisa jadi dai, yang suka melamun bisa jadi pemikir, yang membongkar mainan bisa jadi insinyur.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [25:16](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=1516s) - Pengakuan dan Pembimbingan
 
 > [!info] Ringkasan Bab
 > Pendidikan adalah keseimbangan antara mengakui potensi fitrah anak dan membimbingnya karena mereka tidak tahu apa-apa saat lahir. Hindari pemaksaan dan pembiaran.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [30:17](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=1817s) - Empat Karakter Fitrah Anak
 
 > [!info] Ringkasan Bab
 > Karakter keimanan (sudah beriman sejak lahir), karakter belajar (pembelajar tangguh), karakter bakat (unik pada tiap anak), dan karakter perkembangan (fase-fase usia).
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [35:19](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=2119s) - Fase Perkembangan Anak 0-Baligh
 
 > [!info] Ringkasan Bab
 > 0-2 tahun (penyusuan), 2-7 tahun (pengasuhan/hadhanah), 7-10 tahun (tamyiz/banyak bertanya), 10-baligh (murahaqah/penjurusan). Masa emas keimanan adalah 0-7 tahun.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [40:21](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=2421s) - Sesi Tanya Jawab
 
 > [!info] Ringkasan Bab
 > Jeda untuk pertanyaan peserta sebelum melanjutkan materi tentang karakter keimanan anak usia 0-7 tahun.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [45:22](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=2722s) - Hadits Nabi: Menuntaskan Egosentris Anak
 
 > [!info] Ringkasan Bab
 > Kisah Nabi menggendong cucu saat shalat dan menunggu cucunya selesai bermain di punggungnya saat sujud. Ini mengajarkan pentingnya menuntaskan egosentris anak agar tumbuh percaya diri.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [50:23](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=3023s) - Usia 0-7 Tahun: Menumbuhkan Imajinasi Positif
 
 > [!info] Ringkasan Bab
 > Masa ini bukan untuk menjejalkan ilmu, tapi menumbuhkan cinta terhadap Islam, Allah, Rasul, dan ibadah melalui imajinasi positif. Ajarkan rukun iman lewat cerita dan pengalaman menyenangkan.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [55:27](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=3327s) - Urutan: Iman Dulu, Baru Quran
 
 > [!info] Ringkasan Bab
 > Hadits Ibnu Umar: sahabat diajarkan iman dulu, baru Quran, sehingga iman mereka bertambah. Hari ini banyak anak langsung diajarkan Quran tanpa pondasi iman, sehingga malas belajar.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [60:28](https://www.youtube.com/watch?v=YUJ8cKQMVfM&t=3628s) - Esensi Pendidikan TK: Bahagiakan Anak
 
 > [!info] Ringkasan Bab
-> Guru TK paling penting karena membangun pondasi. Usia 0-7 tahun adalah masa membangun mahabbah (cinta), tazkiyatul qalb, dan sikap—bukan target baca tulis. Bahagiakan anak dan orangtuanya.
+> Guru TK paling penting karena membangun pondasi. Usia 0-7 tahun adalah masa membangun mahabbah (cinta), penyucian kalbu, dan sikap—bukan target baca tulis. Bahagiakan anak dan orangtuanya.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
+**Catatan saduran editorial.** Pilihan kata diselaraskan dengan glosarium.
 
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 

@@ -32,78 +32,56 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (Z32fQ3v-D1U)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (Z32fQ3v-D1U)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=Z32fQ3v-D1U" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/113</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (Z32fQ3v-D1U)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Satu bab membahas kritik terhadap pengaruh pemikiran pendidikan Barat dan kaitannya dengan pola asuh yang diwariskan.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/Z32fQ3v-D1U" title="Ceramah Parenting (Z32fQ3v-D1U)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
-| [01:18](https://www.youtube.com/watch?v=Z32fQ3v-D1U&t=78s) | **Bahaya Mengikuti Konsep Pendidikan Barat** | Pendidikan Islam sering terpengaruh konsep Barat seperti teori John Locke (fitrah insan). Pola asuh warisan yang salah terus diturunkan dari generasi ke generasi karena ego yang tidak tuntas. |
+| [01:18](https://www.youtube.com/watch?v=Z32fQ3v-D1U&t=78s) | **Pengaruh Pemikiran Barat pada Pendidikan** | Ringkasan indeks menyinggung John Locke dan pewarisan pola asuh. |
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
 
-### ⏱️ [01:18](https://www.youtube.com/watch?v=Z32fQ3v-D1U&t=78s) - Bahaya Mengikuti Konsep Pendidikan Barat
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
+
+### ⏱️ [01:18](https://www.youtube.com/watch?v=Z32fQ3v-D1U&t=78s) - Pengaruh Pemikiran Barat pada Pendidikan
 
 > [!info] Ringkasan Bab
-> Pendidikan Islam sering terpengaruh konsep Barat seperti teori John Locke (fitrah insan). Pola asuh warisan yang salah terus diturunkan dari generasi ke generasi karena ego yang tidak tuntas.
+> Ringkasan indeks menyinggung John Locke dan pewarisan pola asuh.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
+**Catatan saduran editorial.** Arsip pkn.db merujuk gagasan John Locke tentang pikiran seperti lembar kosong. Versi halaman sebelumnya memakai frasa fitrah insan. Saduran ini menunda penyamaan kedua gagasan sampai audio diperiksa.
 
-Transkrip belum tersedia.
-
-</details>
+**Menunggu verifikasi audio dan telaah asatidzah.** Periksa bagaimana narasumber merujuk gagasan John Locke tentang lembar kosong dan fitrah insan.
 
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 

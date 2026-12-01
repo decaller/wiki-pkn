@@ -32,104 +32,66 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (O_chD6smPuw)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (O_chD6smPuw)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=O_chD6smPuw" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/100</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (O_chD6smPuw)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Rekaman membahas rasa ingin tahu anak usia Tamyiz, tanggung jawab orang tua dalam membimbing anak salat, dan adab ketika mengajak anak ke masjid.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/O_chD6smPuw" title="Ceramah Parenting (O_chD6smPuw)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
 | [01:15](https://www.youtube.com/watch?v=O_chD6smPuw&t=75s) | **Masa Rasa Ingin Tahu Tinggi** | Usia 7-10 tahun adalah masa emas pertanyaan anak. Orangtua wajib menjawab pertanyaan anak karena jawaban akan terekam kuat, jangan ditunda agar anak tidak mencari jawaban ke tempat lain. |
-| [02:25](https://www.youtube.com/watch?v=O_chD6smPuw&t=145s) | **Kewajiban Orangtua Memerintah Shalat** | Orangtua wajib memerintahkan shalat pada anak usia 7-10 tahun. Anak belum berdosa jika tidak shalat, tapi orangtua berdosa jika tidak memerintah. Belum ada hukuman di usia ini. |
+| [02:25](https://www.youtube.com/watch?v=O_chD6smPuw&t=145s) | **Kewajiban Orang Tua terkait Perintah Salat** | Menurut ringkasan indeks, orang tua wajib memberi perintah salat kepada anak usia 7–10 tahun. Ringkasan membedakan tanggung jawab orang tua dan anak serta menyebut bahwa pada usia ini belum ada hukuman. |
 | [03:25](https://www.youtube.com/watch?v=O_chD6smPuw&t=205s) | **Membawa Anak ke Masjid: Adab dan Cara** | Nabi SAW tidak selalu membawa anak ke masjid setiap shalat. Jika membawa, anak harus didampingi atau digendong agar tidak mengganggu jamaah lain. Jangan lepas anak tanpa pengawasan di masjid. |
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [01:15](https://www.youtube.com/watch?v=O_chD6smPuw&t=75s) - Masa Rasa Ingin Tahu Tinggi
 
 > [!info] Ringkasan Bab
 > Usia 7-10 tahun adalah masa emas pertanyaan anak. Orangtua wajib menjawab pertanyaan anak karena jawaban akan terekam kuat, jangan ditunda agar anak tidak mencari jawaban ke tempat lain.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
-### ⏱️ [02:25](https://www.youtube.com/watch?v=O_chD6smPuw&t=145s) - Kewajiban Orangtua Memerintah Shalat
+### ⏱️ [02:25](https://www.youtube.com/watch?v=O_chD6smPuw&t=145s) - Kewajiban Orang Tua terkait Perintah Salat
 
 > [!info] Ringkasan Bab
-> Orangtua wajib memerintahkan shalat pada anak usia 7-10 tahun. Anak belum berdosa jika tidak shalat, tapi orangtua berdosa jika tidak memerintah. Belum ada hukuman di usia ini.
+> Menurut ringkasan indeks, orang tua wajib memberi perintah salat kepada anak usia 7–10 tahun. Ringkasan membedakan tanggung jawab orang tua dan anak serta menyebut bahwa pada usia ini belum ada hukuman.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
+**Catatan saduran editorial.** Memperjelas pihak yang diberi tanggung jawab dalam ringkasan indeks.
 
 ### ⏱️ [03:25](https://www.youtube.com/watch?v=O_chD6smPuw&t=205s) - Membawa Anak ke Masjid: Adab dan Cara
 
 > [!info] Ringkasan Bab
 > Nabi SAW tidak selalu membawa anak ke masjid setiap shalat. Jika membawa, anak harus didampingi atau digendong agar tidak mengganggu jamaah lain. Jangan lepas anak tanpa pengawasan di masjid.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 

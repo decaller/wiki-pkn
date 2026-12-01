@@ -32,52 +32,31 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (Rku-nwdyi4Y)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (Rku-nwdyi4Y)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=Rku-nwdyi4Y" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/29</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (Rku-nwdyi4Y)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Konsep Tangki Cinta dijelaskan melalui tanda-tanda ketika kebutuhan kasih sayang anak terpenuhi dan contoh cara memenuhinya.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/Rku-nwdyi4Y" title="Ceramah Parenting (Rku-nwdyi4Y)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
@@ -89,73 +68,40 @@ sources:
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [01:30](https://www.youtube.com/watch?v=Rku-nwdyi4Y&t=90s) - Menumbuhkan Cinta pada Anak
 
 > [!info] Ringkasan Bab
 > Penjelasan tentang bagaimana menumbuhkan cinta pada anak melalui keteledanan. Anak akan mencintai guru ketika mereka terpesona dengan akhlak dan perlakuan sang guru.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [02:45](https://www.youtube.com/watch?v=Rku-nwdyi4Y&t=165s) - Cara Membuat Anak Terpesona
 
 > [!info] Ringkasan Bab
 > Anak akan terpesona ketika merasa dihargai, diakui, disayangi, didengarkan, dan dimaafkan. Ini adalah kunci untuk menaklukkan hati anak didik.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [05:04](https://www.youtube.com/watch?v=Rku-nwdyi4Y&t=304s) - Konsep Tangki Cinta
 
 > [!info] Ringkasan Bab
 > Pengenalan konsep tangki cinta - ruangan di hati anak yang menyimpan perasaan disayangi. Analogi dengan tangki bensin mobil untuk menjelaskan pentingnya mengisi tangki cinta anak.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [07:20](https://www.youtube.com/watch?v=Rku-nwdyi4Y&t=440s) - Dampak Tangki Cinta Kosong vs Penuh
 
 > [!info] Ringkasan Bab
 > Anak dengan tangki cinta kosong akan mencari pengisi di luar dan mudah terpengaruh. Anak dengan tangki cinta penuh lebih imun terhadap pengaruh negatif dari luar.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [10:08](https://www.youtube.com/watch?v=Rku-nwdyi4Y&t=608s) - Cara Mengisi Tangki Cinta Anak
 
 > [!info] Ringkasan Bab
 > Anak akan terpesona kepada siapa saja yang berhasil mengisi tangki cintanya. Contoh pentingnya kedekatan ayah dengan anak putri dan bagaimana pengisian tangki cinta dilakukan dengan bahasa hati.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 

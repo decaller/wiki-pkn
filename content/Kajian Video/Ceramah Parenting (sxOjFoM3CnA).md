@@ -32,52 +32,31 @@ sources:
 <!-- ========================================================================== -->
 
 <div class="wiki-infobox">
-  <div class="wiki-infobox-header">Ceramah Parenting (sxOjFoM3CnA)</div>
-  <div class="wiki-infobox-image">
-    <div style="padding: 1.25rem 1rem; background: linear-gradient(135deg, rgb(185, 28, 28), rgb(153, 27, 27)); color: white; text-align: center; border-radius: 6px;">
-      <div style="font-size: 1.8rem; font-weight: 700; margin-bottom: 0.35rem;">🎬 Rekaman</div>
-      <div style="font-weight: 600; font-size: 0.9rem;">Kajian Video PKN</div>
-    </div>
-    <div class="wiki-infobox-caption">Dokumentasi Audio-Visual Manhaj</div>
-  </div>
   <table class="wiki-infobox-table">
     <tr>
-      <th>Format</th>
-      <td><b>Ceramah & Tanya Jawab</b></td>
+      <th scope="row">Judul dalam indeks</th>
+      <td>Ceramah Parenting (sxOjFoM3CnA)</td>
     </tr>
     <tr>
-      <th>Narasumber</th>
-      <td>Ustadz Abdul Kholiq, S.Pd</td>
-    </tr>
-    <tr>
-      <th>Platform</th>
-      <td>YouTube & Basis Data pkn.db</td>
-    </tr>
-    <tr>
-      <th>Tingkat Otoritas</th>
-      <td><b>Tier 2: Kajian Lisan</b></td>
-    </tr>
-    <tr>
-      <th>Akses Langsung</th>
-      <td><a href="https://www.youtube.com/watch?v=sxOjFoM3CnA" target="_blank" rel="noopener">Tonton di YouTube ↗</a></td>
+      <th scope="row">Entri video</th>
+      <td><code>pkn.db/videos/19</code></td>
     </tr>
   </table>
 </div>
 
-
-> [!SUMMARY] Ringkasan Eksekutif (TL;DR Lead Section)
-> **Ikhtisar Video:** Rekaman ceramah ilmiah ini mengulas topik **"Ceramah Parenting (sxOjFoM3CnA)"** yang disampaikan langsung oleh **Ustadz Abdul Kholiq** dalam rangkaian daurah dan halaqah Pendidikan Karakter Nabawiyah.
-> * **Fokus Kajian:** Menjelaskan penerapan manhaj nabawi dalam dinamika rumah tangga, sekolah, dan pondok pesantren.
-> * **Rekomendasi Pemirsa:** Sangat dianjurkan bagi orang tua, asatidzah, guru pembina santri, dan pengelola lembaga pendidikan Islam.
+> [!SUMMARY] Ikhtisar editorial
+> Rekaman ini membahas hubungan karakter, akhlak, dan bakat dalam Pendidikan Karakter Nabawiyah, termasuk perbedaan antara akhlak yang perlu dibina dan pilihan menurut bakat.
 
 
-## Pemutar Video (Embed)
+## Pemutar Video
 
 <iframe class="external-embed youtube" src="https://www.youtube.com/embed/sxOjFoM3CnA" title="Ceramah Parenting (sxOjFoM3CnA)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
-## Daftar Bab & Garis Waktu Pembahasan (Layer 2)
+## Daftar Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio.
 
 | Waktu Mulai | Topik Pembahasan | Ringkasan Inti |
 |:---:|:---|:---|
@@ -91,97 +70,50 @@ sources:
 
 ---
 
-## Rincian Bab & Transkrip Tematik (Layer 3 & 4)
+## Rincian Bab
+
+Ringkasan dari indeks pkn.db; belum melalui verifikasi transkrip penuh/audio. Transkrip belum tersedia.
 
 ### ⏱️ [01:30](https://www.youtube.com/watch?v=sxOjFoM3CnA&t=90s) - Konsep Pendidikan Karakter Nabawiyah
 
 > [!info] Ringkasan Bab
 > Penjelasan bahwa pendidikan karakter nabawiyah berbasis pada dua hal: akhlak (untuk ibadah) dan bakat (untuk menjadi khalifah yang bermanfaat bagi umat).
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [03:15](https://www.youtube.com/watch?v=sxOjFoM3CnA&t=195s) - Definisi Karakter dalam Islam
 
 > [!info] Ringkasan Bab
 > Penjelasan bahwa karakter dalam bahasa Indonesia sama dengan tabiat, akhlak, atau thabiah dalam bahasa Arab. Pendidikan karakter Nabi adalah pendidikan akhlak.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [05:01](https://www.youtube.com/watch?v=sxOjFoM3CnA&t=301s) - Tujuan Rasulullah Diutus
 
 > [!info] Ringkasan Bab
 > Rasulullah diutus untuk menyempurnakan akhlak mulia. Hasil akhir dari semua pendidikan tauhid, fikih, dan muamalah adalah akhlak yang baik.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [06:15](https://www.youtube.com/watch?v=sxOjFoM3CnA&t=375s) - Hubungan Akhlak dan Bakat
 
 > [!info] Ringkasan Bab
 > Bakat adalah akhlak yang menonjol pada seseorang. Contoh: semua sahabat lembut, tapi Abu Bakar paling lembut, jadi bakatnya adalah kelembutan.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [08:30](https://www.youtube.com/watch?v=sxOjFoM3CnA&t=510s) - Akhlak Wajib vs Bakat Pilihan
 
 > [!info] Ringkasan Bab
 > Akhlak adalah standar minimal yang wajib, sedangkan bakat adalah keunikan yang bersifat pilihan. Contoh: baca kitab gundul adalah pilihan, bukan wajib untuk semua.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ### ⏱️ [09:30](https://www.youtube.com/watch?v=sxOjFoM3CnA&t=570s) - Fitrah: Akhlak & Bakat Bawaan Lahir
 
 > [!info] Ringkasan Bab
 > Akhlak dan bakat adalah fitrah (bawaan lahir), bertentangan dengan teori tabula rasa John Locke yang menyatakan anak lahir seperti kertas kosong.
-
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
 
 ### ⏱️ [11:45](https://www.youtube.com/watch?v=sxOjFoM3CnA&t=705s) - Tujuan Mendidik Tiga Aspek Anak
 
 > [!info] Ringkasan Bab
 > Mendidik anak berarti mendidik perasaan, pikiran, dan gerakannya agar menjadi qolbun salim, aqlun salim, dan jismun salim. Setiap anak punya keunikan bakat yang berbeda.
 
-<details>
-<summary>📜 Buka Transkrip Lengkap Bab Ini</summary>
-
-Transkrip belum tersedia.
-
-</details>
-
 ---
 
 ## Penautan Materi & Konsep Terkait
 - Kembali ke direktori: [[Kajian Video]] | [[Indeks Utama]]
-- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Koneksi Sebelum Koreksi|Bahasa Hati]]
+- Topik Manhaj Terkait: [[Pendidikan Karakter Nabawiyah]] | [[4 Fase Usia Nabawiyah]] | [[Bahasa Hati]]
 
 ---
 
