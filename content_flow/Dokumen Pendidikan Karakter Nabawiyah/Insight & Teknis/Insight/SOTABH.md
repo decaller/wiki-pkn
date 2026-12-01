@@ -22,14 +22,14 @@ flowchart TD
     end
 
     subgraph S3["3. Metodologi & Penerapan"]
-        N3_1["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>SOTABH (School of Talent and Bakat)"]
-        N3_2["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N3_1["Mengenali tafrith dan ifrath dalam<br/>SOTABH (School of Talent and Bakat)"]
+        N3_2["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N3_1 --> N3_2
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Penerapan SOTAB HEBAT Berdasarkan Fase Usia<br/>Nabawiyah<br/>- Fase Thufulah (0–7 Th): Eksplorasi bebas tanpa asesmen<br/>formal; orang tua mencatat kecenderungan gerak dan respon<br/>sensorik alami anak.<br/>- Fase Tamyiz (7–10 Th): Pengamatan Rukun 3A (Suka, Bisa,<br/>Bermanfaat) dalam aktivitas harian dan penugasan proyek mini<br/>kelompok."]
-        N4_2["Instrumen Observasi Terapan & Lembar Evaluasi<br/>Diri (Self-Assessment)<br/>- 1. Rubrik Observasi Rukun 3A SOTAB HEBAT<br/>- 2. Tiga Pertanyaan Reflektif"]
+        N4_1["Penerapan SOTAB HEBAT Berdasarkan Fase Usia<br/>Nabawiyah<br/>- Fase Thufulah (0–7 Th): Eksplorasi bebas tanpa asesmen<br/>formal; orang tua mencatat kecenderungan gerak dan respon<br/>sensorik alami anak.<br/>- Fase Tamyiz (7–10 Th): Pengamatan sukA, bisA, bergunA dalam aktivitas harian dan penugasan proyek mini<br/>kelompok."]
+        N4_2["Instrumen Observasi Terapan & Lembar Evaluasi<br/>Diri (Self-Assessment)<br/>- 1. Rubrik Observasi sukA, bisA, bergunA SOTAB HEBAT<br/>- 2. Tiga Pertanyaan Reflektif"]
         N4_1 --> N4_2
     end
 

@@ -37,9 +37,9 @@ flowchart TD
 
     subgraph S4["4. Evaluasi & Output"]
         N4_1["11. Senjata Utama yang Selalu Menyertai: Doa"]
-        N4_2["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Kesadaran Beramal"]
+        N4_2["Mengenali tafrith dan ifrath dalam<br/>Kesadaran Beramal"]
         N4_1 --> N4_2
-        N4_3["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_3["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_2 --> N4_3
         N4_4["Instrumen Observasi Terapan & Lembar Evaluasi<br/>Diri (Self-Assessment)<br/>- 1. Rubrik Pengukuran Motivasi Beramal Anak<br/>(Internal vs Eksternal)<br/>- 2. Tiga Pertanyaan Reflektif"]
         N4_3 --> N4_4

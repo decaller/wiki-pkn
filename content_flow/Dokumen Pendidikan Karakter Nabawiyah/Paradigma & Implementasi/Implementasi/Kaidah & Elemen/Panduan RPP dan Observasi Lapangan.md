@@ -28,10 +28,10 @@ flowchart TD
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["🔗 Keterkaitan Dokumen Terkait<br/>- 8 Standar Implementasi PKN: Kerangka tata kelola mutu<br/>lembaga pendidikan karakter nabawiyah (Standar 11/2024).<br/>- 4 Elemen Implementasi: Arsitektur rapor karakter model SKIS<br/>Semarang dan pilar implementasi ekosistem."]
-        N4_2["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Panduan RPP dan Observasi Lapangan"]
+        N4_1["🔗 Keterkaitan Dokumen Terkait<br/>- 8 Standar Implementasi PKN: Kerangka tata kelola mutu<br/>lembaga pendidikan karakter nabawiyah (Standar 11/2024).<br/>- Panduan Implementasi Standar PKN: Klausul perencanaan, proses, dan evaluasi pendidikan."]
+        N4_2["Mengenali tafrith dan ifrath dalam<br/>Panduan RPP dan Observasi Lapangan"]
         N4_1 --> N4_2
-        N4_3["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_3["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_2 --> N4_3
     end
 

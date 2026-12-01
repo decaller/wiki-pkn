@@ -18,7 +18,7 @@ flowchart TD
         B1["Metode Interaksi Lisan:<br/>- Bertanya untuk Memantik Akal (Hiwar)<br/>- Memanggil dengan Sebutan Mulia (Kunya)<br/>- Mengulang Poin Penting 3 Kali<br/>- Menghindari Celaan & Label Negatif"]
     end
 
-    subgraph S3["3. Diagnosis Wasathiyah vs Patologi Lisan"]
+    subgraph S3["3. Pengamatan adab berbicara"]
         C1["Tafrith (Bisu Edukasi):<br/>Minim komunikasi, abai memahamkan aturan"]
         C2["Wasathiyah (Qawlan Sadida):<br/>Tutur lugas, santun, logis, membimbing"]
         C3["Ifrath (Ocehan Toksik):<br/>Sarkasme, membentak, menceramahi tiada henti"]

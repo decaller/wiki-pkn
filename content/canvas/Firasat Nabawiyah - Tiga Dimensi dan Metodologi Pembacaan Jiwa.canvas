@@ -43,7 +43,7 @@
     {
       "id": "NODE_DIM1_BAKAT",
       "type": "text",
-      "text": "### 1️⃣ Dimensi I: Firasat Bakat (Syakilah)\n**Membaca Cetak Biru Peran Peradaban**\n- Mengamati kecenderungan alami sejak balita (0–7 th) tanpa tes tertulis.\n- Memvalidasi **Rukun 3A:** *Suka* (bergairah spontan), *Bisa* (cepat menyerap), *Berguna* (berorientasi maslahat).\n- Mengamati gerak spontan, objek mainan yang dipilih berulang kali, dan daya tahan fokus saat beraktivitas mandiri.",
+      "text": "### 1️⃣ Dimensi I: Firasat Bakat (Syakilah)\n**Membaca Cetak Biru Peran Peradaban**\n- Mengamati kecenderungan alami sejak balita (0–7 th) tanpa tes tertulis.\n- Memvalidasi **sukA, bisA, bergunA:** *Suka* (bergairah spontan), *Bisa* (cepat menyerap), *Berguna* (berorientasi maslahat).\n- Mengamati gerak spontan, objek mainan yang dipilih berulang kali, dan daya tahan fokus saat beraktivitas mandiri.",
       "x": -20,
       "y": 380,
       "width": 400,
@@ -53,7 +53,7 @@
     {
       "id": "NODE_DIM2_EGO",
       "type": "text",
-      "text": "### 2️⃣ Dimensi II: Firasat Ego & Kutub Energi\n**3 Tingkat Jiwa × 2 Kutub = 6 Rumpun Bakat**\n- **Ego Tinggi (Ammarah):** Tegas, mandiri, dominan.\n  * *Ekstrovert:* Memerintah (Leadership)\n  * *Introvert:* Bekerja Keras (Eksekusi Mandiri)\n- **Ego Sedang (Lawwamah):** Analitis, perenung, kolaboratif.\n  * *Ekstrovert:* Bekerja Sama (Sinergi)\n  * *Introvert:* Berpikir (Riset & Strategi)\n- **Ego Rendah (Muthmainnah):** Penuh empati, khidmah.\n  * *Ekstrovert:* Melayani (Hospitalitas)\n  * *Introvert:* Berperasaan (Sensitivitas Kalbu)",
+      "text": "### 2️⃣ Dimensi II: Firasat Ego & Kutub Energi\n**3 Tingkat Jiwa × 2 Kutub = 6 Rumpun Bakat**\n- **Ego Tinggi (Ammarah):** Tegas, mandiri, dominan.\n  * *Ekstrovert:* Memengaruhi (Leadership)\n  * *Introvert:* Bekerja Keras (Eksekusi Mandiri)\n- **Ego Sedang (Lawwamah):** Analitis, perenung, kolaboratif.\n  * *Ekstrovert:* Bekerja Sama (Sinergi)\n  * *Introvert:* Berpikir (Riset & Strategi)\n- **Ego Rendah (Muthmainnah):** Penuh empati, khidmah.\n  * *Ekstrovert:* Melayani (Hospitalitas)\n  * *Introvert:* Berperasaan (Sensitivitas Kalbu)",
       "x": 420,
       "y": 380,
       "width": 420,
@@ -63,7 +63,7 @@
     {
       "id": "NODE_DIM3_JIWA",
       "type": "text",
-      "text": "### 3️⃣ Dimensi III: Firasat Kondisi Jiwa & Luka Batin\n**Mendeteksi Defisit Tangki Cinta**\n- Membaca tanda tubuh: sorot mata sayu/waspada, kekakuan bahu, kepalan tangan, nada bicara cemas/defensif.\n- Menemukan akar **Hutang Pengasuhan:** luka bentakan, pembandingan saudara, ayah absen, rasa tidak aman.\n- Kaidah penyembuhan: *Koneksi sebelum koreksi*, basuh luka batin sebelum menuntut capaian disiplin adab.",
+      "text": "### 3️⃣ Dimensi III: Firasat Kondisi Jiwa & Luka Batin\n**Mendeteksi Defisit Tangki Cinta**\n- Membaca tanda tubuh: sorot mata sayu/waspada, kekakuan bahu, kepalan tangan, nada bicara cemas/defensif.\n- Menemukan akar **Hutang Pengasuhan:** luka bentakan, pembandingan saudara, ayah absen, rasa tidak aman.\n- Kaidah penyembuhan: *Bahasa Hati*, basuh luka batin sebelum menuntut capaian disiplin adab.",
       "x": 880,
       "y": 380,
       "width": 400,

@@ -3,7 +3,7 @@
     {
       "id": "header",
       "type": "text",
-      "text": "# 📚 Peta Sistematika Bab: Menumbuhkan Kesadaran Beramal\n**Rujukan Otoritatif Manhaj PKN • Ustadz Abdul Kholiq**\n*Pengembangan oleh Harridi Ilman Tovid - Yayasan Bina Insan Taqwa - Yayasan Bina Insan Mustaqbal*",
+      "text": "# Menumbuhkan Kesadaran Beramal\nSebelas bagian sesuai urutan dalam naskah e-book.",
       "x": 0,
       "y": -160,
       "width": 680,
@@ -13,7 +13,7 @@
     {
       "id": "bab1",
       "type": "text",
-      "text": "### 📌 Bab 1: Fenomena Kepatuhan Semu\nKritik atas reward materi dan ancaman dangkal. Membedakan patuh terkondisi vs sadar fitrah.",
+      "text": "### Bagian 1\nKESADARAN ITU BERMAKNA…",
       "x": 0,
       "y": 0,
       "width": 680,
@@ -23,7 +23,7 @@
     {
       "id": "bab2",
       "type": "text",
-      "text": "### 📌 Bab 2: Struktur Kesadaran Manusia\nEpistemologi Kalbu (Iman) memandu Akal (Ilmu) menggerakkan Jasad (Amal).",
+      "text": "### Bagian 2\nDAN HANYALAH ALLAH PEMBERI HIDAYAH",
       "x": 0,
       "y": 140,
       "width": 680,
@@ -33,7 +33,7 @@
     {
       "id": "bab3",
       "type": "text",
-      "text": "### 📌 Bab 3: Formula Tiga Bahasa Pendidik\nBahasa Hati menghidupkan iman; Bahasa Lisan menanamkan nalar; Bahasa Tangan menegakkan amal.",
+      "text": "### Bagian 3\nPENDIDIKAN TERBAIK",
       "x": 0,
       "y": 280,
       "width": 680,
@@ -43,7 +43,7 @@
     {
       "id": "bab4",
       "type": "text",
-      "text": "### 📌 Bab 4: Shalat sebagai Barometer Kematangan\nShalat usia 7 dan 10 tahun bukan sekadar gerakan fisik, tapi radar kematangan jiwa anak.",
+      "text": "### Bagian 4\nFOKUS PADA PROSES",
       "x": 0,
       "y": 420,
       "width": 680,
@@ -53,7 +53,7 @@
     {
       "id": "bab5",
       "type": "text",
-      "text": "### 📌 Bab 5: Mengatasi Resistensi & Overdosis Nasehat\nKoneksi sebelum koreksi. Menghentikan ceramah verbal saat tangki cinta anak kosong.",
+      "text": "### Bagian 5\nMENDIDIK LAYAKNYA BERTANI",
       "x": 0,
       "y": 560,
       "width": 680,
@@ -63,7 +63,7 @@
     {
       "id": "bab6",
       "type": "text",
-      "text": "### 📌 Bab 6: Pentahapan Pembiasaan Beramal\nTransisi bertahap dari Taqlid imitasi menuju pemahaman Tamyiz hingga kesadaran mandiri.",
+      "text": "### Bagian 6\nHATI DAN ILMU, LAYAKNYA TANAH DAN AIR",
       "x": 0,
       "y": 700,
       "width": 680,
@@ -73,7 +73,7 @@
     {
       "id": "bab7",
       "type": "text",
-      "text": "### 📌 Bab 7: Qudwah Hasanah Otoritatif\nKeteladanan orang tua sebagai magnet kepatuhan sukarela anak.",
+      "text": "### Bagian 7\nSAAT TANAH ITU TANDUS, SAAT HATI TENGAH KERING",
       "x": 0,
       "y": 840,
       "width": 680,
@@ -83,9 +83,39 @@
     {
       "id": "bab8",
       "type": "text",
-      "text": "### 📌 Bab 8: Mengawal Transisi Taklif Syari\nKesiapan menanggung beban amal tanpa pengawasan manusia.",
+      "text": "### Bagian 8\nBILA MEMBERI PUPUK PADA TANAH KERAS",
       "x": 0,
       "y": 980,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab9",
+      "type": "text",
+      "text": "### Bagian 9\nBAGAIMANA KESADARAN ITU MUNCUL",
+      "x": 0,
+      "y": 1120,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab10",
+      "type": "text",
+      "text": "### Bagian 10\nIKHTIAR MENUMBUHKAN KESADARAN ANANDA",
+      "x": 0,
+      "y": 1260,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab11",
+      "type": "text",
+      "text": "### Bagian 11\nYANG SELALU MENYERTAI, DOA",
+      "x": 0,
+      "y": 1400,
       "width": 680,
       "height": 100,
       "color": "1"
@@ -146,6 +176,27 @@
       "fromNode": "bab7",
       "fromSide": "bottom",
       "toNode": "bab8",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab8-bab9",
+      "fromNode": "bab8",
+      "fromSide": "bottom",
+      "toNode": "bab9",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab9-bab10",
+      "fromNode": "bab9",
+      "fromSide": "bottom",
+      "toNode": "bab10",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab10-bab11",
+      "fromNode": "bab10",
+      "fromSide": "bottom",
+      "toNode": "bab11",
       "toSide": "top"
     }
   ]

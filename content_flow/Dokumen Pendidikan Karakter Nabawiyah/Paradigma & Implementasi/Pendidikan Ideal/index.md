@@ -10,7 +10,7 @@ title: 'Alur Materi: Pendidikan Ideal'
 ```mermaid
 flowchart TD
     subgraph S1["1. Fondasi & Hakikat"]
-        N1_1["1. Hakikat Pendidikan Ideal: Rekonstruksi<br/>Paradigma Akil-Baligh<br/>- Kesenjangan Patologis Peradaban Modern:"]
+        N1_1["1. Hakikat Pendidikan Ideal: Rekonstruksi<br/>Paradigma Akil Baligh<br/>- Kesenjangan Peradaban Modern:"]
         N1_2["2. Teladan Rasulullah ﷺ Membangun Generasi<br/>Terbaik<br/>- A. Ekosistem Ash-Shuffah: Universitas<br/>Karakter Nabawiyah Pertama<br/>- B. Mendidik Manusia Sesuai Keunikannya:<br/>Tidak Ada Penyeragaman Kaku"]
         N1_1 --> N1_2
     end
@@ -28,8 +28,8 @@ flowchart TD
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Pendidikan Ideal"]
-        N4_2["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_1["Mengenali tafrith dan ifrath dalam<br/>Pendidikan Ideal"]
+        N4_2["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_1 --> N4_2
     end
 

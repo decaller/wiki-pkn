@@ -3,7 +3,7 @@
     {
       "id": "Murahaqah",
       "type": "group",
-      "label": "FASE MURAHAQAH (10-15 TAHUN)",
+      "label": "FASE MURAHAQAH (10 tahun hingga baligh, maksimal 15 tahun)",
       "x": -221,
       "y": -50,
       "width": 442,
@@ -13,7 +13,7 @@
     {
       "id": "M1",
       "type": "text",
-      "text": "1: Badai Pubertas & Gejolak Syahwat\n• Perubahan Hormon & Fisik Drastis\n• Godaan Emosi & Pengaruh Teman\n• Pemisahan Ranjang (Tafriqul Madhaji)",
+      "text": "1: Badai Pubertas & Gejolak Syahwat\n• Perubahan fisik menjelang baligh\n• Godaan Emosi & Pengaruh Teman\n• Pemisahan Ranjang (Tafriqul Madhaji)",
       "x": -191,
       "y": 0,
       "width": 382,

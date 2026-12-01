@@ -43,7 +43,7 @@
     {
       "id": "P7",
       "type": "text",
-      "text": "#07 Firaasah (Ketajaman Intuisi)",
+      "text": "Butir 8 · Firaasah (Berfirasat)",
       "x": -607,
       "y": 170,
       "width": 328,
@@ -53,7 +53,7 @@
     {
       "id": "P8",
       "type": "text",
-      "text": "#08 Nubl (Banyak Akal Solutif)",
+      "text": "Butir 26 · Nubl (Cerdik)",
       "x": -209,
       "y": 170,
       "width": 310,
@@ -63,7 +63,7 @@
     {
       "id": "P10",
       "type": "text",
-      "text": "#10 Dzakaa' (Cerdas Analitis)",
+      "text": "Butir 6 · Dzakaa’ (Cerdas)",
       "x": 171,
       "y": 170,
       "width": 301,
@@ -73,7 +73,7 @@
     {
       "id": "P11",
       "type": "text",
-      "text": "#11 Hikmah (Tepat Menempatkan Perkara)",
+      "text": "Butir 11 · Hikmah (Ahli hikmah)",
       "x": 542,
       "y": 170,
       "width": 382,
@@ -83,7 +83,7 @@
     {
       "id": "P9",
       "type": "text",
-      "text": "#09 Husnuzhan (Objektif Positif)",
+      "text": "Butir 14 · Husnuzhan (Berprasangka baik)",
       "x": -164,
       "y": 340,
       "width": 328,

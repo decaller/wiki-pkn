@@ -3,7 +3,7 @@
     {
       "id": "header",
       "type": "text",
-      "text": "# 📚 Peta Sistematika Bab: Buku Pendidikan Karakter Nabawiyah\n**Rujukan Otoritatif Manhaj PKN • Ustadz Abdul Kholiq**\n*Pengembangan oleh Harridi Ilman Tovid - Yayasan Bina Insan Taqwa - Yayasan Bina Insan Mustaqbal*",
+      "text": "# Peta Topik/Katalog · Pendidikan Karakter Nabawiyah\nTopik pendamping dari wiki. Daftar isi buku belum terverifikasi dari naskah lengkap.",
       "x": 0,
       "y": -160,
       "width": 680,
@@ -13,7 +13,7 @@
     {
       "id": "bab0",
       "type": "text",
-      "text": "### 📌 Bab 0: Tanggung Jawab Pendidikan\nMandat primer orang tua (Ayah nakhoda visi, Ibu madrasah pertama). Tolak outsourcing tarbiyah ke sekolah/asrama.",
+      "text": "### Tanggung jawab pendidik",
       "x": 0,
       "y": 0,
       "width": 680,
@@ -23,7 +23,7 @@
     {
       "id": "bab1",
       "type": "text",
-      "text": "### 📌 Bab 1: Tujuan Pendidikan Insan\nMenyiapkan anak mengemban amanah sebagai hamba (Abdullah) dan pemakmur bumi (Khalifatullah fil Ardh).",
+      "text": "### Tujuan pendidikan",
       "x": 0,
       "y": 140,
       "width": 680,
@@ -33,7 +33,7 @@
     {
       "id": "bab2",
       "type": "text",
-      "text": "### 📌 Bab 2: Materi Pendidikan (Ruh, Jasad, Nafs)\nIntegrasi jasad tanah dan tiupan ruh membentuk jiwa (Ammarah, Lawwamah, Muthmainnah).",
+      "text": "### Ruh, jasad dan jiwa",
       "x": 0,
       "y": 280,
       "width": 680,
@@ -43,7 +43,7 @@
     {
       "id": "bab3",
       "type": "text",
-      "text": "### 📌 Bab 3: Batas Akhir Pendidikan Anak\nTitik akhir masa anak-anak adalah Aqil-Baligh mandiri, bukan batas usia kuliah modern.",
+      "text": "### Baligh dan tanggung jawab",
       "x": 0,
       "y": 420,
       "width": 680,
@@ -53,7 +53,7 @@
     {
       "id": "bab4",
       "type": "text",
-      "text": "### 📌 Bab 4: Metode Pendidikan (Tiga Bahasa)\nBahasa Hati (Iman tanpa syarat), Bahasa Lisan (Ilmu bersyarat), Bahasa Tangan (Amal bertekanan).",
+      "text": "### Bahasa Hati, Lisan dan Tangan",
       "x": 0,
       "y": 560,
       "width": 680,
@@ -63,7 +63,7 @@
     {
       "id": "bab5",
       "type": "text",
-      "text": "### 📌 Bab 5: Mendidik Sesuai 4 Fase Usia\nThufulah (0-7 th), Tamyiz (7-10 th), Murahaqah (10-15 th), dan Syabab (15+ th mandiri).",
+      "text": "### Fase perkembangan anak",
       "x": 0,
       "y": 700,
       "width": 680,
@@ -73,7 +73,7 @@
     {
       "id": "bab6",
       "type": "text",
-      "text": "### 📌 Bab 6: Kesiapan Taklif & Aqil Baligh\nKesiapan memikul beban syariat mandiri, tanggung jawab hukum dan finansial.",
+      "text": "### Kesiapan memikul amanah",
       "x": 0,
       "y": 840,
       "width": 680,
@@ -83,7 +83,7 @@
     {
       "id": "bab7",
       "type": "text",
-      "text": "### 📌 Bab 7: Recovery Karakter & Restorasi Fitrah\nProtokol pemulihan luka pengasuhan, pembersihan noda hati, dan restorasi fitrah hanif.",
+      "text": "### Pendampingan anak",
       "x": 0,
       "y": 980,
       "width": 680,

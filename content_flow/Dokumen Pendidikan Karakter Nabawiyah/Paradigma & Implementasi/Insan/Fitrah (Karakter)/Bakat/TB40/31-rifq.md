@@ -14,13 +14,13 @@ flowchart TD
         A1["Pilar TB40: Rifq (الرِّفْق)<br/>Rumpun: Bekerja Sama<br/>Sub-rumpun: Suka mengeratkan hubungan yang sudah ada"] --> A2["Definisi Fitrah:<br/>lemah lembut"]
     end
 
-    subgraph S2["2. Diagnosis Wasathiyah vs Penyimpangan"]
+    subgraph S2["2. Pengamatan perilaku seimbang dan penyimpangannya"]
         B1["Tafrith (Defisit/Lemah):<br/>‘Anfu (العَنْفُ) (kasar)<br/>Gejala: bersikap kasar kepada orang lain yang<br/>melakukan kekeliruan"]
         B2["Wasathiyah (Fitrah Ideal):<br/>Rifq (الرِّفْق)<br/>lemah lembut"]
         B3["Ifrath (Eksis/Berlebihan):<br/>Dzull (الذُّلّ) (lemah)<br/>Gejala: kelemahan jiwa sehingga tidak mampu<br/>memperbaiki suatu kesalahan atau pelanggaran<br/>yang dilakukan oleh seseorang"]
     end
 
-    subgraph S3["3. Terapi & Penyeimbangan Karakter"]
+    subgraph S3["3. Pendampingan dan latihan karakter"]
         C1["Penguat Tafrith:<br/>Sifat tercela ‘anfu (العَنْفُ) (kasar) yang<br/>ditimbulkan akibat meremehkan bakat rifq, dapat<br/>diperbaiki dengan menguatkan bakat rifq itu<br/>sendiri dan bakat lainnya, yaitu antara lain bakat<br/>basyaasyah dan mahabbah."]
         C2["Penyeimbang Ifrath:<br/>sifat tercela dzull (الذُّلّ) (lemah) yang<br/>ditimbulkan akibat berlebihan dalam bakat rifq,<br/>dapat diperbaiki dengan menguatkan bakat<br/>syajaa’ah, ghairah, dan munaafasah."]
     end

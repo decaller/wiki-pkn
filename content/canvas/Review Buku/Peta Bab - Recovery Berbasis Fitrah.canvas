@@ -3,7 +3,7 @@
     {
       "id": "header",
       "type": "text",
-      "text": "# 📚 Peta Sistematika Bab: Recovery Berbasis Fitrah\n**Rujukan Otoritatif Manhaj PKN • Ustadz Abdul Kholiq**\n*Pengembangan oleh Harridi Ilman Tovid - Yayasan Bina Insan Taqwa - Yayasan Bina Insan Mustaqbal*",
+      "text": "# Peta Topik/Katalog · Recovery Berbasis Fitrah\nTopik pendamping dari wiki. Daftar isi buku belum terverifikasi dari naskah lengkap.",
       "x": 0,
       "y": -160,
       "width": 680,
@@ -13,7 +13,7 @@
     {
       "id": "bab1",
       "type": "text",
-      "text": "### 📌 Bab 1: Anatomi Luka Pengasuhan\nIdentifikasi luka batin anak akibat bentakan, pengabaian, perbandingan, dan kekerasan emosional.",
+      "text": "### Pengalaman anak dalam pengasuhan",
       "x": 0,
       "y": 0,
       "width": 680,
@@ -23,7 +23,7 @@
     {
       "id": "bab2",
       "type": "text",
-      "text": "### 📌 Bab 2: Barometer Tangki Cinta\nMengukur kepenuhan tangki cinta anak melalui indikator kedekatan mata, senyuman, dan keterbukaan.",
+      "text": "### Kedekatan anak dan orang tua",
       "x": 0,
       "y": 140,
       "width": 680,
@@ -33,7 +33,7 @@
     {
       "id": "bab3",
       "type": "text",
-      "text": "### 📌 Bab 3: Detoks Digital & Distraksi\nZonasi bebas gawai di rumah demi mengembalikan koneksi batiniah dan dialog hati keluarga.",
+      "text": "### Waktu bersama keluarga",
       "x": 0,
       "y": 280,
       "width": 680,
@@ -43,7 +43,7 @@
     {
       "id": "bab4",
       "type": "text",
-      "text": "### 📌 Bab 4: Protokol 9 Tahap Menghapus Noda\nLangkah kuratif sistematis membalut dan memulihkan luka batin santri dan anak.",
+      "text": "### Mendengarkan pengalaman anak",
       "x": 0,
       "y": 420,
       "width": 680,
@@ -53,7 +53,7 @@
     {
       "id": "bab5",
       "type": "text",
-      "text": "### 📌 Bab 5: Rekonsiliasi Ayah-Bunda\nHarmonisasi hubungan suami-istri sebagai prasyarat ketenangan jiwa anak.",
+      "text": "### Kerja sama ayah dan ibu",
       "x": 0,
       "y": 560,
       "width": 680,
@@ -63,7 +63,7 @@
     {
       "id": "bab6",
       "type": "text",
-      "text": "### 📌 Bab 6: Restorasi Fitrah Hanif\nMenghidupkan kembali fitrah bertauhid dan cinta kebaikan pasca pembersihan luka batin.",
+      "text": "### Membangun kembali kepercayaan",
       "x": 0,
       "y": 700,
       "width": 680,
@@ -73,7 +73,7 @@
     {
       "id": "bab7",
       "type": "text",
-      "text": "### 📌 Bab 7: Pencegahan Relaps Trauma\nMembangun benteng imunitas keluarga agar kesalahan pengasuhan tidak berulang.",
+      "text": "### Menjaga kebiasaan baik keluarga",
       "x": 0,
       "y": 840,
       "width": 680,

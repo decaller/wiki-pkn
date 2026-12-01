@@ -14,13 +14,13 @@ flowchart TD
         A1["Pilar TB40: ‘aziimah (العَزِيمَة)<br/>Rumpun: Bekerja Keras<br/>Sub-rumpun: Giat bekerja"] --> A2["Definisi Fitrah:<br/>bertekad kuat"]
     end
 
-    subgraph S2["2. Diagnosis Wasathiyah vs Penyimpangan"]
+    subgraph S2["2. Pengamatan perilaku seimbang dan penyimpangannya"]
         B1["Tafrith (Defisit/Lemah):<br/>Kasal (الكَسَل) (malas)<br/>Gejala: merasa berat dan lamban terhadap sesuatu,<br/>padahal memiliki kekuatan, karena tidak<br/>adanya keinginan untuk berbuat kebaikan"]
         B2["Wasathiyah (Fitrah Ideal):<br/>‘aziimah (العَزِيمَة)<br/>bertekad kuat"]
         B3["Ifrath (Eksis/Berlebihan):<br/>Thama’ (الطَّمَع) (Serakah)<br/>Gejala: keinginan kuat terhadap sesuatu yang<br/>sebenarnya tidak dibutuhkannya"]
     end
 
-    subgraph S3["3. Terapi & Penyeimbangan Karakter"]
+    subgraph S3["3. Pendampingan dan latihan karakter"]
         C1["Penguat Tafrith:<br/>Sifat tercela kasal (الكَسَل) (malas) yang<br/>ditimbulkan akibat meremehkan bakat ‘aziimah,<br/>dapat diperbaiki dengan menguatkan bakat itu<br/>sendiri dan bakat lainnya, yaitu antara lain bakat<br/>himmah dan nasyaath."]
         C2["Penyeimbang Ifrath:<br/>sifat tercela thama’ (الطَّمَع) (Serakah) yang<br/>ditimbulkan akibat berlebihan dalam bakat<br/>‘aziimah, dapat diperbaiki dengan menguatkan bakat<br/>qanaa’ah, tawaadhu’, dan hayaa’."]
     end

@@ -23,12 +23,12 @@ flowchart TD
 
     subgraph S3["3. Metodologi & Penerapan"]
         N3_1["5. Studi Komparasi: Lingkungan Protektif vs<br/>Lingkungan Berdaya Tahan"]
-        N3_2["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Faktor Internal dan Eksternal"]
+        N3_2["Mengenali tafrith dan ifrath dalam<br/>Faktor Internal dan Eksternal"]
         N3_1 --> N3_2
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_1["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_2["Instrumen Observasi Terapan & Lembar Evaluasi<br/>Diri (Self-Assessment)<br/>- 1. Rubrik Penyelarasan Faktor Internal<br/>(Ruhiyah) dan Eksternal (Lingkungan)<br/>- 2. Tiga Pertanyaan Reflektif"]
         N4_1 --> N4_2
         N4_3["Penyelarasan Faktor Internal dan Eksternal<br/>Berdasarkan Fase Usia<br/>- Fase Thufulah (0–7 Th): Faktor internal keluarga 90%,<br/>eksternal 10%. Rumah harus menjadi lingkungan steril penuh<br/>kehangatan tauhid dan cinta.<br/>- Fase Tamyiz (7–10 Th): Faktor internal 70%, eksternal 30%.<br/>Mulai mengenalkan anak pada lingkungan masjid dan sekolah<br/>dengan filter selektif dari orang tua."]

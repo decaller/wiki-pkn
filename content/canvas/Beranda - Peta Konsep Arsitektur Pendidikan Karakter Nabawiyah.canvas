@@ -43,7 +43,7 @@
     {
       "id": "Kaidah",
       "type": "text",
-      "text": "[[4 Kaidah Implementasi]]\nTaisir • Qudwah • Rahmah • Tadarruj",
+      "text": "[[4 Kaidah Implementasi|Prinsip Penerapan PKN]]\nMulai dari diri sendiri dan langkah yang mudah",
       "x": -843,
       "y": 690,
       "width": 355,
@@ -53,7 +53,7 @@
     {
       "id": "Elemen",
       "type": "text",
-      "text": "[[4 Elemen Implementasi]]\nGhayah • Manhaj • Uslub • Taqyim",
+      "text": "[[4 Elemen Implementasi|Panduan Implementasi Standar PKN]]\nKlausul 5–13 dan peran pelaksana",
       "x": -418,
       "y": 690,
       "width": 328,
@@ -73,7 +73,7 @@
     {
       "id": "Output",
       "type": "text",
-      "text": "Kematangan Akil-Baligh & Khairu Ummah",
+      "text": "Kematangan Akil Baligh & Khairu Ummah",
       "x": 470,
       "y": 694,
       "width": 373,
@@ -83,7 +83,7 @@
     {
       "id": "Sub4",
       "type": "text",
-      "text": "[[Memerintah]] (At-Ta'tsir)",
+      "text": "[[Memerintah|Memengaruhi]] (At-Ta'tsir)",
       "x": 229,
       "y": 410,
       "width": 283,
@@ -173,7 +173,7 @@
     {
       "id": "Fase",
       "type": "text",
-      "text": "[[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Perkembangan/index|Perkembangan]]\n[[Thufulah]] (0-7) • [[Tamyiz]] (7-10) • [[Murahaqah]] (10-15) • [[Syabab]] (15+)",
+      "text": "[[Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Insan/Fitrah (Karakter)/Perkembangan/index|Perkembangan]]\n[[Thufulah]] (0-7) • [[Tamyiz]] (7-10) • [[Murahaqah]] (10 tahun hingga baligh, maksimal 15 tahun) • [[Syabab]] (pascabaligh)",
       "x": -6,
       "y": 130,
       "width": 420,

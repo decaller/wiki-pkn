@@ -3,7 +3,7 @@
     {
       "id": "TAKHALLI",
       "type": "group",
-      "label": "1: TAKHALLI (Pembersihan / Detoksifikasi)",
+      "label": "Membersihkan hati",
       "x": 29,
       "y": -260,
       "width": 361,
@@ -13,7 +13,7 @@
     {
       "id": "TAHALLI",
       "type": "group",
-      "label": "2: TAHALLI (Penghiasan / Nutrisi Ruh)",
+      "label": "Menghiasi diri dengan akhlak mulia",
       "x": 460,
       "y": -345,
       "width": 406,

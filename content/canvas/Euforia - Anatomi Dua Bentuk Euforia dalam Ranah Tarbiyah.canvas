@@ -3,7 +3,7 @@
     {
       "id": "DUA_EUFORIA",
       "type": "group",
-      "label": "DUA SISI BAHAYA FASE EUFORIA",
+      "label": "Euforia pada anak",
       "x": -140,
       "y": -50,
       "width": 741,
@@ -13,7 +13,7 @@
     {
       "id": "B1",
       "type": "text",
-      "text": "Burnout & Menyerah Kembali ke Pola Lama",
+      "text": "Amati perubahan perilaku anak",
       "x": -571,
       "y": 4,
       "width": 391,
@@ -23,7 +23,7 @@
     {
       "id": "E1",
       "type": "text",
-      "text": "1: EUFORIA HIJRAH ORANG TUA\nSemangat Baru Tanpa Tadarruj",
+      "text": "Anak mendapat kelonggaran setelah sebelumnya merasa tertekan",
       "x": -110,
       "y": 0,
       "width": 292,
@@ -33,7 +33,7 @@
     {
       "id": "E2",
       "type": "text",
-      "text": "2: EUFORIA PELEPASAN ANAK\nLedakan Dendam Fitrah Terpasung",
+      "text": "Anak merasa terlalu bebas",
       "x": 252,
       "y": 0,
       "width": 319,
@@ -43,7 +43,7 @@
     {
       "id": "P1",
       "type": "text",
-      "text": "Rumah Menjadi Medan Teror Baru\nBakar Mainan, Paksa Shalat Khusyuk Instan",
+      "text": "Dengarkan apa yang dirasakan anak",
       "x": -449,
       "y": 178,
       "width": 409,
@@ -53,7 +53,7 @@
     {
       "id": "P2",
       "type": "text",
-      "text": "Pemberontakan Pasca-Baligh\nKecanduan Gawai Tanpa Batas, Pergaulan Bebas",
+      "text": "Tegaskan batas sesuai fase usia",
       "x": 29,
       "y": 178,
       "width": 420,
@@ -63,7 +63,7 @@
     {
       "id": "B2",
       "type": "text",
-      "text": "Penolakan Total Terhadap Nasihat Agama",
+      "text": "Berikan arahan saat anak siap",
       "x": -191,
       "y": 356,
       "width": 382,
@@ -78,7 +78,7 @@
       "fromSide": "left",
       "toNode": "P1",
       "toSide": "right",
-      "label": "Pola Ekstrem Seketika"
+      "label": "Bahasa Hati"
     },
     {
       "id": "e_3_E2_P2",
@@ -86,7 +86,7 @@
       "fromSide": "bottom",
       "toNode": "P2",
       "toSide": "top",
-      "label": "Anak Mendapat Kebebasan"
+      "label": "Batas toleransi"
     },
     {
       "id": "e_4_P2_B2",
@@ -94,7 +94,7 @@
       "fromSide": "left",
       "toNode": "B2",
       "toSide": "right",
-      "label": "Kehilangan Kendali"
+      "label": "Bahasa Lisan"
     }
   ]
 }

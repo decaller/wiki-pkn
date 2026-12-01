@@ -22,8 +22,8 @@ flowchart TD
     end
 
     subgraph S3["3. Metodologi & Penerapan"]
-        N3_1["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Peran dan Tanggung Jawab Pengasuhan"]
-        N3_2["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N3_1["Mengenali tafrith dan ifrath dalam<br/>Peran dan Tanggung Jawab Pengasuhan"]
+        N3_2["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N3_1 --> N3_2
     end
 

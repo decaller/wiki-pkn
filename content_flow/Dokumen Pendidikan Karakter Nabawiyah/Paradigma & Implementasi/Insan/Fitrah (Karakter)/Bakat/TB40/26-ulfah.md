@@ -14,13 +14,13 @@ flowchart TD
         A1["Pilar TB40: Ulfah (الاُلْفَة)<br/>Rumpun: Bekerja Sama<br/>Sub-rumpun: Suka menggunakan hubungan yang ada"] --> A2["Definisi Fitrah:<br/>bersatu"]
     end
 
-    subgraph S2["2. Diagnosis Wasathiyah vs Penyimpangan"]
+    subgraph S2["2. Pengamatan perilaku seimbang dan penyimpangannya"]
         B1["Tafrith (Defisit/Lemah):<br/>Namiimah (النَّمِيْمَة) (adu<br/>domba)<br/>Gejala: menyampaikan perkataan seseorang kepada<br/>orang lain dengan tujuan merusak hubungan di<br/>antara mereka"]
         B2["Wasathiyah (Fitrah Ideal):<br/>Ulfah (الاُلْفَة)<br/>bersatu"]
         B3["Ifrath (Eksis/Berlebihan):<br/>Taqliid (التَّقْلِيْد) (fanatik<br/>buta)<br/>Gejala: mengikuti dan mempercayai perkataan dan<br/>perbuatan kebanyakan orang di kelompoknya<br/>tanpa mempedulikan kebenarannya"]
     end
 
-    subgraph S3["3. Terapi & Penyeimbangan Karakter"]
+    subgraph S3["3. Pendampingan dan latihan karakter"]
         C1["Penguat Tafrith:<br/>Sifat tercela namiimah (النَّمِيْمَة) (adu domba)<br/>yang ditimbulkan akibat meremehkan bakat ulfah,<br/>dapat diperbaiki dengan menguatkan bakat ulfah itu<br/>sendiri dan bakat lainnya, yaitu antara lain bakat<br/>ta’aawun dan ‘adaalah."]
         C2["Penyeimbang Ifrath:<br/>sifat tercela taqliid (التَّقْلِيْد) (fanatik<br/>buta) yang ditimbulkan akibat berlebihan dalam<br/>bakat ulfah, dapat diperbaiki dengan menguatkan<br/>bakat ‘izzah dan waqaar."]
     end

@@ -18,7 +18,7 @@ flowchart TD
         B1["Syarat Syar'i Penggunaan Tindakan Fisik:<br/>1. Usia Minimal 10 Tahun (Setelah 3 Thn Nasihat)<br/>2. Tidak dalam Keadaan Marah Emosional<br/>3. Tidak Memukul Wajah & Area Vital<br/>4. Memukul untuk Mendidik, Bukan Menghabisi"]
     end
 
-    subgraph S3["3. Diagnosis Penyimpangan: Tafrith vs Ifrath"]
+    subgraph S3["3. Mengenali tafrith dan ifrath"]
         C1["Tafrith (Permisif Total):<br/>Tak berani tegas, aturan dilanggar tanpa konsekuensi,<br/>anak menjadi tirani"]
         C2["Wasathiyah (Tegas Nabawi):<br/>Konsisten, berwibawa, penuh rahmah"]
         C3["Ifrath (Kekerasan Fisik / Child Abuse):<br/>Main tangan, melukai fisik & mental anak,<br/>melahirkan dendam"]

@@ -21,12 +21,12 @@ flowchart TD
 
     subgraph S3["3. Metodologi & Penerapan"]
         N3_1["4. Panduan Aplikatif bagi Ayah dan Bunda<br/>- Jaga Kemurnian Nutrisi Jasad: Makanan haram atau syubhat<br/>yang masuk ke tubuh anak akan menggelapkan mata hati dan<br/>mengeraskan jasad untuk diajak sujud. Pastikan rezeki yang<br/>menafkahi keluarga 100% halal dan thayyib.<br/>- Berikan Hak Gerak Fisik Jasad: Anak yang kurang gerak fisik<br/>di alam terbuka akan menumpuk energi ammarah yang berubah<br/>menjadi ledakan emosi, agresivitas, atau ketergantungan<br/>layar digital. Salurkan energi jasad melalui olahraga sunnah<br/>(berenang, memanah, berkuda, berlari)."]
-        N3_2["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Bersatunya Ruh dan Jasad Membentuk Jiwa"]
+        N3_2["Mengenali tafrith dan ifrath dalam<br/>Bersatunya Ruh dan Jasad Membentuk Jiwa"]
         N3_1 --> N3_2
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_1["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_2["Instrumen Observasi Terapan & Lembar Evaluasi<br/>Diri (Self-Assessment)<br/>- 1. Rubrik Keseimbangan Asupan Jasad dan<br/>Ruhaniyah Anak<br/>- 2. Tiga Pertanyaan Reflektif Malam Hari"]
         N4_1 --> N4_2
     end

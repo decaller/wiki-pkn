@@ -10,7 +10,7 @@ title: 'Alur Materi: Fitrah Keimanan'
 ```mermaid
 flowchart TD
     subgraph S1["1. Fondasi & Hakikat"]
-        N1_1["1. Patologi Pendidikan Agama Kontemporer:<br/>Membalik Kaidah Emas<br/>- Anak menghafal ayat-ayat tentang neraka, namun hatinya<br/>tidak mengenal betapa luasnya rahmat Allah, sehingga ia<br/>tumbuh menjadi pribadi yang cemas, kaku, atau justru<br/>skeptis.<br/>- Al-Qur'an diperlakukan sekadar sebagai objek perlombaan<br/>akademis (musabaqah) demi mengejar piala dan gengsi orang<br/>tua, kehilangan fungsinya sebagai petunjuk hidup (hudan<br/>lin-nas)."]
+        N1_1["1. Masalah Pendidikan Agama Kontemporer:<br/>Membalik Kaidah Emas<br/>- Anak menghafal ayat-ayat tentang neraka, namun hatinya<br/>tidak mengenal betapa luasnya rahmat Allah, sehingga ia<br/>tumbuh menjadi pribadi yang cemas, kaku, atau justru<br/>skeptis.<br/>- Al-Qur'an diperlakukan sekadar sebagai objek perlombaan<br/>akademis (musabaqah) demi mengejar piala dan gengsi orang<br/>tua, kehilangan fungsinya sebagai petunjuk hidup (hudan<br/>lin-nas)."]
     end
 
     subgraph S2["2. Dinamika & Prinsip"]
@@ -24,8 +24,8 @@ flowchart TD
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Fitrah Keimanan"]
-        N4_2["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_1["Mengenali tafrith dan ifrath dalam<br/>Fitrah Keimanan"]
+        N4_2["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_1 --> N4_2
     end
 

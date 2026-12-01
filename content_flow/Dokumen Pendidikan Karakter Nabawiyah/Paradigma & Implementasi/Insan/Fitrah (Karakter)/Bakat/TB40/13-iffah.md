@@ -14,13 +14,13 @@ flowchart TD
         A1["Pilar TB40: ‘iffah (العِفَّة)<br/>Rumpun: Berperasaan<br/>Sub-rumpun: Pendiam"] --> A2["Definisi Fitrah:<br/>menjaga diri"]
     end
 
-    subgraph S2["2. Diagnosis Wasathiyah vs Penyimpangan"]
+    subgraph S2["2. Pengamatan perilaku seimbang dan penyimpangannya"]
         B1["Tafrith (Defisit/Lemah):<br/>Fahsy (الفَحْش) (keji)<br/>Gejala: segala hal yang mengindikasikan pada wilayah<br/>keburukan, kemaksiatan, dan dosa yang keluar<br/>pada wilayah batas kewajaran, serta dipandang<br/>sangat hina oleh akal sehat manusia dan<br/>syariat Islam"]
         B2["Wasathiyah (Fitrah Ideal):<br/>‘iffah (العِفَّة)<br/>menjaga diri"]
         B3["Ifrath (Eksis/Berlebihan):<br/>Dzull (الذُّلّ) (lemah)<br/>Gejala: ketundukan jiwa dikarenakan ketidakmampuan<br/>untuk mempertahankan sesuatu, sehingga<br/>merendahkan diri sendiri"]
     end
 
-    subgraph S3["3. Terapi & Penyeimbangan Karakter"]
+    subgraph S3["3. Pendampingan dan latihan karakter"]
         C1["Penguat Tafrith:<br/>Sifat tercela fahsy (الفَحْش) (keji) yang<br/>ditimbulkan akibat meremehkan bakat ‘iffah, dapat<br/>diperbaiki dengan menguatkan bakat ‘iffah itu<br/>sendiri dan bakat lainnya, yaitu antara lain bakat<br/>hayaa’, tawaadhu’, qanaa’ah dan shidq."]
         C2["Penyeimbang Ifrath:<br/>sifat tercela dzull (الذُّلّ) (lemah) yang<br/>ditimbulkan akibat berlebihan dalam bakat ‘iffah,<br/>dapat diperbaiki dengan menguatkan bakat himmah,<br/>aziimah, ‘izzah, dan waqaar."]
     end

@@ -23,7 +23,7 @@
     {
       "id": "time_2",
       "type": "text",
-      "text": "### ⏳ 10 - 14 Tahun (Murahaqah)\n\n• Masa Disiplin & Magang (Aseer)\n• Dimensi Fitrah Bakat & Karya\n• Pisah Ranjang & Latihan Mandiri\n• Metode Bahasa Tangan Bersyarat",
+      "text": "### ⏳ 10 tahun hingga baligh (maks. 15 tahun), fase Murahaqah\n\n• Masa Disiplin & Magang (Aseer)\n• Dimensi Fitrah Bakat & Karya\n• Pisah Ranjang & Latihan Mandiri\n• Metode Bahasa Tangan Bersyarat",
       "x": 877,
       "y": -96,
       "width": 337,
@@ -33,7 +33,7 @@
     {
       "id": "time_3",
       "type": "text",
-      "text": "### ⏳ 15+ Tahun (Syabab)\n\n• Masa Sahabat / Mitra (Wazeer)\n• Status Mukallaf Mandiri\n• Tanggung Jawab Syariat & Nafkah Pribadi\n• Metode Dialog Kemitraan Dewasa",
+      "text": "### ⏳ pascabaligh (Syabab)\n\n• Masa Sahabat / Mitra (Wazeer)\n• Status Mukallaf Mandiri\n• Tanggung Jawab Syariat & Nafkah Pribadi\n• Metode Dialog Kemitraan Dewasa",
       "x": 1284,
       "y": -96,
       "width": 409,

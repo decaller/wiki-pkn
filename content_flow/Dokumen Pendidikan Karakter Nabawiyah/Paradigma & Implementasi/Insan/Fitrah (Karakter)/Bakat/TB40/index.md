@@ -14,16 +14,16 @@ flowchart TD
     end
 
     subgraph S1["Enam Rumpun Induk Bakat"]
-        R1["1. Bekerja Keras<br/>(01-06: Himmah, Ihsaan, 'Izzah, Waqaar, 'Aziimah, Nasyaath)"]
-        R2["2. Berpikir<br/>(07-11: Firaasah, Nubl, Husnuzhan, Dzakaa', Hikmah)"]
-        R3["3. Berperasaan<br/>(12-17: Shidq, 'Iffah, Shamt, Hayaa', Qanaa'ah, Shabr)"]
-        R4["4. Memerintah<br/>(18-24: Syajaa'ah, Ghairah, Munaafasah, Nashiihah, Fashaahah, Nushrah, Juud)"]
-        R5["5. Bekerja Sama<br/>(25-32: Ta'aawun, Ulfah, 'Adaalah, Wafaa', Muzaah, Basyaasyah, Rifq, Rahmah)"]
-        R6["6. Menata<br/>(33-40: Mahabbah, Itsaar, Kitmaanus-Sirr, Satr, Amaanah, Anaah, Hilm, Tawaadhu')"]
+        R1["1. Bekerja Keras<br/>(indeks wiki 01-06: Himmah, Ihsaan, 'Izzah, Waqaar, 'Aziimah, Nasyaath)"]
+        R2["2. Berpikir<br/>(indeks wiki 07-11: Firaasah, Nubl, Husnuzhan, Dzakaa', Hikmah)"]
+        R3["3. Berperasaan<br/>(indeks wiki 12-17: Shidq, 'Iffah, Shamt, Hayaa', Qanaa'ah, Shabr)"]
+        R4["4. Memengaruhi<br/>(indeks wiki 18-24: Syajaa'ah, Ghairah, Munaafasah, Nashiihah, Fashaahah, Nushrah, Juud)"]
+        R5["5. Bekerja Sama<br/>(indeks wiki 25-32: Ta'aawun, Ulfah, 'Adaalah, Wafaa', Muzaah, Basyaasyah, Rifq, Rahmah)"]
+        R6["6. Melayani<br/>(indeks wiki 33-40: Mahabbah, Itsaar, Kitmaanus-Sirr, Satr, Amaanah, Anaah, Hilm, Tawaadhu')"]
     end
 
     subgraph S2["Manhaj Observasi & Penilaian"]
-        O1["Rukun 3A Bakat:<br/>- Suka (Al-Hirsh)<br/>- Bisa (Al-Itqan)<br/>- Berguna (Al-Mufid)"]
+        O1["sukA, bisA, bergunA:<br/>- Suka (Al-Hirsh)<br/>- Bisa (Al-Itqan)<br/>- Berguna (Al-Mufid)"]
         O2["Asesmen Otentik:<br/>Observasi Aktivitas Nyata & Magang Kerja"]
     end
 
