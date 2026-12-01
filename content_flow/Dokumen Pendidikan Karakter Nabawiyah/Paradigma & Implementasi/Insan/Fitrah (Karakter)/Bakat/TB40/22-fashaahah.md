@@ -1,6 +1,6 @@
 ---
 title: 'Alur Materi: Fashaahah (الفَصَاحَة) - Komunikatif'
-rumpun: Memerintah
+rumpun: Memengaruhi
 ---
 
 # Alur Materi: Fashaahah (الفَصَاحَة) - Komunikatif
@@ -11,16 +11,16 @@ rumpun: Memerintah
 ```mermaid
 flowchart TD
     subgraph S1["1. Identitas & Hakikat Fitrah"]
-        A1["Pilar TB40: Fashaahah (الفَصَاحَة)<br/>Rumpun: Memerintah<br/>Sub-rumpun: Suka memotivasi"] --> A2["Definisi Fitrah:<br/>komunikatif"]
+        A1["Pilar TB40: Fashaahah (الفَصَاحَة)<br/>Rumpun: Memengaruhi<br/>Sub-rumpun: Suka memotivasi"] --> A2["Definisi Fitrah:<br/>komunikatif"]
     end
 
-    subgraph S2["2. Diagnosis Wasathiyah vs Penyimpangan"]
+    subgraph S2["2. Pengamatan perilaku seimbang dan penyimpangannya"]
         B1["Tafrith (Defisit/Lemah):<br/>‘Ujmah (العُجْمَة) (gagap)<br/>Gejala: kesalahan berbicara yang berupa pengulangan<br/>bunyi, suku kata, atau kata-kata, sehingga<br/>menjadikan tidak fasih berbicara"]
         B2["Wasathiyah (Fitrah Ideal):<br/>Fashaahah (الفَصَاحَة)<br/>komunikatif"]
         B3["Ifrath (Eksis/Berlebihan):<br/>Jidaal (الجِدَال) (berdebat)<br/>Gejala: berbantah-bantahan untuk saling menjatuhkan<br/>satu dengan lainnya dengan menyalahgunakan<br/>kefasihan berbahasa yang dimiliki"]
     end
 
-    subgraph S3["3. Terapi & Penyeimbangan Karakter"]
+    subgraph S3["3. Pendampingan dan latihan karakter"]
         C1["Penguat Tafrith:<br/>Sifat tercela ‘ujmah (العُجْمَة) (gagap) yang<br/>ditimbulkan akibat meremehkan bakat fashaahah,<br/>dapat diperbaiki dengan menguatkan bakat fashaahah<br/>itu sendiri dan bakat lainnya, yaitu antara lain<br/>bakat syajaa’ah."]
         C2["Penyeimbang Ifrath:<br/>sifat tercela jidaal (الجِدَال) (berdebat) yang<br/>ditimbulkan akibat berlebihan dalam bakat<br/>fashaahah, dapat diperbaiki dengan menguatkan<br/>bakat itsaar, hilm, rahmah, dan shabr."]
     end

@@ -26,16 +26,16 @@ flowchart TD
     end
 
     subgraph S3["3. Metodologi & Penerapan"]
-        N3_1["7. Asal Mula: Luka Orang Tua yang Belum Terbasuh<br/>(Transgenerational Trauma)<br/>- Selalu dituntut sempurna dan tidak pernah diapresiasi,<br/>- Sering menerima kekerasan verbal atau fisik dari<br/>kakek-nenek,"]
+        N3_1["7. Asal Mula: Luka Orang Tua yang Belum Terbasuh<br/>(pola pengasuhan antargenerasi)<br/>- Selalu dituntut sempurna dan tidak pernah diapresiasi,<br/>- Sering menerima kekerasan verbal atau fisik dari<br/>kakek-nenek,"]
         N3_2["8. Cara Membayar Hutang Pengasuhan Jarak Jauh<br/>(Anak di Pesantren / LDR)<br/>- Surat Cinta Tulisan Tangan:<br/>- Telepon Berkualitas (Active Listening):"]
         N3_1 --> N3_2
-        N3_3["10. Navigasi Bab Lanjutan<br/>- Euforia — Memahami dinamika ledakan emosi anak saat hutang<br/>pengasuhan mulai dituntut.<br/>- Recovery — Protokol pemulihan terstruktur (EMISOL) dan 9<br/>tahap menghapus noda hati."]
+        N3_3["10. Navigasi Bab Lanjutan<br/>- Euforia — Memahami dinamika ledakan emosi anak saat hutang<br/>pengasuhan mulai dituntut.<br/>- Recovery — Pendampingan anak dan 9<br/>tahap menghapus noda hati."]
         N3_2 --> N3_3
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Luka dan Hutang Pengasuhan"]
-        N4_2["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_1["Mengenali tafrith dan ifrath dalam<br/>Luka dan Hutang Pengasuhan"]
+        N4_2["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_1 --> N4_2
         N4_3["Instrumen Observasi Terapan & Lembar Evaluasi<br/>Diri (Self-Assessment)<br/>- 1. Rubrik Audit Hutang Pengasuhan (Emotional<br/>Debt)<br/>- 2. Tiga Pertanyaan Reflektif"]
         N4_2 --> N4_3

@@ -3,7 +3,7 @@
     {
       "id": "header",
       "type": "text",
-      "text": "# 📚 Peta Sistematika Bab: Kurikulum Sekolah Karakter Islam\n**Rujukan Otoritatif Manhaj PKN • Ustadz Abdul Kholiq**\n*Pengembangan oleh Harridi Ilman Tovid - Yayasan Bina Insan Taqwa - Yayasan Bina Insan Mustaqbal*",
+      "text": "# Peta Topik/Katalog · Kurikulum Sekolah Karakter Islam\nTopik pendamping dari wiki. Daftar isi buku belum terverifikasi dari naskah lengkap.",
       "x": 0,
       "y": -160,
       "width": 680,
@@ -13,7 +13,7 @@
     {
       "id": "bab1",
       "type": "text",
-      "text": "### 📌 Bab 1: Kritik Paradigma Sekolah Pabrik\nDekonstruksi sistem sekolah massal Prusia yang menyeragamkan bakat dan mematikan fitrah unik anak.",
+      "text": "### Keragaman bakat murid",
       "x": 0,
       "y": 0,
       "width": 680,
@@ -23,7 +23,7 @@
     {
       "id": "bab2",
       "type": "text",
-      "text": "### 📌 Bab 2: Pembelajaran Alamiah Nabawiyah\nMenjadikan alam semesta, peristiwa nyata, dan tantangan hidup sebagai media belajar utama.",
+      "text": "### Pembelajaran alamiah",
       "x": 0,
       "y": 140,
       "width": 680,
@@ -33,7 +33,7 @@
     {
       "id": "bab3",
       "type": "text",
-      "text": "### 📌 Bab 3: Desain RPP Berbasis Peristiwa\nFormat RPP 1 lembar yang mengintegrasikan Bahasa Kauniyah, Syariyyah, dan Amaliyah.",
+      "text": "### Perencanaan kegiatan belajar",
       "x": 0,
       "y": 280,
       "width": 680,
@@ -43,7 +43,7 @@
     {
       "id": "bab4",
       "type": "text",
-      "text": "### 📌 Bab 4: Desain Proyek Adab & Kemanfaatan\nProyek belajar berbasis masalah nyata umat yang melatih 40 pilar bakat fitrah santri.",
+      "text": "### Proyek yang bermanfaat",
       "x": 0,
       "y": 420,
       "width": 680,
@@ -53,7 +53,7 @@
     {
       "id": "bab5",
       "type": "text",
-      "text": "### 📌 Bab 5: Ekosistem Sekolah Berbasis Fitrah\nPenyelarasan peran Mudir, Asatidz, Wali Santri, dan Lingkungan fisik sekolah.",
+      "text": "### Peran guru dan wali",
       "x": 0,
       "y": 560,
       "width": 680,
@@ -63,7 +63,7 @@
     {
       "id": "bab6",
       "type": "text",
-      "text": "### 📌 Bab 6: Evaluasi Autentik Rapor Karakter\nMenilai pertumbuhan jiwa santri bukan dengan angka ujian kognitif semata, melainkan rubrik 3-level.",
+      "text": "### Pengamatan perkembangan murid",
       "x": 0,
       "y": 700,
       "width": 680,

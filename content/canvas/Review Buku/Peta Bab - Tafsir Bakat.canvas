@@ -3,7 +3,7 @@
     {
       "id": "header",
       "type": "text",
-      "text": "# 📚 Peta Sistematika Bab: Buku Tafsir Bakat 40 (TB-40)\n**Rujukan Otoritatif Manhaj PKN • Ustadz Abdul Kholiq**\n*Pengembangan oleh Harridi Ilman Tovid - Yayasan Bina Insan Taqwa - Yayasan Bina Insan Mustaqbal*",
+      "text": "# Tafsir Bakat\nUrutan bab buku dan rincian butir Bab XII menurut enam rumpun TB-40.",
       "x": 0,
       "y": -160,
       "width": 680,
@@ -13,7 +13,7 @@
     {
       "id": "bab1",
       "type": "text",
-      "text": "### 📌 Bab 1: Teologi Bakat Fitrah\nSetiap insan dimudahkan untuk takdir penciptaannya (kullun muyassarun lima khuliqa lah). Tolak fabrikasi keseragaman.",
+      "text": "### Bab I · MAKNA BAKAT",
       "x": 0,
       "y": 0,
       "width": 680,
@@ -23,7 +23,7 @@
     {
       "id": "bab2",
       "type": "text",
-      "text": "### 📌 Bab 2: Taksonomi 40 Pilar Bakat (TB-40)\nPeta komprehensif 40 sifat produktif nabawiyah yang digali dari Al-Quran dan hadits shahih.",
+      "text": "### Bab II · FITRAH MANUSIA DAN BAKAT",
       "x": 0,
       "y": 140,
       "width": 680,
@@ -33,7 +33,7 @@
     {
       "id": "bab3",
       "type": "text",
-      "text": "### 📌 Bab 3: Rumpun Berpikir (Fikr)\n5 pilar: Fathonah, Hikmah, Tadabbur, Shamt, dan Nazhar. Nalar jernih pemandu syariat.",
+      "text": "### Bab III · SYARAT DAN RUKUN BAKAT",
       "x": 0,
       "y": 280,
       "width": 680,
@@ -43,7 +43,7 @@
     {
       "id": "bab4",
       "type": "text",
-      "text": "### 📌 Bab 4: Rumpun Berperasaan (Qalb)\n6 pilar: Haya, Wara, Raja, Khauf, Sabr, dan Syukr. Radar nurani dan integritas batin.",
+      "text": "### Bab IV · JIWA MANUSIA DAN BAKAT",
       "x": 0,
       "y": 420,
       "width": 680,
@@ -53,7 +53,7 @@
     {
       "id": "bab5",
       "type": "text",
-      "text": "### 📌 Bab 5: Rumpun Bekerja Keras (Amal)\n6 pilar: Itqan, Himmah, Syajaaah, Mujahadah, Jiddiyah, dan Sabat. Stamina amal dan jihad.",
+      "text": "### Bab V · KEPRIBADIAN MANUSIA DAN BAKAT",
       "x": 0,
       "y": 560,
       "width": 680,
@@ -63,7 +63,7 @@
     {
       "id": "bab6",
       "type": "text",
-      "text": "### 📌 Bab 6: Rumpun Bekerja Sama (Ukhuwah)\n8 pilar: Taawun, Ulfah, Nashihah, Hilm, Rahmah, Samahah, Afw, dan Tawadhu.",
+      "text": "### Bab VI · FUNGSI BAKAT DALAM MISI HIDUP",
       "x": 0,
       "y": 700,
       "width": 680,
@@ -73,7 +73,7 @@
     {
       "id": "bab7",
       "type": "text",
-      "text": "### 📌 Bab 7: Rumpun Memerintah (Qiyadah)\n7 pilar: Adl, Amanah, Hazm, Syura, Qudwah, Tabligh, dan Firatsah. Kepemimpinan adil.",
+      "text": "### Bab VII · AKHLAK DAN BAKAT",
       "x": 0,
       "y": 840,
       "width": 680,
@@ -83,9 +83,109 @@
     {
       "id": "bab8",
       "type": "text",
-      "text": "### 📌 Bab 8: Rumpun Melayani (Khidmah)\n8 pilar: Itsar, Karam, Diyafah, Rifq, Taawun, Infaq, Islah, dan Syafaah. Kerendahan hati berkhidmat.",
+      "text": "### Bab VIII · BAKAT, AKHLAK, DAN PENYIMPANGANNYA",
       "x": 0,
       "y": 980,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab9",
+      "type": "text",
+      "text": "### Bab IX · SILSILAH BAKAT",
+      "x": 0,
+      "y": 1120,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab10",
+      "type": "text",
+      "text": "### Bab X · PROFESI DAN BAKAT",
+      "x": 0,
+      "y": 1260,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab11",
+      "type": "text",
+      "text": "### Bab XI · PEMETAAN BAKAT",
+      "x": 0,
+      "y": 1400,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab12",
+      "type": "text",
+      "text": "### Bab XII · URAIAN 40 BAKAT",
+      "x": 0,
+      "y": 1540,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab13",
+      "type": "text",
+      "text": "### Bab XII · Bekerja Keras\n4. ‘aziimah, 13. Himmah, 16. Ihsaan, 18. ‘izzah, 25. Nasyaath, 40. Waqaar",
+      "x": 0,
+      "y": 1680,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab14",
+      "type": "text",
+      "text": "### Bab XII · Berpikir\n6. Dzakaa’, 8. Firaasah, 11. Hikmah, 14. Husnuzhan, 26. Nubl",
+      "x": 0,
+      "y": 1820,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab15",
+      "type": "text",
+      "text": "### Bab XII · Berperasaan\n10. Hayaa’, 15. ‘iffah, 28. Qanaa'ah, 32. Shabr, 33. Shamt, 34. Shidq",
+      "x": 0,
+      "y": 1960,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab16",
+      "type": "text",
+      "text": "### Bab XII · Memengaruhi\n7. Fashaahah, 9. Ghairah, 19. Juud, 22. Munaafasah, 24. Nashiihah, 27. Nushrah, 35. Syajaa’ah",
+      "x": 0,
+      "y": 2100,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab17",
+      "type": "text",
+      "text": "### Bab XII · Bekerja Sama\n1. ‘adaalah, 5. Basyaasyah, 23. Muzaah, 29. Rahmah, 30. Rifq, 36. Ta'aawun, 38. Ulfah, 39. Wafaa",
+      "x": 0,
+      "y": 2240,
+      "width": 680,
+      "height": 100,
+      "color": "1"
+    },
+    {
+      "id": "bab18",
+      "type": "text",
+      "text": "### Bab XII · Melayani\n2. Amaanah, 3. Anaah, 12. Hilm, 17. Itsaar, 20. Kitmaanus sirr, 21. Mahabbah, 31. Satr, 37. Tawaadhu",
+      "x": 0,
+      "y": 2380,
       "width": 680,
       "height": 100,
       "color": "1"
@@ -146,6 +246,76 @@
       "fromNode": "bab7",
       "fromSide": "bottom",
       "toNode": "bab8",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab8-bab9",
+      "fromNode": "bab8",
+      "fromSide": "bottom",
+      "toNode": "bab9",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab9-bab10",
+      "fromNode": "bab9",
+      "fromSide": "bottom",
+      "toNode": "bab10",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab10-bab11",
+      "fromNode": "bab10",
+      "fromSide": "bottom",
+      "toNode": "bab11",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab11-bab12",
+      "fromNode": "bab11",
+      "fromSide": "bottom",
+      "toNode": "bab12",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab12-bab13",
+      "fromNode": "bab12",
+      "fromSide": "bottom",
+      "toNode": "bab13",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab13-bab14",
+      "fromNode": "bab13",
+      "fromSide": "bottom",
+      "toNode": "bab14",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab14-bab15",
+      "fromNode": "bab14",
+      "fromSide": "bottom",
+      "toNode": "bab15",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab15-bab16",
+      "fromNode": "bab15",
+      "fromSide": "bottom",
+      "toNode": "bab16",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab16-bab17",
+      "fromNode": "bab16",
+      "fromSide": "bottom",
+      "toNode": "bab17",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab17-bab18",
+      "fromNode": "bab17",
+      "fromSide": "bottom",
+      "toNode": "bab18",
       "toSide": "top"
     }
   ]

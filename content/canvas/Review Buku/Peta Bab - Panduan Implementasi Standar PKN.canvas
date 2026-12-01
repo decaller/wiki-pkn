@@ -3,7 +3,7 @@
     {
       "id": "header",
       "type": "text",
-      "text": "# 📚 Peta Sistematika Bab: Panduan Implementasi Standar PKN\n**Rujukan Otoritatif Manhaj PKN • Ustadz Abdul Kholiq**\n*Pengembangan oleh Harridi Ilman Tovid - Yayasan Bina Insan Taqwa - Yayasan Bina Insan Mustaqbal*",
+      "text": "# Panduan Implementasi Standar PKN\nDaftar isi revisi 04 (November 2024), hlm. 5.",
       "x": 0,
       "y": -160,
       "width": 680,
@@ -13,7 +13,7 @@
     {
       "id": "bab1",
       "type": "text",
-      "text": "### 📌 Bab 1: Urgensi Standarisasi Mutu PKN\nMenjaga kemurnian manhaj PKN dari kompromi pragmatis melalui standar terukur.",
+      "text": "### Klausul 1 · Ketentuan Umum\nHalaman 6",
       "x": 0,
       "y": 0,
       "width": 680,
@@ -23,7 +23,7 @@
     {
       "id": "bab2",
       "type": "text",
-      "text": "### 📌 Bab 2: Delapan Standar Pendidikan PKN\nStandar Isi, Proses, Kompetensi Lulusan, Pendidik, Sarpras, Pengelolaan, Pembiayaan, dan Penilaian.",
+      "text": "### Klausul 2 · Ruang Lingkup\nHalaman 8",
       "x": 0,
       "y": 140,
       "width": 680,
@@ -33,7 +33,7 @@
     {
       "id": "bab3",
       "type": "text",
-      "text": "### 📌 Bab 3: Program AKG (Akademi Karakter Guru)\nStandarisasi kompetensi ruhiyah dan pedagogis asatidz pengampu manhaj PKN.",
+      "text": "### Klausul 3 · Acuan Normatif\nHalaman 9",
       "x": 0,
       "y": 280,
       "width": 680,
@@ -43,7 +43,7 @@
     {
       "id": "bab4",
       "type": "text",
-      "text": "### 📌 Bab 4: Program PIS & TDK\nPendidikan Insan Santri dan Training Dasar Karakter sebagai gerbang transformasi santri.",
+      "text": "### Klausul 4 · Istilah dan Definisi\nHalaman 10",
       "x": 0,
       "y": 420,
       "width": 680,
@@ -53,7 +53,7 @@
     {
       "id": "bab5",
       "type": "text",
-      "text": "### 📌 Bab 5: SOP Keseharian Asrama & Madrasah\nStandar operasional rutinitas harian yang membangun disiplin positif tanpa kekerasan.",
+      "text": "### Klausul 5 · Konteks Lembaga/organisasi\nHalaman 17",
       "x": 0,
       "y": 560,
       "width": 680,
@@ -63,9 +63,79 @@
     {
       "id": "bab6",
       "type": "text",
-      "text": "### 📌 Bab 6: Akreditasi Mandiri Lembaga PKN\nInstrumen evaluasi mandiri untuk menilai tingkat maturitas implementasi manhaj di sekolah.",
+      "text": "### Klausul 6 · Kepemimpinan\nHalaman 22",
       "x": 0,
       "y": 700,
+      "width": 680,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "bab7",
+      "type": "text",
+      "text": "### Klausul 7 · Standar Tujuan\nHalaman 26",
+      "x": 0,
+      "y": 840,
+      "width": 680,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "bab8",
+      "type": "text",
+      "text": "### Klausul 8 · Standar Perencanaan\nHalaman 29",
+      "x": 0,
+      "y": 980,
+      "width": 680,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "bab9",
+      "type": "text",
+      "text": "### Klausul 9 · Standar Proses\nHalaman 35",
+      "x": 0,
+      "y": 1120,
+      "width": 680,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "bab10",
+      "type": "text",
+      "text": "### Klausul 10 · Standar Pendewasaan (Aqil Baligh)\nHalaman 40",
+      "x": 0,
+      "y": 1260,
+      "width": 680,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "bab11",
+      "type": "text",
+      "text": "### Klausul 11 · Standar Evaluasi dan Perbaikan\nHalaman 44",
+      "x": 0,
+      "y": 1400,
+      "width": 680,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "bab12",
+      "type": "text",
+      "text": "### Klausul 12 · Standar Pendidik\nHalaman 48",
+      "x": 0,
+      "y": 1540,
+      "width": 680,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "bab13",
+      "type": "text",
+      "text": "### Klausul 13 · Standar Orang Tua atau Wali Santri\nHalaman 52",
+      "x": 0,
+      "y": 1680,
       "width": 680,
       "height": 100,
       "color": "6"
@@ -112,6 +182,55 @@
       "fromNode": "bab5",
       "fromSide": "bottom",
       "toNode": "bab6",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab6-bab7",
+      "fromNode": "bab6",
+      "fromSide": "bottom",
+      "toNode": "bab7",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab7-bab8",
+      "fromNode": "bab7",
+      "fromSide": "bottom",
+      "toNode": "bab8",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab8-bab9",
+      "fromNode": "bab8",
+      "fromSide": "bottom",
+      "toNode": "bab9",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab9-bab10",
+      "fromNode": "bab9",
+      "fromSide": "bottom",
+      "toNode": "bab10",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab10-bab11",
+      "fromNode": "bab10",
+      "fromSide": "bottom",
+      "toNode": "bab11",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab11-bab12",
+      "fromNode": "bab11",
+      "fromSide": "bottom",
+      "toNode": "bab12",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-bab12-bab13",
+      "fromNode": "bab12",
+      "fromSide": "bottom",
+      "toNode": "bab13",
       "toSide": "top"
     }
   ]

@@ -3,7 +3,7 @@
     {
       "id": "KONDISI_TANGKI",
       "type": "group",
-      "label": "DIAGNOSIS STATUS TANGKI CINTA ANAK",
+      "label": "MENGAMATI KEDEKATAN ANAK DAN PENDIDIK",
       "x": -5,
       "y": -50,
       "width": 970,
@@ -83,7 +83,7 @@
     {
       "id": "S3",
       "type": "text",
-      "text": "Jiwa Muthmainnah Tumbuh Kokoh Menuju Akil-Baligh",
+      "text": "Jiwa Muthmainnah Tumbuh Kokoh Menuju Akil Baligh",
       "x": 518,
       "y": 178,
       "width": 420,

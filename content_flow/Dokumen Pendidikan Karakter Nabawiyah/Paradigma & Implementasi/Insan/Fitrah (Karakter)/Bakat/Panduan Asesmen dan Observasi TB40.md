@@ -21,7 +21,7 @@ flowchart TD
     end
 
     subgraph S3["3. Penanaman & Stimulasi Pedagogis"]
-        C1["Metode Pengasuhan Keluarga:<br/>- Magang & Proyek Nyata (Rukun 3A)<br/>- Pembiasaan Mandiri sejak Usia Tamyiz<br/>- Pendampingan Keteladanan Sahabat Nabi ﷺ"]
+        C1["Metode Pengasuhan Keluarga:<br/>- Magang & Proyek Nyata (sukA, bisA, bergunA)<br/>- Pembiasaan Mandiri sejak Usia Tamyiz<br/>- Pendampingan Keteladanan Sahabat Nabi ﷺ"]
     end
 
     subgraph S4["4. Aktualisasi Peradaban"]

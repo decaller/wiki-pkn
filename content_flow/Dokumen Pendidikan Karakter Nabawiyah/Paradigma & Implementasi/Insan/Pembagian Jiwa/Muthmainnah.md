@@ -10,7 +10,7 @@ title: 'Alur Materi: Nafsul Muthmainnah'
 ```mermaid
 flowchart TD
     subgraph S1["1. Hakikat & Dimensi Muthmainnah"]
-        A1["Nafsul Muthmainnah<br/>(an-nafs al-muthmainnah)"] --> A2["Hakikat Dimensi:<br/>Hati Nurani (Qalb) & Spiritual<br/>Ketenangan Bersama Syariat Allah"]
+        A1["Nafsul Muthmainnah<br/>(an-nafs al-muthmainnah)"] --> A2["Hakikat Dimensi:<br/>Hati Nurani (Kalbu) & Spiritual<br/>Ketenangan Bersama Syariat Allah"]
         A2 --> A3["Karakteristik Utama:<br/>- Ridha atas Takdir<br/>- Ikhlas & Khusyuk Beribadah<br/>- Bebas dari Hasad & Waswas"]
     end
 
@@ -18,7 +18,7 @@ flowchart TD
         B1["Hak Anak: 'Disenangkan'<br/>(Edukasi Rasa & Tangki Cinta Penuh)"] --> B2["Metodologi PKN:<br/>- Keteladanan Cinta (Bahasa Hati)<br/>- Kehangatan & Penerimaan Penuh<br/>- Pengenalan Asmaul Husna (Ar-Rahman)"]
     end
 
-    subgraph S3["3. Diagnosis Wasathiyah vs Patologi Spiritual"]
+    subgraph S3["3. Pengamatan kebiasaan beribadah"]
         C1["Tafrith (Hati Kering):<br/>Keras hati, apatis, nihil empati"]
         C2["Wasathiyah (Qalbun Salim):<br/>Tenang, penuh kasih, cinta ketaatan"]
         C3["Ifrath (Mistikus Pasif):<br/>Mengasingkan diri, abai amal peradaban"]

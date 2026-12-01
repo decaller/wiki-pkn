@@ -14,13 +14,13 @@ flowchart TD
         A1["Pilar TB40: Hayaa’ (الحَيَاء)<br/>Rumpun: Berperasaan<br/>Sub-rumpun: Suka merendah"] --> A2["Definisi Fitrah:<br/>pemalu"]
     end
 
-    subgraph S2["2. Diagnosis Wasathiyah vs Penyimpangan"]
+    subgraph S2["2. Pengamatan perilaku seimbang dan penyimpangannya"]
         B1["Tafrith (Defisit/Lemah):<br/>Waqaahah/الوَقَاحَة (tidak tahu<br/>malu)<br/>Gejala: kadang disebut juga ber “muka tebal”, yaitu<br/>tidak malu ketika melanggar syariat Allah"]
         B2["Wasathiyah (Fitrah Ideal):<br/>Hayaa’ (الحَيَاء)<br/>pemalu"]
         B3["Ifrath (Eksis/Berlebihan):<br/>Duuniyyah/الدُوْنِيَّة (rendah<br/>diri) atau minder<br/>Gejala: tekanan jiwa yang muncul karena adanya<br/>konflik dalam diri antara keinginan untuk<br/>menjadi unggul dan rasa takut karena merasa<br/>dirinya tidak memiliki kemampuan. Dengan kata<br/>lain dirinya merasa lebih rendah dari orang<br/>lain tetapi takut dianggap rendah"]
     end
 
-    subgraph S3["3. Terapi & Penyeimbangan Karakter"]
+    subgraph S3["3. Pendampingan dan latihan karakter"]
         C1["Penguat Tafrith:<br/>Sifat tercela waqaahah/الوَقَاحَة (tidak tahu<br/>malu) yang ditimbulkan akibat meremehkan bakat<br/>hayaa’, dapat diperbaiki dengan menguatkan bakat<br/>hayaa’ itu sendiri dan bakat lainnya, yaitu antara<br/>lain bakat ‘iffah dan shidq."]
         C2["Penyeimbang Ifrath:<br/>sifat tercela duuniyyah/الدُوْنِيَّة (rendah<br/>diri) atau minder yang ditimbulkan akibat<br/>berlebihan dalam bakat hayaa’, dapat diperbaiki<br/>dengan menguatkan bakat himmah, aziimah, nasyaath,<br/>ihsaan, izzah, dan waqaar."]
     end

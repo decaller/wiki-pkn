@@ -10,7 +10,7 @@ title: 'Alur Materi: Bank Studi Kasus'
 ```mermaid
 flowchart TD
     subgraph S1["1. Fondasi & Hakikat"]
-        N1_1["1. Landasan Filosofis: Mengatasi Kesenjangan<br/>Aqil-Baligh melalui Peristiwa"]
+        N1_1["1. Landasan Filosofis: Mengatasi Kesenjangan<br/>Akil Baligh melalui Peristiwa"]
         N1_2["2. Kerangka Kerja Restorasi: Metode Empat Langkah<br/>(The 4-Step Framework)<br/>- Penjelasan 4 Langkah:<br/>- Perbandingan Paradigma Pendidikan"]
         N1_1 --> N1_2
     end
@@ -19,7 +19,7 @@ flowchart TD
         N2_1["3. Studi Kasus 1: Anak Menolak/Mogok Shalat<br/>Fardhu<br/>- Tangki Cinta: Bangun persepsi bahwa shalat adalah sarana<br/>hamba beristirahat dan berlindung kepada Penciptanya, bukan<br/>beban administratif rumah tangga. Cek apakah ada luka<br/>pengasuhan atau penolakan anak terhadap orang tua yang<br/>dilampiaskan melalui ibadah.<br/>- Bahasa Hati: Selami hambatan internal anak dengan penuh<br/>empati. Dengarkan keluhannya tanpa langsung memotong atau<br/>mencapnya &quot;anak durhaka&quot;."]
         N2_2["4. Studi Kasus 2: Pertengkaran Hebat<br/>Antar-Saudara (Sibling Rivalry)<br/>- Tangki Cinta: Pendidik wajib bertindak adil ('adl).<br/>Rasulullah ﷺ melarang orang tua melebihkan kasih sayang<br/>lahiriah pada salah satu anak di depan anak lainnya.<br/>Perlakuan diskriminatif akan merusak tangki cinta kedua<br/>belah pihak.<br/>- Bahasa Hati: Validasi emosi kedua belah pihak tanpa<br/>langsung mencari siapa yang salah. Katakan: &quot;Bunda<br/>paham kamu marah karena mainanmu diambil, dan Bunda juga<br/>paham adik ingin ikut bermain.&quot;"]
         N2_1 --> N2_2
-        N2_3["5. Studi Kasus 3: Adiksi Layar Gawai (Gadget<br/>Screen Time)<br/>- 3 Prinsip Kunci Restorasi Gawai:<br/>- Tangki Cinta: Anak yang tangki cintanya kosong di rumah<br/>akan mencari pelarian dan pengakuan semu di dunia maya.<br/>Gantikan dopamin digital dengan dopamin alami melalui<br/>kehadiran fisik, kebersamaan bermain, dan dialog hangat<br/>bersama orang tua.<br/>- Bahasa Hati: Pahami apa yang dicari anak di balik layar<br/>(apakah hiburan, pelarian dari rasa kesepian, atau kebutuhan<br/>diakui kehebatannya). Jangan memusuhi gawai sebagai benda,<br/>melainkan arahkan pemanfaatannya."]
+        N2_3["5. Studi Kasus 3: Penggunaan Gawai Berlebihan (Gadget<br/>Screen Time)<br/>- 3 Prinsip Kunci Restorasi Gawai:<br/>- Tangki Cinta: Anak yang tangki cintanya kosong di rumah<br/>akan mencari pelarian dan pengakuan semu di dunia maya.<br/>Sediakan waktu untuk bermain dan berbincang bersama anak.<br/>- Bahasa Hati: Pahami apa yang dicari anak di balik layar<br/>(apakah hiburan, pelarian dari rasa kesepian, atau kebutuhan<br/>diakui kehebatannya). Jangan memusuhi gawai sebagai benda,<br/>melainkan arahkan pemanfaatannya."]
         N2_2 --> N2_3
     end
 
@@ -32,8 +32,8 @@ flowchart TD
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Bank Studi Kasus Kurikulum Peristiwa"]
-        N4_2["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_1["Mengenali tafrith dan ifrath dalam<br/>Bank Studi Kasus Kurikulum Peristiwa"]
+        N4_2["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_1 --> N4_2
         N4_3["Instrumen Observasi Terapan & Lembar Evaluasi<br/>Diri (Self-Assessment)<br/>- 1. Rubrik Analisis Kasus Masalah Perilaku<br/>Anak<br/>- 2. Tiga Pertanyaan Reflektif"]
         N4_2 --> N4_3

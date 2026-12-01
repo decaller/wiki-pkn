@@ -14,13 +14,13 @@ flowchart TD
         A1["Pilar TB40: Shidq (الصِّدْق)<br/>Rumpun: Berperasaan<br/>Sub-rumpun: Suka apa adanya"] --> A2["Definisi Fitrah:<br/>jujur"]
     end
 
-    subgraph S2["2. Diagnosis Wasathiyah vs Penyimpangan"]
+    subgraph S2["2. Pengamatan perilaku seimbang dan penyimpangannya"]
         B1["Tafrith (Defisit/Lemah):<br/>Kadzib (الكَذِب) (dusta)<br/>Gejala: mengabarkan dan berperilaku sesuatu yang<br/>tidak sesuai dengan yang sebenarnya"]
         B2["Wasathiyah (Fitrah Ideal):<br/>Shidq (الصِّدْق)<br/>jujur"]
         B3["Ifrath (Eksis/Berlebihan):<br/>Ifsyaa’us sirr (إِفْشَاءُ السِّرّ)<br/>(membocorkan rahasia)<br/>Gejala: membocorkan rahasia orang yang memberikan<br/>kepercayaan kepadanya"]
     end
 
-    subgraph S3["3. Terapi & Penyeimbangan Karakter"]
+    subgraph S3["3. Pendampingan dan latihan karakter"]
         C1["Penguat Tafrith:<br/>Sifat tercela kadzib (الكَذِب) (dusta) yang<br/>ditimbulkan akibat meremehkan bakat shidq, dapat<br/>diperbaiki dengan menguatkan bakat shidq itu<br/>sendiri dan bakat lainnya, yaitu antara lain bakat<br/>‘iffah dan shamt."]
         C2["Penyeimbang Ifrath:<br/>sifat tercela ifsyaa’us sirr (إِفْشَاءُ السِّرّ)<br/>(membocorkan rahasia) yang ditimbulkan akibat<br/>berlebihan dalam bakat shidq, dapat diperbaiki<br/>dengan menguatkan bakat ‘izzah, waqaar dan<br/>syajaa’ah."]
     end

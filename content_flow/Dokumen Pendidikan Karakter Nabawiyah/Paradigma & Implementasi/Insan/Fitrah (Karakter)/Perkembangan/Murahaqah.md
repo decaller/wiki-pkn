@@ -10,18 +10,18 @@ title: 'Alur Materi: Murahaqah'
 ```mermaid
 flowchart TD
     subgraph S1["1. Hakikat & Karakteristik Fase"]
-        A1["Fase Murahaqah<br/>Rentang Usia: 10 – 14 Tahun (Fase Sahabat / Menjelang Baligh)"] --> A2["Kondisi Jiwa:<br/>Evolusi Syahwat Menuju Tanggung Jawab Mukallaf"]
+        A1["Fase Murahaqah<br/>Rentang Usia: 10 tahun hingga baligh (maks. 15 tahun)"] --> A2["Kondisi Jiwa:<br/>Evolusi Syahwat Menuju Tanggung Jawab Mukallaf"]
         A2 --> A3["Bahasa Pengasuhan Utama:<br/>Bahasa Tangan (Disiplin Tegas) & Sahabat Dialogis"]
     end
 
     subgraph S2["2. Metodologi Pendidikan Nabawiyah"]
-        B1["Fokus Tarbiyah:<br/>Pukulan Edukatif (jika tinggalkan shalat di usia 10), Rukun 3A Bakat"]
+        B1["Fokus Tarbiyah:<br/>Pukulan Edukatif (jika tinggalkan shalat di usia 10), sukA, bisA, bergunA"]
     end
 
-    subgraph S3["3. Diagnosis Wasathiyah vs Patologi"]
+    subgraph S3["3. Pengamatan perilaku anak"]
         C1["Tafrith (Abai/Kurang):<br/>Dianggap Anak Kecil Terus-Menerus<br/>Dampak: Hutang pengasuhan, infantilisme dewasa, gagap baligh"]
         C2["Wasathiyah (Manhaj Nabawi):<br/>Penerapan seimbang penuh hikmah & kasih sayang"]
-        C3["Ifrath (Keras/Ekses):<br/>Menghakimi Perubahan Biologis / Otoriter<br/>Dampak: Putus komunikasi dengan orang tua, penyimpangan pergaulan"]
+        C3["Ifrath (Keras/Ekses):<br/>Mencela perubahan fisik anak / Otoriter<br/>Dampak: Putus komunikasi dengan orang tua, penyimpangan pergaulan"]
     end
 
     subgraph S4["4. Indikator Kematangan & Buah Tarbiyah"]

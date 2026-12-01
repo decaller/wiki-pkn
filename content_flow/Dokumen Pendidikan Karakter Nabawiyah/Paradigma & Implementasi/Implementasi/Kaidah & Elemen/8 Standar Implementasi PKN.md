@@ -13,7 +13,7 @@ flowchart TD
         N1_1["1. Klausul 5: Standar Konteks Lembaga dan<br/>Pemangku Kepentingan<br/>- 5.1 Memahami Permasalahan Internal dan<br/>Eksternal<br/>- 5.2 Pemetaan Pemangku Kepentingan<br/>(Stakeholder Analysis)"]
         N1_2["2. Klausul 6: Standar Kepemimpinan dan Komitmen<br/>- 6.1 Komitmen Pimpinan Puncak<br/>- 6.2 Penetapan Kebijakan Mutu Karakter"]
         N1_1 --> N1_2
-        N1_3["3. Klausul 7: Standar Tujuan Lembaga<br/>- 7.1 Landasan Filosofis Tujuan Pendidikan<br/>(Lampiran C)<br/>- 7.2 Mewujudkan &quot;Sekolah Mempesona&quot;<br/>(Pondok Manusia)"]
+        N1_3["3. Klausul 7: Standar Tujuan Lembaga<br/>- 7.1 Landasan Filosofis Tujuan Pendidikan<br/>(Lampiran C)<br/>- 7.2 Mewujudkan &quot;Sekolah Mempesona&quot;<br/>(Sekolah/ma’had/pondok yang mempesona)"]
         N1_2 --> N1_3
     end
 
@@ -34,10 +34,10 @@ flowchart TD
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["🔗 Keterkaitan Dokumen Terkait<br/>- 4 Kaidah Implementasi: Rambu-rambu metodologis dasar dalam<br/>menjalankan tarbiyah nabawiyah.<br/>- 4 Elemen Implementasi: Empat pilar ekosistem pendidikan<br/>(Pendidik, Kurikulum, Lingkungan, Evaluasi)."]
-        N4_2["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam 8<br/>Standar Implementasi PKN"]
+        N4_1["🔗 Keterkaitan Dokumen Terkait<br/>- Prinsip Penerapan PKN: Rambu-rambu metodologis dasar dalam<br/>menjalankan tarbiyah nabawiyah.<br/>- Panduan Implementasi Standar PKN: Klausul tentang lembaga, pelaksanaan pendidikan dan peran wali."]
+        N4_2["Mengenali tafrith dan ifrath dalam 8<br/>Standar Implementasi PKN"]
         N4_1 --> N4_2
-        N4_3["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_3["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_2 --> N4_3
     end
 

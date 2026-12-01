@@ -25,15 +25,15 @@ flowchart TD
 
     subgraph S3["3. Metodologi & Penerapan"]
         N3_1["5. Anatomy of Trust (Tujuh Pilar Kepercayaan<br/>Batin Anak)<br/>- Boundaries (Batas yang Jelas): Menegakkan aturan yang<br/>konsisten; anak merasa aman tatkala tahu mana zona halal dan<br/>zona haram.<br/>- Reliability (Keandalan Sikap): Orang tua menepati janji;<br/>perkataan selaras dengan perbuatan nyata."]
-        N3_2["6. Visi Transformasi: Mewujudkan &quot;Sekolah<br/>Mempesona&quot; (Pondok Manusia)<br/>- Menghilangkan paradigma &quot;sekolah pabrik&quot; yang<br/>dingin dan mekanistik.<br/>- Membangun Sekolah Mempesona (Pondok Manusia), yaitu lembaga<br/>pendidikan yang menghargai fitrah kemanusiaan santri, ramah<br/>jiwa, kaya ruang eksplorasi alam, dan menjadi oase peradaban<br/>yang dirindukan generasi muda."]
+        N3_2["6. Visi Transformasi: Mewujudkan &quot;Sekolah<br/>Mempesona&quot; (Sekolah/ma’had/pondok yang mempesona)<br/>- Menghilangkan paradigma &quot;sekolah pabrik&quot; yang<br/>dingin dan mekanistik.<br/>- Membangun Sekolah Mempesona (Sekolah/ma’had/pondok yang mempesona), yaitu lembaga<br/>pendidikan yang menghargai fitrah kemanusiaan santri, ramah<br/>jiwa, kaya ruang eksplorasi alam, dan menjadi oase peradaban<br/>yang dirindukan generasi muda."]
         N3_1 --> N3_2
     end
 
     subgraph S4["4. Evaluasi & Output"]
         N4_1["Penerapan Benang Merah Pendidikan Berdasarkan<br/>Fase Usia<br/>- Thufulah (0–7 Th): Benang Tauhid dianyam lewat pengenalan<br/>asma Allah yang Maha Pengasih di alam raya.<br/>- Tamyiz (7–10 Th): Benang Adab ditegakkan melalui<br/>penghormatan kepada orang tua, guru, dan adab thalabul ilmi."]
-        N4_2["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Benang Merah Pendidikan"]
+        N4_2["Mengenali tafrith dan ifrath dalam<br/>Benang Merah Pendidikan"]
         N4_1 --> N4_2
-        N4_3["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_3["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_2 --> N4_3
     end
 

@@ -7,6 +7,8 @@ title: 'Alur Materi: Kurikulum Kemandirian Berbasis Maqashid Syari''ah'
 > [!info] Artikel Lengkap
 > Berkas materi lengkap: [[content/Paradigma - Implementasi PKN/Dokumen Pendidikan Karakter Nabawiyah/Paradigma & Implementasi/Pendidikan Ideal/Kurikulum Kemandirian Berbasis Maqashid Syariah|Kurikulum Kemandirian Berbasis Maqashid Syari'ah]]
 
+Penerapan kerangka ini dalam kurikulum PKN dikembangkan oleh Harridi Ilman Tovid.
+
 ```mermaid
 flowchart TD
     subgraph S1["1. Fondasi & Hakikat"]

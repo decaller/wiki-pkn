@@ -15,12 +15,12 @@ flowchart TD
 
     subgraph S2["2. Dinamika & Prinsip"]
         N2_1["Menjadikan Individu Muslih<br/>- Penjelasan<br/>- <br/>- Allah telah menanamkan kepada diri manusia keunikan"]
-        N2_2["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Tujuan Hidup Manusia"]
+        N2_2["Mengenali tafrith dan ifrath dalam<br/>Tujuan Hidup Manusia"]
         N2_1 --> N2_2
     end
 
     subgraph S3["3. Metodologi & Penerapan"]
-        N3_1["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N3_1["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
     end
 
     subgraph S4["4. Evaluasi & Output"]

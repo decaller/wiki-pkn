@@ -21,12 +21,12 @@ flowchart TD
 
     subgraph S3["3. Metodologi & Penerapan"]
         N3_1["4. Analisis Profil & Interpretasi Hasil<br/>- Menentukan Top 5 Bakat Unggul (Core Talents)<br/>- Menyikapi Bakat Skor Rendah (Lesser Talents)"]
-        N3_2["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Asesmen 40 Bakat Nabawiyah"]
+        N3_2["Mengenali tafrith dan ifrath dalam<br/>Asesmen 40 Bakat Nabawiyah"]
         N3_1 --> N3_2
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_1["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_2["Visualisasi Alur Pengisian dan Scoring Kuisioner<br/>TB-40"]
         N4_1 --> N4_2
     end

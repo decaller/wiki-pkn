@@ -20,11 +20,11 @@ flowchart TD
     end
 
     subgraph S3["3. Metodologi & Penerapan"]
-        N3_1["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Korpus Dokumen PKN"]
+        N3_1["Mengenali tafrith dan ifrath dalam<br/>Korpus Dokumen PKN"]
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_1["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_2["Instrumen Observasi Terapan & Lembar Evaluasi<br/>Diri (Self-Assessment)<br/>- 1. Rubrik Navigasi Pembelajaran Korpus PKN<br/>- 2. Tiga Pertanyaan Reflektif"]
         N4_1 --> N4_2
     end

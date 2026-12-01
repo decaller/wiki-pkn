@@ -14,13 +14,13 @@ flowchart TD
         A1["Pilar TB40: ‘adaalah (العَدَالَة)<br/>Rumpun: Bekerja Sama<br/>Sub-rumpun: Suka menggunakan hubungan yang ada"] --> A2["Definisi Fitrah:<br/>adil"]
     end
 
-    subgraph S2["2. Diagnosis Wasathiyah vs Penyimpangan"]
+    subgraph S2["2. Pengamatan perilaku seimbang dan penyimpangannya"]
         B1["Tafrith (Defisit/Lemah):<br/>Zhulm (الظُّلْم)(zhalim)<br/>Gejala: berbuat tidak adil atau berat sebelah dalam<br/>bersikap dan bertindak sehingga merugikan<br/>orang atau pihak lain"]
         B2["Wasathiyah (Fitrah Ideal):<br/>‘adaalah (العَدَالَة)<br/>adil"]
         B3["Ifrath (Eksis/Berlebihan):<br/>Jahl (الجَهْل) (kebodohan)<br/>Gejala: ketiadaan pengetahuan sehingga menganggap<br/>yang dilakukan adalah adil, tetapi sebenarnya<br/>yang dilakukannya bukanlah keadilan"]
     end
 
-    subgraph S3["3. Terapi & Penyeimbangan Karakter"]
+    subgraph S3["3. Pendampingan dan latihan karakter"]
         C1["Penguat Tafrith:<br/>Sifat tercela zhulm (الظُّلْم)(zhalim) yang<br/>ditimbulkan akibat meremehkan bakat ‘adaalah,<br/>dapat diperbaiki dengan menguatkan bakat ‘adaalah<br/>itu sendiri dan bakat lainnya, yaitu antara lain<br/>bakat itsaar, rahmah, shabr, hilm, anaah, dan<br/>amaanah"]
         C2["Penyeimbang Ifrath:<br/>sifat tercela jahl (الجَهْل) (kebodohan) yang<br/>ditimbulkan akibat berlebihan dalam bakat<br/>‘adaalah, dapat diperbaiki dengan menguatkan bakat<br/>syajaa’ah, munaafasah, dan ghairah."]
     end

@@ -18,10 +18,10 @@ flowchart TD
         B1["Fokus Tarbiyah:<br/>Pembiasaan Shalat (Perintah di usia 7), Adab & Tanggung Jawab Harian"]
     end
 
-    subgraph S3["3. Diagnosis Wasathiyah vs Patologi"]
+    subgraph S3["3. Pengamatan perilaku anak"]
         C1["Tafrith (Abai/Kurang):<br/>Membiarkan Tanpa Perintah & Pembiasaan<br/>Dampak: Malas beribadah, adab buruk, tidak disiplin"]
         C2["Wasathiyah (Manhaj Nabawi):<br/>Penerapan seimbang penuh hikmah & kasih sayang"]
-        C3["Ifrath (Keras/Ekses):<br/>Kekerasan Fisik Sebelum Usia 10 / Pemaksaan Kaku<br/>Dampak: Munafik, memberontak tersembunyi, trauma ibadah"]
+        C3["Ifrath (Keras/Ekses):<br/>Kekerasan Fisik Sebelum Usia 10 / Pemaksaan Kaku<br/>Dampak: Munafik, memberontak tersembunyi, enggan beribadah"]
     end
 
     subgraph S4["4. Indikator Kematangan & Buah Tarbiyah"]

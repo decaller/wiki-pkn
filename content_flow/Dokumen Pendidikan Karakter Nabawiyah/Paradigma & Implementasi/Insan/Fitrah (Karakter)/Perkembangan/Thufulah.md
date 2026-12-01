@@ -18,7 +18,7 @@ flowchart TD
         B1["Fokus Tarbiyah:<br/>Bermain Merdeka, Peniruan (Mirroring), Tanpa Beban Syariat"]
     end
 
-    subgraph S3["3. Diagnosis Wasathiyah vs Patologi"]
+    subgraph S3["3. Pengamatan perilaku anak"]
         C1["Tafrith (Abai/Kurang):<br/>Penelantaran Kasih Sayang / Kekerasan Dini<br/>Dampak: Jiwa rapuh, tangki cinta kosong, kecemasan tinggi"]
         C2["Wasathiyah (Manhaj Nabawi):<br/>Penerapan seimbang penuh hikmah & kasih sayang"]
         C3["Ifrath (Keras/Ekses):<br/>Manja Berlebih / Tanpa Batasan Adab<br/>Dampak: Tirani kecil, egosentrisme ekstrem tak terkendali"]

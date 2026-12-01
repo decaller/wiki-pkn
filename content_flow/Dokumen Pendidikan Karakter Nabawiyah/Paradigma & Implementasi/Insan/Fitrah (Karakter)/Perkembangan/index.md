@@ -20,12 +20,12 @@ flowchart TD
     end
 
     subgraph S3["3. Metodologi & Penerapan"]
-        N3_1["4. Mengatasi Kesenjangan Aqil-Baligh<br/>- Memisahkan tempat tidur anak laki-laki dan perempuan.<br/>- Melatih anak mengelola keuangan pribadinya."]
+        N3_1["4. Mengatasi Kesenjangan Akil Baligh<br/>- Memisahkan tempat tidur anak laki-laki dan perempuan.<br/>- Melatih anak mengelola keuangan pribadinya."]
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Nilai Tahapan Perkembangan Fitrah"]
-        N4_2["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_1["Mengenali tafrith dan ifrath dalam<br/>Nilai Tahapan Perkembangan Fitrah"]
+        N4_2["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_1 --> N4_2
     end
 

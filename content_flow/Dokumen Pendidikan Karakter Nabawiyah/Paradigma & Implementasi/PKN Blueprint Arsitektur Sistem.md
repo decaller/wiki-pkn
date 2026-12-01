@@ -33,9 +33,9 @@ flowchart TD
 
     subgraph S4["4. Evaluasi & Output"]
         N4_1["Legenda Jiwa"]
-        N4_2["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Cetak Biru Arsitektur PKN"]
+        N4_2["Mengenali tafrith dan ifrath dalam<br/>Cetak Biru Arsitektur PKN"]
         N4_1 --> N4_2
-        N4_3["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_3["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_2 --> N4_3
     end
 

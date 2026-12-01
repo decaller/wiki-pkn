@@ -3,7 +3,7 @@
     {
       "id": "Ekosistem",
       "type": "group",
-      "label": "4 Elemen Implementasi PKN",
+      "label": "Panduan Implementasi Standar PKN",
       "x": -221,
       "y": -50,
       "width": 442,
@@ -13,7 +13,7 @@
     {
       "id": "E1",
       "type": "text",
-      "text": "1: Elemen Iman (Ghayah/Tujuan)\nPenanaman Tauhidullah & Muraqabatullah",
+      "text": "Klausul 5–6 · Konteks lembaga dan kepemimpinan",
       "x": -191,
       "y": 0,
       "width": 382,
@@ -23,7 +23,7 @@
     {
       "id": "E2",
       "type": "text",
-      "text": "2: Elemen Adab (Tazkiyah/Penyucian)\nPembersihan Hati & Akhlakul Karimah",
+      "text": "Klausul 7–9 · Tujuan, perencanaan dan proses",
       "x": -177,
       "y": 178,
       "width": 355,
@@ -33,7 +33,7 @@
     {
       "id": "E3",
       "type": "text",
-      "text": "3: Elemen Belajar (Manhaj/Nalar)\nEksplorasi Alam & Fiqih Syariat",
+      "text": "Klausul 10–11 · Pendewasaan, evaluasi dan perbaikan",
       "x": -164,
       "y": 356,
       "width": 328,
@@ -43,7 +43,7 @@
     {
       "id": "E4",
       "type": "text",
-      "text": "4: Elemen Bakat (Khafiyah/Amal Shalih)\nAktualisasi 40 Potensi Peradaban",
+      "text": "Klausul 12–13 · Pendidik dan orang tua atau wali santri",
       "x": -191,
       "y": 534,
       "width": 382,

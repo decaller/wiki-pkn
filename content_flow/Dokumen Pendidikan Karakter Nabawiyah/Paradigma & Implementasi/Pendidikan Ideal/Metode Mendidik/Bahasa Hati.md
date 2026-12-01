@@ -10,7 +10,7 @@ title: 'Alur Materi: Bahasa Hati'
 ```mermaid
 flowchart TD
     subgraph S1["1. Hakikat & Pilar Bahasa Hati"]
-        A1["Bahasa Hati<br/>(Tarbiyah Bil-Qalb)"] --> A2["Hakikat:<br/>Bahasa Kasih Sayang, Sentuhan Batin,<br/>& Keteladanan Autentik Orang Tua"]
+        A1["Bahasa Hati<br/>(Tarbiyah Bil-Kalbu)"] --> A2["Hakikat:<br/>Bahasa Kasih Sayang, Sentuhan Batin,<br/>& Keteladanan Autentik Orang Tua"]
         A2 --> A3["Tiga Pilar Fondasi:<br/>- Mahabbah (Cinta Tulus)<br/>- Qudwah (Keteladanan Nyata)<br/>- Doa Rabithah yang Tak Putus"]
     end
 
@@ -19,7 +19,7 @@ flowchart TD
         B1 --> B2["Modalitas Evaluasi Santri (SKIS):<br/>Observasi Emosi, Tangki Cinta, & Kenyamanan Batin"]
     end
 
-    subgraph S3["3. Diagnosis Penyimpangan: Tafrith vs Ifrath"]
+    subgraph S3["3. Mengenali tafrith dan ifrath"]
         C1["Tafrith (Hati Beku):<br/>Dingin emosional, menolak sentuhan fisik,<br/>anak lapar kasih sayang"]
         C2["Wasathiyah (Kasih Nabawi):<br/>Tegas bernurani, hangat beradab"]
         C3["Ifrath (Over-Protective):<br/>Kasih sayang memanjakan, tak tega mendisiplinkan,<br/>membuat anak rapuh"]

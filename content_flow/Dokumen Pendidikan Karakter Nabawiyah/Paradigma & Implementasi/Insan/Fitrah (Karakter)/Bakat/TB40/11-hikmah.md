@@ -14,13 +14,13 @@ flowchart TD
         A1["Pilar TB40: Hikmah (الحِكْمَة)<br/>Rumpun: Berpikir<br/>Sub-rumpun: Suka berpikir analitis"] --> A2["Definisi Fitrah:<br/>ahli hikmah"]
     end
 
-    subgraph S2["2. Diagnosis Wasathiyah vs Penyimpangan"]
+    subgraph S2["2. Pengamatan perilaku seimbang dan penyimpangannya"]
         B1["Tafrith (Defisit/Lemah):<br/>Jahl/الجَل (kebodohan)<br/>Gejala: meyakini sesuatu yang tidak sesuai dengan<br/>keadaan sebenarnya, atau tidak mengetahui<br/>sesuatu yang sebenarnya"]
         B2["Wasathiyah (Fitrah Ideal):<br/>Hikmah (الحِكْمَة)<br/>ahli hikmah"]
         B3["Ifrath (Eksis/Berlebihan):<br/>Kadzib (الكَذِب) (dusta)<br/>Gejala: mengabarkan tentang sesuatu peristiwa yang<br/>tidak sesuai dengan keadaan sebenarnya, hanya<br/>didasari prasangka saja"]
     end
 
-    subgraph S3["3. Terapi & Penyeimbangan Karakter"]
+    subgraph S3["3. Pendampingan dan latihan karakter"]
         C1["Penguat Tafrith:<br/>Sifat tercela jahl/الجَل )kebodohan( yang<br/>ditimbulkan akibat meremehkan bakat hikmah, dapat<br/>diperbaiki dengan menguatkan bakat hikmah itu<br/>sendiri dan bakat lainnya, yaitu antara lain bakat<br/>dzakaa’, nubl, husnuzhan, dan firaasah."]
         C2["Penyeimbang Ifrath:<br/>sifat tercela kadzib (الكَذِب) (dusta) yang<br/>ditimbulkan akibat berlebihan dalam bakat hikmah,<br/>dapat diperbaiki dengan menguatkan bakat shidq dan<br/>‘iffah."]
     end

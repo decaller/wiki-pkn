@@ -3,7 +3,7 @@
     {
       "id": "Fondasi",
       "type": "group",
-      "label": "4 KAIDAH EMAS PKN",
+      "label": "Prinsip Penerapan PKN",
       "x": -675,
       "y": -50,
       "width": 1350,
@@ -13,7 +13,7 @@
     {
       "id": "Pilar",
       "type": "group",
-      "label": "4 ELEMEN STRUKTURAL PKN",
+      "label": "Panduan Implementasi Standar PKN",
       "x": -791,
       "y": 120,
       "width": 1582,
@@ -23,7 +23,7 @@
     {
       "id": "K1",
       "type": "text",
-      "text": "1: Satu Anak Satu Kurikulum",
+      "text": "Mulai dari diri sendiri",
       "x": -645,
       "y": 0,
       "width": 283,
@@ -33,7 +33,7 @@
     {
       "id": "K2",
       "type": "text",
-      "text": "2: Tadarruj (Bertahap Alami)",
+      "text": "Hindari mudarat. Jika tak terhindarkan, pilih yang terkecil.",
       "x": -292,
       "y": 0,
       "width": 292,
@@ -43,7 +43,7 @@
     {
       "id": "K3",
       "type": "text",
-      "text": "3: Teladan Sebelum Arahan",
+      "text": "Mulai dari yang mudah dijalankan",
       "x": 70,
       "y": 0,
       "width": 265,
@@ -53,7 +53,7 @@
     {
       "id": "K4",
       "type": "text",
-      "text": "4: Asah Bakat Dominan",
+      "text": "Sesuaikan ekspektasi dengan kesiapan lembaga",
       "x": 405,
       "y": 0,
       "width": 240,
@@ -63,7 +63,7 @@
     {
       "id": "E1",
       "type": "text",
-      "text": "Elemen 1: Manusia Beriman (Insan)",
+      "text": "Klausul 5–6 · Konteks lembaga dan kepemimpinan",
       "x": -761,
       "y": 170,
       "width": 337,
@@ -73,7 +73,7 @@
     {
       "id": "E2",
       "type": "text",
-      "text": "Elemen 2: Adab & Akhlak Nabawiyah",
+      "text": "Klausul 7–9 · Tujuan, perencanaan dan proses",
       "x": -354,
       "y": 170,
       "width": 337,
@@ -83,7 +83,7 @@
     {
       "id": "E3",
       "type": "text",
-      "text": "Elemen 3: Ilmu & Wawasan Luas",
+      "text": "Klausul 10–11 · Pendewasaan, evaluasi dan perbaikan",
       "x": 53,
       "y": 170,
       "width": 301,
@@ -93,7 +93,7 @@
     {
       "id": "E4",
       "type": "text",
-      "text": "Elemen 4: Amal Shalih & Peradaban",
+      "text": "Klausul 12–13 · Pendidik dan orang tua atau wali santri",
       "x": 424,
       "y": 170,
       "width": 337,
@@ -103,7 +103,7 @@
     {
       "id": "Buah",
       "type": "text",
-      "text": "GENERASI KHALIFAH RABBANIYAH",
+      "text": "Tujuan pendidikan di lembaga",
       "x": -146,
       "y": 340,
       "width": 292,

@@ -23,7 +23,7 @@
     {
       "id": "NODE_AL_MUDARRIS",
       "type": "text",
-      "text": "### 👤 Tingkat 3: AL-MUDARRIS (المدرس)\n**\"Al-Mudarris ahammu minath tharīqah\" — Guru Jauh Lebih Penting daripada Metode**\n- **Keteladanan Hidup (Qudwah Hasanah):** Guru adalah kurikulum yang berjalan; adab dan wibawa guru mendahului ilmunya.\n- **Ciri Guru Manusia #2:** Guru yang telah selesai dengan dirinya sendiri; mengamalkan sebelum mengajarkan.\n- **Wibawa Nubuwah:** Hubungan rasa aman dan keterikatan emosional (*koneksi sebelum koreksi*).\n- **Dalil:** HR. At-Tirmidzi 2685 (Kemuliaan Guru Kebaikan), HR. Muslim 537 (Kelembutan Rasulullah ﷺ).",
+      "text": "### 👤 Tingkat 3: AL-MUDARRIS (المدرس)\n**\"Al-Mudarris ahammu minath tharīqah\" — Guru Jauh Lebih Penting daripada Metode**\n- **Keteladanan Hidup (Qudwah Hasanah):** Guru adalah kurikulum yang berjalan; adab dan wibawa guru mendahului ilmunya.\n- **Ciri Guru Manusia #2:** Guru yang telah selesai dengan dirinya sendiri; mengamalkan sebelum mengajarkan.\n- **Wibawa Nubuwah:** Hubungan rasa aman dan keterikatan emosional (*Bahasa Hati*).\n- **Dalil:** HR. At-Tirmidzi 2685 (Kemuliaan Guru Kebaikan), HR. Muslim 537 (Kelembutan Rasulullah ﷺ).",
       "x": 100,
       "y": 250,
       "width": 800,
@@ -33,7 +33,7 @@
     {
       "id": "NODE_ATH_THARIQAH",
       "type": "text",
-      "text": "### 🧭 Tingkat 2: ATH-THARIQAH (الطريقة)\n**\"Ath-Tharīqatu ahammu minal māddah\" — Metode Jauh Lebih Penting daripada Materi**\n- **Seni Menyampaikan Sesuai Fitrah:** Pembelajaran alamiah, interaktif, bertahap (*Prinsip Tadarruj*).\n- **Ciri Guru Manusia #3:** Menyajikan metode selaras fase usia dan kondisi jiwa:\n  * 0–7 th: Bahasa Hati (Tangki Cinta, Nol Sanksi)\n  * 7–10 th: Bahasa Lisan (Kalam & Dialog Kausalitas)\n  * 10–14 th: Bahasa Tangan (Ta'dib Terukur Berbatas Syariat)\n- **Pedagogi Nabawi:** Membangkitkan rasa kagum dan cinta belajar sebelum kaidah formal.",
+      "text": "### 🧭 Tingkat 2: ATH-THARIQAH (الطريقة)\n**\"Ath-Tharīqatu ahammu minal māddah\" — Metode Jauh Lebih Penting daripada Materi**\n- **Seni Menyampaikan Sesuai Fitrah:** Pembelajaran alamiah, interaktif, bertahap (*pendidikan sesuai fase*).\n- **Ciri Guru Manusia #3:** Menyajikan metode selaras fase usia dan kondisi jiwa:\n  * 0–7 th: Bahasa Hati (Tangki Cinta, Nol Sanksi)\n  * 7–10 th: Bahasa Lisan (Kalam & Dialog Kausalitas)\n  * 10 tahun hingga baligh (maks. 15 tahun): Bahasa Tangan (Pendidikan Adab Terukur Berbatas Syariat)\n- **Pedagogi Nabawi:** Membangkitkan rasa kagum dan cinta belajar sebelum kaidah formal.",
       "x": 100,
       "y": 500,
       "width": 800,
@@ -53,7 +53,7 @@
     {
       "id": "NODE_CORE_AXIOM",
       "type": "text",
-      "text": "### 🎯 AKSIOMA HIERARKI DAMPAK PENDIDIKAN (ZARKASYI - PKN)\n> *\"Materi tanpa metode membingungkan. Metode tanpa keteladanan guru melelahkan. Guru tanpa jiwa yang ikhlas mematikan fitrah.\"*\n\nPendidikan modern sering membalik piramida: memuja kurikulum teknis seraya melupakan jiwa guru. Manhaj PKN menegakkan kembali hierarki fitrah: **Jiwa Guru yang Rabbani adalah poros pembangun peradaban**.",
+      "text": "### 🎯 AKSIOMA HIERARKI DAMPAK PENDIDIKAN (ZARKASYI - PKN)\n> *\"Materi tanpa metode membingungkan. Metode tanpa keteladanan guru melelahkan. Guru tanpa jiwa yang ikhlas mematikan fitrah.\"*\n\nPendidikan modern sering membalik piramida: memuja kurikulum teknis seraya melupakan jiwa guru. Metode PKN menegakkan kembali hierarki fitrah: **Jiwa Guru yang Rabbani adalah poros pembangun peradaban**.",
       "x": 50,
       "y": 990,
       "width": 900,

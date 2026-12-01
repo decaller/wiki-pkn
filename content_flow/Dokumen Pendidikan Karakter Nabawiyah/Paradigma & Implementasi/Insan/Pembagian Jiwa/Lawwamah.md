@@ -18,7 +18,7 @@ flowchart TD
         B1["Hak Anak: 'Dipahamkan'<br/>(Edukasi Logika & Sebab-Akibat)"] --> B2["Metodologi PKN:<br/>- Eksperimen & Uji Coba (Tajribah)<br/>- Dialog Kritis tanpa Menghakimi<br/>- Pendekatan: Bahasa Lisan"]
     end
 
-    subgraph S3["3. Diagnosis Penyimpangan & Terapi"]
+    subgraph S3["3. Pengamatan dan pendampingan"]
         C1["Tafrith (Akal Tumpul):<br/>Taqlid buta, malas berpikir, nir-adab"]
         C2["Wasathiyah (Akal Sehat):<br/>Fathonah, kritis beradab, introspektif"]
         C3["Ifrath (Rasionalisme Liar):<br/>Mendebat syariat, skeptis, sombong intelektual"]

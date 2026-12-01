@@ -20,11 +20,11 @@ flowchart TD
     end
 
     subgraph S3["3. Metodologi & Penerapan"]
-        N3_1["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Peran Ayah dan Bunda"]
+        N3_1["Mengenali tafrith dan ifrath dalam<br/>Peran Ayah dan Bunda"]
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_1["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_2["Instrumen Observasi Terapan & Lembar Evaluasi<br/>Diri (Self-Assessment)<br/>- 1. Rubrik Pembagian Peran Pengasuhan Ayah<br/>dan Bunda<br/>- 2. Tiga Pertanyaan Reflektif Malam Hari"]
         N4_1 --> N4_2
     end

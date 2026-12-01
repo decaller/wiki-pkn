@@ -10,7 +10,7 @@ title: 'Alur Materi: Tazkiyatun Nafs'
 ```mermaid
 flowchart TD
     subgraph S1["1. Fondasi & Hakikat"]
-        N1_1["1. Dua Fase Tazkiyatun Nafs: Takhalli dan<br/>Tahalli<br/>- A. Fase Takhalli (Detoksifikasi Racun Hati)<br/>- B. Fase Tahalli (Penghiasan dengan Akhlak<br/>Mulia)"]
+        N1_1["1. Dua Fase Tazkiyatun Nafs: Pembersihan dan penghiasan hati<br/>- A. Membersihkan hati<br/>- B. Menghiasi diri dengan akhlak mulia"]
     end
 
     subgraph S2["2. Dinamika & Prinsip"]
@@ -21,12 +21,12 @@ flowchart TD
 
     subgraph S3["3. Metodologi & Penerapan"]
         N3_1["4. Panduan Aplikatif Praktik Tazkiyah bagi Orang<br/>Tua<br/>- Jadikan Istighfar sebagai Pembuka Hari: Basahi lisan dengan<br/>istighfar minimal 100 kali sehari. Sadari bahwa<br/>ketidaktaatan anak mungkin adalah buah dari dosa-dosa kita<br/>yang belum kita taubati.<br/>- Puasa Lisan dari Mengeluh dan Mencela: Latih diri untuk<br/>tidak pernah mengeluarkan kata-kata makian, sindiran sarkas,<br/>atau sumpah serapah kepada anak, meskipun dalam kondisi<br/>sangat lelah."]
-        N3_2["Diagnosis Penyimpangan: Tafrith vs Ifrath dalam<br/>Tazkiyatun Nafs"]
+        N3_2["Mengenali tafrith dan ifrath dalam<br/>Tazkiyatun Nafs"]
         N3_1 --> N3_2
     end
 
     subgraph S4["4. Evaluasi & Output"]
-        N4_1["Studi Kasus Nyata & Solusi Kuratif Tadarruj<br/>- Skenario Permasalahan<br/>- Tahapan Solusi Kuratif Langkah-demi-Langkah<br/>(Manhaj Tadarruj)"]
+        N4_1["Studi Kasus Nyata & Pendampingan menurut Fase<br/>- Skenario Permasalahan<br/>- Langkah pendampingan<br/>(sesuai fase perkembangan)"]
         N4_2["Penerapan Tazkiyatun Nafs Berdasarkan Fase Usia<br/>Nabawiyah<br/>- Fase Thufulah (0–7 Tahun — Kesucian Alami Fitrah):<br/>- Fokus tazkiyah berada 100% pada orang tua (menjaga makanan<br/>halal, keheningan rumah dari maksiat suara/gambar). Jiwa<br/>anak belum ternoda dosa; ia menyerap energi ketenangan orang<br/>tua secara langsung."]
         N4_1 --> N4_2
     end

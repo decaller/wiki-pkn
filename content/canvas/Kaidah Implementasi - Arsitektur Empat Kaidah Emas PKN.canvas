@@ -3,7 +3,7 @@
     {
       "id": "K",
       "type": "text",
-      "text": "4 Kaidah Emas Implementasi PKN",
+      "text": "Prinsip Penerapan PKN",
       "x": -155,
       "y": 0,
       "width": 310,
@@ -13,7 +13,7 @@
     {
       "id": "K1",
       "type": "text",
-      "text": "Kaidah 1: Pentahapan Alami (At-Tadarruj)",
+      "text": "Mulai dari diri sendiri",
       "x": -935,
       "y": 170,
       "width": 400,
@@ -23,7 +23,7 @@
     {
       "id": "K2",
       "type": "text",
-      "text": "Kaidah 2: Koneksi Sebelum Koreksi (Al-Washlu qablal Qath')",
+      "text": "Hindari mudarat. Jika tak terhindarkan, pilih yang terkecil.",
       "x": -465,
       "y": 170,
       "width": 420,
@@ -33,7 +33,7 @@
     {
       "id": "K3",
       "type": "text",
-      "text": "Kaidah 3: Keteladanan Sebelum Tuntutan (Al-Qudwah qablad Da'wah)",
+      "text": "Mulai dari yang mudah dijalankan",
       "x": 25,
       "y": 170,
       "width": 420,
@@ -43,7 +43,7 @@
     {
       "id": "K4",
       "type": "text",
-      "text": "Kaidah 4: Fokus Kekuatan Bakat (Ta'zizul Quwwah)",
+      "text": "Sesuaikan ekspektasi dengan kesiapan lembaga",
       "x": 515,
       "y": 170,
       "width": 420,
