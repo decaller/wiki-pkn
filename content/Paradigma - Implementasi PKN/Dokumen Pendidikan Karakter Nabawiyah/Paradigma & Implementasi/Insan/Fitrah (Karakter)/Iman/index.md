@@ -164,10 +164,6 @@ Rasulullah ﷺ senantiasa menggunakan momentum keseharian yang rileks untuk mena
 > * **Dampak Terhadap Jiwa:** Lahirnya penyakit hati (hasad, riya', ujub, putus asa), kehampaan makna hidup, dan kerapuhan mental saat menghadapi ujian takdir.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ senantiasa berdoa: *"Ya Allah, karuniakanlah ketakwaan pada jiwaku dan sucikanlah ia, Engkaulah sebaik-baik yang mensucikannya"* (HR. Muslim).
 
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Duduklah bersama anak di waktu fajar atau senja, tataplah pergantian warna langit bersama-sama, dan ajak bertafakkur: *"Siapakah yang menggerakkan matahari dan melukis awan seindah ini setiap hari tanpa lelah?"*
-> * **Tujuan:** Menghidupkan kesadaran tauhid rububiyah dan menyejukkan kalbu anak dengan keagungan Allah SWT.
-
 ---
 
 > [!quote] Naskah Sumber Asli & Khazanah Artikel Terkait
@@ -191,6 +187,9 @@ Rasulullah ﷺ senantiasa menggunakan momentum keseharian yang rileks untuk mena
 ## Instrumen Observasi & Evaluasi Diri
 
 ### A. Rubrik Observasi 3-Level (Non-Angka)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Perilaku Fitrah | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Menunjukkan kesadaran batin tanpa paksaan lahiriah | [ ] | [ ] | [ ] |
@@ -203,7 +202,7 @@ Rasulullah ﷺ senantiasa menggunakan momentum keseharian yang rileks untuk mena
 3. *Adakah perkataan saya yang melukai harga diri anak dan membutuhkan taubat serta permohonan maaf?*
 
 ### C. Aksi Cepat (*Quick Win*) Hari Ini
-* **Lakukan Sekarang:** Peluk anak dengan tulus, tatap matanya dengan Bahasa Hati, dan doakan keberkahan fitrahnya sebelum ia terlelap malam ini.
+* Ajak anak mengamati perubahan warna langit saat senja. Dengarkan apa yang ia perhatikan, lalu ajak ia bersyukur kepada Allah.
 
 
 ---

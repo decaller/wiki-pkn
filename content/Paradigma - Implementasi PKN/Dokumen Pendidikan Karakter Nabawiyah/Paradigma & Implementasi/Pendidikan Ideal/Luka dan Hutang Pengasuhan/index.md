@@ -249,10 +249,6 @@ Banyak orang tua baru menyadari adanya hutang pengasuhan ketika anak sudah terla
 > * **Dampak Terhadap Jiwa:** Memadamkan gairah fitrah, menimbulkan kebencian tersembunyi, dan melahirkan generasi hipokrit yang hanya patuh saat diawasi.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ menegaskan: *"Sesungguhnya kelembutan tidaklah berada pada sesuatu melainkan ia akan menghiasinya, dan tidaklah kelembutan dicabut dari sesuatu melainkan ia akan memperburuknya"* (HR. Muslim).
 
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Tahan diri Anda dari memberikan teguran atau nasihat apapun selama 24 jam ke depan; gantikan seluruh interaksi dengan senyuman, pelukan hangat, dan pelayanan tulus.
-> * **Tujuan:** Merestorasi saluran penerimaan batin anak sehingga nasihat berikutnya akan masuk laksana air sejuk di tanah yang subur.
-
 ---
 
 > [!quote] Dokumen & Slide Presentasi Rujukan Resmi PKN
@@ -275,6 +271,9 @@ Banyak orang tua baru menyadari adanya hutang pengasuhan ketika anak sudah terla
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Audit Hutang Pengasuhan (*Emotional Debt*)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Bentuk Hutang Pengasuhan Terabaikan | Lunas Terbayar | Terhutang Sebagian | Menumpuk Berat |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Hutang Dekapan & Sentuhan Fisik Hangat di Usia Dini | [ ] | [ ] | [ ] |
@@ -288,7 +287,7 @@ Banyak orang tua baru menyadari adanya hutang pengasuhan ketika anak sudah terla
 3. Sebelum ajal menjemput, hutang pengasuhan mana yang paling mendesak untuk saya bayar kepada anak?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Lunasi satu janji kecil kepada anak yang pernah tertunda pekan ini tanpa mencari alasan lagi.
+* Tepati satu janji kecil kepada anak yang tertunda pekan ini. Dengarkan jika anak ingin menceritakan perasaannya saat menunggu janji itu.
 
 ---
 

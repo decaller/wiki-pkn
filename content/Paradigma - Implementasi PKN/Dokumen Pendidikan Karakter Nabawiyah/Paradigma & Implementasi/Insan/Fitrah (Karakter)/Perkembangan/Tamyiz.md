@@ -224,10 +224,6 @@ Slide kurikulum resmi *Mendidik Sesuai Fase Perkembangan Anak (Slide 128–129)*
 > * **Dampak Terhadap Jiwa:** Melahirkan luka batin menahun, memicu kepalsuan karakter, dan merusak rasa percaya anak kepada orang tua.
 > * **Pencegahan Nabawiyah:** Berpegang teguh pada manhaj kenabian: mengutamakan cinta kasih, ketegasan tanpa kezaliman, dan doa istiqamah di sepertiga malam.
 
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Luangkan waktu khusus 15 menit hari ini untuk berdialog intim dari hati ke hati bersama anak tanpa menyentuh gawai sama sekali.
-> * **Tujuan:** Menjaga kebersihan saluran batin (*wasilah qalbiyah*) agar nilai-nilai mulia Fase Tamyiz (7–10 Tahun) dapat terserap dengan indah.
-
 ---
 
 > [!quote] Dokumen & Slide Presentasi Rujukan Resmi PKN
@@ -288,6 +284,9 @@ Slide kurikulum resmi *Mendidik Sesuai Fase Perkembangan Anak (Slide 128–129)*
 ## Instrumen Observasi & Evaluasi Diri
 
 ### A. Rubrik Observasi 3-Level (Non-Angka)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Perilaku Fitrah | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Menunjukkan kesadaran batin tanpa paksaan lahiriah | [ ] | [ ] | [ ] |
@@ -300,7 +299,7 @@ Slide kurikulum resmi *Mendidik Sesuai Fase Perkembangan Anak (Slide 128–129)*
 3. *Adakah perkataan saya yang melukai harga diri anak dan membutuhkan taubat serta permohonan maaf?*
 
 ### C. Aksi Cepat (*Quick Win*) Hari Ini
-* **Lakukan Sekarang:** Peluk anak dengan tulus, tatap matanya dengan Bahasa Hati, dan doakan keberkahan fitrahnya sebelum ia terlelap malam ini.
+* Ajak anak memilih satu adab harian untuk dilatih. Saat berbincang tanpa gawai, dengarkan alasan ia memilihnya dan praktikkan bersama.
 
 
 ---

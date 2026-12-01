@@ -138,6 +138,8 @@ Keluarga dan sekolah Islam harus mendesain kurikulum Syabab berbasis **Tiga Kesi
 
 ![[canvas/Syabab - Tiga Pilar Kemandirian Pemuda Mukallaf PKN.canvas]]
 
+![[canvas/Syabab - Tiga Pilar Kesiapan Mukallaf Mandiri.canvas]]
+
 1. **Kesiapan Ruhiyah (Ibadah Tanpa Paksaan):**
    * Shalat malam (*qiyamullail*), tilawah harian, shaum sunnah, dan menundukkan pandangan (*ghaddhul bashar*) menjadi kebutuhan batinnya sendiri.
 2. **Kesiapan Finansial (*Economic Self-Reliance*):**
@@ -147,14 +149,7 @@ Keluarga dan sekolah Islam harus mendesain kurikulum Syabab berbasis **Tiga Kesi
 
 ---
 
-## 5. Tautan Konseptual Terkait
-* [[Perkembangan]] — Rangkaian Lengkap Pentahapan Usia Nabawiyah.
-* [[Murahaqah]] — Fase Transisi Menjelang Baligh.
-* [[Bakat]] — Aktualisasi 40 Karakter Menjadi Karya Peradaban.
-* [[Tujuan Hidup Manusia]] — Menjadi Khalifah fil Ardh yang Bertauhid.
----
-
-## 4. Standar Pendewasaan Kelembagaan (Klausul 10 Standar PKN 11/2024)
+## 5. Standar Pendewasaan Kelembagaan (Klausul 10 Standar PKN 11/2024)
 
 Dokumen resmi *Panduan Implementasi Standar PKN* menetapkan prosedur penjaminan mutu pendewasaan bagi santri yang telah menginjak usia baligh. Tujuan utamanya adalah memastikan santri tidak sekadar bertambah umur biologisnya, melainkan matang status mukallafnya (*Baligh sekaligus 'Aqil*):
 
@@ -193,21 +188,6 @@ Santri tidak hanya belajar teori di dalam kelas ma'had, melainkan diterjunkan ma
 
 ---
 
-## 5. Tiga Pilar Kesiapan Mukallaf Mandiri
-
-Keluarga dan sekolah Islam harus mendesain kurikulum Syabab berbasis **Tiga Kesiapan Mukallaf**:
-
-![[canvas/Syabab - Tiga Pilar Kesiapan Mukallaf Mandiri.canvas]]
-
-1. **Kesiapan Ruhiyah (Ibadah Tanpa Paksaan):**
-   - Shalat malam (*qiyamullail*), tilawah harian, shaum sunnah, dan menundukkan pandangan (*ghaddhul bashar*) menjadi kebutuhan batinnya sendiri.
-2. **Kesiapan Finansial (*Economic Self-Reliance*):**
-   - Pemuda syabab dilatih magang bisnis, bertani, menjadi teknisi, atau membangun usaha rintisan. Rasulullah ﷺ bersabda: *"Sebaik-baik makanan yang dimakan seseorang adalah hasil kerja tangannya sendiri."* (HR. Bukhari No. 2072).
-3. **Kesiapan Membangun Rumah Tangga (*Ba'ah Syar'iyyah*):**
-   - Mampu memimpin, memiliki kematangan emosi, memahami fiqih munakahat, dan siap menjadi pelindung bagi keluarganya.
-
----
-
 ## 6. Kritik Krisis Remaja Modern: Bahaya Sindrom Infantilisme
 
 Dalam kajian *Pendidikan Lestari*, Prof. Dr. Iman Harymawan mengkritik sistem persekolahan sekuler modern yang kerap memperpanjang masa kanak-kanak secara semu (*prolonged childhood* atau **sindrom infantilisme**):
@@ -221,6 +201,7 @@ Dalam kajian *Pendidikan Lestari*, Prof. Dr. Iman Harymawan mengkritik sistem pe
 
 * [[Perkembangan]] — Rangkaian Lengkap Pentahapan Usia Nabawiyah.
 * [[Murahaqah]] — Fase Transisi Menjelang Baligh.
+* [[Bakat]] — Aktualisasi 40 Karakter Menjadi Karya Peradaban.
 * [[8 Standar Implementasi PKN]] — Standar Manajemen Penjaminan Mutu Lembaga dan Klausul 10 Pendewasaan.
 * [[Panduan Asesmen dan Observasi TB40]] — Pemetaan Bakat untuk Penjurusan Studi dan Pilihan Karir Santri.
 * [[Panduan RPP dan Observasi Lapangan]] — Instrumen Perencanaan Proyek dan Observasi Pertumbuhan Karakter.
@@ -251,10 +232,6 @@ Dalam kajian *Pendidikan Lestari*, Prof. Dr. Iman Harymawan mengkritik sistem pe
 > * **Bentuk Kesalahan:** Mengabaikan pembiasaan bertahap atau memaksakan kepatuhan semu dengan ancaman kekerasan.
 > * **Dampak Terhadap Jiwa:** Melahirkan luka batin menahun, memicu kepalsuan karakter, dan merusak rasa percaya anak kepada orang tua.
 > * **Pencegahan Nabawiyah:** Berpegang teguh pada manhaj kenabian: mengutamakan cinta kasih, ketegasan tanpa kezaliman, dan doa istiqamah di sepertiga malam.
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Luangkan waktu khusus 15 menit hari ini untuk berdialog intim dari hati ke hati bersama anak tanpa menyentuh gawai sama sekali.
-> * **Tujuan:** Menjaga kebersihan saluran batin (*wasilah qalbiyah*) agar nilai-nilai mulia Fase Syabab (pasca-baligh) dapat terserap dengan indah.
 
 ---
 
@@ -358,6 +335,9 @@ Dalam kajian *Pendidikan Lestari*, Prof. Dr. Iman Harymawan mengkritik sistem pe
 ## Instrumen Observasi & Evaluasi Diri
 
 ### A. Rubrik Observasi 3-Level (Non-Angka)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Perilaku Fitrah | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Menunjukkan kesadaran batin tanpa paksaan lahiriah | [ ] | [ ] | [ ] |
@@ -370,7 +350,7 @@ Dalam kajian *Pendidikan Lestari*, Prof. Dr. Iman Harymawan mengkritik sistem pe
 3. *Adakah perkataan saya yang melukai harga diri anak dan membutuhkan taubat serta permohonan maaf?*
 
 ### C. Aksi Cepat (*Quick Win*) Hari Ini
-* **Lakukan Sekarang:** Peluk anak dengan tulus, tatap matanya dengan Bahasa Hati, dan doakan keberkahan fitrahnya sebelum ia terlelap malam ini.
+* Luangkan 15 menit tanpa gawai untuk mendengar rencana belajar atau kerja anak. Tanyakan tanggung jawab apa yang siap ia ambil dan bantuan apa yang ia perlukan.
 
 
 ---

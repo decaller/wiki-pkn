@@ -209,10 +209,6 @@ Berdasarkan instrumen baku **Lembar Observasi Pertumbuhan Karakter Santri (Akade
 > * **Dampak Terhadap Jiwa:** Merusak fitrah keimanan pada takdir (*qadar*), mematikan insting eksplorasi nalar (*Al-Fu'ad*), serta memicu mentalitas penipu (*cheating syndrome*) demi sekadar menghindari murka orang tua.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ tidak pernah sekalipun mencela Anas bin Malik RA selama 10 tahun berkhidmah atas pekerjaan yang belum sempurna dikerjakan. Fokuslah pada proses kesungguhan ikhtiar, bukan angka mutlak di atas kertas.
 
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Ganti pertanyaan klise saat anak pulang: *"Dapat nilai berapa tadi?"* dengan pertanyaan fitrah: *"Apa hal baru paling menakjubkan yang kamu pelajari hari ini, Nak?"*
-> * **Tujuan:** Menyalakan pelita gairah cinta ilmu (*Syaghaf bil 'Ilm*) dan menanamkan bahwa belajar adalah petualangan seumur hidup.
-
 ---
 
 > [!quote] Dokumen & Slide Presentasi Rujukan Resmi PKN
@@ -315,6 +311,9 @@ Berdasarkan instrumen baku **Lembar Observasi Pertumbuhan Karakter Santri (Akade
 ## Instrumen Observasi & Evaluasi Diri
 
 ### A. Rubrik Observasi 3-Level (Non-Angka)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Perilaku Fitrah | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Menunjukkan kesadaran batin tanpa paksaan lahiriah | [ ] | [ ] | [ ] |
@@ -327,7 +326,7 @@ Berdasarkan instrumen baku **Lembar Observasi Pertumbuhan Karakter Santri (Akade
 3. *Adakah perkataan saya yang melukai harga diri anak dan membutuhkan taubat serta permohonan maaf?*
 
 ### C. Aksi Cepat (*Quick Win*) Hari Ini
-* **Lakukan Sekarang:** Peluk anak dengan tulus, tatap matanya dengan Bahasa Hati, dan doakan keberkahan fitrahnya sebelum ia terlelap malam ini.
+* Saat anak pulang, tanyakan satu hal baru yang paling menarik baginya hari itu. Dengarkan ceritanya sampai selesai.
 
 
 ---

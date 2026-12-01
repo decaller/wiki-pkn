@@ -155,6 +155,9 @@ Dalam menghadapi tantangan eksternal zaman modern, terdapat dua pendekatan yang 
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Penyelarasan Faktor Internal (Ruhiyah) dan Eksternal (Lingkungan)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Dimensi Ekosistem Tumbuh Kembang | Lemah / Kontradiktif | Cukup Terjaga | Sinergis Paripurna |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Internal: Kekuatan ruhiyah orang tua dan keteraturan ibadah rumah tangga | [ ] | [ ] | [ ] |
@@ -167,7 +170,7 @@ Dalam menghadapi tantangan eksternal zaman modern, terdapat dua pendekatan yang 
 3. Seberapa kokoh benteng keimanan internal anak saat menghadapi badai fitnah pergaulan?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Lakukan evaluasi bersama pasangan mengenai tontonan dan pengaruh lingkungan luar yang paling mendesak untuk dibatasi pekan ini.
+* Pilih bersama pasangan satu tontonan yang perlu dibatasi pekan ini. Sepakati kegiatan pengganti, misalnya menemani anak mengamati langit saat senja.
 
 ---
 
@@ -194,10 +197,6 @@ Dinamika benteng ruhiyah internal dan lingkungan eksternal berevolusi di tiap fa
 > * **Bentuk Kesalahan:** Mengabaikan doa, meremehkan tazkiyatun nafs, atau membebani jiwa anak dengan ekspektasi duniawi yang melampaui batas fitrah.
 > * **Dampak Terhadap Jiwa:** Lahirnya penyakit hati (hasad, riya', ujub, putus asa), kehampaan makna hidup, dan kerapuhan mental saat menghadapi ujian takdir.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ senantiasa berdoa: *"Ya Allah, karuniakanlah ketakwaan pada jiwaku dan sucikanlah ia, Engkaulah sebaik-baik yang mensucikannya"* (HR. Muslim).
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Duduklah bersama anak di waktu fajar atau senja, tataplah pergantian warna langit bersama-sama, dan ajak bertafakkur: *"Siapakah yang menggerakkan matahari dan melukis awan seindah ini setiap hari tanpa lelah?"*
-> * **Tujuan:** Menghidupkan kesadaran tauhid rububiyah dan menyejukkan kalbu anak dengan keagungan Allah SWT.
 
 ---
 

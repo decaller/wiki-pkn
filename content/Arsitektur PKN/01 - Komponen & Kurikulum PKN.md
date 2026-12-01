@@ -232,6 +232,8 @@ Proses pembelajaran karakter dan ilmu bertingkat meniti tiga anak tangga alami:
 
 ### A. Rubrik Observasi Ketercapaian Kurikulum Maqashid (3-Level)
 
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Kompetensi Teramati | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Santri antusias menyambut waktu shalat tanpa harus diancam atau diseret. | [ ] | [ ] | [ ] |

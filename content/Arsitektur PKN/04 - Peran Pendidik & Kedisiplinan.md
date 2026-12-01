@@ -216,6 +216,8 @@ Kedisiplinan nabawiyah mengharamkan lompatan sanksi (*al-qafz*). Penanganan devi
 
 ### A. Rubrik Observasi Kedisiplinan Berbasis Kesadaran (3-Level)
 
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Kedisiplinan Teramati | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Santri merespon panggilan adzan dengan bersegera berwudhu tanpa disuruh berulang kali. | [ ] | [ ] | [ ] |

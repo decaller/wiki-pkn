@@ -173,9 +173,8 @@ Bagi Anda yang baru pertama kali mengakses Wiki PKN, kami menyarankan urutan pen
 > * **Dampak Terhadap Jiwa:** Hilangnya keberkahan majelis ilmu, kejenuhan pendidik, dan kegagalan mencetak generasi mukallaf yang kokoh.
 > * **Pencegahan Nabawiyah:** Jaga kemurnian niat lillahi ta'ala dan jadikan setiap tahapan implementasi sebagai amal jariyah penegak peradaban Islam.
 
-> [!tip] Tips Praktis Hari Ini
-> * **Aksi Sederhana:** Evaluasi satu prosedur pembelajaran atau kebiasaan rumah tangga hari ini: apakah ia mempermudah mekarnya fitrah anak ataukah justru membebani jiwa tanpa dalil yang jelas?
-> * **Tujuan:** Memastikan seluruh instrumen berjalan di atas kaidah *at-taisir* (kemudahan) dan *ar-rifq* (kelembutan).
+> [!tip] Langkah hari ini
+> Pilih satu panduan dari peta dokumen ini. Coba satu langkah yang sesuai dengan kebutuhan anak, lalu catat bagian yang mudah diikuti dan bagian yang perlu disederhanakan.
 
 ---
 

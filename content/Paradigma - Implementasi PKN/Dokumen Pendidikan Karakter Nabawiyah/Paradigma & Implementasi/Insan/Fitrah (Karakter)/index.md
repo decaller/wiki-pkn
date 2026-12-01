@@ -175,6 +175,9 @@ Bentuk-bentuk distorsi fitrah yang kerap terjadi di era kontemporer:
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Audit Kemurnian Fitrah Anak
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Pilar Fitrah yang Diobservasi | Terdistorsi / Tertekan | Mengembang Alami | Mekar Paripurna |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Fitrah Keimanan: Antusiasme mendengar kisah kebesaran Allah | [ ] | [ ] | [ ] |
@@ -188,7 +191,7 @@ Bentuk-bentuk distorsi fitrah yang kerap terjadi di era kontemporer:
 3. Sudahkah saya mensyukuri keunikan anak yang berbeda dari saudara-saudaranya?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Amati satu rasa ingin tahu anak hari ini, luangkan waktu untuk menjawab pertanyaannya secara ilmiah dan mendalam.
+* Sambut pertanyaan anak dengan hangat. Pilih satu hal yang membuatnya penasaran dan cari jawabannya bersama.
 
 ---
 
@@ -214,10 +217,6 @@ Bentuk-bentuk distorsi fitrah yang kerap terjadi di era kontemporer:
 > * **Bentuk Kesalahan:** Menganggap fitrah anak seperti "kertas kosong" (*tabula rasa*) yang harus dicorat-coret dengan paksaan, atau menganggapnya "berdosa asal" yang harus ditekan dengan intimidasi.
 > * **Dampak Terhadap Jiwa:** Merusak poros kepercayaan dasar (*basic trust*), menumbuhkan kebencian tersembunyi pada agama, dan memadamkan lentera ruhani anak.
 > * **Pencegahan Nabawiyah:** Perlakukan anak sebagai benih pohon kurma yang mulia. Tugas pendidik hanyalah memupuk, menyiram dengan air cinta, dan melindunginya dari hama, bukan memaksanya menjadi pohon lain.
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Tatap mata anak Anda pagi ini dengan senyuman penuh keteduhan, lalu ucapkan dalam hati dengan penuh keyakinan: *"Anakku ini diciptakan Allah suci dan mulia dengan potensi takdir kebaikan yang agung."*
-> * **Tujuan:** Memancarkan persepsi positif (*husnuzhan*) yang menjadi pupuk terkuat bagi mekarnya fitrah anak.
 
 ---
 

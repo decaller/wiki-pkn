@@ -194,10 +194,12 @@ Berdasarkan klausul audit resmi, terdapat 6 standar penjaminan mutu kelembagaan 
 
 ## Penerapan Kaidah Lembaga Berdasarkan Fase Usia Nabawiyah
 
-Lembaga pendidikan Islam (PAUD/TK, SD/Madrasah Ibtidaiyah, SMP/Pesantren, hingga SMA/Aliyah) wajib mengadaptasi desain kurikulum berbasis fase usia nabawi (*maraji': Al-Fatawa al-Kubra Ibnu Taimiyah & Ihya Ulumiddin Al-Ghazali*):
+**Usulan redaksi.** Pembagian berikut memberi contoh penyesuaian kurikulum menurut fase usia di PAUD, sekolah, dan pesantren di Indonesia. Gunakan fase perkembangan peserta didik sebagai pertimbangan saat memilih kegiatan.
+
+**Catatan rujukan.** *Al-Fatawa al-Kubra* karya Ibnu Taimiyah dan *Ihya Ulumiddin* karya Al-Ghazali dicatat sebagai bahan telaah. Teks kitab, edisi, dan halaman yang relevan masih menunggu telaah asatidzah. Pembagian jenjang dan contoh kegiatan di bawah ini berasal dari redaksi.
 
 1. **Jenjang PAUD/TK (Fase Thufulah 0–7 Tahun):**
-   * Bebas dari target calistung kaku dan beban ujian akademik; sekolah adalah taman bermain alami yang merawat fitrah keimanan dan kebahagiaan belajar.
+   * Utamakan bermain dan eksplorasi untuk merawat fitrah iman serta minat belajar. Hindari target baca, tulis, dan hitung yang kaku serta beban ujian akademik.
 2. **Jenjang SD / MI (Fase Tamyiz 7–10 Tahun):**
    * Fokus pada pembiasaan ibadah praktis, adab pergaulan islami, dan observasi minat-bakat melalui eksplorasi alam terbuka tanpa rangking kelas komparatif.
 3. **Jenjang SMP / MTs / Pesantren Awal (Fase Murahaqah 10 tahun sampai baligh):**
@@ -210,6 +212,9 @@ Lembaga pendidikan Islam (PAUD/TK, SD/Madrasah Ibtidaiyah, SMP/Pesantren, hingga
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Audit Keselarasan Kebijakan Lembaga dengan Fitrah Nabawiyah
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Dimensi Kebijakan Lembaga Pendidikan | Bertentangan | Transisi Penyesuaian | Selaras Penuh |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Sistem Penilaian: Meniadakan perangkingan angka yang melukai harga diri santri | [ ] | [ ] | [ ] |
@@ -250,10 +255,6 @@ Lembaga pendidikan Islam (PAUD/TK, SD/Madrasah Ibtidaiyah, SMP/Pesantren, hingga
 > * **Bentuk Kesalahan:** Mengubah kurikulum fitrah nabawiyah menjadi sekadar rutinitas administratif formalitas tanpa ruh keimanan.
 > * **Dampak Terhadap Jiwa:** Hilangnya keberkahan majelis ilmu, kejenuhan pendidik, dan kegagalan mencetak generasi mukallaf yang kokoh.
 > * **Pencegahan Nabawiyah:** Jaga kemurnian niat lillahi ta'ala dan jadikan setiap tahapan implementasi sebagai amal jariyah penegak peradaban Islam.
-
-> [!tip] Tips Praktis Hari Ini
-> * **Aksi Sederhana:** Evaluasi satu prosedur pembelajaran atau kebiasaan rumah tangga hari ini: apakah ia mempermudah mekarnya fitrah anak ataukah justru membebani jiwa tanpa dalil yang jelas?
-> * **Tujuan:** Memastikan seluruh instrumen berjalan di atas kaidah *at-taisir* (kemudahan) dan *ar-rifq* (kelembutan).
 
 ---
 

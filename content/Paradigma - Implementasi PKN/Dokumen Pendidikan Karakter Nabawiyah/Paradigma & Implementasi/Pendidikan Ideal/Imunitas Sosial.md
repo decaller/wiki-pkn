@@ -131,15 +131,10 @@ Pendidikan Karakter Nabawiyah merumuskan empat lapisan imunitas batin yang wajib
 
 ## 3. Tahapan Pembentukan Imunitas Sosial Berbasis Usia
 
-1. **Usia 0 – 7 Tahun ([[Thufulah]]): Fase Proteksi Maksimal**
-   - Di usia ini, imunitas batin anak belum terbentuk. Lingkungan harus dijaga sangat bersih (*hima* ketat).
-   - Kedua orang tua (Ayah dan Bunda) hadir bersamaan memberikan kehangatan penuh. Batasi paparan gawai dan tontonan televisi.
-2. **Usia 7 – 10 Tahun ([[Tamyiz]]): Fase Pengenalan Kuman Terkendali (*Vaksinasi Moral*) & Figur Sejenis**
-   - Anak mulai dikenalkan pada realitas luar secara bertahap dengan pendampingan orang tua sejenis (Anak laki-laki bersama Ayah ke masjid dan masyarakat; Anak perempuan bersama Bunda melatih adab keputrian).
-   - Ketika melihat fenomena kemungkaran di luar, jadikan bahan tadabbur nalar sebab-akibat: *"Kasihan ya Nak, semoga Allah beri mereka hidayah. Mengapa kita tidak boleh meniru perbuatan itu?"*
-3. **Usia 10 – Baligh ([[Murahaqah]]): Fase Pengujian Mandiri, Silang Gender & Mentoring**
-   - Anak perempuan dikokohkan perlindungan cintanya oleh Ayah, sementara anak laki-laki ditenangkan gejolak batinnya oleh Bunda.
-   - Anak diberi ruang berorganisasi, kepanduan, dan berinteraksi sosial di bawah pengawasan jarak jauh (*remote monitoring*). Orang tua menjadi dermaga berlabuh yang aman untuk mengevaluasi dinamika pergaulannya.
+1. **Usia 0–7 tahun ([[Thufulah]]).** Ayah dan Bunda memberi kehangatan dan menjaga lingkungan rumah. Batasi penggunaan gawai tanpa pendampingan dan lindungi anak dari tontonan kekerasan serta bahasa kasar.
+2. **Usia 7–10 tahun ([[Tamyiz]]).** Kenalkan lingkungan sosial secara bertahap. Ayah dapat mengajak anak laki-laki ke masjid atau kegiatan warga, sementara Bunda mendampingi anak perempuan berlatih adab dalam pergaulan. Saat melihat perilaku yang keliru, ajak anak membahas sebab, akibat, dan pilihan yang lebih baik.
+3. **Usia 10 tahun sampai baligh ([[Murahaqah]]).** Beri ruang untuk mengikuti organisasi atau kepanduan dengan pengawasan dari jarak yang wajar. Ayah dapat menguatkan anak perempuan dan Bunda dapat membantu anak laki-laki menghadapi gejolak perasaannya. Sediakan waktu untuk membahas tekanan teman sebaya dan pilihan yang sesuai dengan nilai Islam.
+4. **Pasca-baligh ([[Syabab]]).** Ajak anak mengambil peran di masyarakat dan membantu teman sebaya melakukan kebaikan, misalnya melalui kegiatan bersama di lingkungannya.
 
 ---
 
@@ -165,21 +160,12 @@ Pendidikan Karakter Nabawiyah merumuskan empat lapisan imunitas batin yang wajib
 
 ---
 
-
-## Pembentukan Imunitas Sosial Berdasarkan Fase Usia Nabawiyah
-
-Membangun imunitas dari polusi lingkungan jahiliyah modern membutuhkan tahapan terstruktur:
-
-1. **Fase Thufulah (0–7 Th — Proteksi Steril):** Mengisolasi anak dari paparan gawai bebas, konten kekerasan, dan bahasa kotor; lingkungan rumah menjadi benteng steril.
-2. **Fase Tamyiz (7–10 Th — Vaksinasi Nalar):** Mengenalkan realitas sosial secara terbimbing, melatih anak membedakan mana adab terpuji dan mana perilaku tercela di lingkungannya.
-3. **Fase Murahaqah (10 tahun sampai baligh — Latihan Kekebalan di Medan Nyata):** Melatih ketahanan mental terhadap tekanan teman sebaya (*peer pressure*), membangun identitas diri yang bangga dengan syariat Islam.
-4. **Fase Syabab (pasca-baligh — Agen Imunitas Peradaban):** Anak bukan lagi sekadar kebal dari maksiat, melainkan menjadi pembawa obat bagi kerusakan masyarakat (*muslih*).
-
----
-
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Ketahanan Benteng Imunitas Sosial Anak
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Imunitas Terhadap Pengaruh Negatif | Rentan Terbawa Arus | Kadang Bimbang | Kokoh Berpendirian |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Menolak ajakan teman untuk berkata kotor atau mengejek orang lain | [ ] | [ ] | [ ] |
@@ -193,7 +179,7 @@ Membangun imunitas dari polusi lingkungan jahiliyah modern membutuhkan tahapan t
 3. Sudahkah kita membekali anak dengan dalil rasional mengapa syariat Islam melindungi dirinya?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Diskusikan satu tren media sosial terkini bersama anak remaja Anda, ajak ia membedah dampaknya terhadap kemuliaan akhlak.
+* Bahas satu tren media sosial bersama anak. Dengarkan penilaiannya, lalu latih cara menolak ajakan teman yang bertentangan dengan adab.
 
 ---
 
@@ -220,10 +206,6 @@ Membangun imunitas dari polusi lingkungan jahiliyah modern membutuhkan tahapan t
 > * **Bentuk Kesalahan:** Menggunakan ancaman, amarah tanpa kendali, atau menuntut perubahan instan dalam waktu semalam.
 > * **Dampak Terhadap Jiwa:** Memadamkan gairah fitrah, menimbulkan kebencian tersembunyi, dan melahirkan generasi hipokrit yang hanya patuh saat diawasi.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ menegaskan: *"Sesungguhnya kelembutan tidaklah berada pada sesuatu melainkan ia akan menghiasinya, dan tidaklah kelembutan dicabut dari sesuatu melainkan ia akan memperburuknya"* (HR. Muslim).
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Tahan diri Anda dari memberikan teguran atau nasihat apapun selama 24 jam ke depan; gantikan seluruh interaksi dengan senyuman, pelukan hangat, dan pelayanan tulus.
-> * **Tujuan:** Merestorasi saluran penerimaan batin anak sehingga nasihat berikutnya akan masuk laksana air sejuk di tanah yang subur.
 
 ---
 

@@ -400,10 +400,6 @@ Kesadaran akhirat (*Al-Wa'yu bil Akhirah*) inilah yang mengubah:
 > * **Dampak Terhadap Jiwa:** Menimbulkan trauma belajar, memadamkan gairah fitrah (*Al-Hirsh*), mengikis rasa percaya diri, dan melahirkan generasi berijazah tinggi namun tidak mandiri secara finansial maupun mental.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ bersabda: *"Permudahlah dan jangan mempersulit, berilah kabar gembira dan jangan membuat orang lari!"* (HR. Bukhari No. 69 & Muslim No. 1734).
 
-> [!tip] Tips Praktis Hari Ini
-> * **Aksi Sederhana:** Audit satu materi pelajaran atau target mingguan anak: apakah materi tersebut benar-benar dibutuhkan untuk kelangsungan hidup dan kemandiriannya di masyarakat, ataukah sekadar formalitas hafalan ujian?
-> * **Tujuan:** Mengembalikan orientasi belajar pada kemanfaatan hakiki (*ilmun nafi'*) yang menopang keselamatan dunia dan akhirat.
-
 ---
 
 > [!quote] Naskah Sumber Asli & Khazanah Artikel Terkait
@@ -427,6 +423,9 @@ Kesadaran akhirat (*Al-Wa'yu bil Akhirah*) inilah yang mengubah:
 ## Instrumen Observasi & Evaluasi Diri
 
 ### A. Rubrik Observasi 3-Level (Non-Angka)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Perilaku Fitrah | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Menunjukkan kesadaran batin tanpa paksaan lahiriah | [ ] | [ ] | [ ] |
@@ -439,7 +438,7 @@ Kesadaran akhirat (*Al-Wa'yu bil Akhirah*) inilah yang mengubah:
 3. *Adakah perkataan saya yang melukai harga diri anak dan membutuhkan taubat serta permohonan maaf?*
 
 ### C. Aksi Cepat (*Quick Win*) Hari Ini
-* **Lakukan Sekarang:** Peluk anak dengan tulus, tatap matanya dengan Bahasa Hati, dan doakan keberkahan fitrahnya sebelum ia terlelap malam ini.
+* Tinjau satu target belajar pekan ini. Pilih satu tugas nyata yang membantu anak melatih kemandirian dan bicarakan manfaatnya bersama.
 
 
 ---

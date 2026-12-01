@@ -161,6 +161,9 @@ Sebagai panduan harian di rumah dan madrasah, berikut tabel observasi untuk meng
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Pemetaan Dinamika Tiga Jiwa (Ammarah, Lawwamah, Muthmainnah)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Sinyal Dominansi Jiwa | Ammarah (Merah) | Lawwamah (Kuning) | Muthmainnah (Hijau) |
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | Respon terhadap godaan | Larut dan menuruti hawa nafsu | Sempat tergoda lalu menyesal | Teguh menolak dengan tenang |
@@ -173,7 +176,7 @@ Sebagai panduan harian di rumah dan madrasah, berikut tabel observasi untuk meng
 3. Sudahkah saya mengalirkan asupan dzikir yang memampukan jiwa anak menundukkan syahwatnya?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Saat anak melakukan kesalahan kecil, puji keberaniannya untuk jujur mengakui sebelum membahas solusi perbaikannya.
+* Saat anak mengakui kesalahan kecil, hargai kejujurannya. Dengarkan penjelasannya sebelum mengajak ia memperbaiki kesalahan tersebut.
 
 ---
 
@@ -199,10 +202,6 @@ Sebagai panduan harian di rumah dan madrasah, berikut tabel observasi untuk meng
 > * **Bentuk Kesalahan:** Mengabaikan doa, meremehkan tazkiyatun nafs, atau membebani jiwa anak dengan ekspektasi duniawi yang melampaui batas fitrah.
 > * **Dampak Terhadap Jiwa:** Lahirnya penyakit hati (hasad, riya', ujub, putus asa), kehampaan makna hidup, dan kerapuhan mental saat menghadapi ujian takdir.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ senantiasa berdoa: *"Ya Allah, karuniakanlah ketakwaan pada jiwaku dan sucikanlah ia, Engkaulah sebaik-baik yang mensucikannya"* (HR. Muslim).
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Duduklah bersama anak di waktu fajar atau senja, tataplah pergantian warna langit bersama-sama, dan ajak bertafakkur: *"Siapakah yang menggerakkan matahari dan melukis awan seindah ini setiap hari tanpa lelah?"*
-> * **Tujuan:** Menghidupkan kesadaran tauhid rububiyah dan menyejukkan kalbu anak dengan keagungan Allah SWT.
 
 ---
 

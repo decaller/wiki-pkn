@@ -156,20 +156,22 @@ Rasulullah ﷺ tidak memotong energi biologis pemuda itu, melainkan mengalirkann
 
 ## Penjinakan Jiwa Ammarah Berdasarkan Fase Usia Nabawiyah
 
-Sifat primitif nafsu ammarah (*maraji': Ihya Ulumiddin karya Al-Ghazali & Majallat al-Bayan*) bermutasi seiring pertambahan usia anak dan menuntut pendekatan kuratif yang berbeda:
+**Catatan rujukan.** Cuplikan *Ihya Ulumiddin* karya Al-Ghazali (jilid 3, hlm. 71–72) dan *Majallat al-Bayan* (no. 137, hlm. 22) membahas adab anak. Teks, edisi, dan halaman kedua rujukan itu masih menunggu telaah asatidzah.
+
+**Contoh pendampingan redaksi.** Orang tua dapat menyesuaikan respons terhadap perilaku anak dengan fase perkembangannya.
 
 1. **Ammarah Fase Thufulah (0–7 Tahun):**
    * *Bentuk Gejala:* Tantrum, menangis bergulingan saat mainan direbut, memukul tanpa nalar.
-   * *Terapi Nabawi:* Dekap dengan tenang (*holding therapy*), alihkan perhatian pada objek lain, jangan dipukul atau dibentak karena akal tamyiznya belum mekar.
+   * *Pendampingan:* Temani anak dengan tenang. Jika anak ingin dipeluk, peluk dengan lembut. Setelah ia mulai tenang, bantu ia beralih ke kegiatan lain. Hindari bentakan dan pukulan.
 2. **Ammarah Fase Tamyiz (7–10 Tahun):**
    * *Bentuk Gejala:* Berbohong untuk membela diri, egois enggan berbagi, membantah nasihat ringan.
-   * *Terapi Nabawi:* Ajak dialog nalar sebab-akibat saat emosi reda, latih puasa sunnah bertahap untuk mengekang syahwat konsumtif, dan ajarkan istighfar.
+   * *Pendampingan:* Ajak dialog nalar sebab-akibat saat emosi reda, latih puasa sunnah bertahap untuk mengekang syahwat konsumtif, dan ajarkan istighfar.
 3. **Ammarah Fase Murahaqah (10 tahun sampai baligh):**
    * *Bentuk Gejala:* Memberontak terhadap aturan rumah, kecanduan gawai secara sembunyi-sembunyi, agresivitas fisik.
-   * *Terapi Nabawi:* Salurkan energi fisik ke dalam olahraga sunnah berkeringat (panahan, bela diri, berenang), beri tanggung jawab proyek menantang, tegakkan konsekuensi logis yang disepakati bersama.
+   * *Pendampingan:* Salurkan energi fisik ke dalam olahraga sunnah berkeringat (panahan, bela diri, berenang), beri tanggung jawab proyek menantang, tegakkan konsekuensi logis yang disepakati bersama.
 4. **Ammarah Fase Syabab (pasca-baligh):**
    * *Bentuk Gejala:* Tergoda syahwat pornografi, hedonisme pergaulan bebas, kesombongan intelektual.
-   * *Terapi Nabawi:* Bimbingan shaum Dawud/Senin-Kamis, tazkiyatun nafs terstruktur, serta dorongan segera menikah jika sudah berkemampuan (*al-ba'ah*).
+   * *Pendampingan:* Bimbingan shaum Dawud/Senin-Kamis, tazkiyatun nafs terstruktur, serta dorongan segera menikah jika sudah berkemampuan (*al-ba'ah*).
 
 ---
 
@@ -195,10 +197,6 @@ Sifat primitif nafsu ammarah (*maraji': Ihya Ulumiddin karya Al-Ghazali & Majall
 > * **Bentuk Kesalahan:** Mengabaikan doa, meremehkan tazkiyatun nafs, atau membebani jiwa anak dengan ekspektasi duniawi yang melampaui batas fitrah.
 > * **Dampak Terhadap Jiwa:** Lahirnya penyakit hati (hasad, riya', ujub, putus asa), kehampaan makna hidup, dan kerapuhan mental saat menghadapi ujian takdir.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ senantiasa berdoa: *"Ya Allah, karuniakanlah ketakwaan pada jiwaku dan sucikanlah ia, Engkaulah sebaik-baik yang mensucikannya"* (HR. Muslim).
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Duduklah bersama anak di waktu fajar atau senja, tataplah pergantian warna langit bersama-sama, dan ajak bertafakkur: *"Siapakah yang menggerakkan matahari dan melukis awan seindah ini setiap hari tanpa lelah?"*
-> * **Tujuan:** Menghidupkan kesadaran tauhid rububiyah dan menyejukkan kalbu anak dengan keagungan Allah SWT.
 
 ---
 
@@ -260,6 +258,9 @@ Sifat primitif nafsu ammarah (*maraji': Ihya Ulumiddin karya Al-Ghazali & Majall
 ## Instrumen Observasi & Evaluasi Diri
 
 ### A. Rubrik Observasi 3-Level (Non-Angka)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Perilaku Fitrah | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Menunjukkan kesadaran batin tanpa paksaan lahiriah | [ ] | [ ] | [ ] |
@@ -272,7 +273,7 @@ Sifat primitif nafsu ammarah (*maraji': Ihya Ulumiddin karya Al-Ghazali & Majall
 3. *Adakah perkataan saya yang melukai harga diri anak dan membutuhkan taubat serta permohonan maaf?*
 
 ### C. Aksi Cepat (*Quick Win*) Hari Ini
-* **Lakukan Sekarang:** Peluk anak dengan tulus, tatap matanya dengan Bahasa Hati, dan doakan keberkahan fitrahnya sebelum ia terlelap malam ini.
+* Saat anak kesal, temani ia dengan tenang dan beri ruang sampai ia siap berbicara. Setelah reda, ajak ia menyebutkan apa yang membuatnya marah.
 
 
 ---

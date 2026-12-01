@@ -149,6 +149,9 @@ Orang tua wajib mengobservasi dan mengenali dialek cinta utama masing-masing ana
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Ceklis Level Indikator Tangki Cinta Anak
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Parameter Perilaku Teramati | Tangki Kosong (Merah) | Tangki Cukup (Kuning) | Tangki Penuh (Hijau) |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Respon saat dipanggil orang tua | Menghindar / Membantah | Merespon lambat | Datang dengan ceria |
@@ -162,7 +165,7 @@ Orang tua wajib mengobservasi dan mengenali dialek cinta utama masing-masing ana
 3. Bahasa cinta mana (*kata penegasan, sentuhan fisik, waktu berkualitas, hadiah, atau pelayanan*) yang paling membuat mata anak berbinar hari ini?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Luangkan 15 menit waktu khusus berdua saja dengan anak sebelum tidur, lakukan aktivitas yang ia pilih sepenuhnya.
+* Luangkan 15 menit sebelum tidur untuk menemani anak melakukan kegiatan pilihannya. Beri perhatian penuh dan simpan nasihat yang bisa dibicarakan nanti.
 
 ---
 
@@ -189,10 +192,6 @@ Orang tua wajib mengobservasi dan mengenali dialek cinta utama masing-masing ana
 > * **Bentuk Kesalahan:** Menggunakan ancaman, amarah tanpa kendali, atau menuntut perubahan instan dalam waktu semalam.
 > * **Dampak Terhadap Jiwa:** Memadamkan gairah fitrah, menimbulkan kebencian tersembunyi, dan melahirkan generasi hipokrit yang hanya patuh saat diawasi.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ menegaskan: *"Sesungguhnya kelembutan tidaklah berada pada sesuatu melainkan ia akan menghiasinya, dan tidaklah kelembutan dicabut dari sesuatu melainkan ia akan memperburuknya"* (HR. Muslim).
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Tahan diri Anda dari memberikan teguran atau nasihat apapun selama 24 jam ke depan; gantikan seluruh interaksi dengan senyuman, pelukan hangat, dan pelayanan tulus.
-> * **Tujuan:** Merestorasi saluran penerimaan batin anak sehingga nasihat berikutnya akan masuk laksana air sejuk di tanah yang subur.
 
 ---
 

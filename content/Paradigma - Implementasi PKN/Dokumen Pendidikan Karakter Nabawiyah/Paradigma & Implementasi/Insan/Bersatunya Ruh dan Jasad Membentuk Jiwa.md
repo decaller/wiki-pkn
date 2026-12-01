@@ -166,6 +166,9 @@ Dalam Islam, jasad dan ruh adalah kesatuan organik yang saling mempengaruhi. Ima
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Keseimbangan Asupan Jasad dan Ruhaniyah Anak
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Dimensi Pemenuhan Kebutuhan Insan | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Jasad: Asupan makanan halal, thayyib, bergizi, dan minim zat kimia sintetis | [ ] | [ ] | [ ] |
@@ -179,7 +182,7 @@ Dalam Islam, jasad dan ruh adalah kesatuan organik yang saling mempengaruhi. Ima
 3. Sudahkah saya merawat ketenangan jiwa saya sendiri sebelum menuntut anak untuk tenang?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Ajak anak berjalan kaki di luar ruangan tanpa alas kaki di atas rumput (*grounding*) sambil merenungkan keagungan ciptaan Allah di langit.
+* Ajak anak berjalan di luar. Perhatikan bersama apa yang dirasakan tubuhnya dan ajak ia merenungkan ciptaan Allah yang ia lihat atau dengar.
 
 ---
 
@@ -206,10 +209,6 @@ Dalam Islam, jasad dan ruh adalah kesatuan organik yang saling mempengaruhi. Ima
 > * **Bentuk Kesalahan:** Mengabaikan doa, meremehkan tazkiyatun nafs, atau membebani jiwa anak dengan ekspektasi duniawi yang melampaui batas fitrah.
 > * **Dampak Terhadap Jiwa:** Lahirnya penyakit hati (hasad, riya', ujub, putus asa), kehampaan makna hidup, dan kerapuhan mental saat menghadapi ujian takdir.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ senantiasa berdoa: *"Ya Allah, karuniakanlah ketakwaan pada jiwaku dan sucikanlah ia, Engkaulah sebaik-baik yang mensucikannya"* (HR. Muslim).
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Duduklah bersama anak di waktu fajar atau senja, tataplah pergantian warna langit bersama-sama, dan ajak bertafakkur: *"Siapakah yang menggerakkan matahari dan melukis awan seindah ini setiap hari tanpa lelah?"*
-> * **Tujuan:** Menghidupkan kesadaran tauhid rububiyah dan menyejukkan kalbu anak dengan keagungan Allah SWT.
 
 ---
 

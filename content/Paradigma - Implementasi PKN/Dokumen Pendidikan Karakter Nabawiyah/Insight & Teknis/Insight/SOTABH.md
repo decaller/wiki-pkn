@@ -191,7 +191,7 @@ Observasi bakat SOTABH (*Sifat, Observasi, Temu Bakat HEBAT*) mengikuti tahapan 
 3. Wadah nyata apa yang sudah saya sediakan untuk menyalurkan energi bakatnya agar bermanfaat bagi orang lain?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Amati dan catat satu aktivitas anak hari ini yang memenuhi ketiga kriteria Rukun 3A secara alami.
+* Amati satu kegiatan yang dipilih anak sendiri. Catat apakah anak menyukainya, mampu melakukannya, dan apakah kegiatan itu bermanfaat.
 
 ---
 
@@ -207,10 +207,6 @@ Observasi bakat SOTABH (*Sifat, Observasi, Temu Bakat HEBAT*) mengikuti tahapan 
 > * **Bentuk Kesalahan:** Mengubah kurikulum fitrah nabawiyah menjadi sekadar rutinitas administratif formalitas tanpa ruh keimanan.
 > * **Dampak Terhadap Jiwa:** Hilangnya keberkahan majelis ilmu, kejenuhan pendidik, dan kegagalan mencetak generasi mukallaf yang kokoh.
 > * **Pencegahan Nabawiyah:** Jaga kemurnian niat lillahi ta'ala dan jadikan setiap tahapan implementasi sebagai amal jariyah penegak peradaban Islam.
-
-> [!tip] Tips Praktis Hari Ini
-> * **Aksi Sederhana:** Evaluasi satu prosedur pembelajaran atau kebiasaan rumah tangga hari ini: apakah ia mempermudah mekarnya fitrah anak ataukah justru membebani jiwa tanpa dalil yang jelas?
-> * **Tujuan:** Memastikan seluruh instrumen berjalan di atas kaidah *at-taisir* (kemudahan) dan *ar-rifq* (kelembutan).
 
 ---
 

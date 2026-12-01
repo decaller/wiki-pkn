@@ -313,8 +313,6 @@ Bakat fitrah yang terasah optimal di fase *Murahaqah* dan *Syabab* bermuara pada
 
 ## 6. Diagnosis Patologi: Jurang Tafrith vs Ifrath
 
-Setiap pilar bakat fitrah jika tidak dipandu oleh wahyu dan tazkiyatun nafs berisiko mengalami deviasi moral:
-
 | Dimensi | Bentuk Penyimpangan | Manifestasi Perilaku | Terapi Penyeimbang (*'Ilaj*) |
 |:---|:---|:---|:---|
 | **Tafrith (Meremehkan)** | Khiaanah (الخِيَانَة) (penghianatan) | Sikap malas, mengabaikan potensi kebaikan, dan enggan memikul tanggung jawab. | Kuatkan pilar Amaanah serta pilar pendukung kemauan. |

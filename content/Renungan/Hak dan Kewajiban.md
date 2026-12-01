@@ -182,18 +182,23 @@ Jangan salahkan ananda jika mereka enggan dalam melaksanakan kewajibannya, hanya
 
 ## Penyelarasan Hak dan Kewajiban Berdasarkan Fase Usia
 
-Keadilan syariat tampak pada proporsi perimbangan antara hak dan kewajiban anak (*maraji': Al-Mawsu'ah al-Fiqhiyyah al-Kuwaitiyyah*):
+**Contoh pendampingan redaksi.** Hak anak tetap dijaga selama ia berlatih menjalankan tanggung jawab sesuai perkembangannya. Persentase yang pernah dipakai untuk menggambarkan tahapan ini adalah angka ilustratif dari redaksi dan tidak dipakai sebagai ukuran hukum.
 
-1. **Thufulah (0–7 Th):** Hak 100%, Kewajiban 0%. Anak berhak atas perlindungan, kasih sayang, nafkah, dan imunisasi fitrah tanpa tuntutan hisab.
-2. **Tamyiz (7–10 Th):** Hak 80%, Kewajiban 20%. Anak mulai dilatih memikul kewajiban adab dan ibadah ringan secara sukarela.
-3. **Murahaqah (10–15 Th):** Hak 50%, Kewajiban 50%. Kewajiban syariat ditegakkan seimbang dengan hak pembimbingan dan apresiasi karya.
-4. **Syabab (15+ Th):** Kewajiban Penuh (*Mukallaf*). Hak beralih menjadi tanggung jawab memberi kontribusi bagi orang tua dan umat.
+**Catatan rujukan.** Cuplikan *Al-Mawsu'ah al-Fiqhiyyah al-Kuwaitiyyah* (jilid 13, hlm. 13–14) membahas kewenangan guru. Teks kitab, edisi, dan halaman rujukan masih menunggu telaah asatidzah.
+
+1. **Thufulah (0–7 tahun).** Penuhi hak anak atas perlindungan, kasih sayang, nafkah, dan lingkungan yang menjaga fitrahnya. Kenalkan ibadah melalui teladan dan ajakan.
+2. **Tamyiz (7–10 tahun).** Dampingi anak berlatih adab dan ibadah melalui kebiasaan harian yang sesuai kemampuannya.
+3. **Murahaqah (10 tahun sampai baligh).** Bimbing anak berlatih tanggung jawab secara bertahap menjelang baligh. Dukung usahanya dan hargai karya yang ia hasilkan.
+4. **Syabab (pasca-baligh).** Dampingi anak memahami tanggung jawabnya sebagai mukallaf. Beri ruang baginya untuk membantu keluarga dan masyarakat.
 
 ---
 
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Penunaian Hak Anak di Rumah
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Hak Syar'i Anak yang Wajib Diberikan | Terabaikan | Diberikan Bersyarat | Diberikan Penuh Tanpa Syarat |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Hak Rasa Aman dan Terbebas dari Kekerasan Verbal | [ ] | [ ] | [ ] |

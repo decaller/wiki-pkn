@@ -219,6 +219,8 @@ Praktik harian di sekolah dan asrama kerap memperlihatkan kesenjangan antara rut
 
 ### 1. Rubrik Observasi Ketercapaian Ruhul Mudarris (Bagi Guru & Pendidik Pesantren)
 
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Mutu Pedagogis Ruhul Mudarris | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | **Kemurnian Niat & Ikhlas.** Mengajar semata mengharap ridha Allah. Terbebas dari tuntutan pamrih pujian sosial atau kegusaran materiil. | [ ] | [ ] | [ ] |

@@ -296,10 +296,6 @@ Skenario ini merupakan ilustrasi pembahasan, bukan laporan observasi anak terten
 > * **Dampak Terhadap Jiwa:** Memadamkan gairah fitrah, menimbulkan kebencian tersembunyi, dan melahirkan generasi hipokrit yang hanya patuh saat diawasi.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ menegaskan: *"Sesungguhnya kelembutan tidaklah berada pada sesuatu melainkan ia akan menghiasinya, dan tidaklah kelembutan dicabut dari sesuatu melainkan ia akan memperburuknya"* (HR. Muslim).
 
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Tahan diri Anda dari memberikan teguran atau nasihat apapun selama 24 jam ke depan; gantikan seluruh interaksi dengan senyuman, pelukan hangat, dan pelayanan tulus.
-> * **Tujuan:** Merestorasi saluran penerimaan batin anak sehingga nasihat berikutnya akan masuk laksana air sejuk di tanah yang subur.
-
 ---
 
 > [!quote] Dokumen & Slide Presentasi Rujukan Resmi PKN
@@ -440,6 +436,9 @@ Berdasarkan lembar instrumen kerja resmi narasumber (*Dokumen Observasi Pemetaan
 ## 11. Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Pemenuhan Siklus Belajar Alami Anak
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Tahapan Belajar Alami | Terbelenggu Ruang Kaku | Cukup Terfasilitasi | Bebas Bereksplorasi |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Mengamati fenomena alam ciptaan Allah secara langsung | [ ] | [ ] | [ ] |
@@ -453,7 +452,7 @@ Berdasarkan lembar instrumen kerja resmi narasumber (*Dokumen Observasi Pemetaan
 3. Kegiatan nyata apa di rumah yang dapat anak ikuti pekan ini untuk mengamati, mencoba, dan mengambil hikmah?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Bawa sehelai daun atau sebiji batu ke meja makan, amati guratan seratnya bersama anak menggunakan kaca pembesar dan tadabburi keteraturannya.
+* Amati daun atau batu bersama anak dengan kaca pembesar. Biarkan anak menyebutkan apa yang menarik perhatiannya, lalu ajak ia merenungkan keteraturannya.
 
 ---
 

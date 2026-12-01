@@ -161,9 +161,11 @@ PKN menegaskan pembagian peran kepemimpinan keluarga yang harmonis:
 
 ## Pembagian Tanggung Jawab Pendidikan Lintas Fase Usia
 
-Berdasarkan konsensus fuqaha (*maraji': Al-Mawsu'ah al-Fiqhiyyah al-Kuwaitiyyah & Tuhfatul Maudud*), tanggung jawab nafkah, pengasuhan (*hadhanah*), dan pengajaran (*ta'dib*) bergeser secara harmonis:
+**Usulan redaksi.** Pembagian empat fase di bawah ini memberi contoh penyesuaian pendampingan keluarga dalam pengasuhan, pendidikan adab, dan latihan tanggung jawab anak.
 
-1. **Fase Thufulah (0–7 Tahun):** Hak mutlak kelekatan ibu dalam hadhanah; ayah menjamin nafkah halal dan stabilitas ketenangan rumah tangga.
+**Catatan rujukan.** Cuplikan yang dirujuk dari *Al-Mawsu'ah al-Fiqhiyyah al-Kuwaitiyyah* (jilid 13, hlm. 13–14) membahas batas kewenangan guru. *Tuhfatul Maudud* tercatat sebagai bahan telaah. Teks, edisi, dan halaman yang relevan dari kedua rujukan masih menunggu telaah asatidzah sebelum pembagian empat fase ini bisa dinisbatkan kepada fuqaha.
+
+1. **Fase Thufulah (0–7 Tahun):** Ibu membangun kelekatan melalui pengasuhan sehari-hari. Ayah memenuhi nafkah yang halal dan ikut menjaga ketenangan rumah.
 2. **Fase Tamyiz (7–10 Tahun):** Ayah mulai memimpin edukasi ibadah shalat dan memantau interaksi sosial; ibu mendampingi kebiasaan adab harian.
 3. **Fase Murahaqah (10 tahun sampai baligh):** Ayah mengawal penegakan batasan hukum (*hudud*) dan melatih ketangguhan mental anak; ibu menjadi tempat mencurahkan gejolak emosi.
 4. **Fase Syabab (pasca-baligh):** Orang tua beralih peran sebagai dewan penasihat (*syura*); anak dilatih menanggung konsekuensi hukum dan finansial pribadinya.
@@ -173,6 +175,9 @@ Berdasarkan konsensus fuqaha (*maraji': Al-Mawsu'ah al-Fiqhiyyah al-Kuwaitiyyah 
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Audit Tanggung Jawab Pendidikan Keluarga
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Pilar Tanggung Jawab Pendidikan | Diabaikan | Dititipkan Penuh ke Sekolah | Dikelola Mandiri Secara Bersama |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Penanaman Aqidah & Tauhid | [ ] | [ ] | [ ] |
@@ -226,10 +231,6 @@ Berdasarkan konsensus fuqaha (*maraji': Al-Mawsu'ah al-Fiqhiyyah al-Kuwaitiyyah 
 > * **Bentuk Kesalahan:** Mengubah kurikulum fitrah nabawiyah menjadi sekadar rutinitas administratif formalitas tanpa ruh keimanan.
 > * **Dampak Terhadap Jiwa:** Hilangnya keberkahan majelis ilmu, kejenuhan pendidik, dan kegagalan mencetak generasi mukallaf yang kokoh.
 > * **Pencegahan Nabawiyah:** Jaga kemurnian niat lillahi ta'ala dan jadikan setiap tahapan implementasi sebagai amal jariyah penegak peradaban Islam.
-
-> [!tip] Tips Praktis Hari Ini
-> * **Aksi Sederhana:** Evaluasi satu prosedur pembelajaran atau kebiasaan rumah tangga hari ini: apakah ia mempermudah mekarnya fitrah anak ataukah justru membebani jiwa tanpa dalil yang jelas?
-> * **Tujuan:** Memastikan seluruh instrumen berjalan di atas kaidah *at-taisir* (kemudahan) dan *ar-rifq* (kelembutan).
 
 ---
 

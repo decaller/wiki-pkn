@@ -180,10 +180,6 @@ Untuk memahami detail teknis dari masing-masing komponen di atas, telaah dokumen
 > * **Dampak Terhadap Jiwa:** Hilangnya keberkahan majelis ilmu, kejenuhan pendidik, dan kegagalan mencetak generasi mukallaf yang kokoh.
 > * **Pencegahan Nabawiyah:** Jaga kemurnian niat lillahi ta'ala dan jadikan setiap tahapan implementasi sebagai amal jariyah penegak peradaban Islam.
 
-> [!tip] Tips Praktis Hari Ini
-> * **Aksi Sederhana:** Evaluasi satu prosedur pembelajaran atau kebiasaan rumah tangga hari ini: apakah ia mempermudah mekarnya fitrah anak ataukah justru membebani jiwa tanpa dalil yang jelas?
-> * **Tujuan:** Memastikan seluruh instrumen berjalan di atas kaidah *at-taisir* (kemudahan) dan *ar-rifq* (kelembutan).
-
 ---
 
 > [!quote] Dokumen & Slide Presentasi Rujukan Resmi PKN
@@ -210,6 +206,9 @@ Untuk memahami detail teknis dari masing-masing komponen di atas, telaah dokumen
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Penyelarasan Paradigma dan Aksi Lapangan
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Pilar Paradigma PKN | Paradigma Materialistik Lama | Transisi Kesadaran | Paradigma Nabawiyah Utuh |
 | :-: | :--- | :--- | :--- | :--- |
 | 1 | Orientasi Sukses Anak | Gaji tinggi dan jabatan duniawi | Sukses dunia dan akhirat | Ridha Allah dan karya peradaban |
@@ -222,7 +221,7 @@ Untuk memahami detail teknis dari masing-masing komponen di atas, telaah dokumen
 3. Siapa figur panutan utama yang saya rujuk dalam menyelesaikan konflik pengasuhan di rumah?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Reframing satu 'kelakuan menjengkelkan' anak hari ini menjadi potensi fitrah yang sedang mencari wadah penyalurannya.
+* Pilih satu perilaku anak yang mengganggu. Dengarkan alasan anak dan pertimbangkan kegiatan yang bisa menyalurkan minat atau tenaganya.
 
 ---
 

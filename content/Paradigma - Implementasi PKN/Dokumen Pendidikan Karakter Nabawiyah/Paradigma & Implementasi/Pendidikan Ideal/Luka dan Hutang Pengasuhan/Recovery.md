@@ -246,11 +246,6 @@ Ketika anak yang biasanya berbuat baik tiba-tiba melakukan pelanggaran syariat t
 > * **Dampak Terhadap Jiwa:** Memadamkan gairah fitrah, menimbulkan kebencian tersembunyi, dan melahirkan generasi hipokrit yang hanya patuh saat diawasi.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ menegaskan: *"Sesungguhnya kelembutan tidaklah berada pada sesuatu melainkan ia akan menghiasinya, dan tidaklah kelembutan dicabut dari sesuatu melainkan ia akan memperburuknya"* (HR. Muslim).
 
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Tahan diri Anda dari memberikan teguran atau nasihat apapun selama 24 jam ke depan; gantikan seluruh interaksi dengan senyuman, pelukan hangat, dan pelayanan tulus.
-> * **Tujuan:** Merestorasi saluran penerimaan batin anak sehingga nasihat berikutnya akan masuk laksana air sejuk di tanah yang subur.
-> * **Pengecualian Kedaruratan & Keselamatan Fisik:** Aturan jeda teguran 24 jam ini berlaku khusus untuk friksi kedisiplinan dan pembiasaan adab harian biasa. Aturan ini **TIDAK BERLAKU** jika anak berada dalam situasi bahaya fisik nyata, membahayakan keselamatan orang lain, atau terjadi kekerasan fisik. Perlindungan fisik dan pengamanan langsung tetap menjadi kewajiban mutlak yang harus ditegakkan seketika dengan cara yang aman tanpa kezaliman.
-
 ---
 
 > [!quote] Dokumen & Slide Presentasi Rujukan Resmi PKN
@@ -288,6 +283,9 @@ Waktu intervensi pemulihan luka pengasuhan menentukan kecepatan restorasi fitrah
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Pemantauan Kemajuan Proses Pemulihan (Recovery)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Kesembuhan Luka Batin Anak | Masih Terluka Dalam | Mulai Membuka Diri | Pulih & Tangguh |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Reaksi fisik saat didekati orang tua (tidak lagi tegang atau menjauh) | [ ] | [ ] | [ ] |
@@ -301,7 +299,7 @@ Waktu intervensi pemulihan luka pengasuhan menentukan kecepatan restorasi fitrah
 3. Sudahkah saya memaafkan diri saya sendiri dan memohon ampun kepada Allah atas kelalaian masa lalu?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Tulis surat pendek berisi permohonan maaf dan ungkapan kasih sayang, selipkan di bawah bantal anak Anda malam ini.
+* Tulis pesan singkat yang menyebutkan kesalahan Anda dan permintaan maaf kepada anak. Berikan pesan itu secara pribadi dan beri anak waktu untuk merespons. Jika terjadi kekerasan atau ada bahaya fisik, utamakan perlindungan anak dan segera amankan situasi.
 
 ---
 

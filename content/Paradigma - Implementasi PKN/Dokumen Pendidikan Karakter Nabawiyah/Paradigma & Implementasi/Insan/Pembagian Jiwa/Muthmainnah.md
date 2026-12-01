@@ -153,6 +153,9 @@ Nasihat ini tidak diberikan dalam suasana kelas formal yang kaku, melainkan di a
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Penanaman Ketenangan Jiwa (Nafs Muthmainnah)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Ketenangan Batin Teramati | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Wajah riang dan tenang saat diajak mendirikan shalat berjamaah | [ ] | [ ] | [ ] |
@@ -166,7 +169,7 @@ Nasihat ini tidak diberikan dalam suasana kelas formal yang kaku, melainkan di a
 3. Sudahkah saya mengajari anak mencari pelarian kepada sajadah saat hatinya sedang sempit?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Matikan seluruh layar digital 30 menit sebelum tidur, bacakan surah Al-Mulk bersama-sama dalam suasana temaram yang tenang.
+* Redupkan lampu dan matikan layar 30 menit sebelum tidur. Pilih bacaan bersama, misalnya Surah Al-Mulk, dan beri ruang bagi anak untuk mendengarkan atau membaca.
 
 ---
 
@@ -197,10 +200,6 @@ Nasihat ini tidak diberikan dalam suasana kelas formal yang kaku, melainkan di a
 > * **Bentuk Kesalahan:** Mengabaikan doa, meremehkan tazkiyatun nafs, atau membebani jiwa anak dengan ekspektasi duniawi yang melampaui batas fitrah.
 > * **Dampak Terhadap Jiwa:** Lahirnya penyakit hati (hasad, riya', ujub, putus asa), kehampaan makna hidup, dan kerapuhan mental saat menghadapi ujian takdir.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ senantiasa berdoa: *"Ya Allah, karuniakanlah ketakwaan pada jiwaku dan sucikanlah ia, Engkaulah sebaik-baik yang mensucikannya"* (HR. Muslim).
-
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Duduklah bersama anak di waktu fajar atau senja, tataplah pergantian warna langit bersama-sama, dan ajak bertafakkur: *"Siapakah yang menggerakkan matahari dan melukis awan seindah ini setiap hari tanpa lelah?"*
-> * **Tujuan:** Menghidupkan kesadaran tauhid rububiyah dan menyejukkan kalbu anak dengan keagungan Allah SWT.
 
 ---
 

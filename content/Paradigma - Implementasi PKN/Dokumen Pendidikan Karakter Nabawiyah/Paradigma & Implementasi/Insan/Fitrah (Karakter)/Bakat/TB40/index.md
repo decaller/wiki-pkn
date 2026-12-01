@@ -184,6 +184,9 @@ Peta visual interaktif yang menggambarkan peran pembelajaran, gaya belajar Qur'a
 ## Instrumen Observasi & Evaluasi Diri
 
 ### A. Rubrik Observasi 3-Level (Non-Angka)
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Perilaku Fitrah | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Menunjukkan kesadaran batin tanpa paksaan lahiriah | [ ] | [ ] | [ ] |
@@ -196,7 +199,9 @@ Peta visual interaktif yang menggambarkan peran pembelajaran, gaya belajar Qur'a
 3. *Adakah perkataan saya yang melukai harga diri anak dan membutuhkan taubat serta permohonan maaf?*
 
 ### C. Aksi Cepat (*Quick Win*) Hari Ini
-* **Lakukan Sekarang:** Peluk anak dengan tulus, tatap matanya dengan Bahasa Hati, dan doakan keberkahan fitrahnya sebelum ia terlelap malam ini.
+* Pilih satu kegiatan yang diulangi anak atas kemauannya sendiri. Buka halaman bakat yang paling dekat dan bandingkan contoh perilakunya dengan catatan Anda.
+
+Gunakan wahyu dan *tazkiyatun nafs* sebagai tuntunan dalam mengembangkan bakat. Setiap entri TB40 memuat contoh ketika bakat diabaikan atau digunakan secara berlebihan.
 
 
 ---

@@ -233,10 +233,6 @@ Ketika anak perempuan memasuki usia 10–15 tahun (Fase Murahaqah), peran ayah m
 > * **Dampak Terhadap Jiwa:** Memadamkan gairah fitrah, menimbulkan kebencian tersembunyi, dan melahirkan generasi hipokrit yang hanya patuh saat diawasi.
 > * **Pencegahan Nabawiyah:** Rasulullah ﷺ menegaskan: *"Sesungguhnya kelembutan tidaklah berada pada sesuatu melainkan ia akan menghiasinya, dan tidaklah kelembutan dicabut dari sesuatu melainkan ia akan memperburuknya"* (HR. Muslim).
 
-> [!tip] Tips Praktis Pengasuhan Hari Ini
-> * **Aksi Sederhana:** Tahan diri Anda dari memberikan teguran atau nasihat apapun selama 24 jam ke depan; gantikan seluruh interaksi dengan senyuman, pelukan hangat, dan pelayanan tulus.
-> * **Tujuan:** Merestorasi saluran penerimaan batin anak sehingga nasihat berikutnya akan masuk laksana air sejuk di tanah yang subur.
-
 ---
 
 > [!quote] Dokumen & Slide Presentasi Rujukan Resmi PKN
@@ -263,6 +259,9 @@ Ketika anak perempuan memasuki usia 10–15 tahun (Fase Murahaqah), peran ayah m
 ## Instrumen Observasi Terapan & Lembar Evaluasi Diri (Self-Assessment)
 
 ### 1. Rubrik Pembagian Peran Pengasuhan Ayah dan Bunda
+
+Tabel ini adalah lembar refleksi yang disusun redaksi. Untuk menilai perkembangan anak, gunakan [[Toolkit KBM/Instrumen Observasi Pertumbuhan Karakter 19 Butir|instrumen observasi resmi 19 butir]] dengan jenjang BT, MT, BK, dan MM.
+
 | No | Indikator Peran Pengasuhan Harmonis | Belum Terlihat | Mulai Terlihat | Membudaya |
 | :-: | :--- | :-: | :-: | :-: |
 | 1 | Ayah: Menjadi teladan visi tauhid dan memimpin ibadah shalat keluarga | [ ] | [ ] | [ ] |
@@ -276,7 +275,7 @@ Ketika anak perempuan memasuki usia 10–15 tahun (Fase Murahaqah), peran ayah m
 3. Sudahkah kami berdua mendoakan anak bersama-sama setelah shalat berjamaah?
 
 ### 3. Aksi Cepat (*Quick Win*) Hari Ini
-* Ayah mengajak anak keluar rumah berdua saja untuk minum teh atau jalan santai selama 20 menit tanpa interupsi pekerjaan.
+* Ayah dapat mengajak anak berjalan santai berdua. Selama 20 menit itu, sisihkan gawai dan dengarkan cerita anak sebelum memberi nasihat.
 
 ---
 
