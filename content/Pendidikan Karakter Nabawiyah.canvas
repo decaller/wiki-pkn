@@ -83,7 +83,7 @@
     {
       "id": "node-metode-tadarruj",
       "type": "text",
-      "text": "### 🔄 Kaidah Metode Nabawi: Tadarruj\n• **Berorientasi Proses:** Bukan Angka Rapor Semu\n• **Naik Turun Gas:** Fleksibel Menyesuaikan Ritme Jiwa\n• **Teladan Nyata:** Qudwah Hasanah Sebelum Instruksi Lisan\n• **Bahasa Cinta:** Mengisi Tangki Batin Sebelum Mendisiplinkan",
+      "text": "### 🔄 Metode Nabawi Sesuai Fase Perkembangan\n• **Berorientasi Proses:** Bukan Angka Rapor Semu\n• **Naik Turun Gas:** Fleksibel Menyesuaikan Ritme Jiwa\n• **Teladan Nyata:** Qudwah Hasanah Sebelum Instruksi Lisan\n• **Bahasa Cinta:** Mengisi Tangki Batin Sebelum Mendisiplinkan",
       "x": -240,
       "y": 200,
       "width": 480,
@@ -123,7 +123,7 @@
     {
       "id": "node-tamyiz",
       "type": "text",
-      "text": "### 👦 2. Tamyiz (7–10 Th)\n*Masa Nalar & Pembiasaan Adab*\n• **Bahasa Lisan yang Lembut**\n• Latihan Shalat 3 Tahun (5000+ kali)\n• Dialog Sebab-Akibat\n• Observasi Minat & Rukun 3A",
+      "text": "### 👦 2. Tamyiz (7–10 Th)\n*Masa Nalar & Pembiasaan Adab*\n• **Bahasa Lisan yang Lembut**\n• Latihan Shalat 3 Tahun (5000+ kali)\n• Dialog Sebab-Akibat\n• Amati yang disukai anak, yang bisa ia kerjakan, dan manfaatnya bagi orang lain",
       "x": -380,
       "y": 680,
       "width": 360,
@@ -133,7 +133,7 @@
     {
       "id": "node-murahaqah",
       "type": "text",
-      "text": "### 🧑 3. Murahaqah (10–15 Th)\n*Masa Disiplin & Pemagangan*\n• **Bahasa Tangan Berbatas Syariat**\n• Pisah Ranjang & Penjagaan Muru'ah\n• Penugasan Tanggung Jawab Nyata\n• Pengasahan Bakat Spesifik",
+      "text": "### 🧑 3. Murahaqah (10 Tahun hingga Baligh)\n*Masa Disiplin & Pemagangan*\n• **Bahasa Tangan Berbatas Syariat**\n• Pisah Ranjang & Penjagaan Muru'ah\n• Penugasan Tanggung Jawab Nyata\n• Pengasahan Bakat Spesifik",
       "x": 40,
       "y": 680,
       "width": 360,
@@ -143,7 +143,7 @@
     {
       "id": "node-syabab",
       "type": "text",
-      "text": "### 👨‍🎓 4. Syabab (15+ Th)\n*Kemitraan Aqil-Baligh & Karya*\n• **Sahabat Kemitraan (Ukhuwwah)**\n• Memikul Beban Hisab (Mukallaf)\n• Kemandirian Finansial & Sosial\n• Kontribusi Dakwah Peradaban",
+      "text": "### 👨‍🎓 4. Syabab (Pascabaligh)\n*Kemitraan Aqil-Baligh & Karya*\n• **Sahabat Kemitraan (Ukhuwwah)**\n• Memikul Beban Hisab (Mukallaf)\n• Kemandirian Finansial & Sosial\n• Kontribusi Dakwah Peradaban",
       "x": 460,
       "y": 680,
       "width": 360,
